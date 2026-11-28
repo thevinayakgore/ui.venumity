@@ -273,7 +273,7 @@ export default function Footer() {
                   <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 md:gap-5 lg:gap-7 w-full">
                     <div className="relative shrink-0 p-1.5 lg:p-2 shadow-lg/10 rounded-[0.8rem] md:rounded-[1.2rem] lg:rounded-[1.6rem] overflow-hidden min-w-15 md:min-w-20 lg:min-w-27 h-15 md:h-24 lg:h-33">
                       <Image
-                        src="/logo.png"
+                        src="/brand-logo.webp"
                         alt="logo"
                         width={2000}
                         height={2000}

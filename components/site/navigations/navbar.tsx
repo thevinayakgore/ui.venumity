@@ -57,7 +57,7 @@ export default function Navbar() {
         <Link href="/" className="flex items-center gap-2 z-10 max-w-fit">
           <div className="relative p-0.75 w-auto h-9 overflow-hidden rounded-[7px]">
             <Image
-              src="/logo.png"
+              src="/logo.webp"
               alt="Venumity Logo"
               width={200}
               height={200}
@@ -195,7 +195,7 @@ export default function Navbar() {
                 <Link href="/" className="w-fit">
                   <SheetTitle className="flex items-center gap-2.5 px-1 text-3xl font-semibold tracking-tight">
                     <Image
-                      src="/logo.png"
+                      src="/logo.webp"
                       alt="logo"
                       width={500}
                       height={500}

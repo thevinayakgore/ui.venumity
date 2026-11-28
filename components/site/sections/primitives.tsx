@@ -19,7 +19,7 @@ export default function Primitives() {
         <p className="tracking-tight text-center text-3xl md:text-4xl lg:text-5xl">
           Reusable
         </p>
-        <p className="cinzel tracking-wide text-5xl md:text-7xl lg:text-9xl font-semibold text-transparent bg-clip-text bg-linear-to-br from-foreground/5 via-foreground/90 to-foreground/5 pb-2 w-fit">
+        <p className="cinzel tracking-wide text-5xl md:text-7xl lg:text-9xl font-semibold text-transparent bg-clip-text bg-linear-to-br from-foreground/5 via-foreground/90 to-foreground/5 px-2.5 pb-2 w-fit">
           Minier
         </p>
         <p className="text-center text-sm md:text-base lg:text-lg text-muted-foreground max-w-3xl">

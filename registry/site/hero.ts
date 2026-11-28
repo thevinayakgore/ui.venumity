@@ -11,7 +11,27 @@ export const TEXT = [
 
 export const FEATURES = [
   {
-    title: "50",
+    title: "10",
+    subtitle: "Categories",
+    description:
+      "Cleanly grouped layouts, forms, navigation patterns, overlays, data display, and more.",
+    gradient:
+      "bg-linear-to-br from-yellow-400/50 via-yellow-400/10 to-transparent",
+    miniBg: "bg-yellow-400",
+    border: "border-yellow-400/40",
+  },
+  {
+    title: "20",
+    subtitle: "Primitives",
+    description:
+      "Flexible, composable primitives for building accessible and customizable UI patterns.",
+    gradient:
+      "bg-linear-to-br from-green-500/50 via-green-500/10 to-transparent",
+    miniBg: "bg-green-500",
+    border: "border-green-500/40",
+  },
+  {
+    title: "30",
     subtitle: "Components",
     description:
       "Ready-to-use UI components crafted for modern, scalable web applications.",
@@ -22,49 +42,50 @@ export const FEATURES = [
   },
   {
     title: "10",
-    subtitle: "Categories",
+    subtitle: "Resources",
     description:
-      "Cleanly grouped layouts, forms, navigation patterns, and many more things.",
-    gradient:
-      "bg-linear-to-br from-yellow-400/50 via-yellow-400/10 to-transparent",
-    miniBg: "bg-yellow-400",
-    border: "border-yellow-400/40",
-  },
-  {
-    title: "MIT",
-    subtitle: "Open Source",
-    description:
-      "Permissive Open-Source MIT License allowing use, modification, and distribution.",
-    gradient:
-      "bg-linear-to-br from-green-500/50 via-green-500/10 to-transparent",
-    miniBg: "bg-green-500",
-    border: "border-green-500/40",
-  },
-  {
-    title: "TSX",
-    subtitle: "Type Safety",
-    description: "Type-safe components built with modern TypeScript standards.",
+      "Guides, articles, cheat sheets, and practical examples to help you build faster.",
     gradient: "bg-linear-to-br from-blue-500/50 via-blue-500/10 to-transparent",
     miniBg: "bg-blue-500",
     border: "border-blue-500/40",
   },
   {
-    title: "DX",
-    subtitle: "Focused",
+    title: "NEW",
+    subtitle: "Changelog",
     description:
-      "Optimized developer experience with copy-paste ready patterns.",
+      "Clear release notes so you always know what is new, improved, or fixed.",
     gradient:
       "bg-linear-to-br from-purple-500/50 via-purple-500/10 to-transparent",
     miniBg: "bg-purple-500",
     border: "border-purple-500/40",
   },
   {
-    title: "100",
-    subtitle: "Customizable",
-    description: "Fully customizable components to match your brand.",
+    title: "MIT",
+    subtitle: "Open Source",
+    description:
+      "Permissive MIT license for personal and commercial use, modification, and distribution.",
+    gradient: "bg-linear-to-br from-rose-500/50 via-rose-500/10 to-transparent",
+    miniBg: "bg-rose-500",
+    border: "border-rose-500/40",
+  },
+  {
+    title: "TSX",
+    subtitle: "Type Safety",
+    description:
+      "Type-safe components built with modern TypeScript standards and predictable APIs.",
     gradient: "bg-linear-to-br from-cyan-500/50 via-cyan-500/10 to-transparent",
     miniBg: "bg-cyan-500",
     border: "border-cyan-500/40",
+  },
+  {
+    title: "DX",
+    subtitle: "Focused",
+    description:
+      "Optimized developer experience with copy-paste-ready patterns and clean code.",
+    gradient:
+      "bg-linear-to-br from-violet-500/50 via-violet-500/10 to-transparent",
+    miniBg: "bg-violet-500",
+    border: "border-violet-500/40",
   },
 ];
 

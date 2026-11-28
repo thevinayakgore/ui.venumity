@@ -22,6 +22,33 @@ export const CHANGELOGS: ChangelogCategory[] = [
     year: "2026",
     items: [
       {
+        title: "🧩 Added Primitives : Card, Carousel & Pagination",
+        date: "Nov-29-2026",
+        covers: ["carousel"],
+        gallery: [
+          "card",
+          "action-card",
+          "thumbnails-carousel",
+          "split-showcase-carousel",
+          "pagination",
+          "named-pagination",
+        ],
+        links: [
+          {
+            name: "Card",
+            href: "/primitives/layouts/card",
+          },
+          {
+            name: "Carousel",
+            href: "/primitives/layouts/carousel",
+          },
+          {
+            name: "Pagination",
+            href: "/primitives/navigations/pagination",
+          },
+        ],
+      },
+      {
         title: "📊 New Charts : Line Charts & Pie Charts",
         date: "Nov-26-2026",
         covers: ["line-chart"],

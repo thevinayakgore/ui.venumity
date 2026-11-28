@@ -74,7 +74,7 @@ export default function Hero() {
             >
               <div className="hidden md:block relative size-11.5 z-40 mr-1 p-0.75 rounded-full overflow-hidden">
                 <Image
-                  src="/brand-logo.png"
+                  src="/brand-logo.webp"
                   alt="Logo"
                   width={500}
                   height={500}

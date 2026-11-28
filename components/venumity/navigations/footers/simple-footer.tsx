@@ -41,7 +41,7 @@ export default function SimpleFooter() {
             <div className="flex items-center gap-3">
               <div className="relative size-12 shrink-0 border-2 border-white rounded-md overflow-hidden">
                 <Image
-                  src="/logo.png"
+                  src="/brand-logo.webp"
                   alt="Venumity UI"
                   width={500}
                   height={500}
@@ -138,12 +138,12 @@ export default function SimpleFooter() {
           </div>
         </div>
 
-        <div className="relative z-20 mt-5 md:mt-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-3 text-xs bg-white text-black p-5 shadow-lg/10 rounded-xl overflow-hidden w-full h-fit">
+        <div className="relative z-20 mt-5 md:mt-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-3 text-xs bg-white text-black p-5 font-medium shadow-lg/10 rounded-xl overflow-hidden w-full h-fit">
           <div className="flex items-center gap-2">
             <span>© {new Date().getFullYear()} Venumity</span>
             <Separator
               orientation="vertical"
-              className="mx-2 h-5 bg-black/30"
+              className="mx-2 h-5 bg-black/40"
             />
             <span>All rights reserved</span>
           </div>
@@ -161,7 +161,7 @@ export default function SimpleFooter() {
         </div>
 
         <Image
-          src="/bg2.jpg"
+          src="/bg2.webp"
           alt="Gradient Bg"
           width={2000}
           height={2000}

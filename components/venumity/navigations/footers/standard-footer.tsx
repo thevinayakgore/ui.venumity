@@ -4,7 +4,6 @@ import Image from "next/image";
 import { useTheme } from "next-themes";
 import { useEffect, useState } from "react";
 import { Input } from "@/components/ui/input";
-import { Button } from "@/components/ui/button";
 import {
   Sun,
   Moon,
@@ -14,6 +13,7 @@ import {
   ArrowDownLeft,
   MessageCircle,
 } from "lucide-react";
+import { Button } from "../../actions/button";
 
 const brandName = "Venumity UI";
 
@@ -78,11 +78,11 @@ export default function StandardFooter() {
           <div className="space-y-6 lg:col-span-2">
             <Link href="/" className="inline-flex items-center gap-3">
               <Image
-                src="/logo.png"
+                src="/brand-logo.webp"
                 alt="Logo"
-                width={200}
-                height={200}
-                className="size-10"
+                width={500}
+                height={500}
+                className="object-cover size-10 rounded-md"
               />
               <span className="flex items-center text-3xl font-bold">
                 <span>Venu</span>
@@ -139,7 +139,9 @@ export default function StandardFooter() {
                   required
                 />
                 <Button
+                  shimmer
                   type="submit"
+                  animation="ripple"
                   className="absolute top-1.5 right-1.5 text-white transition-all duration-1000 hover:px-10 rounded-sm"
                 >
                   Subscribe

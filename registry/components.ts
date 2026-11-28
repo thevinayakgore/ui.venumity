@@ -62,7 +62,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
       //       },
       {
         name: "AI Chat Suggestion",
-        newItem: true,
         description:
           "AI chat suggestion interface with floating cards, boxed lists, skeleton loading, typewriter text reveals, click-outside closing, and automatic chat scrolling.",
         tags: [
@@ -177,7 +176,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
       },
       {
         name: "Bento Grids",
-        newItem: true,
         thumbnail: "analytics-stats-bento",
         description:
           "Explore modern, responsive bento grid layouts for dashboards, product overviews, feature showcases, and analytics interfaces.",
@@ -467,121 +465,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
     ],
   },
 
-  //   // ─── LAYOUTS ─────────────────────────────────────────────
-  {
-    category: "Layouts",
-    icon: "layout-template",
-    tags: ["layout", "structure", "grid"],
-    subcategories: [
-      {
-        name: "Containers",
-        thumbnail: "premium-container",
-        description:
-          "Professional, responsive container systems for structuring page content with consistent spacing, alignment, and max-width control.",
-        tags: [
-          "layout",
-          "wrapper",
-          "spacing",
-          "container",
-          "alignment",
-          "structure",
-        ],
-        items: [
-          { itemName: "Basic Container" },
-          { itemName: "Standard Container" },
-          { itemName: "Premium Container" },
-        ],
-      },
-      // {
-      //   name: "Grid Systems",
-      //   description:
-      //     "Flexible grid-based layout components for creating balanced columns, structured content sections, galleries, and responsive card layouts.",
-      //   tags: [
-      //     "grid",
-      //     "columns",
-      //     "layout",
-      //     "gallery",
-      //     "cards",
-      //     "masonry",
-      //     "animated",
-      //     "responsive",
-      //   ],
-      //   items: [
-      //     { itemName: "Basic Grid" },
-      //     { itemName: "Standard Grid" },
-      //     { itemName: "Animated Grid" },
-      //   ],
-      // },
-      {
-        name: "Masonry Layouts",
-        thumbnail: "masonry-image-gallery",
-        description:
-          "Responsive masonry layout components for building image galleries, content feeds, portfolios, and Pinterest-style card layouts.",
-        tags: [
-          "masonry",
-          "grid",
-          "gallery",
-          "portfolio",
-          "feed",
-          "cards",
-          "images",
-        ],
-        items: [
-          { itemName: "Basic Masonry Layout" },
-          { itemName: "Standard Masonry Layout" },
-          { itemName: "Masonry Image Gallery" },
-        ],
-      },
-      //       {
-      //         name: "Sidebars",
-      //         description: "Intelligent sidebar systems.",
-      //         tags: ["sidebar", "admin", "navigation", "collapsible", "drawer"],
-      //         items: [{ itemName: "Sidebar 1" }],
-      //       },
-      //       {
-      //         name: "Split Layouts",
-      //         description: "Responsive split-screen layouts.",
-      //         tags: [
-      //           "split-layout",
-      //           "two-column",
-      //           "responsive",
-      //           "comparison",
-      //           "dashboard",
-      //         ],
-      //         items: [
-      //           { itemName: "Basic Split Layout" },
-      //           {
-      //             itemName: "Standard Split Layout",
-      //           },
-      //           {
-      //             itemName: "Animated Split Layout",
-      //           },
-      //           {
-      //             itemName: "Premium Split Layout",
-      //           },
-      //         ],
-      //       },
-      //       {
-      //         name: "Stacks",
-      //         description: "Vertical stacking layouts.",
-      //         tags: [
-      //           "stack",
-      //           "vertical-layout",
-      //           "spacing",
-      //           "content-flow",
-      //           "responsive",
-      //         ],
-      //         items: [
-      //           { itemName: "Basic Stack" },
-      //           { itemName: "Standard Stack" },
-      //           { itemName: "Moderate Stack" },
-      //           { itemName: "Complex Stack" },
-      //           { itemName: "Animated Stack" },
-      //         ],
-      //       },
-    ],
-  },
-
   //   // ─── NAVIGATIONS ─────────────────────────────────────────
   {
     category: "Navigations",
@@ -627,30 +510,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
           { itemName: "Sticky Glass Navbar" },
         ],
       },
-      //       {
-      //         name: "Pagination",
-      //         description: "Navigation controls for datasets.",
-      //         tags: ["pagination", "navigation", "paging", "infinite-scroll", "ui"],
-      //         items: [
-      //           { itemName: "Basic Pagination" },
-      //           { itemName: "Compact Pagination" },
-      //           { itemName: "Table Pagination" },
-      //           {
-      //             itemName: "Load More Pagination",
-      //           },
-      //           { itemName: "Infinite Scroll" },
-      //         ],
-      //       },
-      //       {
-      //         name: "Tabs",
-      //         description: "Tab components for content views.",
-      //         tags: ["tabs", "navigation", "switching", "content", "ui"],
-      //         items: [
-      //           { itemName: "Basic Tab" },
-      //           { itemName: "Pills Tab" },
-      //           { itemName: "Scrollable Tab" },
-      //         ],
-      //       },
     ],
   },
 
@@ -662,7 +521,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
     subcategories: [
       {
         name: "Financial",
-        newItem: true,
         kind: "multi",
         description:
           "Professional financial dashboard layouts for tracking income and expenses.",
