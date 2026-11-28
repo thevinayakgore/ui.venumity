@@ -129,6 +129,7 @@ export default function ShinyButton() {
     subcategories: [
       {
         name: "Area Chart",
+        newItem: true,
         thumbnail: "area-chart",
         description:
           "Interactive area chart for visualizing trends and cumulative values over time.",
@@ -667,6 +668,445 @@ import {
     ],
   },
 
+  // ─── LAYOUT ───────────────────────────────────────────────
+  {
+    category: "Layouts",
+    icon: "layout-dashboard",
+    description: "Inputs, selects, comboboxes, and commands for form building.",
+    tags: ["form", "input"],
+    subcategories: [
+      {
+        name: "Aspect Ratio",
+        tags: ["aspect-ratio", "media", "image", "video"],
+        description:
+          "Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.",
+        items: [
+          { itemName: "Inbuilt Aspect Ratio" },
+          { itemName: "Custom Ratio" },
+          { itemName: "Video Aspect Ratio" },
+          { itemName: "Captioned Aspect Ratio" },
+          { itemName: "Wipe Aspect Ratio" },
+          { itemName: "Animated Aspect Ratio" },
+        ],
+        usage: `import { Aspect Ratio, Aspect RatioImage } from "./index";
+      
+<AspectRatio variant="video" animation="wipe-right">
+  <Aspect RatioImage src="/poster.jpg" alt="Demo" />
+</AspectRatio Ratio>
+
+<AspectRatio ratio={3 / 2} animation="shimmer">
+  <Aspect RatioImage src="/photo.jpg" alt="" />
+</AspectRatio Ratio>`,
+        props: [
+          {
+            name: "variant",
+            type: '"video" | "portrait" | "square" | "cinema" | "photo" | string',
+            default: '"video"',
+            description: "AspectRatio preset or custom ratio string.",
+            example: 'variant="3/2"',
+          },
+          {
+            name: "ratio",
+            type: "number",
+            description: "AspectRatio numeric ratio. Overrides variant.",
+            example: "ratio={3 / 2}",
+          },
+          {
+            name: "src",
+            type: "string",
+            description: "Image URL for AspectRatioImage.",
+            example: 'src="/photo.jpg"',
+          },
+          {
+            name: "alt",
+            type: "string",
+            description: "Alternative text for AspectRatioImage.",
+            example: 'alt="Mountain landscape"',
+          },
+          {
+            name: "fallback",
+            type: "React.ReactNode",
+            description: "Content shown until the image loads.",
+            example: 'fallback={<AnimationBar animation="shimmer" />}',
+          },
+          {
+            name: "animation",
+            type: '"none" | "shimmer" | "wipe-right" | "wipe-up" | "wipe-down" | "wipe-left"',
+            default: '"shimmer"',
+            description: "AnimationBar effect. Not an AspectRatio prop.",
+            example: 'animation="wipe-right"',
+          },
+          {
+            name: "duration",
+            type: "number",
+            default: "Shimmer: 1.65; wipe: 1.6",
+            description: "AnimationBar duration in seconds.",
+            example: "duration={2}",
+          },
+          {
+            name: "repeat",
+            type: '"infinite" | "none"',
+            default: '"infinite"',
+            description: "Controls AnimationBar repetition.",
+            example: 'repeat="none"',
+          },
+          {
+            name: "delay",
+            type: "number",
+            default: "0",
+            description: "AnimationBar delay in seconds.",
+            example: "delay={0.3}",
+          },
+          {
+            name: "className",
+            type: "string",
+            description: "Adds CSS classes to the component.",
+            example: 'className="rounded-2xl"',
+          },
+          {
+            name: "style",
+            type: "React.CSSProperties",
+            description: "Inline styles. Can override the container ratio.",
+            example: "style={{ aspectRatio: 1 }}",
+          },
+          {
+            name: "children",
+            type: "React.ReactNode",
+            description: "Media or content inside AspectRatio.",
+            example: '<AspectRatioImage src="/photo.jpg" alt="Landscape" />',
+          },
+        ],
+      },
+      {
+        name: "Card",
+        newItem: true,
+        thumbnail: "card",
+        tags: [
+          "card",
+          "container",
+          "media",
+          "stats",
+          "action",
+          "notification",
+          "thumbnail",
+        ],
+        description:
+          "Composable card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
+        items: [
+          { itemName: "Media Card" },
+          { itemName: "Action Card" },
+          { itemName: "Stats Card" },
+          { itemName: "Notification Card" },
+          { itemName: "Settings Card" },
+          { itemName: "Product Card" },
+          { itemName: "Update Card" },
+          { itemName: "Overview Card" },
+        ],
+        usage: `import { Card, CardTitle, CardImage, CardFooter, CardHeader, CardContent, CardDescription } from "@/components/venumity/card";
+import { Badge } from "@/components/venumity/badge";
+      
+<Card>
+  <CardHeader>
+    <CardTitle className="pb-1.5">Workspace Setup</CardTitle>
+    <CardImage src="/banner2.webp" alt="Workspace Banner" />
+  </CardHeader>
+  <CardContent>
+    <CardDescription>
+      A minimal workspace layout optimized for focus and modern desktop
+      productivity.
+    </CardDescription>
+  </CardContent>
+  <CardFooter>
+    <Badge>#design</Badge>
+    <Badge>#workspace</Badge>
+    <Badge>#setup</Badge>
+  </CardFooter>
+</Card>`,
+        props: [
+          {
+            name: "size",
+            type: '"default" | "sm"',
+            default: '"default"',
+            description: "Card spacing density. Sm reduces gap and padding.",
+            example: 'size="sm"',
+          },
+          {
+            name: "className",
+            type: "string",
+            description: "Additional CSS classes for the Card container.",
+            example: 'className="max-w-md"',
+          },
+          {
+            name: "src",
+            type: "string",
+            description: "Image source URL for CardImage.",
+            example: 'src="/banner2.webp"',
+          },
+          {
+            name: "alt",
+            type: "string",
+            description: "Alt text for CardImage.",
+            example: 'alt="Workspace Banner"',
+          },
+          {
+            name: "width",
+            type: "number",
+            default: "2000",
+            description: "Image width for CardImage.",
+            example: "width={500}",
+          },
+          {
+            name: "height",
+            type: "number",
+            default: "2000",
+            description: "Image height for CardImage.",
+            example: "height={500}",
+          },
+          {
+            name: "className (CardImage)",
+            type: "string",
+            description: "Additional CSS classes for CardImage.",
+            example: 'className="rounded-xl"',
+          },
+          {
+            name: "children",
+            type: "React.ReactNode",
+            description:
+              "Card content, headers, footers, and other primitives.",
+            example: "<CardHeader>...</CardHeader>",
+          },
+          {
+            name: "data-slot",
+            type: "string",
+            description:
+              "Slot identifier for CSS targeting (card, card-header, card-title, card-description, card-content, card-footer).",
+            example: 'data-slot="card-content"',
+          },
+        ],
+      },
+      {
+        name: "Carousel",
+        newItem: true,
+        thumbnail: "carousel",
+        tags: [
+          "carousel",
+          "slider",
+          "autoplay",
+          "thumbnails",
+          "vertical",
+          "motion",
+          "drag",
+          "swipe",
+        ],
+        description:
+          "Composable carousel primitive with directional slide motion, optional drag/swipe gestures, keyboard roving navigation, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.",
+        items: [
+          { itemName: "Default Carousel" },
+          { itemName: "Autoplay Carousel" },
+          { itemName: "Thumbnails Carousel" },
+          { itemName: "Vertical Carousel" },
+          { itemName: "Split Showcase Carousel" },
+          { itemName: "Compact Counter Carousel" },
+        ],
+        usage: `import { Carousel, CarouselBar, CarouselDots, CarouselItem, CarouselNext, CarouselTitle, CarouselImage,        
+CarouselContent, CarouselCounter, CarouselPrevious, CarouselProgress, CarouselSubtitle, CarouselTimestamp, 
+CarouselThumbnails, CarouselDescription,
+} from "@/components/ui/carousel";
+
+<Carousel loop draggable>
+  <div className="relative">
+    <CarouselContent>
+      <CarouselItem>
+        <CarouselImage
+          src="/banner.webp"
+          alt="Banner Image"
+          width={2000}
+          height={2000}
+        />
+      </CarouselItem>
+    </CarouselContent>
+
+    <CarouselPrevious className="absolute top-1/2 left-3 -translate-y-1/2" />
+    <CarouselNext className="absolute top-1/2 right-3 -translate-y-1/2" />
+  </div>
+
+  <CarouselBar>
+    <CarouselCounter />
+    <CarouselDots />
+  </CarouselBar>
+</Carousel>`,
+        props: [
+          {
+            name: "index",
+            type: "number",
+            default: "undefined",
+            description: "Controlled active slide index.",
+          },
+          {
+            name: "defaultIndex",
+            type: "number",
+            default: "0",
+            description: "Initial slide index when uncontrolled.",
+          },
+          {
+            name: "onIndexChange",
+            type: "(index: number) => void",
+            default: "undefined",
+            description:
+              "Callback fired whenever the active slide index changes.",
+          },
+          {
+            name: "loop",
+            type: "boolean",
+            default: "false",
+            description:
+              "Wraps navigation continuously from the last slide to the first and vice versa.",
+          },
+          {
+            name: "autoplay",
+            type: "boolean",
+            default: "false",
+            description: "Automatically advances slides on a timer.",
+          },
+          {
+            name: "autoplayInterval",
+            type: "number",
+            default: "4000",
+            description:
+              "Interval between automatic slide advances in milliseconds.",
+          },
+          {
+            name: "pauseOnHover",
+            type: "boolean",
+            default: "true",
+            description:
+              "Pauses autoplay while hovered, focused, or actively dragged.",
+          },
+          {
+            name: "orientation",
+            type: '"horizontal" | "vertical"',
+            default: '"horizontal"',
+            description:
+              "Sets slide transition axis, drag axis, chevron direction, and arrow-key navigation.",
+          },
+          {
+            name: "draggable",
+            type: "boolean",
+            default: "true",
+            description:
+              "Enables pointer drag and swipe navigation. Drag axis follows the selected orientation.",
+          },
+        ],
+      },
+      // {
+      //   name: "Containers",
+      //   thumbnail: "premium-container",
+      //   description:
+      //     "Professional, responsive container systems for structuring page content with consistent spacing, alignment, and max-width control.",
+      //   tags: [
+      //     "layout",
+      //     "wrapper",
+      //     "spacing",
+      //     "container",
+      //     "alignment",
+      //     "structure",
+      //   ],
+      //   items: [
+      //     { itemName: "Basic Container" },
+      //     { itemName: "Standard Container" },
+      //     { itemName: "Premium Container" },
+      //   ],
+      // },
+      // {
+      //   name: "Grid Systems",
+      //   description:
+      //     "Flexible grid-based layout components for creating balanced columns, structured content sections, galleries, and responsive card layouts.",
+      //   tags: [
+      //     "grid",
+      //     "columns",
+      //     "layout",
+      //     "gallery",
+      //     "cards",
+      //     "masonry",
+      //     "animated",
+      //     "responsive",
+      //   ],
+      //   items: [
+      //     { itemName: "Basic Grid" },
+      //     { itemName: "Standard Grid" },
+      //     { itemName: "Animated Grid" },
+      //   ],
+      // },
+      // {
+      //   name: "Masonry Layouts",
+      //   thumbnail: "masonry-image-gallery",
+      //   description:
+      //     "Responsive masonry layout components for building image galleries, content feeds, portfolios, and Pinterest-style card layouts.",
+      //   tags: [
+      //     "masonry",
+      //     "grid",
+      //     "gallery",
+      //     "portfolio",
+      //     "feed",
+      //     "cards",
+      //     "images",
+      //   ],
+      //   items: [
+      //     { itemName: "Basic Masonry Layout" },
+      //     { itemName: "Standard Masonry Layout" },
+      //     { itemName: "Masonry Image Gallery" },
+      //   ],
+      // },
+      //       {
+      //         name: "Sidebars",
+      //         description: "Intelligent sidebar systems.",
+      //         tags: ["sidebar", "admin", "navigation", "collapsible", "drawer"],
+      //         items: [{ itemName: "Sidebar 1" }],
+      //       },
+      //       {
+      //         name: "Split Layouts",
+      //         description: "Responsive split-screen layouts.",
+      //         tags: [
+      //           "split-layout",
+      //           "two-column",
+      //           "responsive",
+      //           "comparison",
+      //           "dashboard",
+      //         ],
+      //         items: [
+      //           { itemName: "Basic Split Layout" },
+      //           {
+      //             itemName: "Standard Split Layout",
+      //           },
+      //           {
+      //             itemName: "Animated Split Layout",
+      //           },
+      //           {
+      //             itemName: "Premium Split Layout",
+      //           },
+      //         ],
+      //       },
+      //       {
+      //         name: "Stacks",
+      //         description: "Vertical stacking layouts.",
+      //         tags: [
+      //           "stack",
+      //           "vertical-layout",
+      //           "spacing",
+      //           "content-flow",
+      //           "responsive",
+      //         ],
+      //         items: [
+      //           { itemName: "Basic Stack" },
+      //           { itemName: "Standard Stack" },
+      //           { itemName: "Moderate Stack" },
+      //           { itemName: "Complex Stack" },
+      //           { itemName: "Animated Stack" },
+      //         ],
+      //       },
+    ],
+  },
+
   // ─── FEEDBACK ────────────────────────────────────────────
   {
     category: "Feedback",
@@ -906,109 +1346,8 @@ import {
         ],
       },
       {
-        name: "Aspect Ratio",
-        tags: ["aspect-ratio", "media", "image", "video"],
-        description:
-          "Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.",
-        items: [
-          { itemName: "Inbuilt Aspect Ratio" },
-          { itemName: "Custom Ratio" },
-          { itemName: "Video Aspect Ratio" },
-          { itemName: "Captioned Aspect Ratio" },
-          { itemName: "Wipe Aspect Ratio" },
-          { itemName: "Animated Aspect Ratio" },
-        ],
-        usage: `import { Aspect Ratio, Aspect RatioImage } from "./index";
-      
-<AspectRatio variant="video" animation="wipe-right">
-  <Aspect RatioImage src="/poster.jpg" alt="Demo" />
-</AspectRatio Ratio>
-
-<AspectRatio ratio={3 / 2} animation="shimmer">
-  <Aspect RatioImage src="/photo.jpg" alt="" />
-</AspectRatio Ratio>`,
-        props: [
-          {
-            name: "variant",
-            type: '"video" | "portrait" | "square" | "cinema" | "photo" | string',
-            default: '"video"',
-            description: "AspectRatio preset or custom ratio string.",
-            example: 'variant="3/2"',
-          },
-          {
-            name: "ratio",
-            type: "number",
-            description: "AspectRatio numeric ratio. Overrides variant.",
-            example: "ratio={3 / 2}",
-          },
-          {
-            name: "src",
-            type: "string",
-            description: "Image URL for AspectRatioImage.",
-            example: 'src="/photo.jpg"',
-          },
-          {
-            name: "alt",
-            type: "string",
-            description: "Alternative text for AspectRatioImage.",
-            example: 'alt="Mountain landscape"',
-          },
-          {
-            name: "fallback",
-            type: "React.ReactNode",
-            description: "Content shown until the image loads.",
-            example: 'fallback={<AnimationBar animation="shimmer" />}',
-          },
-          {
-            name: "animation",
-            type: '"none" | "shimmer" | "wipe-right" | "wipe-up" | "wipe-down" | "wipe-left"',
-            default: '"shimmer"',
-            description: "AnimationBar effect. Not an AspectRatio prop.",
-            example: 'animation="wipe-right"',
-          },
-          {
-            name: "duration",
-            type: "number",
-            default: "Shimmer: 1.65; wipe: 1.6",
-            description: "AnimationBar duration in seconds.",
-            example: "duration={2}",
-          },
-          {
-            name: "repeat",
-            type: '"infinite" | "none"',
-            default: '"infinite"',
-            description: "Controls AnimationBar repetition.",
-            example: 'repeat="none"',
-          },
-          {
-            name: "delay",
-            type: "number",
-            default: "0",
-            description: "AnimationBar delay in seconds.",
-            example: "delay={0.3}",
-          },
-          {
-            name: "className",
-            type: "string",
-            description: "Adds CSS classes to the component.",
-            example: 'className="rounded-2xl"',
-          },
-          {
-            name: "style",
-            type: "React.CSSProperties",
-            description: "Inline styles. Can override the container ratio.",
-            example: "style={{ aspectRatio: 1 }}",
-          },
-          {
-            name: "children",
-            type: "React.ReactNode",
-            description: "Media or content inside AspectRatio.",
-            example: '<AspectRatioImage src="/photo.jpg" alt="Landscape" />',
-          },
-        ],
-      },
-      {
         name: "Attachment",
+        newItem: true,
         tags: ["attachment", "file", "upload", "removable"],
         description:
           "Attachment primitive with file-type icons, upload progress, retry, removal via height collapse, and preview thumbnails. Animations are restricted to wipes, draws, and collapses — no scale, blur, flip, fade, slide, or elastic.",
@@ -1425,6 +1764,7 @@ import {
       },
       {
         name: "Table",
+        newItem: true,
         thumbnail: "filterable-table",
         tags: [
           "table",
@@ -1938,9 +2278,9 @@ import {
     ],
   },
 
-  // ─── NAVIGATION ──────────────────────────────────────────
+  // ─── NAVIGATIONS ──────────────────────────────────────────
   {
-    category: "Navigation",
+    category: "Navigations",
     icon: "compass",
     description: "Breadcrumbs, tabs, steppers, and sidebars.",
     tags: ["navigation", "menu"],
@@ -2028,6 +2368,122 @@ import {
           },
         ],
       },
+      {
+        name: "Pagination",
+        newItem: true,
+        thumbnail: "grouped-pagination",
+        description:
+          "Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
+        tags: [
+          "pagination",
+          "navigation",
+          "paging",
+          "data-table",
+          "carousel",
+          "timeline",
+          "load more",
+        ],
+        items: [
+          { itemName: "Compact Pagination" },
+          { itemName: "Boundary Jump Pagination" },
+          { itemName: "Max Num Pagination" },
+          { itemName: "Named Pagination" },
+          { itemName: "Progress Pagination" },
+          { itemName: "Load More Pagination" },
+          { itemName: "Jump Pagination" },
+          { itemName: "Ellipsis Pagination" },
+          { itemName: "Grouped Pagination" },
+          { itemName: "Disabled Pagination" },
+          { itemName: "Carousel Pagination" },
+          { itemName: "Timeline Pagination" },
+          { itemName: "Setup Pagination" },
+          { itemName: "Dual Pagination" },
+          { itemName: "Table Pagination" },
+        ],
+        usage: `import {
+  getVisiblePages,
+  Pagination,
+  PaginationBar,
+  PaginationButton,
+  PaginationNext,
+  PaginationPrevious,
+} from "@/components/venumity/navigations/pagination";
+
+export function ExamplePagination() {
+  const [page, setPage] = React.useState(1);
+  const totalPages = 10;
+  const pages = getVisiblePages(page, totalPages, 4);
+
+  return (
+    <Pagination
+      page={page}
+      totalPages={totalPages}
+      onPageChange={setPage}
+    >
+      <PaginationBar>
+        <PaginationPrevious />
+        {pages.map((p) => (
+          <PaginationButton key={p} value={p} />
+        ))}
+        <PaginationNext />
+      </PaginationBar>
+    </Pagination>
+  );
+}`,
+        props: [
+          {
+            name: "page",
+            type: "number",
+            required: true,
+            description: "Current active page index (1-based).",
+          },
+          {
+            name: "totalPages",
+            type: "number",
+            required: true,
+            description: "Total number of pages or steps available.",
+          },
+          {
+            name: "onPageChange",
+            type: "(page: number) => void",
+            required: true,
+            description: "Callback fired when the active page changes.",
+          },
+          {
+            name: "maxNum",
+            type: "number",
+            default: "4",
+            required: false,
+            description:
+              "Maximum number of page buttons or rail/timeline items displayed on a bar.",
+          },
+          {
+            name: "disabled",
+            type: "boolean",
+            default: "false",
+            required: false,
+            description:
+              "Disables interactive controls across the pagination group.",
+          },
+          {
+            name: "className",
+            type: "string",
+            required: false,
+            description:
+              "Additional Tailwind CSS classes applied to the root nav container.",
+          },
+        ],
+      },
+      //       {
+      //         name: "Tabs",
+      //         description: "Tab components for content views.",
+      //         tags: ["tabs", "navigation", "switching", "content", "ui"],
+      //         items: [
+      //           { itemName: "Basic Tab" },
+      //           { itemName: "Pills Tab" },
+      //           { itemName: "Scrollable Tab" },
+      //         ],
+      //       },
     ],
   },
 ]);

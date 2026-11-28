@@ -34,7 +34,7 @@ const badgeVariants = cva(
           "border-0 bg-gradient-to-tl from-pink-400 via-rose-500 to-red-400 text-white",
         ring: "border-transparent bg-background text-foreground ring-2",
         solid: "border-transparent text-white",
-        shiny: "border-0 bg-foreground text-background shadow-sm",
+        shiny: "border-0 bg-primary text-primary-foreground shadow-sm",
       },
       size: {
         sm: "h-5 px-2 text-[10px] [&>svg]:size-2.5",

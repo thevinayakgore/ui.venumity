@@ -12,9 +12,9 @@ Venumity UI is an **open-source, MIT-licensed React component library**.
 - **GitHub:** https://github.com/thevinayakgore/ui.venumity
 - **Author:** Vinayak Gore (https://github.com/thevinayakgore)
 - **License:** MIT
-- **Components:** 37
-- **Primitives:** 115
-- **Thumbnails:** 72
+- **Components:** 31
+- **Primitives:** 144
+- **Thumbnails:** 104
 
 ---
 
@@ -71,8 +71,8 @@ npm run generate-thumbnails # Sync thumbnails from registry
 
 ## Component Registry
 
-All **37** components are registered in `registry/components.ts`.
-All **115** primitives are registered in `registry/primitives.ts`.
+All **31** components are registered in `registry/components.ts`.
+All **144** primitives are registered in `registry/primitives.ts`.
 
 ---
 
@@ -94,7 +94,6 @@ The CLI is published on npm as **`venumityui`**. Always use `@latest`. Works wit
 - **Background Effects** (1)
 - **Commerce** (5)
 - **Dashboards** (2)
-- **Layouts** (6)
 - **Navigations** (4)
 - **Sections** (10)
 - **Support** (4)
@@ -105,18 +104,19 @@ The CLI is published on npm as **`venumityui`**. Always use `@latest`. Works wit
 
 - **Actions** (8)
 - **Charts** (18)
-- **Data Display** (49)
+- **Data Display** (43)
 - **Feedback** (11)
 - **Forms** (7)
+- **Layouts** (20)
 - **Media** (10)
-- **Navigation** (6)
+- **Navigations** (21)
 - **Typography** (6)
 
 ---
 
 ## Thumbnails
 
-72 thumbnails at `https://ui.venumity.com/thumbnails/<slug>.webp`.
+104 thumbnails at `https://ui.venumity.com/thumbnails/<slug>.webp`.
 Gallery: https://ui.venumity.com/thumbnails
 
 ---
@@ -161,4 +161,4 @@ Gallery: https://ui.venumity.com/thumbnails
 
 ---
 
-_Generated on 2026-11-26._
+_Generated on 2026-11-28._

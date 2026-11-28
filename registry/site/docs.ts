@@ -28,7 +28,6 @@ export const DOCS_DATA: DocsSection[] = [
       },
       {
         page: "Overview",
-        newItem: true,
         tags: [
           "guide",
           "structure",
@@ -51,6 +50,7 @@ export const DOCS_DATA: DocsSection[] = [
       },
       {
         page: "CLI Guide",
+        newItem: true,
         tags: [
           "cli",
           "tools",

@@ -82,7 +82,7 @@ export const HeroMovingCards = ({
         {items.map((item, idx) => (
           <li
             key={idx}
-            className={`relative aspect-video flex flex-col items-start justify-between bg-linear-to-br from-white/40 via-white/20 to-white/10 backdrop-blur-lg shadow-lg/10 inset-shadow-sm inset-shadow-white/40 rounded-md overflow-hidden w-35 lg:w-45`}
+            className={`relative aspect-video flex flex-col items-start justify-between bg-linear-to-br from-white/40 via-white/20 to-white/10 backdrop-blur-lg shadow-lg/10 inset-shadow-sm inset-shadow-white/40 rounded-md overflow-hidden w-25 lg:w-35`}
           >
             {item.image && (
               <Image
@@ -96,7 +96,7 @@ export const HeroMovingCards = ({
               />
             )}
             <div className="relative flex flex-col items-start p-1 w-full h-full">
-              <div className="flex items-center text-white/40 text-5xl lg:text-7xl leading-none -mt-0.5 font-mono! font-semibold">
+              <div className="flex items-center text-white/40 text-3xl lg:text-5xl leading-none -mt-0.5 font-mono! font-semibold">
                 <span className="tracking-tighter ml-1.5">{item.title}</span>
                 <span
                   className={cn(
@@ -118,7 +118,7 @@ export const HeroMovingCards = ({
                 </span>
               </div>
 
-              <p className="px-2 py-1 bg-white text-black text-center text-xs font-semibold uppercase tracking-wider rounded-sm w-full">
+              <p className="px-2 py-1 bg-white/20 backdrop-blur-sm text-white text-shadow-lg/10 text-center text-xs font-semibold uppercase tracking-wider shadow-md/10 rounded-sm w-full">
                 {item.subtitle}
               </p>
             </div>

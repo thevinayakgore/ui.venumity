@@ -451,7 +451,7 @@ export function MarkdownRenderer({
           {isResourcePage && coverImage && (
             <div className="my-5 w-full h-full">
               <Image
-                src={coverImage || "/brand-logo.png"}
+                src={coverImage || "/brand-logo.webp"}
                 alt={title}
                 width={2000}
                 height={2000}
@@ -459,7 +459,7 @@ export function MarkdownRenderer({
                 className="aspect-video object-cover group-hover:scale-110 transition-all duration-500 border rounded-3xl overflow-hidden w-full h-full"
                 onError={(e) => {
                   const target = e.currentTarget as HTMLImageElement;
-                  target.src = "/brand-logo.png";
+                  target.src = "/brand-logo.webp";
                 }}
               />
             </div>
