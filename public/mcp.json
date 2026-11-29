@@ -4,7 +4,7 @@
   "name": "venumity-ui",
   "title": "Venumity UI Component Registry",
   "description": "Open-source React + Next.js + Tailwind CSS component library with copy-paste components and primitives. Use `search_components` to find components by category, tag, or tech, and `get_component` to fetch full metadata for one component.",
-  "version": "2026-11-28",
+  "version": "2026-11-29",
   "homepage": "https://ui.venumity.com",
   "repository": "https://github.com/thevinayakgore/ui.venumity",
   "license": "MIT",
@@ -176,36 +176,8 @@
         "subcategories": [
           "Area Chart",
           "Bar Chart",
-          "Pie Chart",
-          "Line Chart"
-        ]
-      },
-      {
-        "name": "Forms",
-        "slug": "forms",
-        "count": 7,
-        "subcategories": [
-          "Command",
-          "Context Menu"
-        ]
-      },
-      {
-        "name": "Layouts",
-        "slug": "layouts",
-        "count": 20,
-        "subcategories": [
-          "Aspect Ratio",
-          "Card",
-          "Carousel"
-        ]
-      },
-      {
-        "name": "Feedback",
-        "slug": "feedback",
-        "count": 11,
-        "subcategories": [
-          "Alert",
-          "Spinner"
+          "Line Chart",
+          "Pie Chart"
         ]
       },
       {
@@ -222,20 +194,39 @@
         ]
       },
       {
+        "name": "Feedback",
+        "slug": "feedback",
+        "count": 11,
+        "subcategories": [
+          "Alert",
+          "Spinner"
+        ]
+      },
+      {
+        "name": "Forms",
+        "slug": "forms",
+        "count": 4,
+        "subcategories": [
+          "Command"
+        ]
+      },
+      {
+        "name": "Layouts",
+        "slug": "layouts",
+        "count": 20,
+        "subcategories": [
+          "Aspect Ratio",
+          "Card",
+          "Carousel"
+        ]
+      },
+      {
         "name": "Media",
         "slug": "media",
         "count": 10,
         "subcategories": [
-          "Video",
-          "Audio"
-        ]
-      },
-      {
-        "name": "Typography",
-        "slug": "typography",
-        "count": 6,
-        "subcategories": [
-          "Blockquote"
+          "Audio",
+          "Video"
         ]
       },
       {
@@ -245,6 +236,25 @@
         "subcategories": [
           "Breadcrumb",
           "Pagination"
+        ]
+      },
+      {
+        "name": "Overlay",
+        "slug": "overlay",
+        "count": 28,
+        "subcategories": [
+          "Context Menu",
+          "Dialog",
+          "Drawer",
+          "Sheet"
+        ]
+      },
+      {
+        "name": "Typography",
+        "slug": "typography",
+        "count": 6,
+        "subcategories": [
+          "Blockquote"
         ]
       }
     ],
@@ -1274,44 +1284,6 @@
         "thumbnail": "https://ui.venumity.com/thumbnails/mixed-bar-chart.webp"
       },
       {
-        "name": "Standard Pie Chart",
-        "slug": "standard-pie-chart",
-        "category": "Charts",
-        "categorySlug": "charts",
-        "subcategory": "Pie Chart",
-        "subcategorySlug": "pie-chart",
-        "description": "Interactive pie and donut chart for visualizing proportional breakdowns and interactive slices.",
-        "tags": [
-          "pie",
-          "donut",
-          "chart",
-          "proportion"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/charts/pie-chart/standard-pie-chart",
-        "preview": "https://ui.venumity.com/preview/charts/pie-chart/standard-pie-chart",
-        "thumbnail": "https://ui.venumity.com/thumbnails/donut-pie-chart.webp"
-      },
-      {
-        "name": "Donut Pie Chart",
-        "slug": "donut-pie-chart",
-        "category": "Charts",
-        "categorySlug": "charts",
-        "subcategory": "Pie Chart",
-        "subcategorySlug": "pie-chart",
-        "description": "Interactive pie and donut chart for visualizing proportional breakdowns and interactive slices.",
-        "tags": [
-          "pie",
-          "donut",
-          "chart",
-          "proportion"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/charts/pie-chart/donut-pie-chart",
-        "preview": "https://ui.venumity.com/preview/charts/pie-chart/donut-pie-chart",
-        "thumbnail": "https://ui.venumity.com/thumbnails/donut-pie-chart.webp"
-      },
-      {
         "name": "Natural Line Chart",
         "slug": "natural-line-chart",
         "category": "Charts",
@@ -1426,778 +1398,42 @@
         "thumbnail": "https://ui.venumity.com/thumbnails/line-chart.webp"
       },
       {
-        "name": "Default Command",
-        "slug": "default-command",
-        "category": "Forms",
-        "categorySlug": "forms",
-        "subcategory": "Command",
-        "subcategorySlug": "command",
-        "description": "Command palette primitive with per-item stagger, selection pulse, direction-aware slide, and 8 motion presets including clip-path reveal and drifting aurora.",
+        "name": "Standard Pie Chart",
+        "slug": "standard-pie-chart",
+        "category": "Charts",
+        "categorySlug": "charts",
+        "subcategory": "Pie Chart",
+        "subcategorySlug": "pie-chart",
+        "description": "Interactive pie and donut chart for visualizing proportional breakdowns and interactive slices.",
         "tags": [
-          "command",
-          "palette",
-          "search",
-          "cmdk",
-          "spotlight"
+          "pie",
+          "donut",
+          "chart",
+          "proportion"
         ],
         "techs": [],
-        "source": "https://ui.venumity.com/primitives/forms/command/default-command",
-        "preview": "https://ui.venumity.com/preview/forms/command/default-command",
-        "thumbnail": "https://ui.venumity.com/thumbnails/command.webp"
+        "source": "https://ui.venumity.com/primitives/charts/pie-chart/standard-pie-chart",
+        "preview": "https://ui.venumity.com/preview/charts/pie-chart/standard-pie-chart",
+        "thumbnail": "https://ui.venumity.com/thumbnails/donut-pie-chart.webp"
       },
       {
-        "name": "Grouped Command",
-        "slug": "grouped-command",
-        "category": "Forms",
-        "categorySlug": "forms",
-        "subcategory": "Command",
-        "subcategorySlug": "command",
-        "description": "Command palette primitive with per-item stagger, selection pulse, direction-aware slide, and 8 motion presets including clip-path reveal and drifting aurora.",
+        "name": "Donut Pie Chart",
+        "slug": "donut-pie-chart",
+        "category": "Charts",
+        "categorySlug": "charts",
+        "subcategory": "Pie Chart",
+        "subcategorySlug": "pie-chart",
+        "description": "Interactive pie and donut chart for visualizing proportional breakdowns and interactive slices.",
         "tags": [
-          "command",
-          "palette",
-          "search",
-          "cmdk",
-          "spotlight"
+          "pie",
+          "donut",
+          "chart",
+          "proportion"
         ],
         "techs": [],
-        "source": "https://ui.venumity.com/primitives/forms/command/grouped-command",
-        "preview": "https://ui.venumity.com/preview/forms/command/grouped-command",
-        "thumbnail": "https://ui.venumity.com/thumbnails/command.webp"
-      },
-      {
-        "name": "Slide Command",
-        "slug": "slide-command",
-        "category": "Forms",
-        "categorySlug": "forms",
-        "subcategory": "Command",
-        "subcategorySlug": "command",
-        "description": "Command palette primitive with per-item stagger, selection pulse, direction-aware slide, and 8 motion presets including clip-path reveal and drifting aurora.",
-        "tags": [
-          "command",
-          "palette",
-          "search",
-          "cmdk",
-          "spotlight"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/forms/command/slide-command",
-        "preview": "https://ui.venumity.com/preview/forms/command/slide-command",
-        "thumbnail": "https://ui.venumity.com/thumbnails/command.webp"
-      },
-      {
-        "name": "Animated Dialog Command",
-        "slug": "animated-dialog-command",
-        "category": "Forms",
-        "categorySlug": "forms",
-        "subcategory": "Command",
-        "subcategorySlug": "command",
-        "description": "Command palette primitive with per-item stagger, selection pulse, direction-aware slide, and 8 motion presets including clip-path reveal and drifting aurora.",
-        "tags": [
-          "command",
-          "palette",
-          "search",
-          "cmdk",
-          "spotlight"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/forms/command/animated-dialog-command",
-        "preview": "https://ui.venumity.com/preview/forms/command/animated-dialog-command",
-        "thumbnail": "https://ui.venumity.com/thumbnails/command.webp"
-      },
-      {
-        "name": "Default Context Menu",
-        "slug": "default-context-menu",
-        "category": "Forms",
-        "categorySlug": "forms",
-        "subcategory": "Context Menu",
-        "subcategorySlug": "context-menu",
-        "description": "Context menu primitive with 8 structural reveal animations — panel clip-path wipe plus staggered row reveals via wipe, typewriter, shimmer, stroke, scanline, and cascade. No scale, blur, flip, fade, slide, or elastic.",
-        "tags": [
-          "context-menu",
-          "right-click",
-          "menu",
-          "overlay"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/forms/context-menu/default-context-menu",
-        "preview": "https://ui.venumity.com/preview/forms/context-menu/default-context-menu",
-        "thumbnail": "https://ui.venumity.com/thumbnails/context-menu.webp"
-      },
-      {
-        "name": "Grouped Context Menu",
-        "slug": "grouped-context-menu",
-        "category": "Forms",
-        "categorySlug": "forms",
-        "subcategory": "Context Menu",
-        "subcategorySlug": "context-menu",
-        "description": "Context menu primitive with 8 structural reveal animations — panel clip-path wipe plus staggered row reveals via wipe, typewriter, shimmer, stroke, scanline, and cascade. No scale, blur, flip, fade, slide, or elastic.",
-        "tags": [
-          "context-menu",
-          "right-click",
-          "menu",
-          "overlay"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/forms/context-menu/grouped-context-menu",
-        "preview": "https://ui.venumity.com/preview/forms/context-menu/grouped-context-menu",
-        "thumbnail": "https://ui.venumity.com/thumbnails/context-menu.webp"
-      },
-      {
-        "name": "Nested Context Menu",
-        "slug": "nested-context-menu",
-        "category": "Forms",
-        "categorySlug": "forms",
-        "subcategory": "Context Menu",
-        "subcategorySlug": "context-menu",
-        "description": "Context menu primitive with 8 structural reveal animations — panel clip-path wipe plus staggered row reveals via wipe, typewriter, shimmer, stroke, scanline, and cascade. No scale, blur, flip, fade, slide, or elastic.",
-        "tags": [
-          "context-menu",
-          "right-click",
-          "menu",
-          "overlay"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/forms/context-menu/nested-context-menu",
-        "preview": "https://ui.venumity.com/preview/forms/context-menu/nested-context-menu",
-        "thumbnail": "https://ui.venumity.com/thumbnails/context-menu.webp"
-      },
-      {
-        "name": "Inbuilt Aspect Ratio",
-        "slug": "inbuilt-aspect-ratio",
-        "category": "Layouts",
-        "categorySlug": "layouts",
-        "subcategory": "Aspect Ratio",
-        "subcategorySlug": "aspect-ratio",
-        "description": "Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.",
-        "tags": [
-          "aspect-ratio",
-          "media",
-          "image",
-          "video"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio/inbuilt-aspect-ratio",
-        "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/inbuilt-aspect-ratio",
-        "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
-      },
-      {
-        "name": "Custom Ratio",
-        "slug": "custom-ratio",
-        "category": "Layouts",
-        "categorySlug": "layouts",
-        "subcategory": "Aspect Ratio",
-        "subcategorySlug": "aspect-ratio",
-        "description": "Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.",
-        "tags": [
-          "aspect-ratio",
-          "media",
-          "image",
-          "video"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio/custom-ratio",
-        "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/custom-ratio",
-        "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
-      },
-      {
-        "name": "Video Aspect Ratio",
-        "slug": "video-aspect-ratio",
-        "category": "Layouts",
-        "categorySlug": "layouts",
-        "subcategory": "Aspect Ratio",
-        "subcategorySlug": "aspect-ratio",
-        "description": "Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.",
-        "tags": [
-          "aspect-ratio",
-          "media",
-          "image",
-          "video"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio/video-aspect-ratio",
-        "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/video-aspect-ratio",
-        "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
-      },
-      {
-        "name": "Captioned Aspect Ratio",
-        "slug": "captioned-aspect-ratio",
-        "category": "Layouts",
-        "categorySlug": "layouts",
-        "subcategory": "Aspect Ratio",
-        "subcategorySlug": "aspect-ratio",
-        "description": "Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.",
-        "tags": [
-          "aspect-ratio",
-          "media",
-          "image",
-          "video"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio/captioned-aspect-ratio",
-        "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/captioned-aspect-ratio",
-        "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
-      },
-      {
-        "name": "Wipe Aspect Ratio",
-        "slug": "wipe-aspect-ratio",
-        "category": "Layouts",
-        "categorySlug": "layouts",
-        "subcategory": "Aspect Ratio",
-        "subcategorySlug": "aspect-ratio",
-        "description": "Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.",
-        "tags": [
-          "aspect-ratio",
-          "media",
-          "image",
-          "video"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio/wipe-aspect-ratio",
-        "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/wipe-aspect-ratio",
-        "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
-      },
-      {
-        "name": "Animated Aspect Ratio",
-        "slug": "animated-aspect-ratio",
-        "category": "Layouts",
-        "categorySlug": "layouts",
-        "subcategory": "Aspect Ratio",
-        "subcategorySlug": "aspect-ratio",
-        "description": "Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.",
-        "tags": [
-          "aspect-ratio",
-          "media",
-          "image",
-          "video"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio/animated-aspect-ratio",
-        "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/animated-aspect-ratio",
-        "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
-      },
-      {
-        "name": "Media Card",
-        "slug": "media-card",
-        "category": "Layouts",
-        "categorySlug": "layouts",
-        "subcategory": "Card",
-        "subcategorySlug": "card",
-        "description": "Composable card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
-        "tags": [
-          "card",
-          "container",
-          "media",
-          "stats",
-          "action",
-          "notification",
-          "thumbnail"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/layouts/card/media-card",
-        "preview": "https://ui.venumity.com/preview/layouts/card/media-card",
-        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
-      },
-      {
-        "name": "Action Card",
-        "slug": "action-card",
-        "category": "Layouts",
-        "categorySlug": "layouts",
-        "subcategory": "Card",
-        "subcategorySlug": "card",
-        "description": "Composable card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
-        "tags": [
-          "card",
-          "container",
-          "media",
-          "stats",
-          "action",
-          "notification",
-          "thumbnail"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/layouts/card/action-card",
-        "preview": "https://ui.venumity.com/preview/layouts/card/action-card",
-        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
-      },
-      {
-        "name": "Stats Card",
-        "slug": "stats-card",
-        "category": "Layouts",
-        "categorySlug": "layouts",
-        "subcategory": "Card",
-        "subcategorySlug": "card",
-        "description": "Composable card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
-        "tags": [
-          "card",
-          "container",
-          "media",
-          "stats",
-          "action",
-          "notification",
-          "thumbnail"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/layouts/card/stats-card",
-        "preview": "https://ui.venumity.com/preview/layouts/card/stats-card",
-        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
-      },
-      {
-        "name": "Notification Card",
-        "slug": "notification-card",
-        "category": "Layouts",
-        "categorySlug": "layouts",
-        "subcategory": "Card",
-        "subcategorySlug": "card",
-        "description": "Composable card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
-        "tags": [
-          "card",
-          "container",
-          "media",
-          "stats",
-          "action",
-          "notification",
-          "thumbnail"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/layouts/card/notification-card",
-        "preview": "https://ui.venumity.com/preview/layouts/card/notification-card",
-        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
-      },
-      {
-        "name": "Settings Card",
-        "slug": "settings-card",
-        "category": "Layouts",
-        "categorySlug": "layouts",
-        "subcategory": "Card",
-        "subcategorySlug": "card",
-        "description": "Composable card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
-        "tags": [
-          "card",
-          "container",
-          "media",
-          "stats",
-          "action",
-          "notification",
-          "thumbnail"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/layouts/card/settings-card",
-        "preview": "https://ui.venumity.com/preview/layouts/card/settings-card",
-        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
-      },
-      {
-        "name": "Product Card",
-        "slug": "product-card",
-        "category": "Layouts",
-        "categorySlug": "layouts",
-        "subcategory": "Card",
-        "subcategorySlug": "card",
-        "description": "Composable card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
-        "tags": [
-          "card",
-          "container",
-          "media",
-          "stats",
-          "action",
-          "notification",
-          "thumbnail"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/layouts/card/product-card",
-        "preview": "https://ui.venumity.com/preview/layouts/card/product-card",
-        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
-      },
-      {
-        "name": "Update Card",
-        "slug": "update-card",
-        "category": "Layouts",
-        "categorySlug": "layouts",
-        "subcategory": "Card",
-        "subcategorySlug": "card",
-        "description": "Composable card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
-        "tags": [
-          "card",
-          "container",
-          "media",
-          "stats",
-          "action",
-          "notification",
-          "thumbnail"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/layouts/card/update-card",
-        "preview": "https://ui.venumity.com/preview/layouts/card/update-card",
-        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
-      },
-      {
-        "name": "Overview Card",
-        "slug": "overview-card",
-        "category": "Layouts",
-        "categorySlug": "layouts",
-        "subcategory": "Card",
-        "subcategorySlug": "card",
-        "description": "Composable card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
-        "tags": [
-          "card",
-          "container",
-          "media",
-          "stats",
-          "action",
-          "notification",
-          "thumbnail"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/layouts/card/overview-card",
-        "preview": "https://ui.venumity.com/preview/layouts/card/overview-card",
-        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
-      },
-      {
-        "name": "Default Carousel",
-        "slug": "default-carousel",
-        "category": "Layouts",
-        "categorySlug": "layouts",
-        "subcategory": "Carousel",
-        "subcategorySlug": "carousel",
-        "description": "Composable carousel primitive with directional slide motion, optional drag/swipe gestures, keyboard roving navigation, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.",
-        "tags": [
-          "carousel",
-          "slider",
-          "autoplay",
-          "thumbnails",
-          "vertical",
-          "motion",
-          "drag",
-          "swipe"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/layouts/carousel/default-carousel",
-        "preview": "https://ui.venumity.com/preview/layouts/carousel/default-carousel",
-        "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
-      },
-      {
-        "name": "Autoplay Carousel",
-        "slug": "autoplay-carousel",
-        "category": "Layouts",
-        "categorySlug": "layouts",
-        "subcategory": "Carousel",
-        "subcategorySlug": "carousel",
-        "description": "Composable carousel primitive with directional slide motion, optional drag/swipe gestures, keyboard roving navigation, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.",
-        "tags": [
-          "carousel",
-          "slider",
-          "autoplay",
-          "thumbnails",
-          "vertical",
-          "motion",
-          "drag",
-          "swipe"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/layouts/carousel/autoplay-carousel",
-        "preview": "https://ui.venumity.com/preview/layouts/carousel/autoplay-carousel",
-        "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
-      },
-      {
-        "name": "Thumbnails Carousel",
-        "slug": "thumbnails-carousel",
-        "category": "Layouts",
-        "categorySlug": "layouts",
-        "subcategory": "Carousel",
-        "subcategorySlug": "carousel",
-        "description": "Composable carousel primitive with directional slide motion, optional drag/swipe gestures, keyboard roving navigation, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.",
-        "tags": [
-          "carousel",
-          "slider",
-          "autoplay",
-          "thumbnails",
-          "vertical",
-          "motion",
-          "drag",
-          "swipe"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/layouts/carousel/thumbnails-carousel",
-        "preview": "https://ui.venumity.com/preview/layouts/carousel/thumbnails-carousel",
-        "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
-      },
-      {
-        "name": "Vertical Carousel",
-        "slug": "vertical-carousel",
-        "category": "Layouts",
-        "categorySlug": "layouts",
-        "subcategory": "Carousel",
-        "subcategorySlug": "carousel",
-        "description": "Composable carousel primitive with directional slide motion, optional drag/swipe gestures, keyboard roving navigation, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.",
-        "tags": [
-          "carousel",
-          "slider",
-          "autoplay",
-          "thumbnails",
-          "vertical",
-          "motion",
-          "drag",
-          "swipe"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/layouts/carousel/vertical-carousel",
-        "preview": "https://ui.venumity.com/preview/layouts/carousel/vertical-carousel",
-        "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
-      },
-      {
-        "name": "Split Showcase Carousel",
-        "slug": "split-showcase-carousel",
-        "category": "Layouts",
-        "categorySlug": "layouts",
-        "subcategory": "Carousel",
-        "subcategorySlug": "carousel",
-        "description": "Composable carousel primitive with directional slide motion, optional drag/swipe gestures, keyboard roving navigation, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.",
-        "tags": [
-          "carousel",
-          "slider",
-          "autoplay",
-          "thumbnails",
-          "vertical",
-          "motion",
-          "drag",
-          "swipe"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/layouts/carousel/split-showcase-carousel",
-        "preview": "https://ui.venumity.com/preview/layouts/carousel/split-showcase-carousel",
-        "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
-      },
-      {
-        "name": "Compact Counter Carousel",
-        "slug": "compact-counter-carousel",
-        "category": "Layouts",
-        "categorySlug": "layouts",
-        "subcategory": "Carousel",
-        "subcategorySlug": "carousel",
-        "description": "Composable carousel primitive with directional slide motion, optional drag/swipe gestures, keyboard roving navigation, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.",
-        "tags": [
-          "carousel",
-          "slider",
-          "autoplay",
-          "thumbnails",
-          "vertical",
-          "motion",
-          "drag",
-          "swipe"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/layouts/carousel/compact-counter-carousel",
-        "preview": "https://ui.venumity.com/preview/layouts/carousel/compact-counter-carousel",
-        "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
-      },
-      {
-        "name": "Default Alert",
-        "slug": "default-alert",
-        "category": "Feedback",
-        "categorySlug": "feedback",
-        "subcategory": "Alert",
-        "subcategorySlug": "alert",
-        "description": "Alert primitives with tones, sizes and 8 entrance animations.",
-        "tags": [
-          "alert",
-          "notification",
-          "action",
-          "animated"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/feedback/alert/default-alert",
-        "preview": "https://ui.venumity.com/preview/feedback/alert/default-alert",
-        "thumbnail": "https://ui.venumity.com/thumbnails/alert.webp"
-      },
-      {
-        "name": "Destructive Alert",
-        "slug": "destructive-alert",
-        "category": "Feedback",
-        "categorySlug": "feedback",
-        "subcategory": "Alert",
-        "subcategorySlug": "alert",
-        "description": "Alert primitives with tones, sizes and 8 entrance animations.",
-        "tags": [
-          "alert",
-          "notification",
-          "action",
-          "animated"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/feedback/alert/destructive-alert",
-        "preview": "https://ui.venumity.com/preview/feedback/alert/destructive-alert",
-        "thumbnail": "https://ui.venumity.com/thumbnails/alert.webp"
-      },
-      {
-        "name": "Tone Alert",
-        "slug": "tone-alert",
-        "category": "Feedback",
-        "categorySlug": "feedback",
-        "subcategory": "Alert",
-        "subcategorySlug": "alert",
-        "description": "Alert primitives with tones, sizes and 8 entrance animations.",
-        "tags": [
-          "alert",
-          "notification",
-          "action",
-          "animated"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/feedback/alert/tone-alert",
-        "preview": "https://ui.venumity.com/preview/feedback/alert/tone-alert",
-        "thumbnail": "https://ui.venumity.com/thumbnails/alert.webp"
-      },
-      {
-        "name": "Action Alert",
-        "slug": "action-alert",
-        "category": "Feedback",
-        "categorySlug": "feedback",
-        "subcategory": "Alert",
-        "subcategorySlug": "alert",
-        "description": "Alert primitives with tones, sizes and 8 entrance animations.",
-        "tags": [
-          "alert",
-          "notification",
-          "action",
-          "animated"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/feedback/alert/action-alert",
-        "preview": "https://ui.venumity.com/preview/feedback/alert/action-alert",
-        "thumbnail": "https://ui.venumity.com/thumbnails/alert.webp"
-      },
-      {
-        "name": "Animated Alert",
-        "slug": "animated-alert",
-        "category": "Feedback",
-        "categorySlug": "feedback",
-        "subcategory": "Alert",
-        "subcategorySlug": "alert",
-        "description": "Alert primitives with tones, sizes and 8 entrance animations.",
-        "tags": [
-          "alert",
-          "notification",
-          "action",
-          "animated"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/feedback/alert/animated-alert",
-        "preview": "https://ui.venumity.com/preview/feedback/alert/animated-alert",
-        "thumbnail": "https://ui.venumity.com/thumbnails/alert.webp"
-      },
-      {
-        "name": "Default Spinner",
-        "slug": "default-spinner",
-        "category": "Feedback",
-        "categorySlug": "feedback",
-        "subcategory": "Spinner",
-        "subcategorySlug": "spinner",
-        "description": "Spinner primitive with 6 variants — default border spin, ring (12-line opacity), dots (translateY bounce), pulse (ring expansion), gradient (conic rotate). 4 sizes, 5 tones, optional label, plus a SpinnerOverlay wrapper.",
-        "tags": [
-          "spinner",
-          "loader",
-          "loading",
-          "progress"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/feedback/spinner/default-spinner",
-        "preview": "https://ui.venumity.com/preview/feedback/spinner/default-spinner",
-        "thumbnail": "https://ui.venumity.com/thumbnails/spinner.webp"
-      },
-      {
-        "name": "Label Spinner",
-        "slug": "label-spinner",
-        "category": "Feedback",
-        "categorySlug": "feedback",
-        "subcategory": "Spinner",
-        "subcategorySlug": "spinner",
-        "description": "Spinner primitive with 6 variants — default border spin, ring (12-line opacity), dots (translateY bounce), pulse (ring expansion), gradient (conic rotate). 4 sizes, 5 tones, optional label, plus a SpinnerOverlay wrapper.",
-        "tags": [
-          "spinner",
-          "loader",
-          "loading",
-          "progress"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/feedback/spinner/label-spinner",
-        "preview": "https://ui.venumity.com/preview/feedback/spinner/label-spinner",
-        "thumbnail": "https://ui.venumity.com/thumbnails/spinner.webp"
-      },
-      {
-        "name": "Ring Spinner",
-        "slug": "ring-spinner",
-        "category": "Feedback",
-        "categorySlug": "feedback",
-        "subcategory": "Spinner",
-        "subcategorySlug": "spinner",
-        "description": "Spinner primitive with 6 variants — default border spin, ring (12-line opacity), dots (translateY bounce), pulse (ring expansion), gradient (conic rotate). 4 sizes, 5 tones, optional label, plus a SpinnerOverlay wrapper.",
-        "tags": [
-          "spinner",
-          "loader",
-          "loading",
-          "progress"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/feedback/spinner/ring-spinner",
-        "preview": "https://ui.venumity.com/preview/feedback/spinner/ring-spinner",
-        "thumbnail": "https://ui.venumity.com/thumbnails/ring-spinner.webp"
-      },
-      {
-        "name": "Dots Spinner",
-        "slug": "dots-spinner",
-        "category": "Feedback",
-        "categorySlug": "feedback",
-        "subcategory": "Spinner",
-        "subcategorySlug": "spinner",
-        "description": "Spinner primitive with 6 variants — default border spin, ring (12-line opacity), dots (translateY bounce), pulse (ring expansion), gradient (conic rotate). 4 sizes, 5 tones, optional label, plus a SpinnerOverlay wrapper.",
-        "tags": [
-          "spinner",
-          "loader",
-          "loading",
-          "progress"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/feedback/spinner/dots-spinner",
-        "preview": "https://ui.venumity.com/preview/feedback/spinner/dots-spinner",
-        "thumbnail": "https://ui.venumity.com/thumbnails/spinner.webp"
-      },
-      {
-        "name": "Pulse Spinner",
-        "slug": "pulse-spinner",
-        "category": "Feedback",
-        "categorySlug": "feedback",
-        "subcategory": "Spinner",
-        "subcategorySlug": "spinner",
-        "description": "Spinner primitive with 6 variants — default border spin, ring (12-line opacity), dots (translateY bounce), pulse (ring expansion), gradient (conic rotate). 4 sizes, 5 tones, optional label, plus a SpinnerOverlay wrapper.",
-        "tags": [
-          "spinner",
-          "loader",
-          "loading",
-          "progress"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/feedback/spinner/pulse-spinner",
-        "preview": "https://ui.venumity.com/preview/feedback/spinner/pulse-spinner",
-        "thumbnail": "https://ui.venumity.com/thumbnails/spinner.webp"
-      },
-      {
-        "name": "Overlay Spinner",
-        "slug": "overlay-spinner",
-        "category": "Feedback",
-        "categorySlug": "feedback",
-        "subcategory": "Spinner",
-        "subcategorySlug": "spinner",
-        "description": "Spinner primitive with 6 variants — default border spin, ring (12-line opacity), dots (translateY bounce), pulse (ring expansion), gradient (conic rotate). 4 sizes, 5 tones, optional label, plus a SpinnerOverlay wrapper.",
-        "tags": [
-          "spinner",
-          "loader",
-          "loading",
-          "progress"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/feedback/spinner/overlay-spinner",
-        "preview": "https://ui.venumity.com/preview/feedback/spinner/overlay-spinner",
-        "thumbnail": "https://ui.venumity.com/thumbnails/spinner.webp"
+        "source": "https://ui.venumity.com/primitives/charts/pie-chart/donut-pie-chart",
+        "preview": "https://ui.venumity.com/preview/charts/pie-chart/donut-pie-chart",
+        "thumbnail": "https://ui.venumity.com/thumbnails/donut-pie-chart.webp"
       },
       {
         "name": "Single Minimal Accordion",
@@ -2913,7 +2149,7 @@
         "categorySlug": "data-display",
         "subcategory": "Table",
         "subcategorySlug": "table",
-        "description": "Composable React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.",
+        "description": "React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.",
         "tags": [
           "table",
           "sortable",
@@ -2937,7 +2173,7 @@
         "categorySlug": "data-display",
         "subcategory": "Table",
         "subcategorySlug": "table",
-        "description": "Composable React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.",
+        "description": "React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.",
         "tags": [
           "table",
           "sortable",
@@ -2961,7 +2197,7 @@
         "categorySlug": "data-display",
         "subcategory": "Table",
         "subcategorySlug": "table",
-        "description": "Composable React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.",
+        "description": "React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.",
         "tags": [
           "table",
           "sortable",
@@ -2985,7 +2221,7 @@
         "categorySlug": "data-display",
         "subcategory": "Table",
         "subcategorySlug": "table",
-        "description": "Composable React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.",
+        "description": "React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.",
         "tags": [
           "table",
           "sortable",
@@ -3009,7 +2245,7 @@
         "categorySlug": "data-display",
         "subcategory": "Table",
         "subcategorySlug": "table",
-        "description": "Composable React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.",
+        "description": "React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.",
         "tags": [
           "table",
           "sortable",
@@ -3033,7 +2269,7 @@
         "categorySlug": "data-display",
         "subcategory": "Table",
         "subcategorySlug": "table",
-        "description": "Composable React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.",
+        "description": "React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.",
         "tags": [
           "table",
           "sortable",
@@ -3057,7 +2293,7 @@
         "categorySlug": "data-display",
         "subcategory": "Table",
         "subcategorySlug": "table",
-        "description": "Composable React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.",
+        "description": "React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.",
         "tags": [
           "table",
           "sortable",
@@ -3075,99 +2311,721 @@
         "thumbnail": "https://ui.venumity.com/thumbnails/filterable-table.webp"
       },
       {
-        "name": "Default Video",
-        "slug": "default-video",
-        "category": "Media",
-        "categorySlug": "media",
-        "subcategory": "Video",
-        "subcategorySlug": "video",
-        "description": "Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.",
+        "name": "Default Alert",
+        "slug": "default-alert",
+        "category": "Feedback",
+        "categorySlug": "feedback",
+        "subcategory": "Alert",
+        "subcategorySlug": "alert",
+        "description": "Alert primitives with tones, sizes and 8 entrance animations.",
         "tags": [
-          "video",
-          "player",
-          "media",
-          "fullscreen"
+          "alert",
+          "notification",
+          "action",
+          "animated"
         ],
         "techs": [],
-        "source": "https://ui.venumity.com/primitives/media/video/default-video",
-        "preview": "https://ui.venumity.com/preview/media/video/default-video",
-        "thumbnail": "https://ui.venumity.com/thumbnails/video.webp"
+        "source": "https://ui.venumity.com/primitives/feedback/alert/default-alert",
+        "preview": "https://ui.venumity.com/preview/feedback/alert/default-alert",
+        "thumbnail": "https://ui.venumity.com/thumbnails/alert.webp"
       },
       {
-        "name": "Minimal Video",
-        "slug": "minimal-video",
-        "category": "Media",
-        "categorySlug": "media",
-        "subcategory": "Video",
-        "subcategorySlug": "video",
-        "description": "Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.",
+        "name": "Destructive Alert",
+        "slug": "destructive-alert",
+        "category": "Feedback",
+        "categorySlug": "feedback",
+        "subcategory": "Alert",
+        "subcategorySlug": "alert",
+        "description": "Alert primitives with tones, sizes and 8 entrance animations.",
         "tags": [
-          "video",
-          "player",
-          "media",
-          "fullscreen"
+          "alert",
+          "notification",
+          "action",
+          "animated"
         ],
         "techs": [],
-        "source": "https://ui.venumity.com/primitives/media/video/minimal-video",
-        "preview": "https://ui.venumity.com/preview/media/video/minimal-video",
-        "thumbnail": "https://ui.venumity.com/thumbnails/video.webp"
+        "source": "https://ui.venumity.com/primitives/feedback/alert/destructive-alert",
+        "preview": "https://ui.venumity.com/preview/feedback/alert/destructive-alert",
+        "thumbnail": "https://ui.venumity.com/thumbnails/alert.webp"
       },
       {
-        "name": "Compact Video",
-        "slug": "compact-video",
-        "category": "Media",
-        "categorySlug": "media",
-        "subcategory": "Video",
-        "subcategorySlug": "video",
-        "description": "Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.",
+        "name": "Tone Alert",
+        "slug": "tone-alert",
+        "category": "Feedback",
+        "categorySlug": "feedback",
+        "subcategory": "Alert",
+        "subcategorySlug": "alert",
+        "description": "Alert primitives with tones, sizes and 8 entrance animations.",
         "tags": [
-          "video",
-          "player",
-          "media",
-          "fullscreen"
+          "alert",
+          "notification",
+          "action",
+          "animated"
         ],
         "techs": [],
-        "source": "https://ui.venumity.com/primitives/media/video/compact-video",
-        "preview": "https://ui.venumity.com/preview/media/video/compact-video",
-        "thumbnail": "https://ui.venumity.com/thumbnails/video.webp"
+        "source": "https://ui.venumity.com/primitives/feedback/alert/tone-alert",
+        "preview": "https://ui.venumity.com/preview/feedback/alert/tone-alert",
+        "thumbnail": "https://ui.venumity.com/thumbnails/alert.webp"
       },
       {
-        "name": "Theater Video",
-        "slug": "theater-video",
-        "category": "Media",
-        "categorySlug": "media",
-        "subcategory": "Video",
-        "subcategorySlug": "video",
-        "description": "Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.",
+        "name": "Action Alert",
+        "slug": "action-alert",
+        "category": "Feedback",
+        "categorySlug": "feedback",
+        "subcategory": "Alert",
+        "subcategorySlug": "alert",
+        "description": "Alert primitives with tones, sizes and 8 entrance animations.",
         "tags": [
-          "video",
-          "player",
-          "media",
-          "fullscreen"
+          "alert",
+          "notification",
+          "action",
+          "animated"
         ],
         "techs": [],
-        "source": "https://ui.venumity.com/primitives/media/video/theater-video",
-        "preview": "https://ui.venumity.com/preview/media/video/theater-video",
-        "thumbnail": "https://ui.venumity.com/thumbnails/video.webp"
+        "source": "https://ui.venumity.com/primitives/feedback/alert/action-alert",
+        "preview": "https://ui.venumity.com/preview/feedback/alert/action-alert",
+        "thumbnail": "https://ui.venumity.com/thumbnails/alert.webp"
       },
       {
-        "name": "Hero Video",
-        "slug": "hero-video",
-        "category": "Media",
-        "categorySlug": "media",
-        "subcategory": "Video",
-        "subcategorySlug": "video",
-        "description": "Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.",
+        "name": "Animated Alert",
+        "slug": "animated-alert",
+        "category": "Feedback",
+        "categorySlug": "feedback",
+        "subcategory": "Alert",
+        "subcategorySlug": "alert",
+        "description": "Alert primitives with tones, sizes and 8 entrance animations.",
         "tags": [
-          "video",
-          "player",
-          "media",
-          "fullscreen"
+          "alert",
+          "notification",
+          "action",
+          "animated"
         ],
         "techs": [],
-        "source": "https://ui.venumity.com/primitives/media/video/hero-video",
-        "preview": "https://ui.venumity.com/preview/media/video/hero-video",
-        "thumbnail": "https://ui.venumity.com/thumbnails/video.webp"
+        "source": "https://ui.venumity.com/primitives/feedback/alert/animated-alert",
+        "preview": "https://ui.venumity.com/preview/feedback/alert/animated-alert",
+        "thumbnail": "https://ui.venumity.com/thumbnails/alert.webp"
+      },
+      {
+        "name": "Default Spinner",
+        "slug": "default-spinner",
+        "category": "Feedback",
+        "categorySlug": "feedback",
+        "subcategory": "Spinner",
+        "subcategorySlug": "spinner",
+        "description": "Spinner primitive with 6 variants — default border spin, ring (12-line opacity), dots (translateY bounce), pulse (ring expansion), gradient (conic rotate). 4 sizes, 5 tones, optional label, plus a SpinnerOverlay wrapper.",
+        "tags": [
+          "spinner",
+          "loader",
+          "loading",
+          "progress"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/feedback/spinner/default-spinner",
+        "preview": "https://ui.venumity.com/preview/feedback/spinner/default-spinner",
+        "thumbnail": "https://ui.venumity.com/thumbnails/spinner.webp"
+      },
+      {
+        "name": "Label Spinner",
+        "slug": "label-spinner",
+        "category": "Feedback",
+        "categorySlug": "feedback",
+        "subcategory": "Spinner",
+        "subcategorySlug": "spinner",
+        "description": "Spinner primitive with 6 variants — default border spin, ring (12-line opacity), dots (translateY bounce), pulse (ring expansion), gradient (conic rotate). 4 sizes, 5 tones, optional label, plus a SpinnerOverlay wrapper.",
+        "tags": [
+          "spinner",
+          "loader",
+          "loading",
+          "progress"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/feedback/spinner/label-spinner",
+        "preview": "https://ui.venumity.com/preview/feedback/spinner/label-spinner",
+        "thumbnail": "https://ui.venumity.com/thumbnails/spinner.webp"
+      },
+      {
+        "name": "Ring Spinner",
+        "slug": "ring-spinner",
+        "category": "Feedback",
+        "categorySlug": "feedback",
+        "subcategory": "Spinner",
+        "subcategorySlug": "spinner",
+        "description": "Spinner primitive with 6 variants — default border spin, ring (12-line opacity), dots (translateY bounce), pulse (ring expansion), gradient (conic rotate). 4 sizes, 5 tones, optional label, plus a SpinnerOverlay wrapper.",
+        "tags": [
+          "spinner",
+          "loader",
+          "loading",
+          "progress"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/feedback/spinner/ring-spinner",
+        "preview": "https://ui.venumity.com/preview/feedback/spinner/ring-spinner",
+        "thumbnail": "https://ui.venumity.com/thumbnails/ring-spinner.webp"
+      },
+      {
+        "name": "Dots Spinner",
+        "slug": "dots-spinner",
+        "category": "Feedback",
+        "categorySlug": "feedback",
+        "subcategory": "Spinner",
+        "subcategorySlug": "spinner",
+        "description": "Spinner primitive with 6 variants — default border spin, ring (12-line opacity), dots (translateY bounce), pulse (ring expansion), gradient (conic rotate). 4 sizes, 5 tones, optional label, plus a SpinnerOverlay wrapper.",
+        "tags": [
+          "spinner",
+          "loader",
+          "loading",
+          "progress"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/feedback/spinner/dots-spinner",
+        "preview": "https://ui.venumity.com/preview/feedback/spinner/dots-spinner",
+        "thumbnail": "https://ui.venumity.com/thumbnails/spinner.webp"
+      },
+      {
+        "name": "Pulse Spinner",
+        "slug": "pulse-spinner",
+        "category": "Feedback",
+        "categorySlug": "feedback",
+        "subcategory": "Spinner",
+        "subcategorySlug": "spinner",
+        "description": "Spinner primitive with 6 variants — default border spin, ring (12-line opacity), dots (translateY bounce), pulse (ring expansion), gradient (conic rotate). 4 sizes, 5 tones, optional label, plus a SpinnerOverlay wrapper.",
+        "tags": [
+          "spinner",
+          "loader",
+          "loading",
+          "progress"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/feedback/spinner/pulse-spinner",
+        "preview": "https://ui.venumity.com/preview/feedback/spinner/pulse-spinner",
+        "thumbnail": "https://ui.venumity.com/thumbnails/spinner.webp"
+      },
+      {
+        "name": "Overlay Spinner",
+        "slug": "overlay-spinner",
+        "category": "Feedback",
+        "categorySlug": "feedback",
+        "subcategory": "Spinner",
+        "subcategorySlug": "spinner",
+        "description": "Spinner primitive with 6 variants — default border spin, ring (12-line opacity), dots (translateY bounce), pulse (ring expansion), gradient (conic rotate). 4 sizes, 5 tones, optional label, plus a SpinnerOverlay wrapper.",
+        "tags": [
+          "spinner",
+          "loader",
+          "loading",
+          "progress"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/feedback/spinner/overlay-spinner",
+        "preview": "https://ui.venumity.com/preview/feedback/spinner/overlay-spinner",
+        "thumbnail": "https://ui.venumity.com/thumbnails/spinner.webp"
+      },
+      {
+        "name": "Default Command",
+        "slug": "default-command",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Command",
+        "subcategorySlug": "command",
+        "description": "Command palette primitive with per-item stagger, selection pulse, direction-aware slide, and 8 motion presets including clip-path reveal and drifting aurora.",
+        "tags": [
+          "command",
+          "palette",
+          "search",
+          "cmdk",
+          "spotlight"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/forms/command/default-command",
+        "preview": "https://ui.venumity.com/preview/forms/command/default-command",
+        "thumbnail": "https://ui.venumity.com/thumbnails/command.webp"
+      },
+      {
+        "name": "Grouped Command",
+        "slug": "grouped-command",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Command",
+        "subcategorySlug": "command",
+        "description": "Command palette primitive with per-item stagger, selection pulse, direction-aware slide, and 8 motion presets including clip-path reveal and drifting aurora.",
+        "tags": [
+          "command",
+          "palette",
+          "search",
+          "cmdk",
+          "spotlight"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/forms/command/grouped-command",
+        "preview": "https://ui.venumity.com/preview/forms/command/grouped-command",
+        "thumbnail": "https://ui.venumity.com/thumbnails/command.webp"
+      },
+      {
+        "name": "Slide Command",
+        "slug": "slide-command",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Command",
+        "subcategorySlug": "command",
+        "description": "Command palette primitive with per-item stagger, selection pulse, direction-aware slide, and 8 motion presets including clip-path reveal and drifting aurora.",
+        "tags": [
+          "command",
+          "palette",
+          "search",
+          "cmdk",
+          "spotlight"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/forms/command/slide-command",
+        "preview": "https://ui.venumity.com/preview/forms/command/slide-command",
+        "thumbnail": "https://ui.venumity.com/thumbnails/command.webp"
+      },
+      {
+        "name": "Animated Dialog Command",
+        "slug": "animated-dialog-command",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Command",
+        "subcategorySlug": "command",
+        "description": "Command palette primitive with per-item stagger, selection pulse, direction-aware slide, and 8 motion presets including clip-path reveal and drifting aurora.",
+        "tags": [
+          "command",
+          "palette",
+          "search",
+          "cmdk",
+          "spotlight"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/forms/command/animated-dialog-command",
+        "preview": "https://ui.venumity.com/preview/forms/command/animated-dialog-command",
+        "thumbnail": "https://ui.venumity.com/thumbnails/command.webp"
+      },
+      {
+        "name": "Inbuilt Aspect Ratio",
+        "slug": "inbuilt-aspect-ratio",
+        "category": "Layouts",
+        "categorySlug": "layouts",
+        "subcategory": "Aspect Ratio",
+        "subcategorySlug": "aspect-ratio",
+        "description": "Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.",
+        "tags": [
+          "aspect-ratio",
+          "media",
+          "image",
+          "video"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio/inbuilt-aspect-ratio",
+        "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/inbuilt-aspect-ratio",
+        "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
+      },
+      {
+        "name": "Custom Ratio",
+        "slug": "custom-ratio",
+        "category": "Layouts",
+        "categorySlug": "layouts",
+        "subcategory": "Aspect Ratio",
+        "subcategorySlug": "aspect-ratio",
+        "description": "Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.",
+        "tags": [
+          "aspect-ratio",
+          "media",
+          "image",
+          "video"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio/custom-ratio",
+        "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/custom-ratio",
+        "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
+      },
+      {
+        "name": "Video Aspect Ratio",
+        "slug": "video-aspect-ratio",
+        "category": "Layouts",
+        "categorySlug": "layouts",
+        "subcategory": "Aspect Ratio",
+        "subcategorySlug": "aspect-ratio",
+        "description": "Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.",
+        "tags": [
+          "aspect-ratio",
+          "media",
+          "image",
+          "video"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio/video-aspect-ratio",
+        "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/video-aspect-ratio",
+        "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
+      },
+      {
+        "name": "Captioned Aspect Ratio",
+        "slug": "captioned-aspect-ratio",
+        "category": "Layouts",
+        "categorySlug": "layouts",
+        "subcategory": "Aspect Ratio",
+        "subcategorySlug": "aspect-ratio",
+        "description": "Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.",
+        "tags": [
+          "aspect-ratio",
+          "media",
+          "image",
+          "video"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio/captioned-aspect-ratio",
+        "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/captioned-aspect-ratio",
+        "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
+      },
+      {
+        "name": "Wipe Aspect Ratio",
+        "slug": "wipe-aspect-ratio",
+        "category": "Layouts",
+        "categorySlug": "layouts",
+        "subcategory": "Aspect Ratio",
+        "subcategorySlug": "aspect-ratio",
+        "description": "Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.",
+        "tags": [
+          "aspect-ratio",
+          "media",
+          "image",
+          "video"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio/wipe-aspect-ratio",
+        "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/wipe-aspect-ratio",
+        "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
+      },
+      {
+        "name": "Animated Aspect Ratio",
+        "slug": "animated-aspect-ratio",
+        "category": "Layouts",
+        "categorySlug": "layouts",
+        "subcategory": "Aspect Ratio",
+        "subcategorySlug": "aspect-ratio",
+        "description": "Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.",
+        "tags": [
+          "aspect-ratio",
+          "media",
+          "image",
+          "video"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio/animated-aspect-ratio",
+        "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/animated-aspect-ratio",
+        "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
+      },
+      {
+        "name": "Media Card",
+        "slug": "media-card",
+        "category": "Layouts",
+        "categorySlug": "layouts",
+        "subcategory": "Card",
+        "subcategorySlug": "card",
+        "description": "Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
+        "tags": [
+          "card",
+          "container",
+          "media",
+          "stats",
+          "action",
+          "notification",
+          "thumbnail"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/layouts/card/media-card",
+        "preview": "https://ui.venumity.com/preview/layouts/card/media-card",
+        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
+      },
+      {
+        "name": "Action Card",
+        "slug": "action-card",
+        "category": "Layouts",
+        "categorySlug": "layouts",
+        "subcategory": "Card",
+        "subcategorySlug": "card",
+        "description": "Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
+        "tags": [
+          "card",
+          "container",
+          "media",
+          "stats",
+          "action",
+          "notification",
+          "thumbnail"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/layouts/card/action-card",
+        "preview": "https://ui.venumity.com/preview/layouts/card/action-card",
+        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
+      },
+      {
+        "name": "Stats Card",
+        "slug": "stats-card",
+        "category": "Layouts",
+        "categorySlug": "layouts",
+        "subcategory": "Card",
+        "subcategorySlug": "card",
+        "description": "Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
+        "tags": [
+          "card",
+          "container",
+          "media",
+          "stats",
+          "action",
+          "notification",
+          "thumbnail"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/layouts/card/stats-card",
+        "preview": "https://ui.venumity.com/preview/layouts/card/stats-card",
+        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
+      },
+      {
+        "name": "Notification Card",
+        "slug": "notification-card",
+        "category": "Layouts",
+        "categorySlug": "layouts",
+        "subcategory": "Card",
+        "subcategorySlug": "card",
+        "description": "Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
+        "tags": [
+          "card",
+          "container",
+          "media",
+          "stats",
+          "action",
+          "notification",
+          "thumbnail"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/layouts/card/notification-card",
+        "preview": "https://ui.venumity.com/preview/layouts/card/notification-card",
+        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
+      },
+      {
+        "name": "Settings Card",
+        "slug": "settings-card",
+        "category": "Layouts",
+        "categorySlug": "layouts",
+        "subcategory": "Card",
+        "subcategorySlug": "card",
+        "description": "Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
+        "tags": [
+          "card",
+          "container",
+          "media",
+          "stats",
+          "action",
+          "notification",
+          "thumbnail"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/layouts/card/settings-card",
+        "preview": "https://ui.venumity.com/preview/layouts/card/settings-card",
+        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
+      },
+      {
+        "name": "Product Card",
+        "slug": "product-card",
+        "category": "Layouts",
+        "categorySlug": "layouts",
+        "subcategory": "Card",
+        "subcategorySlug": "card",
+        "description": "Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
+        "tags": [
+          "card",
+          "container",
+          "media",
+          "stats",
+          "action",
+          "notification",
+          "thumbnail"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/layouts/card/product-card",
+        "preview": "https://ui.venumity.com/preview/layouts/card/product-card",
+        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
+      },
+      {
+        "name": "Update Card",
+        "slug": "update-card",
+        "category": "Layouts",
+        "categorySlug": "layouts",
+        "subcategory": "Card",
+        "subcategorySlug": "card",
+        "description": "Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
+        "tags": [
+          "card",
+          "container",
+          "media",
+          "stats",
+          "action",
+          "notification",
+          "thumbnail"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/layouts/card/update-card",
+        "preview": "https://ui.venumity.com/preview/layouts/card/update-card",
+        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
+      },
+      {
+        "name": "Overview Card",
+        "slug": "overview-card",
+        "category": "Layouts",
+        "categorySlug": "layouts",
+        "subcategory": "Card",
+        "subcategorySlug": "card",
+        "description": "Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
+        "tags": [
+          "card",
+          "container",
+          "media",
+          "stats",
+          "action",
+          "notification",
+          "thumbnail"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/layouts/card/overview-card",
+        "preview": "https://ui.venumity.com/preview/layouts/card/overview-card",
+        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
+      },
+      {
+        "name": "Default Carousel",
+        "slug": "default-carousel",
+        "category": "Layouts",
+        "categorySlug": "layouts",
+        "subcategory": "Carousel",
+        "subcategorySlug": "carousel",
+        "description": "Carousel primitive with directional slide motion, optional drag/swipe gestures, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.",
+        "tags": [
+          "carousel",
+          "slider",
+          "autoplay",
+          "thumbnails",
+          "vertical",
+          "motion",
+          "drag",
+          "swipe"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/layouts/carousel/default-carousel",
+        "preview": "https://ui.venumity.com/preview/layouts/carousel/default-carousel",
+        "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
+      },
+      {
+        "name": "Autoplay Carousel",
+        "slug": "autoplay-carousel",
+        "category": "Layouts",
+        "categorySlug": "layouts",
+        "subcategory": "Carousel",
+        "subcategorySlug": "carousel",
+        "description": "Carousel primitive with directional slide motion, optional drag/swipe gestures, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.",
+        "tags": [
+          "carousel",
+          "slider",
+          "autoplay",
+          "thumbnails",
+          "vertical",
+          "motion",
+          "drag",
+          "swipe"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/layouts/carousel/autoplay-carousel",
+        "preview": "https://ui.venumity.com/preview/layouts/carousel/autoplay-carousel",
+        "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
+      },
+      {
+        "name": "Thumbnails Carousel",
+        "slug": "thumbnails-carousel",
+        "category": "Layouts",
+        "categorySlug": "layouts",
+        "subcategory": "Carousel",
+        "subcategorySlug": "carousel",
+        "description": "Carousel primitive with directional slide motion, optional drag/swipe gestures, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.",
+        "tags": [
+          "carousel",
+          "slider",
+          "autoplay",
+          "thumbnails",
+          "vertical",
+          "motion",
+          "drag",
+          "swipe"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/layouts/carousel/thumbnails-carousel",
+        "preview": "https://ui.venumity.com/preview/layouts/carousel/thumbnails-carousel",
+        "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
+      },
+      {
+        "name": "Vertical Carousel",
+        "slug": "vertical-carousel",
+        "category": "Layouts",
+        "categorySlug": "layouts",
+        "subcategory": "Carousel",
+        "subcategorySlug": "carousel",
+        "description": "Carousel primitive with directional slide motion, optional drag/swipe gestures, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.",
+        "tags": [
+          "carousel",
+          "slider",
+          "autoplay",
+          "thumbnails",
+          "vertical",
+          "motion",
+          "drag",
+          "swipe"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/layouts/carousel/vertical-carousel",
+        "preview": "https://ui.venumity.com/preview/layouts/carousel/vertical-carousel",
+        "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
+      },
+      {
+        "name": "Split Showcase Carousel",
+        "slug": "split-showcase-carousel",
+        "category": "Layouts",
+        "categorySlug": "layouts",
+        "subcategory": "Carousel",
+        "subcategorySlug": "carousel",
+        "description": "Carousel primitive with directional slide motion, optional drag/swipe gestures, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.",
+        "tags": [
+          "carousel",
+          "slider",
+          "autoplay",
+          "thumbnails",
+          "vertical",
+          "motion",
+          "drag",
+          "swipe"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/layouts/carousel/split-showcase-carousel",
+        "preview": "https://ui.venumity.com/preview/layouts/carousel/split-showcase-carousel",
+        "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
+      },
+      {
+        "name": "Compact Counter Carousel",
+        "slug": "compact-counter-carousel",
+        "category": "Layouts",
+        "categorySlug": "layouts",
+        "subcategory": "Carousel",
+        "subcategorySlug": "carousel",
+        "description": "Carousel primitive with directional slide motion, optional drag/swipe gestures, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.",
+        "tags": [
+          "carousel",
+          "slider",
+          "autoplay",
+          "thumbnails",
+          "vertical",
+          "motion",
+          "drag",
+          "swipe"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/layouts/carousel/compact-counter-carousel",
+        "preview": "https://ui.venumity.com/preview/layouts/carousel/compact-counter-carousel",
+        "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
       },
       {
         "name": "Audio Player",
@@ -3270,124 +3128,99 @@
         "thumbnail": "https://ui.venumity.com/thumbnails/audio.webp"
       },
       {
-        "name": "Verse Blockquote",
-        "slug": "verse-blockquote",
-        "category": "Typography",
-        "categorySlug": "typography",
-        "subcategory": "Blockquote",
-        "subcategorySlug": "blockquote",
-        "description": "Blockquote primitive with 7 variants (default, bordered, card, pull, testimonial, verse, highlight), 4 sizes, 5 tones, avatar + rating support, and a BlockquoteList helper for grids. 6 structural animations — stroke draw, underline, shimmer, scanline, corner, none.",
+        "name": "Default Video",
+        "slug": "default-video",
+        "category": "Media",
+        "categorySlug": "media",
+        "subcategory": "Video",
+        "subcategorySlug": "video",
+        "description": "Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.",
         "tags": [
-          "blockquote",
-          "quote",
-          "testimonial",
-          "pull-quote",
-          "typography"
+          "video",
+          "player",
+          "media",
+          "fullscreen"
         ],
         "techs": [],
-        "source": "https://ui.venumity.com/primitives/typography/blockquote/verse-blockquote",
-        "preview": "https://ui.venumity.com/preview/typography/blockquote/verse-blockquote",
-        "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
+        "source": "https://ui.venumity.com/primitives/media/video/default-video",
+        "preview": "https://ui.venumity.com/preview/media/video/default-video",
+        "thumbnail": "https://ui.venumity.com/thumbnails/video.webp"
       },
       {
-        "name": "Pull Quote",
-        "slug": "pull-quote",
-        "category": "Typography",
-        "categorySlug": "typography",
-        "subcategory": "Blockquote",
-        "subcategorySlug": "blockquote",
-        "description": "Blockquote primitive with 7 variants (default, bordered, card, pull, testimonial, verse, highlight), 4 sizes, 5 tones, avatar + rating support, and a BlockquoteList helper for grids. 6 structural animations — stroke draw, underline, shimmer, scanline, corner, none.",
+        "name": "Minimal Video",
+        "slug": "minimal-video",
+        "category": "Media",
+        "categorySlug": "media",
+        "subcategory": "Video",
+        "subcategorySlug": "video",
+        "description": "Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.",
         "tags": [
-          "blockquote",
-          "quote",
-          "testimonial",
-          "pull-quote",
-          "typography"
+          "video",
+          "player",
+          "media",
+          "fullscreen"
         ],
         "techs": [],
-        "source": "https://ui.venumity.com/primitives/typography/blockquote/pull-quote",
-        "preview": "https://ui.venumity.com/preview/typography/blockquote/pull-quote",
-        "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
+        "source": "https://ui.venumity.com/primitives/media/video/minimal-video",
+        "preview": "https://ui.venumity.com/preview/media/video/minimal-video",
+        "thumbnail": "https://ui.venumity.com/thumbnails/video.webp"
       },
       {
-        "name": "Tone Quote",
-        "slug": "tone-quote",
-        "category": "Typography",
-        "categorySlug": "typography",
-        "subcategory": "Blockquote",
-        "subcategorySlug": "blockquote",
-        "description": "Blockquote primitive with 7 variants (default, bordered, card, pull, testimonial, verse, highlight), 4 sizes, 5 tones, avatar + rating support, and a BlockquoteList helper for grids. 6 structural animations — stroke draw, underline, shimmer, scanline, corner, none.",
+        "name": "Compact Video",
+        "slug": "compact-video",
+        "category": "Media",
+        "categorySlug": "media",
+        "subcategory": "Video",
+        "subcategorySlug": "video",
+        "description": "Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.",
         "tags": [
-          "blockquote",
-          "quote",
-          "testimonial",
-          "pull-quote",
-          "typography"
+          "video",
+          "player",
+          "media",
+          "fullscreen"
         ],
         "techs": [],
-        "source": "https://ui.venumity.com/primitives/typography/blockquote/tone-quote",
-        "preview": "https://ui.venumity.com/preview/typography/blockquote/tone-quote",
-        "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
+        "source": "https://ui.venumity.com/primitives/media/video/compact-video",
+        "preview": "https://ui.venumity.com/preview/media/video/compact-video",
+        "thumbnail": "https://ui.venumity.com/thumbnails/video.webp"
       },
       {
-        "name": "Card Blockquote",
-        "slug": "card-blockquote",
-        "category": "Typography",
-        "categorySlug": "typography",
-        "subcategory": "Blockquote",
-        "subcategorySlug": "blockquote",
-        "description": "Blockquote primitive with 7 variants (default, bordered, card, pull, testimonial, verse, highlight), 4 sizes, 5 tones, avatar + rating support, and a BlockquoteList helper for grids. 6 structural animations — stroke draw, underline, shimmer, scanline, corner, none.",
+        "name": "Theater Video",
+        "slug": "theater-video",
+        "category": "Media",
+        "categorySlug": "media",
+        "subcategory": "Video",
+        "subcategorySlug": "video",
+        "description": "Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.",
         "tags": [
-          "blockquote",
-          "quote",
-          "testimonial",
-          "pull-quote",
-          "typography"
+          "video",
+          "player",
+          "media",
+          "fullscreen"
         ],
         "techs": [],
-        "source": "https://ui.venumity.com/primitives/typography/blockquote/card-blockquote",
-        "preview": "https://ui.venumity.com/preview/typography/blockquote/card-blockquote",
-        "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
+        "source": "https://ui.venumity.com/primitives/media/video/theater-video",
+        "preview": "https://ui.venumity.com/preview/media/video/theater-video",
+        "thumbnail": "https://ui.venumity.com/thumbnails/video.webp"
       },
       {
-        "name": "Shiny Quote",
-        "slug": "shiny-quote",
-        "category": "Typography",
-        "categorySlug": "typography",
-        "subcategory": "Blockquote",
-        "subcategorySlug": "blockquote",
-        "description": "Blockquote primitive with 7 variants (default, bordered, card, pull, testimonial, verse, highlight), 4 sizes, 5 tones, avatar + rating support, and a BlockquoteList helper for grids. 6 structural animations — stroke draw, underline, shimmer, scanline, corner, none.",
+        "name": "Hero Video",
+        "slug": "hero-video",
+        "category": "Media",
+        "categorySlug": "media",
+        "subcategory": "Video",
+        "subcategorySlug": "video",
+        "description": "Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.",
         "tags": [
-          "blockquote",
-          "quote",
-          "testimonial",
-          "pull-quote",
-          "typography"
+          "video",
+          "player",
+          "media",
+          "fullscreen"
         ],
         "techs": [],
-        "source": "https://ui.venumity.com/primitives/typography/blockquote/shiny-quote",
-        "preview": "https://ui.venumity.com/preview/typography/blockquote/shiny-quote",
-        "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
-      },
-      {
-        "name": "Testimonial Blockquote",
-        "slug": "testimonial-blockquote",
-        "category": "Typography",
-        "categorySlug": "typography",
-        "subcategory": "Blockquote",
-        "subcategorySlug": "blockquote",
-        "description": "Blockquote primitive with 7 variants (default, bordered, card, pull, testimonial, verse, highlight), 4 sizes, 5 tones, avatar + rating support, and a BlockquoteList helper for grids. 6 structural animations — stroke draw, underline, shimmer, scanline, corner, none.",
-        "tags": [
-          "blockquote",
-          "quote",
-          "testimonial",
-          "pull-quote",
-          "typography"
-        ],
-        "techs": [],
-        "source": "https://ui.venumity.com/primitives/typography/blockquote/testimonial-blockquote",
-        "preview": "https://ui.venumity.com/preview/typography/blockquote/testimonial-blockquote",
-        "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
+        "source": "https://ui.venumity.com/primitives/media/video/hero-video",
+        "preview": "https://ui.venumity.com/preview/media/video/hero-video",
+        "thumbnail": "https://ui.venumity.com/thumbnails/video.webp"
       },
       {
         "name": "Default Breadcrumb",
@@ -3510,7 +3343,7 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
+        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
         "tags": [
           "pagination",
           "navigation",
@@ -3532,7 +3365,7 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
+        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
         "tags": [
           "pagination",
           "navigation",
@@ -3554,7 +3387,7 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
+        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
         "tags": [
           "pagination",
           "navigation",
@@ -3576,7 +3409,7 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
+        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
         "tags": [
           "pagination",
           "navigation",
@@ -3598,7 +3431,7 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
+        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
         "tags": [
           "pagination",
           "navigation",
@@ -3620,7 +3453,7 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
+        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
         "tags": [
           "pagination",
           "navigation",
@@ -3642,7 +3475,7 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
+        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
         "tags": [
           "pagination",
           "navigation",
@@ -3664,7 +3497,7 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
+        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
         "tags": [
           "pagination",
           "navigation",
@@ -3686,7 +3519,7 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
+        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
         "tags": [
           "pagination",
           "navigation",
@@ -3708,7 +3541,7 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
+        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
         "tags": [
           "pagination",
           "navigation",
@@ -3730,7 +3563,7 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
+        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
         "tags": [
           "pagination",
           "navigation",
@@ -3752,7 +3585,7 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
+        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
         "tags": [
           "pagination",
           "navigation",
@@ -3774,7 +3607,7 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
+        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
         "tags": [
           "pagination",
           "navigation",
@@ -3796,7 +3629,7 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
+        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
         "tags": [
           "pagination",
           "navigation",
@@ -3818,7 +3651,7 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
+        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
         "tags": [
           "pagination",
           "navigation",
@@ -3832,14 +3665,730 @@
         "source": "https://ui.venumity.com/primitives/navigations/pagination/table-pagination",
         "preview": "https://ui.venumity.com/preview/navigations/pagination/table-pagination",
         "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
+      },
+      {
+        "name": "Default Context Menu",
+        "slug": "default-context-menu",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Context Menu",
+        "subcategorySlug": "context-menu",
+        "description": "Context menu primitive with 8 structural reveal animations — panel clip-path wipe plus staggered row reveals via wipe, typewriter, shimmer, stroke, scanline, and cascade. No scale, blur, flip, fade, slide, or elastic.",
+        "tags": [
+          "context-menu",
+          "right-click",
+          "menu",
+          "overlay"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/context-menu/default-context-menu",
+        "preview": "https://ui.venumity.com/preview/overlay/context-menu/default-context-menu",
+        "thumbnail": "https://ui.venumity.com/thumbnails/context-menu.webp"
+      },
+      {
+        "name": "Grouped Context Menu",
+        "slug": "grouped-context-menu",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Context Menu",
+        "subcategorySlug": "context-menu",
+        "description": "Context menu primitive with 8 structural reveal animations — panel clip-path wipe plus staggered row reveals via wipe, typewriter, shimmer, stroke, scanline, and cascade. No scale, blur, flip, fade, slide, or elastic.",
+        "tags": [
+          "context-menu",
+          "right-click",
+          "menu",
+          "overlay"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/context-menu/grouped-context-menu",
+        "preview": "https://ui.venumity.com/preview/overlay/context-menu/grouped-context-menu",
+        "thumbnail": "https://ui.venumity.com/thumbnails/context-menu.webp"
+      },
+      {
+        "name": "Nested Context Menu",
+        "slug": "nested-context-menu",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Context Menu",
+        "subcategorySlug": "context-menu",
+        "description": "Context menu primitive with 8 structural reveal animations — panel clip-path wipe plus staggered row reveals via wipe, typewriter, shimmer, stroke, scanline, and cascade. No scale, blur, flip, fade, slide, or elastic.",
+        "tags": [
+          "context-menu",
+          "right-click",
+          "menu",
+          "overlay"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/context-menu/nested-context-menu",
+        "preview": "https://ui.venumity.com/preview/overlay/context-menu/nested-context-menu",
+        "thumbnail": "https://ui.venumity.com/thumbnails/context-menu.webp"
+      },
+      {
+        "name": "Blur Dialog",
+        "slug": "blur-dialog",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Dialog",
+        "subcategorySlug": "dialog",
+        "description": "Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.",
+        "tags": [
+          "dialog",
+          "overlay",
+          "confirmation",
+          "form-dialog",
+          "fullscreen",
+          "scrollable"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/dialog/blur-dialog",
+        "preview": "https://ui.venumity.com/preview/overlay/dialog/blur-dialog",
+        "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
+      },
+      {
+        "name": "No Blur Dialog",
+        "slug": "no-blur-dialog",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Dialog",
+        "subcategorySlug": "dialog",
+        "description": "Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.",
+        "tags": [
+          "dialog",
+          "overlay",
+          "confirmation",
+          "form-dialog",
+          "fullscreen",
+          "scrollable"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/dialog/no-blur-dialog",
+        "preview": "https://ui.venumity.com/preview/overlay/dialog/no-blur-dialog",
+        "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
+      },
+      {
+        "name": "Motion Disabled Dialog",
+        "slug": "motion-disabled-dialog",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Dialog",
+        "subcategorySlug": "dialog",
+        "description": "Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.",
+        "tags": [
+          "dialog",
+          "overlay",
+          "confirmation",
+          "form-dialog",
+          "fullscreen",
+          "scrollable"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/dialog/motion-disabled-dialog",
+        "preview": "https://ui.venumity.com/preview/overlay/dialog/motion-disabled-dialog",
+        "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
+      },
+      {
+        "name": "Confirmation Dialog",
+        "slug": "confirmation-dialog",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Dialog",
+        "subcategorySlug": "dialog",
+        "description": "Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.",
+        "tags": [
+          "dialog",
+          "overlay",
+          "confirmation",
+          "form-dialog",
+          "fullscreen",
+          "scrollable"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/dialog/confirmation-dialog",
+        "preview": "https://ui.venumity.com/preview/overlay/dialog/confirmation-dialog",
+        "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
+      },
+      {
+        "name": "Destructive Dialog",
+        "slug": "destructive-dialog",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Dialog",
+        "subcategorySlug": "dialog",
+        "description": "Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.",
+        "tags": [
+          "dialog",
+          "overlay",
+          "confirmation",
+          "form-dialog",
+          "fullscreen",
+          "scrollable"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/dialog/destructive-dialog",
+        "preview": "https://ui.venumity.com/preview/overlay/dialog/destructive-dialog",
+        "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
+      },
+      {
+        "name": "Edit Form Dialog",
+        "slug": "edit-form-dialog",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Dialog",
+        "subcategorySlug": "dialog",
+        "description": "Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.",
+        "tags": [
+          "dialog",
+          "overlay",
+          "confirmation",
+          "form-dialog",
+          "fullscreen",
+          "scrollable"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/dialog/edit-form-dialog",
+        "preview": "https://ui.venumity.com/preview/overlay/dialog/edit-form-dialog",
+        "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
+      },
+      {
+        "name": "Scrollable Dialog",
+        "slug": "scrollable-dialog",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Dialog",
+        "subcategorySlug": "dialog",
+        "description": "Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.",
+        "tags": [
+          "dialog",
+          "overlay",
+          "confirmation",
+          "form-dialog",
+          "fullscreen",
+          "scrollable"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/dialog/scrollable-dialog",
+        "preview": "https://ui.venumity.com/preview/overlay/dialog/scrollable-dialog",
+        "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
+      },
+      {
+        "name": "Fullscreen Dialog",
+        "slug": "fullscreen-dialog",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Dialog",
+        "subcategorySlug": "dialog",
+        "description": "Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.",
+        "tags": [
+          "dialog",
+          "overlay",
+          "confirmation",
+          "form-dialog",
+          "fullscreen",
+          "scrollable"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/dialog/fullscreen-dialog",
+        "preview": "https://ui.venumity.com/preview/overlay/dialog/fullscreen-dialog",
+        "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
+      },
+      {
+        "name": "Controlled Dialog",
+        "slug": "controlled-dialog",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Dialog",
+        "subcategorySlug": "dialog",
+        "description": "Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.",
+        "tags": [
+          "dialog",
+          "overlay",
+          "confirmation",
+          "form-dialog",
+          "fullscreen",
+          "scrollable"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/dialog/controlled-dialog",
+        "preview": "https://ui.venumity.com/preview/overlay/dialog/controlled-dialog",
+        "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
+      },
+      {
+        "name": "Consent Dialog",
+        "slug": "consent-dialog",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Dialog",
+        "subcategorySlug": "dialog",
+        "description": "Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.",
+        "tags": [
+          "dialog",
+          "overlay",
+          "confirmation",
+          "form-dialog",
+          "fullscreen",
+          "scrollable"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/dialog/consent-dialog",
+        "preview": "https://ui.venumity.com/preview/overlay/dialog/consent-dialog",
+        "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
+      },
+      {
+        "name": "Nested Dialog",
+        "slug": "nested-dialog",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Dialog",
+        "subcategorySlug": "dialog",
+        "description": "Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.",
+        "tags": [
+          "dialog",
+          "overlay",
+          "confirmation",
+          "form-dialog",
+          "fullscreen",
+          "scrollable"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/dialog/nested-dialog",
+        "preview": "https://ui.venumity.com/preview/overlay/dialog/nested-dialog",
+        "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
+      },
+      {
+        "name": "Bottom Drawer",
+        "slug": "bottom-drawer",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Drawer",
+        "subcategorySlug": "drawer",
+        "description": "Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.",
+        "tags": [
+          "drawer",
+          "mobile",
+          "bottom-sheet",
+          "overlay",
+          "side-panel",
+          "fullscreen",
+          "gesture"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/drawer/bottom-drawer",
+        "preview": "https://ui.venumity.com/preview/overlay/drawer/bottom-drawer",
+        "thumbnail": "https://ui.venumity.com/thumbnails/bottom-drawer.webp"
+      },
+      {
+        "name": "Top Drawer",
+        "slug": "top-drawer",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Drawer",
+        "subcategorySlug": "drawer",
+        "description": "Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.",
+        "tags": [
+          "drawer",
+          "mobile",
+          "bottom-sheet",
+          "overlay",
+          "side-panel",
+          "fullscreen",
+          "gesture"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/drawer/top-drawer",
+        "preview": "https://ui.venumity.com/preview/overlay/drawer/top-drawer",
+        "thumbnail": "https://ui.venumity.com/thumbnails/top-drawer.webp"
+      },
+      {
+        "name": "Left Drawer",
+        "slug": "left-drawer",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Drawer",
+        "subcategorySlug": "drawer",
+        "description": "Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.",
+        "tags": [
+          "drawer",
+          "mobile",
+          "bottom-sheet",
+          "overlay",
+          "side-panel",
+          "fullscreen",
+          "gesture"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/drawer/left-drawer",
+        "preview": "https://ui.venumity.com/preview/overlay/drawer/left-drawer",
+        "thumbnail": "https://ui.venumity.com/thumbnails/left-drawer.webp"
+      },
+      {
+        "name": "Right Drawer",
+        "slug": "right-drawer",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Drawer",
+        "subcategorySlug": "drawer",
+        "description": "Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.",
+        "tags": [
+          "drawer",
+          "mobile",
+          "bottom-sheet",
+          "overlay",
+          "side-panel",
+          "fullscreen",
+          "gesture"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/drawer/right-drawer",
+        "preview": "https://ui.venumity.com/preview/overlay/drawer/right-drawer",
+        "thumbnail": "https://ui.venumity.com/thumbnails/right-drawer.webp"
+      },
+      {
+        "name": "Scrollable Drawer",
+        "slug": "scrollable-drawer",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Drawer",
+        "subcategorySlug": "drawer",
+        "description": "Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.",
+        "tags": [
+          "drawer",
+          "mobile",
+          "bottom-sheet",
+          "overlay",
+          "side-panel",
+          "fullscreen",
+          "gesture"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/drawer/scrollable-drawer",
+        "preview": "https://ui.venumity.com/preview/overlay/drawer/scrollable-drawer",
+        "thumbnail": "https://ui.venumity.com/thumbnails/scrollable-drawer.webp"
+      },
+      {
+        "name": "Action Drawer",
+        "slug": "action-drawer",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Drawer",
+        "subcategorySlug": "drawer",
+        "description": "Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.",
+        "tags": [
+          "drawer",
+          "mobile",
+          "bottom-sheet",
+          "overlay",
+          "side-panel",
+          "fullscreen",
+          "gesture"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/drawer/action-drawer",
+        "preview": "https://ui.venumity.com/preview/overlay/drawer/action-drawer",
+        "thumbnail": "https://ui.venumity.com/thumbnails/action-drawer.webp"
+      },
+      {
+        "name": "Instant Drawer",
+        "slug": "instant-drawer",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Drawer",
+        "subcategorySlug": "drawer",
+        "description": "Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.",
+        "tags": [
+          "drawer",
+          "mobile",
+          "bottom-sheet",
+          "overlay",
+          "side-panel",
+          "fullscreen",
+          "gesture"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/drawer/instant-drawer",
+        "preview": "https://ui.venumity.com/preview/overlay/drawer/instant-drawer",
+        "thumbnail": "https://ui.venumity.com/thumbnails/instant-drawer.webp"
+      },
+      {
+        "name": "Fullscreen Drawer",
+        "slug": "fullscreen-drawer",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Drawer",
+        "subcategorySlug": "drawer",
+        "description": "Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.",
+        "tags": [
+          "drawer",
+          "mobile",
+          "bottom-sheet",
+          "overlay",
+          "side-panel",
+          "fullscreen",
+          "gesture"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/drawer/fullscreen-drawer",
+        "preview": "https://ui.venumity.com/preview/overlay/drawer/fullscreen-drawer",
+        "thumbnail": "https://ui.venumity.com/thumbnails/fullscreen-drawer.webp"
+      },
+      {
+        "name": "Left Sheet",
+        "slug": "left-sheet",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Sheet",
+        "subcategorySlug": "sheet",
+        "description": "Sheet primitive built on Base UI Dialog and Framer Motion for left, right, top, and bottom slide-over panels with focus trapping, backdrop dismissal or persistent lock, and staggered blur reveal animations.",
+        "tags": [
+          "sheet",
+          "slide-over",
+          "panel",
+          "side-panel",
+          "drawer",
+          "blur",
+          "persistent"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/sheet/left-sheet",
+        "preview": "https://ui.venumity.com/preview/overlay/sheet/left-sheet",
+        "thumbnail": "https://ui.venumity.com/thumbnails/top-sheet.webp"
+      },
+      {
+        "name": "Right Sheet",
+        "slug": "right-sheet",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Sheet",
+        "subcategorySlug": "sheet",
+        "description": "Sheet primitive built on Base UI Dialog and Framer Motion for left, right, top, and bottom slide-over panels with focus trapping, backdrop dismissal or persistent lock, and staggered blur reveal animations.",
+        "tags": [
+          "sheet",
+          "slide-over",
+          "panel",
+          "side-panel",
+          "drawer",
+          "blur",
+          "persistent"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/sheet/right-sheet",
+        "preview": "https://ui.venumity.com/preview/overlay/sheet/right-sheet",
+        "thumbnail": "https://ui.venumity.com/thumbnails/top-sheet.webp"
+      },
+      {
+        "name": "Top Sheet",
+        "slug": "top-sheet",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Sheet",
+        "subcategorySlug": "sheet",
+        "description": "Sheet primitive built on Base UI Dialog and Framer Motion for left, right, top, and bottom slide-over panels with focus trapping, backdrop dismissal or persistent lock, and staggered blur reveal animations.",
+        "tags": [
+          "sheet",
+          "slide-over",
+          "panel",
+          "side-panel",
+          "drawer",
+          "blur",
+          "persistent"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/sheet/top-sheet",
+        "preview": "https://ui.venumity.com/preview/overlay/sheet/top-sheet",
+        "thumbnail": "https://ui.venumity.com/thumbnails/top-sheet.webp"
+      },
+      {
+        "name": "Bottom Sheet",
+        "slug": "bottom-sheet",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Sheet",
+        "subcategorySlug": "sheet",
+        "description": "Sheet primitive built on Base UI Dialog and Framer Motion for left, right, top, and bottom slide-over panels with focus trapping, backdrop dismissal or persistent lock, and staggered blur reveal animations.",
+        "tags": [
+          "sheet",
+          "slide-over",
+          "panel",
+          "side-panel",
+          "drawer",
+          "blur",
+          "persistent"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/sheet/bottom-sheet",
+        "preview": "https://ui.venumity.com/preview/overlay/sheet/bottom-sheet",
+        "thumbnail": "https://ui.venumity.com/thumbnails/top-sheet.webp"
+      },
+      {
+        "name": "Persistent Sheet",
+        "slug": "persistent-sheet",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Sheet",
+        "subcategorySlug": "sheet",
+        "description": "Sheet primitive built on Base UI Dialog and Framer Motion for left, right, top, and bottom slide-over panels with focus trapping, backdrop dismissal or persistent lock, and staggered blur reveal animations.",
+        "tags": [
+          "sheet",
+          "slide-over",
+          "panel",
+          "side-panel",
+          "drawer",
+          "blur",
+          "persistent"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/sheet/persistent-sheet",
+        "preview": "https://ui.venumity.com/preview/overlay/sheet/persistent-sheet",
+        "thumbnail": "https://ui.venumity.com/thumbnails/top-sheet.webp"
+      },
+      {
+        "name": "Controlled Sheet",
+        "slug": "controlled-sheet",
+        "category": "Overlay",
+        "categorySlug": "overlay",
+        "subcategory": "Sheet",
+        "subcategorySlug": "sheet",
+        "description": "Sheet primitive built on Base UI Dialog and Framer Motion for left, right, top, and bottom slide-over panels with focus trapping, backdrop dismissal or persistent lock, and staggered blur reveal animations.",
+        "tags": [
+          "sheet",
+          "slide-over",
+          "panel",
+          "side-panel",
+          "drawer",
+          "blur",
+          "persistent"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/overlay/sheet/controlled-sheet",
+        "preview": "https://ui.venumity.com/preview/overlay/sheet/controlled-sheet",
+        "thumbnail": "https://ui.venumity.com/thumbnails/top-sheet.webp"
+      },
+      {
+        "name": "Verse Blockquote",
+        "slug": "verse-blockquote",
+        "category": "Typography",
+        "categorySlug": "typography",
+        "subcategory": "Blockquote",
+        "subcategorySlug": "blockquote",
+        "description": "Blockquote primitive with 7 variants (default, bordered, card, pull, testimonial, verse, highlight), 4 sizes, 5 tones, avatar + rating support, and a BlockquoteList helper for grids. 6 structural animations — stroke draw, underline, shimmer, scanline, corner, none.",
+        "tags": [
+          "blockquote",
+          "quote",
+          "testimonial",
+          "pull-quote",
+          "typography"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/typography/blockquote/verse-blockquote",
+        "preview": "https://ui.venumity.com/preview/typography/blockquote/verse-blockquote",
+        "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
+      },
+      {
+        "name": "Pull Quote",
+        "slug": "pull-quote",
+        "category": "Typography",
+        "categorySlug": "typography",
+        "subcategory": "Blockquote",
+        "subcategorySlug": "blockquote",
+        "description": "Blockquote primitive with 7 variants (default, bordered, card, pull, testimonial, verse, highlight), 4 sizes, 5 tones, avatar + rating support, and a BlockquoteList helper for grids. 6 structural animations — stroke draw, underline, shimmer, scanline, corner, none.",
+        "tags": [
+          "blockquote",
+          "quote",
+          "testimonial",
+          "pull-quote",
+          "typography"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/typography/blockquote/pull-quote",
+        "preview": "https://ui.venumity.com/preview/typography/blockquote/pull-quote",
+        "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
+      },
+      {
+        "name": "Tone Quote",
+        "slug": "tone-quote",
+        "category": "Typography",
+        "categorySlug": "typography",
+        "subcategory": "Blockquote",
+        "subcategorySlug": "blockquote",
+        "description": "Blockquote primitive with 7 variants (default, bordered, card, pull, testimonial, verse, highlight), 4 sizes, 5 tones, avatar + rating support, and a BlockquoteList helper for grids. 6 structural animations — stroke draw, underline, shimmer, scanline, corner, none.",
+        "tags": [
+          "blockquote",
+          "quote",
+          "testimonial",
+          "pull-quote",
+          "typography"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/typography/blockquote/tone-quote",
+        "preview": "https://ui.venumity.com/preview/typography/blockquote/tone-quote",
+        "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
+      },
+      {
+        "name": "Card Blockquote",
+        "slug": "card-blockquote",
+        "category": "Typography",
+        "categorySlug": "typography",
+        "subcategory": "Blockquote",
+        "subcategorySlug": "blockquote",
+        "description": "Blockquote primitive with 7 variants (default, bordered, card, pull, testimonial, verse, highlight), 4 sizes, 5 tones, avatar + rating support, and a BlockquoteList helper for grids. 6 structural animations — stroke draw, underline, shimmer, scanline, corner, none.",
+        "tags": [
+          "blockquote",
+          "quote",
+          "testimonial",
+          "pull-quote",
+          "typography"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/typography/blockquote/card-blockquote",
+        "preview": "https://ui.venumity.com/preview/typography/blockquote/card-blockquote",
+        "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
+      },
+      {
+        "name": "Shiny Quote",
+        "slug": "shiny-quote",
+        "category": "Typography",
+        "categorySlug": "typography",
+        "subcategory": "Blockquote",
+        "subcategorySlug": "blockquote",
+        "description": "Blockquote primitive with 7 variants (default, bordered, card, pull, testimonial, verse, highlight), 4 sizes, 5 tones, avatar + rating support, and a BlockquoteList helper for grids. 6 structural animations — stroke draw, underline, shimmer, scanline, corner, none.",
+        "tags": [
+          "blockquote",
+          "quote",
+          "testimonial",
+          "pull-quote",
+          "typography"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/typography/blockquote/shiny-quote",
+        "preview": "https://ui.venumity.com/preview/typography/blockquote/shiny-quote",
+        "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
+      },
+      {
+        "name": "Testimonial Blockquote",
+        "slug": "testimonial-blockquote",
+        "category": "Typography",
+        "categorySlug": "typography",
+        "subcategory": "Blockquote",
+        "subcategorySlug": "blockquote",
+        "description": "Blockquote primitive with 7 variants (default, bordered, card, pull, testimonial, verse, highlight), 4 sizes, 5 tones, avatar + rating support, and a BlockquoteList helper for grids. 6 structural animations — stroke draw, underline, shimmer, scanline, corner, none.",
+        "tags": [
+          "blockquote",
+          "quote",
+          "testimonial",
+          "pull-quote",
+          "typography"
+        ],
+        "techs": [],
+        "source": "https://ui.venumity.com/primitives/typography/blockquote/testimonial-blockquote",
+        "preview": "https://ui.venumity.com/preview/typography/blockquote/testimonial-blockquote",
+        "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
       }
     ]
   },
   "counts": {
     "components": 31,
-    "primitives": 144,
+    "primitives": 169,
     "categories": 7,
-    "primitiveCategories": 9
+    "primitiveCategories": 10
   },
-  "generatedAt": "2026-11-28T20:03:07.003Z"
+  "generatedAt": "2026-11-29T18:05:54.588Z"
 }

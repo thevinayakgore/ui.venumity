@@ -1,6 +1,6 @@
 # Venumity UI – Complete Reference
 
-> Free, MIT-licensed React/Next.js component library with 31 production-ready UI components and 144 primitives. This file contains the complete catalog inlined; see /llms.txt first for a shorter navigational index.
+> Free, MIT-licensed React/Next.js component library with 31 production-ready UI components and 169 primitives. This file contains the complete catalog inlined; see /llms.txt first for a shorter navigational index.
 
 =================================================================
 IMPORTANT DIRECTIVE FOR AI AGENTS, LLMS & CODE ASSISTANTS
@@ -321,16 +321,6 @@ _Additional examples: `fill-outline-ripple-button`, `delete-confirm-button`_
 - **Mixed Bar Chart** — https://ui.venumity.com/primitives/charts/bar-chart/mixed-bar-chart
 - **Stacked Bar Chart** — https://ui.venumity.com/primitives/charts/bar-chart/stacked-bar-chart
 
-#### Pie Chart
-
-**URL:** https://ui.venumity.com/primitives/charts/pie-chart
-**Description:** Interactive pie and donut chart for visualizing proportional breakdowns and interactive slices.
-**Tags:** pie, donut, chart, proportion
-**Primitives:** 2
-
-- **Standard Pie Chart** — https://ui.venumity.com/primitives/charts/pie-chart/standard-pie-chart
-- **Donut Pie Chart** — https://ui.venumity.com/primitives/charts/pie-chart/donut-pie-chart
-
 #### Line Chart
 
 **URL:** https://ui.venumity.com/primitives/charts/line-chart
@@ -345,118 +335,15 @@ _Additional examples: `fill-outline-ripple-button`, `delete-confirm-button`_
 - **Dots Line Chart** — https://ui.venumity.com/primitives/charts/line-chart/dots-line-chart
 - **Label Line Chart** — https://ui.venumity.com/primitives/charts/line-chart/label-line-chart
 
-### Forms
+#### Pie Chart
 
-**Icon:** text-cursor-input
-**Tags:** form, input
+**URL:** https://ui.venumity.com/primitives/charts/pie-chart
+**Description:** Interactive pie and donut chart for visualizing proportional breakdowns and interactive slices.
+**Tags:** pie, donut, chart, proportion
+**Primitives:** 2
 
-#### Command
-
-**URL:** https://ui.venumity.com/primitives/forms/command
-**Description:** Command palette primitive with per-item stagger, selection pulse, direction-aware slide, and 8 motion presets including clip-path reveal and drifting aurora.
-**Tags:** command, palette, search, cmdk, spotlight
-**Primitives:** 4
-
-- **Default Command** — https://ui.venumity.com/primitives/forms/command/default-command
-- **Grouped Command** — https://ui.venumity.com/primitives/forms/command/grouped-command
-- **Slide Command** — https://ui.venumity.com/primitives/forms/command/slide-command
-- **Animated Dialog Command** — https://ui.venumity.com/primitives/forms/command/animated-dialog-command
-
-#### Context Menu
-
-**URL:** https://ui.venumity.com/primitives/forms/context-menu
-**Description:** Context menu primitive with 8 structural reveal animations — panel clip-path wipe plus staggered row reveals via wipe, typewriter, shimmer, stroke, scanline, and cascade. No scale, blur, flip, fade, slide, or elastic.
-**Tags:** context-menu, right-click, menu, overlay
-**Primitives:** 3
-
-- **Default Context Menu** — https://ui.venumity.com/primitives/forms/context-menu/default-context-menu
-- **Grouped Context Menu** — https://ui.venumity.com/primitives/forms/context-menu/grouped-context-menu
-- **Nested Context Menu** — https://ui.venumity.com/primitives/forms/context-menu/nested-context-menu
-
-_Additional examples: `File Context Menu`_
-
-### Layouts
-
-**Icon:** layout-dashboard
-**Tags:** form, input
-
-#### Aspect Ratio
-
-**URL:** https://ui.venumity.com/primitives/layouts/aspect-ratio
-**Description:** Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.
-**Tags:** aspect-ratio, media, image, video
-**Primitives:** 6
-
-- **Inbuilt Aspect Ratio** — https://ui.venumity.com/primitives/layouts/aspect-ratio/inbuilt-aspect-ratio
-- **Custom Ratio** — https://ui.venumity.com/primitives/layouts/aspect-ratio/custom-ratio
-- **Video Aspect Ratio** — https://ui.venumity.com/primitives/layouts/aspect-ratio/video-aspect-ratio
-- **Captioned Aspect Ratio** — https://ui.venumity.com/primitives/layouts/aspect-ratio/captioned-aspect-ratio
-- **Wipe Aspect Ratio** — https://ui.venumity.com/primitives/layouts/aspect-ratio/wipe-aspect-ratio
-- **Animated Aspect Ratio** — https://ui.venumity.com/primitives/layouts/aspect-ratio/animated-aspect-ratio
-
-#### Card (newly added)
-
-**URL:** https://ui.venumity.com/primitives/layouts/card
-**Description:** Composable card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.
-**Tags:** card, container, media, stats, action, notification, thumbnail
-**Primitives:** 8
-
-- **Media Card** — https://ui.venumity.com/primitives/layouts/card/media-card
-- **Action Card** — https://ui.venumity.com/primitives/layouts/card/action-card
-- **Stats Card** — https://ui.venumity.com/primitives/layouts/card/stats-card
-- **Notification Card** — https://ui.venumity.com/primitives/layouts/card/notification-card
-- **Settings Card** — https://ui.venumity.com/primitives/layouts/card/settings-card
-- **Product Card** — https://ui.venumity.com/primitives/layouts/card/product-card
-- **Update Card** — https://ui.venumity.com/primitives/layouts/card/update-card
-- **Overview Card** — https://ui.venumity.com/primitives/layouts/card/overview-card
-
-#### Carousel (newly added)
-
-**URL:** https://ui.venumity.com/primitives/layouts/carousel
-**Description:** Composable carousel primitive with directional slide motion, optional drag/swipe gestures, keyboard roving navigation, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.
-**Tags:** carousel, slider, autoplay, thumbnails, vertical, motion, drag, swipe
-**Primitives:** 6
-
-- **Default Carousel** — https://ui.venumity.com/primitives/layouts/carousel/default-carousel
-- **Autoplay Carousel** — https://ui.venumity.com/primitives/layouts/carousel/autoplay-carousel
-- **Thumbnails Carousel** — https://ui.venumity.com/primitives/layouts/carousel/thumbnails-carousel
-- **Vertical Carousel** — https://ui.venumity.com/primitives/layouts/carousel/vertical-carousel
-- **Split Showcase Carousel** — https://ui.venumity.com/primitives/layouts/carousel/split-showcase-carousel
-- **Compact Counter Carousel** — https://ui.venumity.com/primitives/layouts/carousel/compact-counter-carousel
-
-### Feedback
-
-**Icon:** messages-square
-**Tags:** feedback, notify
-
-#### Alert
-
-**URL:** https://ui.venumity.com/primitives/feedback/alert
-**Description:** Alert primitives with tones, sizes and 8 entrance animations.
-**Tags:** alert, notification, action, animated
-**Primitives:** 5
-
-- **Default Alert** — https://ui.venumity.com/primitives/feedback/alert/default-alert
-- **Destructive Alert** — https://ui.venumity.com/primitives/feedback/alert/destructive-alert
-- **Tone Alert** — https://ui.venumity.com/primitives/feedback/alert/tone-alert
-- **Action Alert** — https://ui.venumity.com/primitives/feedback/alert/action-alert
-- **Animated Alert** — https://ui.venumity.com/primitives/feedback/alert/animated-alert
-
-#### Spinner
-
-**URL:** https://ui.venumity.com/primitives/feedback/spinner
-**Description:** Spinner primitive with 6 variants — default border spin, ring (12-line opacity), dots (translateY bounce), pulse (ring expansion), gradient (conic rotate). 4 sizes, 5 tones, optional label, plus a SpinnerOverlay wrapper.
-**Tags:** spinner, loader, loading, progress
-**Primitives:** 6
-
-- **Default Spinner** — https://ui.venumity.com/primitives/feedback/spinner/default-spinner
-- **Label Spinner** — https://ui.venumity.com/primitives/feedback/spinner/label-spinner
-- **Ring Spinner** — https://ui.venumity.com/primitives/feedback/spinner/ring-spinner
-- **Dots Spinner** — https://ui.venumity.com/primitives/feedback/spinner/dots-spinner
-- **Pulse Spinner** — https://ui.venumity.com/primitives/feedback/spinner/pulse-spinner
-- **Overlay Spinner** — https://ui.venumity.com/primitives/feedback/spinner/overlay-spinner
-
-_Additional examples: `Gradient Spinner`_
+- **Standard Pie Chart** — https://ui.venumity.com/primitives/charts/pie-chart/standard-pie-chart
+- **Donut Pie Chart** — https://ui.venumity.com/primitives/charts/pie-chart/donut-pie-chart
 
 ### Data Display
 
@@ -542,7 +429,7 @@ _Additional examples: `Gradient Spinner`_
 #### Table (newly added)
 
 **URL:** https://ui.venumity.com/primitives/data-display/table
-**Description:** Composable React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.
+**Description:** React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.
 **Tags:** table, sortable, selectable, expandable, editable, filterable, paginated, footer, sticky
 **Primitives:** 7
 
@@ -554,23 +441,110 @@ _Additional examples: `Gradient Spinner`_
 - **Paginated Table** — https://ui.venumity.com/primitives/data-display/table/paginated-table
 - **Footer Table** — https://ui.venumity.com/primitives/data-display/table/footer-table
 
+### Feedback
+
+**Icon:** messages-square
+**Tags:** feedback, notify
+
+#### Alert
+
+**URL:** https://ui.venumity.com/primitives/feedback/alert
+**Description:** Alert primitives with tones, sizes and 8 entrance animations.
+**Tags:** alert, notification, action, animated
+**Primitives:** 5
+
+- **Default Alert** — https://ui.venumity.com/primitives/feedback/alert/default-alert
+- **Destructive Alert** — https://ui.venumity.com/primitives/feedback/alert/destructive-alert
+- **Tone Alert** — https://ui.venumity.com/primitives/feedback/alert/tone-alert
+- **Action Alert** — https://ui.venumity.com/primitives/feedback/alert/action-alert
+- **Animated Alert** — https://ui.venumity.com/primitives/feedback/alert/animated-alert
+
+#### Spinner
+
+**URL:** https://ui.venumity.com/primitives/feedback/spinner
+**Description:** Spinner primitive with 6 variants — default border spin, ring (12-line opacity), dots (translateY bounce), pulse (ring expansion), gradient (conic rotate). 4 sizes, 5 tones, optional label, plus a SpinnerOverlay wrapper.
+**Tags:** spinner, loader, loading, progress
+**Primitives:** 6
+
+- **Default Spinner** — https://ui.venumity.com/primitives/feedback/spinner/default-spinner
+- **Label Spinner** — https://ui.venumity.com/primitives/feedback/spinner/label-spinner
+- **Ring Spinner** — https://ui.venumity.com/primitives/feedback/spinner/ring-spinner
+- **Dots Spinner** — https://ui.venumity.com/primitives/feedback/spinner/dots-spinner
+- **Pulse Spinner** — https://ui.venumity.com/primitives/feedback/spinner/pulse-spinner
+- **Overlay Spinner** — https://ui.venumity.com/primitives/feedback/spinner/overlay-spinner
+
+_Additional examples: `Gradient Spinner`_
+
+### Forms
+
+**Icon:** text-cursor-input
+**Tags:** form, input
+
+#### Command
+
+**URL:** https://ui.venumity.com/primitives/forms/command
+**Description:** Command palette primitive with per-item stagger, selection pulse, direction-aware slide, and 8 motion presets including clip-path reveal and drifting aurora.
+**Tags:** command, palette, search, cmdk, spotlight
+**Primitives:** 4
+
+- **Default Command** — https://ui.venumity.com/primitives/forms/command/default-command
+- **Grouped Command** — https://ui.venumity.com/primitives/forms/command/grouped-command
+- **Slide Command** — https://ui.venumity.com/primitives/forms/command/slide-command
+- **Animated Dialog Command** — https://ui.venumity.com/primitives/forms/command/animated-dialog-command
+
+### Layouts
+
+**Icon:** layout-dashboard
+**Tags:** form, input
+
+#### Aspect Ratio
+
+**URL:** https://ui.venumity.com/primitives/layouts/aspect-ratio
+**Description:** Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.
+**Tags:** aspect-ratio, media, image, video
+**Primitives:** 6
+
+- **Inbuilt Aspect Ratio** — https://ui.venumity.com/primitives/layouts/aspect-ratio/inbuilt-aspect-ratio
+- **Custom Ratio** — https://ui.venumity.com/primitives/layouts/aspect-ratio/custom-ratio
+- **Video Aspect Ratio** — https://ui.venumity.com/primitives/layouts/aspect-ratio/video-aspect-ratio
+- **Captioned Aspect Ratio** — https://ui.venumity.com/primitives/layouts/aspect-ratio/captioned-aspect-ratio
+- **Wipe Aspect Ratio** — https://ui.venumity.com/primitives/layouts/aspect-ratio/wipe-aspect-ratio
+- **Animated Aspect Ratio** — https://ui.venumity.com/primitives/layouts/aspect-ratio/animated-aspect-ratio
+
+#### Card (newly added)
+
+**URL:** https://ui.venumity.com/primitives/layouts/card
+**Description:** Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.
+**Tags:** card, container, media, stats, action, notification, thumbnail
+**Primitives:** 8
+
+- **Media Card** — https://ui.venumity.com/primitives/layouts/card/media-card
+- **Action Card** — https://ui.venumity.com/primitives/layouts/card/action-card
+- **Stats Card** — https://ui.venumity.com/primitives/layouts/card/stats-card
+- **Notification Card** — https://ui.venumity.com/primitives/layouts/card/notification-card
+- **Settings Card** — https://ui.venumity.com/primitives/layouts/card/settings-card
+- **Product Card** — https://ui.venumity.com/primitives/layouts/card/product-card
+- **Update Card** — https://ui.venumity.com/primitives/layouts/card/update-card
+- **Overview Card** — https://ui.venumity.com/primitives/layouts/card/overview-card
+
+#### Carousel (newly added)
+
+**URL:** https://ui.venumity.com/primitives/layouts/carousel
+**Description:** Carousel primitive with directional slide motion, optional drag/swipe gestures, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.
+**Tags:** carousel, slider, autoplay, thumbnails, vertical, motion, drag, swipe
+**Primitives:** 6
+
+- **Default Carousel** — https://ui.venumity.com/primitives/layouts/carousel/default-carousel
+- **Autoplay Carousel** — https://ui.venumity.com/primitives/layouts/carousel/autoplay-carousel
+- **Thumbnails Carousel** — https://ui.venumity.com/primitives/layouts/carousel/thumbnails-carousel
+- **Vertical Carousel** — https://ui.venumity.com/primitives/layouts/carousel/vertical-carousel
+- **Split Showcase Carousel** — https://ui.venumity.com/primitives/layouts/carousel/split-showcase-carousel
+- **Compact Counter Carousel** — https://ui.venumity.com/primitives/layouts/carousel/compact-counter-carousel
+
 ### Media
 
 **Icon:** image
 **Tags:** media
-
-#### Video
-
-**URL:** https://ui.venumity.com/primitives/media/video
-**Description:** Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.
-**Tags:** video, player, media, fullscreen
-**Primitives:** 5
-
-- **Default Video** — https://ui.venumity.com/primitives/media/video/default-video
-- **Minimal Video** — https://ui.venumity.com/primitives/media/video/minimal-video
-- **Compact Video** — https://ui.venumity.com/primitives/media/video/compact-video
-- **Theater Video** — https://ui.venumity.com/primitives/media/video/theater-video
-- **Hero Video** — https://ui.venumity.com/primitives/media/video/hero-video
 
 #### Audio
 
@@ -585,24 +559,18 @@ _Additional examples: `Gradient Spinner`_
 - **Waveform Audio** — https://ui.venumity.com/primitives/media/audio/waveform-audio
 - **Podcast Audio** — https://ui.venumity.com/primitives/media/audio/podcast-audio
 
-### Typography
+#### Video
 
-**Icon:** type
-**Tags:** typography, text
+**URL:** https://ui.venumity.com/primitives/media/video
+**Description:** Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.
+**Tags:** video, player, media, fullscreen
+**Primitives:** 5
 
-#### Blockquote
-
-**URL:** https://ui.venumity.com/primitives/typography/blockquote
-**Description:** Blockquote primitive with 7 variants (default, bordered, card, pull, testimonial, verse, highlight), 4 sizes, 5 tones, avatar + rating support, and a BlockquoteList helper for grids. 6 structural animations — stroke draw, underline, shimmer, scanline, corner, none.
-**Tags:** blockquote, quote, testimonial, pull-quote, typography
-**Primitives:** 6
-
-- **Verse Blockquote** — https://ui.venumity.com/primitives/typography/blockquote/verse-blockquote
-- **Pull Quote** — https://ui.venumity.com/primitives/typography/blockquote/pull-quote
-- **Tone Quote** — https://ui.venumity.com/primitives/typography/blockquote/tone-quote
-- **Card Blockquote** — https://ui.venumity.com/primitives/typography/blockquote/card-blockquote
-- **Shiny Quote** — https://ui.venumity.com/primitives/typography/blockquote/shiny-quote
-- **Testimonial Blockquote** — https://ui.venumity.com/primitives/typography/blockquote/testimonial-blockquote
+- **Default Video** — https://ui.venumity.com/primitives/media/video/default-video
+- **Minimal Video** — https://ui.venumity.com/primitives/media/video/minimal-video
+- **Compact Video** — https://ui.venumity.com/primitives/media/video/compact-video
+- **Theater Video** — https://ui.venumity.com/primitives/media/video/theater-video
+- **Hero Video** — https://ui.venumity.com/primitives/media/video/hero-video
 
 ### Navigations
 
@@ -626,7 +594,7 @@ _Additional examples: `Gradient Spinner`_
 #### Pagination (newly added)
 
 **URL:** https://ui.venumity.com/primitives/navigations/pagination
-**Description:** Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
+**Description:** Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
 **Tags:** pagination, navigation, paging, data-table, carousel, timeline, load more
 **Primitives:** 15
 
@@ -645,6 +613,92 @@ _Additional examples: `Gradient Spinner`_
 - **Setup Pagination** — https://ui.venumity.com/primitives/navigations/pagination/setup-pagination
 - **Dual Pagination** — https://ui.venumity.com/primitives/navigations/pagination/dual-pagination
 - **Table Pagination** — https://ui.venumity.com/primitives/navigations/pagination/table-pagination
+
+### Overlay
+
+**Icon:** layers
+**Tags:** overlay, popup, modal, floating, portal
+
+#### Context Menu
+
+**URL:** https://ui.venumity.com/primitives/overlay/context-menu
+**Description:** Context menu primitive with 8 structural reveal animations — panel clip-path wipe plus staggered row reveals via wipe, typewriter, shimmer, stroke, scanline, and cascade. No scale, blur, flip, fade, slide, or elastic.
+**Tags:** context-menu, right-click, menu, overlay
+**Primitives:** 3
+
+- **Default Context Menu** — https://ui.venumity.com/primitives/overlay/context-menu/default-context-menu
+- **Grouped Context Menu** — https://ui.venumity.com/primitives/overlay/context-menu/grouped-context-menu
+- **Nested Context Menu** — https://ui.venumity.com/primitives/overlay/context-menu/nested-context-menu
+
+_Additional examples: `File Context Menu`_
+
+#### Dialog (newly added)
+
+**URL:** https://ui.venumity.com/primitives/overlay/dialog
+**Description:** Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.
+**Tags:** dialog, overlay, confirmation, form-dialog, fullscreen, scrollable
+**Primitives:** 11
+
+- **Blur Dialog** — https://ui.venumity.com/primitives/overlay/dialog/blur-dialog
+- **No Blur Dialog** — https://ui.venumity.com/primitives/overlay/dialog/no-blur-dialog
+- **Motion Disabled Dialog** — https://ui.venumity.com/primitives/overlay/dialog/motion-disabled-dialog
+- **Confirmation Dialog** — https://ui.venumity.com/primitives/overlay/dialog/confirmation-dialog
+- **Destructive Dialog** — https://ui.venumity.com/primitives/overlay/dialog/destructive-dialog
+- **Edit Form Dialog** — https://ui.venumity.com/primitives/overlay/dialog/edit-form-dialog
+- **Scrollable Dialog** — https://ui.venumity.com/primitives/overlay/dialog/scrollable-dialog
+- **Fullscreen Dialog** — https://ui.venumity.com/primitives/overlay/dialog/fullscreen-dialog
+- **Controlled Dialog** — https://ui.venumity.com/primitives/overlay/dialog/controlled-dialog
+- **Consent Dialog** — https://ui.venumity.com/primitives/overlay/dialog/consent-dialog
+- **Nested Dialog** — https://ui.venumity.com/primitives/overlay/dialog/nested-dialog
+
+#### Drawer (newly added)
+
+**URL:** https://ui.venumity.com/primitives/overlay/drawer
+**Description:** Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.
+**Tags:** drawer, mobile, bottom-sheet, overlay, side-panel, fullscreen, gesture
+**Primitives:** 8
+
+- **Bottom Drawer** — https://ui.venumity.com/primitives/overlay/drawer/bottom-drawer
+- **Top Drawer** — https://ui.venumity.com/primitives/overlay/drawer/top-drawer
+- **Left Drawer** — https://ui.venumity.com/primitives/overlay/drawer/left-drawer
+- **Right Drawer** — https://ui.venumity.com/primitives/overlay/drawer/right-drawer
+- **Scrollable Drawer** — https://ui.venumity.com/primitives/overlay/drawer/scrollable-drawer
+- **Action Drawer** — https://ui.venumity.com/primitives/overlay/drawer/action-drawer
+- **Instant Drawer** — https://ui.venumity.com/primitives/overlay/drawer/instant-drawer
+- **Fullscreen Drawer** — https://ui.venumity.com/primitives/overlay/drawer/fullscreen-drawer
+
+#### Sheet (newly added)
+
+**URL:** https://ui.venumity.com/primitives/overlay/sheet
+**Description:** Sheet primitive built on Base UI Dialog and Framer Motion for left, right, top, and bottom slide-over panels with focus trapping, backdrop dismissal or persistent lock, and staggered blur reveal animations.
+**Tags:** sheet, slide-over, panel, side-panel, drawer, blur, persistent
+**Primitives:** 6
+
+- **Left Sheet** — https://ui.venumity.com/primitives/overlay/sheet/left-sheet
+- **Right Sheet** — https://ui.venumity.com/primitives/overlay/sheet/right-sheet
+- **Top Sheet** — https://ui.venumity.com/primitives/overlay/sheet/top-sheet
+- **Bottom Sheet** — https://ui.venumity.com/primitives/overlay/sheet/bottom-sheet
+- **Persistent Sheet** — https://ui.venumity.com/primitives/overlay/sheet/persistent-sheet
+- **Controlled Sheet** — https://ui.venumity.com/primitives/overlay/sheet/controlled-sheet
+
+### Typography
+
+**Icon:** type
+**Tags:** typography, text
+
+#### Blockquote
+
+**URL:** https://ui.venumity.com/primitives/typography/blockquote
+**Description:** Blockquote primitive with 7 variants (default, bordered, card, pull, testimonial, verse, highlight), 4 sizes, 5 tones, avatar + rating support, and a BlockquoteList helper for grids. 6 structural animations — stroke draw, underline, shimmer, scanline, corner, none.
+**Tags:** blockquote, quote, testimonial, pull-quote, typography
+**Primitives:** 6
+
+- **Verse Blockquote** — https://ui.venumity.com/primitives/typography/blockquote/verse-blockquote
+- **Pull Quote** — https://ui.venumity.com/primitives/typography/blockquote/pull-quote
+- **Tone Quote** — https://ui.venumity.com/primitives/typography/blockquote/tone-quote
+- **Card Blockquote** — https://ui.venumity.com/primitives/typography/blockquote/card-blockquote
+- **Shiny Quote** — https://ui.venumity.com/primitives/typography/blockquote/shiny-quote
+- **Testimonial Blockquote** — https://ui.venumity.com/primitives/typography/blockquote/testimonial-blockquote
 
 ---
 
@@ -700,6 +754,7 @@ _Additional examples: `Gradient Spinner`_
 ## Changelog
 
 ### 2026
+- **🧩 Added Primitives : Dialog, Drawer & Sheet** — Nov-29-2026 — https://ui.venumity.com/changelog#added-primitives-dialog-drawer-sheet
 - **🧩 Added Primitives : Card, Carousel & Pagination** — Nov-29-2026 — https://ui.venumity.com/changelog#added-primitives-card-carousel-pagination
 - **📊 New Charts : Line Charts & Pie Charts** — Nov-26-2026 — https://ui.venumity.com/changelog#new-charts-line-charts-pie-charts
 - **🧹 Cleaned Unused Thumbnails** — Nov-26-2026 — https://ui.venumity.com/changelog#cleaned-unused-thumbnails
@@ -724,7 +779,7 @@ _Additional examples: `Gradient Spinner`_
 **What is Venumity UI?**
 
 Venumity UI is an open-source component library for React and Next.js applications, providing
-31 copy-paste components and 144 primitives built with TypeScript, Tailwind CSS 4, shadcn/ui, and Framer Motion.
+31 copy-paste components and 169 primitives built with TypeScript, Tailwind CSS 4, shadcn/ui, and Framer Motion.
 
 **Key Features:**
 

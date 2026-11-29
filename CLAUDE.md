@@ -13,8 +13,8 @@ Venumity UI is an **open-source, MIT-licensed React component library**.
 - **Author:** Vinayak Gore (https://github.com/thevinayakgore)
 - **License:** MIT
 - **Components:** 31
-- **Primitives:** 144
-- **Thumbnails:** 104
+- **Primitives:** 169
+- **Thumbnails:** 132
 
 ---
 
@@ -72,7 +72,7 @@ npm run generate-thumbnails # Sync thumbnails from registry
 ## Component Registry
 
 All **31** components are registered in `registry/components.ts`.
-All **144** primitives are registered in `registry/primitives.ts`.
+All **169** primitives are registered in `registry/primitives.ts`.
 
 ---
 
@@ -106,17 +106,18 @@ The CLI is published on npm as **`venumityui`**. Always use `@latest`. Works wit
 - **Charts** (18)
 - **Data Display** (43)
 - **Feedback** (11)
-- **Forms** (7)
+- **Forms** (4)
 - **Layouts** (20)
 - **Media** (10)
 - **Navigations** (21)
+- **Overlay** (28)
 - **Typography** (6)
 
 ---
 
 ## Thumbnails
 
-104 thumbnails at `https://ui.venumity.com/thumbnails/<slug>.webp`.
+132 thumbnails at `https://ui.venumity.com/thumbnails/<slug>.webp`.
 Gallery: https://ui.venumity.com/thumbnails
 
 ---
@@ -161,4 +162,4 @@ Gallery: https://ui.venumity.com/thumbnails
 
 ---
 
-_Generated on 2026-11-28._
+_Generated on 2026-11-29._

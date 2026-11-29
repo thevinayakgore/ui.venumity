@@ -22,9 +22,36 @@ export const CHANGELOGS: ChangelogCategory[] = [
     year: "2026",
     items: [
       {
+        title: "🧩 Added Primitives : Dialog, Drawer & Sheet",
+        date: "Nov-29-2026",
+        covers: ["dialog", "bottom-drawer", "sheet"],
+        gallery: [
+          "dialog",
+          "drawer",
+          "sheet",
+          "blur-dialog",
+          "action-drawer",
+          "persistent-sheet",
+        ],
+        links: [
+          {
+            name: "Dialog",
+            href: "/primitives/overlays/dialog",
+          },
+          {
+            name: "Drawer",
+            href: "/primitives/overlays/drawer",
+          },
+          {
+            name: "Sheet",
+            href: "/primitives/overlays/sheet",
+          },
+        ],
+      },
+      {
         title: "🧩 Added Primitives : Card, Carousel & Pagination",
         date: "Nov-29-2026",
-        covers: ["carousel"],
+        covers: ["carousel", "card", "pagination"],
         gallery: [
           "card",
           "action-card",
@@ -52,11 +79,7 @@ export const CHANGELOGS: ChangelogCategory[] = [
         title: "📊 New Charts : Line Charts & Pie Charts",
         date: "Nov-26-2026",
         covers: ["line-chart"],
-        gallery: [
-          "step-line-chart",
-          "multiple-line-chart",
-          "label-line-chart",
-        ],
+        gallery: ["step-line-chart", "multiple-line-chart", "label-line-chart"],
         links: [
           {
             name: "Line Charts",
@@ -103,8 +126,7 @@ export const CHANGELOGS: ChangelogCategory[] = [
         ],
       },
       {
-        title:
-          "⚡ Unified Directory & CLI Installation Update",
+        title: "⚡ Unified Directory & CLI Installation Update",
         date: "Nov-21-2026",
         covers: ["cli-v1.0.6"],
         links: [
@@ -115,8 +137,7 @@ export const CHANGELOGS: ChangelogCategory[] = [
         ],
       },
       {
-        title:
-          "✅ Added Legal Pgaes",
+        title: "✅ Added Legal Pgaes",
         date: "Nov-05-2026",
         links: [
           {
@@ -137,7 +158,7 @@ export const CHANGELOGS: ChangelogCategory[] = [
         title:
           "🎉 Major Release : New Primitives, Components & Resources with completely reimagined Architecture",
         date: "Oct-31-2026",
-        covers: ["banner", "redesign", "primitives"],
+        covers: ["redesign", "primitives"],
         gallery: [
           "audio",
           "attachment",

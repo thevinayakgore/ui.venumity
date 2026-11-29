@@ -285,6 +285,85 @@ import {
         ],
       },
       {
+        name: "Line Chart",
+        thumbnail: "line-chart",
+        description:
+          "Interactive line chart for visualizing trends, curves, steps, multi-series comparisons, custom dots, and data labels over time.",
+        tags: ["line", "chart", "trend", "time-series"],
+        usage: `import { Tooltip } from "recharts";
+import {
+  LineChart,
+  LineChartCanvas,
+  LineChartGrid,
+  LineChartXAxis,
+  LineChartYAxis,
+  LineChartSeries,
+  LineChartTooltip,
+} from "@/components/ui/line-chart";
+
+  <LineChart>
+    <LineChartCanvas>
+      <LineChartGrid />
+      <LineChartXAxis />
+      <LineChartYAxis />
+      <Tooltip content={<LineChartTooltip />} />
+      <LineChartSeries />
+    </LineChartCanvas>
+  </LineChart>`,
+        props: [
+          {
+            name: "variant",
+            type: '"natural" | "linear" | "step" | "multiple" | "dots" | "label"',
+            default: '"natural"',
+            description:
+              "Controls default curve interpolation, multi-series mode, point dots, or point labels.",
+          },
+          {
+            name: "data",
+            type: "LineChartDatum[]",
+            default: "Required",
+            description:
+              "Array of data objects (Record<string, string | number>) supplied by the caller.",
+          },
+          {
+            name: "series",
+            type: "LineChartSeriesConfig[]",
+            default: "Required",
+            description:
+              "Series definitions supporting key, label, color, gradientTo, curveType, strokeWidth, strokeDasharray, dot/activeDot options, colorByDataKey, renderDot, and label options.",
+          },
+          {
+            name: "xAxisKey",
+            type: "string",
+            default: '"month"',
+            description:
+              "Key from each datum used for the category X-axis when not overridden on LineChartXAxis.",
+          },
+          {
+            name: "className",
+            type: "string",
+            default: "undefined",
+            description:
+              "Additional Tailwind CSS classes applied to the outer container div.",
+          },
+          {
+            name: "children",
+            type: "React.ReactNode",
+            default: "<LineChartCanvas />",
+            description:
+              "Composable sub-components including LineChartCanvas, LineChartGrid, LineChartXAxis, LineChartYAxis, LineChartSeries, and LineChartTooltip.",
+          },
+        ],
+        items: [
+          { itemName: "Natural Line Chart" },
+          { itemName: "Linear Line Chart" },
+          { itemName: "Step Line Chart" },
+          { itemName: "Multiple Line Chart" },
+          { itemName: "Dots Line Chart" },
+          { itemName: "Label Line Chart" },
+        ],
+      },
+      {
         name: "Pie Chart",
         thumbnail: "donut-pie-chart",
         description:
@@ -379,869 +458,6 @@ import {
           { itemName: "Standard Pie Chart" },
           { itemName: "Donut Pie Chart" },
         ],
-      },
-      {
-        name: "Line Chart",
-        thumbnail: "line-chart",
-        description:
-          "Interactive line chart for visualizing trends, curves, steps, multi-series comparisons, custom dots, and data labels over time.",
-        tags: ["line", "chart", "trend", "time-series"],
-        usage: `import { Tooltip } from "recharts";
-import {
-  LineChart,
-  LineChartCanvas,
-  LineChartGrid,
-  LineChartXAxis,
-  LineChartYAxis,
-  LineChartSeries,
-  LineChartTooltip,
-} from "@/components/ui/line-chart";
-
-  <LineChart>
-    <LineChartCanvas>
-      <LineChartGrid />
-      <LineChartXAxis />
-      <LineChartYAxis />
-      <Tooltip content={<LineChartTooltip />} />
-      <LineChartSeries />
-    </LineChartCanvas>
-  </LineChart>`,
-        props: [
-          {
-            name: "variant",
-            type: '"natural" | "linear" | "step" | "multiple" | "dots" | "label"',
-            default: '"natural"',
-            description:
-              "Controls default curve interpolation, multi-series mode, point dots, or point labels.",
-          },
-          {
-            name: "data",
-            type: "LineChartDatum[]",
-            default: "Required",
-            description:
-              "Array of data objects (Record<string, string | number>) supplied by the caller.",
-          },
-          {
-            name: "series",
-            type: "LineChartSeriesConfig[]",
-            default: "Required",
-            description:
-              "Series definitions supporting key, label, color, gradientTo, curveType, strokeWidth, strokeDasharray, dot/activeDot options, colorByDataKey, renderDot, and label options.",
-          },
-          {
-            name: "xAxisKey",
-            type: "string",
-            default: '"month"',
-            description:
-              "Key from each datum used for the category X-axis when not overridden on LineChartXAxis.",
-          },
-          {
-            name: "className",
-            type: "string",
-            default: "undefined",
-            description:
-              "Additional Tailwind CSS classes applied to the outer container div.",
-          },
-          {
-            name: "children",
-            type: "React.ReactNode",
-            default: "<LineChartCanvas />",
-            description:
-              "Composable sub-components including LineChartCanvas, LineChartGrid, LineChartXAxis, LineChartYAxis, LineChartSeries, and LineChartTooltip.",
-          },
-        ],
-        items: [
-          { itemName: "Natural Line Chart" },
-          { itemName: "Linear Line Chart" },
-          { itemName: "Step Line Chart" },
-          { itemName: "Multiple Line Chart" },
-          { itemName: "Dots Line Chart" },
-          { itemName: "Label Line Chart" },
-        ],
-      },
-    ],
-  },
-
-  // ─── FORMS ───────────────────────────────────────────────
-  {
-    category: "Forms",
-    icon: "text-cursor-input",
-    description: "Inputs, selects, comboboxes, and commands for form building.",
-    tags: ["form", "input"],
-    subcategories: [
-      {
-        name: "Command",
-        tags: ["command", "palette", "search", "cmdk", "spotlight"],
-        description:
-          "Command palette primitive with per-item stagger, selection pulse, direction-aware slide, and 8 motion presets including clip-path reveal and drifting aurora.",
-        items: [
-          { itemName: "Default Command" },
-          { itemName: "Grouped Command" },
-          { itemName: "Slide Command" },
-          { itemName: "Animated Dialog Command" },
-        ],
-        usage: `import { Command, CommandInput, CommandList, CommandEmpty, CommandGroup, CommandItem, CommandSeparator, CommandShortcut, CommandDialog } 
-        "./index";
-  
-<Command animation="reveal" side="top">
-  <CommandInput placeholder="Search…" />
-  <CommandList>
-    <CommandEmpty>No results.</CommandEmpty>
-    <CommandGroup heading="Suggestions">
-      <CommandItem>Calendar</CommandItem>
-      <CommandItem>Calculator</CommandItem>
-    </CommandGroup>
-  </CommandList>
-</Command>
-
-<CommandDialog open={open} onOpenChange={setOpen} animation="scale">
-  <CommandInput placeholder="Type a command…" />
-  <CommandList>…</CommandList>
-</CommandDialog>`,
-        props: [
-          {
-            name: "size",
-            type: '"sm" | "default" | "lg" | null',
-            default: '"default"',
-            description: "Sets command size, input height, and list height.",
-            example: 'size="lg"',
-          },
-          {
-            name: "variant",
-            type: '"default" | "ghost" | null',
-            default: '"default"',
-            description: "Sets the command appearance.",
-            example: 'variant="ghost"',
-          },
-          {
-            name: "animation",
-            type: '"none" | "scale" | "slide" | "elastic"',
-            default: '"scale"',
-            description: "Sets the root animation preset.",
-            example: 'animation="slide"',
-          },
-          {
-            name: "side",
-            type: '"top" | "bottom" | "left" | "right"',
-            default: '"top"',
-            description: "Sets slide direction, not positioning.",
-            example: 'side="bottom"',
-          },
-          {
-            name: "animateItems",
-            type: "boolean",
-            default: "true",
-            description: "Enables staggered item animations.",
-            example: "animateItems={false}",
-          },
-          {
-            name: "animate",
-            type: "boolean",
-            default: "true",
-            description:
-              "Enables one CommandItem's animation when animateItems is true.",
-            example: "animate={false}",
-          },
-          {
-            name: "motionOverrides",
-            type: "CommandProps['motionOverrides']",
-            description: "Overrides root motion settings. Command only.",
-            example: "motionOverrides={{ transition: { duration: 0.2 } }}",
-          },
-          {
-            name: "className",
-            type: "string",
-            description: "Adds CSS classes to the component.",
-            example: 'className="rounded-2xl"',
-          },
-          {
-            name: "children",
-            type: "React.ReactNode",
-            description: "Component content. Required for CommandDialog.",
-            example: "<CommandItem>Calendar</CommandItem>",
-          },
-        ],
-      },
-      {
-        name: "Context Menu",
-        tags: ["context-menu", "right-click", "menu", "overlay"],
-        description:
-          "Context menu primitive with 8 structural reveal animations — panel clip-path wipe plus staggered row reveals via wipe, typewriter, shimmer, stroke, scanline, and cascade. No scale, blur, flip, fade, slide, or elastic.",
-        items: [
-          { itemName: "Default Context Menu" },
-          { itemName: "Grouped Context Menu" },
-          { itemName: "Nested Context Menu" },
-        ],
-        usage: `import {
-          ContextMenu,
-          ContextMenuItem,
-          ContextMenuContent,
-          ContextMenuTrigger,
-          ContextMenuSeparator,
-        } from "./index";
-        
-        <ContextMenu>
-          <ContextMenuTrigger>Right-click here</ContextMenuTrigger>
-          <ContextMenuContent>
-            <ContextMenuItem>Open</ContextMenuItem>
-            <ContextMenuItem>New</ContextMenuItem>
-            <ContextMenuSeparator />
-            <ContextMenuItem destructive>Delete</ContextMenuItem>
-          </ContextMenuContent>
-        </ContextMenu>`,
-        props: [
-          {
-            name: "onOpenChange",
-            type: "(open: boolean) => void",
-            description: "Called when the root menu opens or closes.",
-            example: "onOpenChange={setOpen}",
-          },
-          {
-            name: "asChild",
-            type: "boolean",
-            default: "false",
-            description: "Uses the trigger's child element as its root.",
-            example: "asChild",
-          },
-          {
-            name: "align",
-            type: '"start" | "center" | "end"',
-            default: 'Content: inherited; SubContent: "start"',
-            description: "Sets popup alignment.",
-            example: 'align="start"',
-          },
-          {
-            name: "side",
-            type: '"top" | "right" | "bottom" | "left"',
-            default: 'Content: inherited; SubContent: "right"',
-            description: "Sets the preferred popup side.",
-            example: 'side="right"',
-          },
-          {
-            name: "sideOffset",
-            type: "number",
-            default: "Content: 4; SubContent: 2",
-            description: "Sets the popup offset in pixels.",
-            example: "sideOffset={8}",
-          },
-          {
-            name: "collisionPadding",
-            type: "number",
-            default: "12",
-            description: "Sets popup collision padding in pixels.",
-            example: "collisionPadding={16}",
-          },
-          {
-            name: "container",
-            type: 'React.ComponentProps<typeof BaseContextMenu.Portal>["container"]',
-            description: "Sets the portal container for popup content.",
-            example: "container={containerRef}",
-          },
-          {
-            name: "inset",
-            type: "boolean",
-            description:
-              "Adds left padding to items, labels, and submenu triggers.",
-            example: "inset",
-          },
-          {
-            name: "destructive",
-            type: "boolean",
-            description: "Applies destructive styling to ContextMenuItem.",
-            example: "destructive",
-          },
-          {
-            name: "className",
-            type: "string",
-            description: "Adds CSS classes to supported components.",
-            example: 'className="rounded-xl"',
-          },
-          {
-            name: "children",
-            type: "React.ReactNode",
-            description: "Content rendered inside supported components.",
-            example: "<ContextMenuItem>Open</ContextMenuItem>",
-          },
-        ],
-        moreExamples: ["File Context Menu"],
-      },
-    ],
-  },
-
-  // ─── LAYOUT ───────────────────────────────────────────────
-  {
-    category: "Layouts",
-    icon: "layout-dashboard",
-    description: "Inputs, selects, comboboxes, and commands for form building.",
-    tags: ["form", "input"],
-    subcategories: [
-      {
-        name: "Aspect Ratio",
-        tags: ["aspect-ratio", "media", "image", "video"],
-        description:
-          "Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.",
-        items: [
-          { itemName: "Inbuilt Aspect Ratio" },
-          { itemName: "Custom Ratio" },
-          { itemName: "Video Aspect Ratio" },
-          { itemName: "Captioned Aspect Ratio" },
-          { itemName: "Wipe Aspect Ratio" },
-          { itemName: "Animated Aspect Ratio" },
-        ],
-        usage: `import { Aspect Ratio, Aspect RatioImage } from "./index";
-      
-<AspectRatio variant="video" animation="wipe-right">
-  <Aspect RatioImage src="/poster.jpg" alt="Demo" />
-</AspectRatio Ratio>
-
-<AspectRatio ratio={3 / 2} animation="shimmer">
-  <Aspect RatioImage src="/photo.jpg" alt="" />
-</AspectRatio Ratio>`,
-        props: [
-          {
-            name: "variant",
-            type: '"video" | "portrait" | "square" | "cinema" | "photo" | string',
-            default: '"video"',
-            description: "AspectRatio preset or custom ratio string.",
-            example: 'variant="3/2"',
-          },
-          {
-            name: "ratio",
-            type: "number",
-            description: "AspectRatio numeric ratio. Overrides variant.",
-            example: "ratio={3 / 2}",
-          },
-          {
-            name: "src",
-            type: "string",
-            description: "Image URL for AspectRatioImage.",
-            example: 'src="/photo.jpg"',
-          },
-          {
-            name: "alt",
-            type: "string",
-            description: "Alternative text for AspectRatioImage.",
-            example: 'alt="Mountain landscape"',
-          },
-          {
-            name: "fallback",
-            type: "React.ReactNode",
-            description: "Content shown until the image loads.",
-            example: 'fallback={<AnimationBar animation="shimmer" />}',
-          },
-          {
-            name: "animation",
-            type: '"none" | "shimmer" | "wipe-right" | "wipe-up" | "wipe-down" | "wipe-left"',
-            default: '"shimmer"',
-            description: "AnimationBar effect. Not an AspectRatio prop.",
-            example: 'animation="wipe-right"',
-          },
-          {
-            name: "duration",
-            type: "number",
-            default: "Shimmer: 1.65; wipe: 1.6",
-            description: "AnimationBar duration in seconds.",
-            example: "duration={2}",
-          },
-          {
-            name: "repeat",
-            type: '"infinite" | "none"',
-            default: '"infinite"',
-            description: "Controls AnimationBar repetition.",
-            example: 'repeat="none"',
-          },
-          {
-            name: "delay",
-            type: "number",
-            default: "0",
-            description: "AnimationBar delay in seconds.",
-            example: "delay={0.3}",
-          },
-          {
-            name: "className",
-            type: "string",
-            description: "Adds CSS classes to the component.",
-            example: 'className="rounded-2xl"',
-          },
-          {
-            name: "style",
-            type: "React.CSSProperties",
-            description: "Inline styles. Can override the container ratio.",
-            example: "style={{ aspectRatio: 1 }}",
-          },
-          {
-            name: "children",
-            type: "React.ReactNode",
-            description: "Media or content inside AspectRatio.",
-            example: '<AspectRatioImage src="/photo.jpg" alt="Landscape" />',
-          },
-        ],
-      },
-      {
-        name: "Card",
-        newItem: true,
-        thumbnail: "card",
-        tags: [
-          "card",
-          "container",
-          "media",
-          "stats",
-          "action",
-          "notification",
-          "thumbnail",
-        ],
-        description:
-          "Composable card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
-        items: [
-          { itemName: "Media Card" },
-          { itemName: "Action Card" },
-          { itemName: "Stats Card" },
-          { itemName: "Notification Card" },
-          { itemName: "Settings Card" },
-          { itemName: "Product Card" },
-          { itemName: "Update Card" },
-          { itemName: "Overview Card" },
-        ],
-        usage: `import { Card, CardTitle, CardImage, CardFooter, CardHeader, CardContent, CardDescription } from "@/components/venumity/card";
-import { Badge } from "@/components/venumity/badge";
-      
-<Card>
-  <CardHeader>
-    <CardTitle className="pb-1.5">Workspace Setup</CardTitle>
-    <CardImage src="/banner2.webp" alt="Workspace Banner" />
-  </CardHeader>
-  <CardContent>
-    <CardDescription>
-      A minimal workspace layout optimized for focus and modern desktop
-      productivity.
-    </CardDescription>
-  </CardContent>
-  <CardFooter>
-    <Badge>#design</Badge>
-    <Badge>#workspace</Badge>
-    <Badge>#setup</Badge>
-  </CardFooter>
-</Card>`,
-        props: [
-          {
-            name: "size",
-            type: '"default" | "sm"',
-            default: '"default"',
-            description: "Card spacing density. Sm reduces gap and padding.",
-            example: 'size="sm"',
-          },
-          {
-            name: "className",
-            type: "string",
-            description: "Additional CSS classes for the Card container.",
-            example: 'className="max-w-md"',
-          },
-          {
-            name: "src",
-            type: "string",
-            description: "Image source URL for CardImage.",
-            example: 'src="/banner2.webp"',
-          },
-          {
-            name: "alt",
-            type: "string",
-            description: "Alt text for CardImage.",
-            example: 'alt="Workspace Banner"',
-          },
-          {
-            name: "width",
-            type: "number",
-            default: "2000",
-            description: "Image width for CardImage.",
-            example: "width={500}",
-          },
-          {
-            name: "height",
-            type: "number",
-            default: "2000",
-            description: "Image height for CardImage.",
-            example: "height={500}",
-          },
-          {
-            name: "className (CardImage)",
-            type: "string",
-            description: "Additional CSS classes for CardImage.",
-            example: 'className="rounded-xl"',
-          },
-          {
-            name: "children",
-            type: "React.ReactNode",
-            description:
-              "Card content, headers, footers, and other primitives.",
-            example: "<CardHeader>...</CardHeader>",
-          },
-          {
-            name: "data-slot",
-            type: "string",
-            description:
-              "Slot identifier for CSS targeting (card, card-header, card-title, card-description, card-content, card-footer).",
-            example: 'data-slot="card-content"',
-          },
-        ],
-      },
-      {
-        name: "Carousel",
-        newItem: true,
-        thumbnail: "carousel",
-        tags: [
-          "carousel",
-          "slider",
-          "autoplay",
-          "thumbnails",
-          "vertical",
-          "motion",
-          "drag",
-          "swipe",
-        ],
-        description:
-          "Composable carousel primitive with directional slide motion, optional drag/swipe gestures, keyboard roving navigation, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.",
-        items: [
-          { itemName: "Default Carousel" },
-          { itemName: "Autoplay Carousel" },
-          { itemName: "Thumbnails Carousel" },
-          { itemName: "Vertical Carousel" },
-          { itemName: "Split Showcase Carousel" },
-          { itemName: "Compact Counter Carousel" },
-        ],
-        usage: `import { Carousel, CarouselBar, CarouselDots, CarouselItem, CarouselNext, CarouselTitle, CarouselImage,        
-CarouselContent, CarouselCounter, CarouselPrevious, CarouselProgress, CarouselSubtitle, CarouselTimestamp, 
-CarouselThumbnails, CarouselDescription,
-} from "@/components/ui/carousel";
-
-<Carousel loop draggable>
-  <div className="relative">
-    <CarouselContent>
-      <CarouselItem>
-        <CarouselImage
-          src="/banner.webp"
-          alt="Banner Image"
-          width={2000}
-          height={2000}
-        />
-      </CarouselItem>
-    </CarouselContent>
-
-    <CarouselPrevious className="absolute top-1/2 left-3 -translate-y-1/2" />
-    <CarouselNext className="absolute top-1/2 right-3 -translate-y-1/2" />
-  </div>
-
-  <CarouselBar>
-    <CarouselCounter />
-    <CarouselDots />
-  </CarouselBar>
-</Carousel>`,
-        props: [
-          {
-            name: "index",
-            type: "number",
-            default: "undefined",
-            description: "Controlled active slide index.",
-          },
-          {
-            name: "defaultIndex",
-            type: "number",
-            default: "0",
-            description: "Initial slide index when uncontrolled.",
-          },
-          {
-            name: "onIndexChange",
-            type: "(index: number) => void",
-            default: "undefined",
-            description:
-              "Callback fired whenever the active slide index changes.",
-          },
-          {
-            name: "loop",
-            type: "boolean",
-            default: "false",
-            description:
-              "Wraps navigation continuously from the last slide to the first and vice versa.",
-          },
-          {
-            name: "autoplay",
-            type: "boolean",
-            default: "false",
-            description: "Automatically advances slides on a timer.",
-          },
-          {
-            name: "autoplayInterval",
-            type: "number",
-            default: "4000",
-            description:
-              "Interval between automatic slide advances in milliseconds.",
-          },
-          {
-            name: "pauseOnHover",
-            type: "boolean",
-            default: "true",
-            description:
-              "Pauses autoplay while hovered, focused, or actively dragged.",
-          },
-          {
-            name: "orientation",
-            type: '"horizontal" | "vertical"',
-            default: '"horizontal"',
-            description:
-              "Sets slide transition axis, drag axis, chevron direction, and arrow-key navigation.",
-          },
-          {
-            name: "draggable",
-            type: "boolean",
-            default: "true",
-            description:
-              "Enables pointer drag and swipe navigation. Drag axis follows the selected orientation.",
-          },
-        ],
-      },
-      // {
-      //   name: "Containers",
-      //   thumbnail: "premium-container",
-      //   description:
-      //     "Professional, responsive container systems for structuring page content with consistent spacing, alignment, and max-width control.",
-      //   tags: [
-      //     "layout",
-      //     "wrapper",
-      //     "spacing",
-      //     "container",
-      //     "alignment",
-      //     "structure",
-      //   ],
-      //   items: [
-      //     { itemName: "Basic Container" },
-      //     { itemName: "Standard Container" },
-      //     { itemName: "Premium Container" },
-      //   ],
-      // },
-      // {
-      //   name: "Grid Systems",
-      //   description:
-      //     "Flexible grid-based layout components for creating balanced columns, structured content sections, galleries, and responsive card layouts.",
-      //   tags: [
-      //     "grid",
-      //     "columns",
-      //     "layout",
-      //     "gallery",
-      //     "cards",
-      //     "masonry",
-      //     "animated",
-      //     "responsive",
-      //   ],
-      //   items: [
-      //     { itemName: "Basic Grid" },
-      //     { itemName: "Standard Grid" },
-      //     { itemName: "Animated Grid" },
-      //   ],
-      // },
-      // {
-      //   name: "Masonry Layouts",
-      //   thumbnail: "masonry-image-gallery",
-      //   description:
-      //     "Responsive masonry layout components for building image galleries, content feeds, portfolios, and Pinterest-style card layouts.",
-      //   tags: [
-      //     "masonry",
-      //     "grid",
-      //     "gallery",
-      //     "portfolio",
-      //     "feed",
-      //     "cards",
-      //     "images",
-      //   ],
-      //   items: [
-      //     { itemName: "Basic Masonry Layout" },
-      //     { itemName: "Standard Masonry Layout" },
-      //     { itemName: "Masonry Image Gallery" },
-      //   ],
-      // },
-      //       {
-      //         name: "Sidebars",
-      //         description: "Intelligent sidebar systems.",
-      //         tags: ["sidebar", "admin", "navigation", "collapsible", "drawer"],
-      //         items: [{ itemName: "Sidebar 1" }],
-      //       },
-      //       {
-      //         name: "Split Layouts",
-      //         description: "Responsive split-screen layouts.",
-      //         tags: [
-      //           "split-layout",
-      //           "two-column",
-      //           "responsive",
-      //           "comparison",
-      //           "dashboard",
-      //         ],
-      //         items: [
-      //           { itemName: "Basic Split Layout" },
-      //           {
-      //             itemName: "Standard Split Layout",
-      //           },
-      //           {
-      //             itemName: "Animated Split Layout",
-      //           },
-      //           {
-      //             itemName: "Premium Split Layout",
-      //           },
-      //         ],
-      //       },
-      //       {
-      //         name: "Stacks",
-      //         description: "Vertical stacking layouts.",
-      //         tags: [
-      //           "stack",
-      //           "vertical-layout",
-      //           "spacing",
-      //           "content-flow",
-      //           "responsive",
-      //         ],
-      //         items: [
-      //           { itemName: "Basic Stack" },
-      //           { itemName: "Standard Stack" },
-      //           { itemName: "Moderate Stack" },
-      //           { itemName: "Complex Stack" },
-      //           { itemName: "Animated Stack" },
-      //         ],
-      //       },
-    ],
-  },
-
-  // ─── FEEDBACK ────────────────────────────────────────────
-  {
-    category: "Feedback",
-    icon: "messages-square",
-    description: "Alerts, toasts, snackbars, and popups for user feedback.",
-    tags: ["feedback", "notify"],
-    subcategories: [
-      {
-        name: "Alert",
-        tags: ["alert", "notification", "action", "animated"],
-        description:
-          "Alert primitives with tones, sizes and 8 entrance animations.",
-        items: [
-          { itemName: "Default Alert" },
-          { itemName: "Destructive Alert" },
-          { itemName: "Tone Alert" },
-          { itemName: "Action Alert" },
-          { itemName: "Animated Alert" },
-        ],
-        usage: `import { Alert, AlertTitle, AlertDescription, AlertActions } from "./index";
-      
-        <Alert variant="success" animation="bounce" icon={<CheckCircle2 />}>
-          <AlertTitle>Saved</AlertTitle>
-          <AlertDescription>Your changes are live.</AlertDescription>
-          <AlertActions>
-            <button>Undo</button>
-          </AlertActions>
-        </Alert>`,
-        props: [
-          {
-            name: "variant",
-            type: '"default" | "destructive" | "success" | "warning" | "info" | null',
-            default: '"default"',
-            description: "Sets the alert color tone.",
-            example: 'variant="success"',
-          },
-          {
-            name: "animation",
-            type: '"none" | "fade" | "scale" | "slide" | "bounce" | "flip" | "blur" | "elastic"',
-            default: '"fade"',
-            description: "Sets the animation preset.",
-            example: 'animation="bounce"',
-          },
-          {
-            name: "side",
-            type: '"top" | "bottom" | "left" | "right"',
-            default: '"top"',
-            description: "Sets slide animation direction.",
-            example: 'side="bottom"',
-          },
-          {
-            name: "open",
-            type: "boolean",
-            description: "Controls visibility. Omit to always render.",
-            example: "open={isOpen}",
-          },
-          {
-            name: "className",
-            type: "string",
-            description: "Adds CSS classes to the component.",
-            example: 'className="rounded-xl"',
-          },
-          {
-            name: "children",
-            type: "React.ReactNode",
-            description:
-              "Alert content, including icons, text, and AlertAction.",
-            example: "<AlertTitle>Saved</AlertTitle>",
-          },
-        ],
-      },
-      {
-        name: "Spinner",
-        tags: ["spinner", "loader", "loading", "progress"],
-        description:
-          "Spinner primitive with 6 variants — default border spin, ring (12-line opacity), dots (translateY bounce), pulse (ring expansion), gradient (conic rotate). 4 sizes, 5 tones, optional label, plus a SpinnerOverlay wrapper.",
-        items: [
-          { itemName: "Default Spinner" },
-          { itemName: "Label Spinner" },
-          { itemName: "Ring Spinner" },
-          { itemName: "Dots Spinner" },
-          { itemName: "Pulse Spinner" },
-          { itemName: "Overlay Spinner" },
-        ],
-        usage: `import { Spinner, SpinnerOverlay } from "./index";
-      
-<Spinner variant="default" size="md" tone="brand" />
-<Spinner variant="dots" tone="success" label="Saving…" showLabel />
-<SpinnerOverlay label="Fetching dashboard…" tone="brand">
-  <YourContent />
-</SpinnerOverlay>`,
-        props: [
-          {
-            name: "variant",
-            type: '"default" | "ring" | "dots" | "pulse" | "gradient"',
-            default: '"default"',
-            description:
-              "Sets the spinner style. SpinnerOverlay always uses ring.",
-            example: 'variant="dots"',
-          },
-          {
-            name: "size",
-            type: '"sm" | "md" | "lg" | "xl"',
-            default: 'Spinner: "md"; SpinnerOverlay: "sm"',
-            description: "Sets spinner size. Gradient uses larger dimensions.",
-            example: 'size="lg"',
-          },
-          {
-            name: "tone",
-            type: '"neutral" | "success" | "warning" | "danger"',
-            default: '"neutral"',
-            description: "Sets spinner color. Does not affect gradient colors.",
-            example: 'tone="success"',
-          },
-          {
-            name: "label",
-            type: "string",
-            description: "Adds visible loading text and an accessible label.",
-            example: 'label="Saving…"',
-          },
-          {
-            name: "className",
-            type: "string",
-            description: "Adds CSS classes to the component.",
-            example: 'className="gap-3"',
-          },
-          {
-            name: "children",
-            type: "React.ReactNode",
-            description:
-              "SpinnerOverlay content shown blurred behind the spinner.",
-            example: "<Dashboard />",
-          },
-        ],
-        moreExamples: ["Gradient Spinner"],
       },
     ],
   },
@@ -1778,7 +994,7 @@ CarouselThumbnails, CarouselDescription,
           "sticky",
         ],
         description:
-          "Composable React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.",
+          "React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.",
         items: [
           { itemName: "Sortable Table" },
           { itemName: "Selectable Table" },
@@ -1904,6 +1120,687 @@ CarouselThumbnails, CarouselDescription,
     ],
   },
 
+  // ─── FEEDBACK ────────────────────────────────────────────
+  {
+    category: "Feedback",
+    icon: "messages-square",
+    description: "Alerts, toasts, snackbars, and popups for user feedback.",
+    tags: ["feedback", "notify"],
+    subcategories: [
+      {
+        name: "Alert",
+        tags: ["alert", "notification", "action", "animated"],
+        description:
+          "Alert primitives with tones, sizes and 8 entrance animations.",
+        items: [
+          { itemName: "Default Alert" },
+          { itemName: "Destructive Alert" },
+          { itemName: "Tone Alert" },
+          { itemName: "Action Alert" },
+          { itemName: "Animated Alert" },
+        ],
+        usage: `import { Alert, AlertTitle, AlertDescription, AlertActions } from "./index";
+      
+        <Alert variant="success" animation="bounce" icon={<CheckCircle2 />}>
+          <AlertTitle>Saved</AlertTitle>
+          <AlertDescription>Your changes are live.</AlertDescription>
+          <AlertActions>
+            <button>Undo</button>
+          </AlertActions>
+        </Alert>`,
+        props: [
+          {
+            name: "variant",
+            type: '"default" | "destructive" | "success" | "warning" | "info" | null',
+            default: '"default"',
+            description: "Sets the alert color tone.",
+            example: 'variant="success"',
+          },
+          {
+            name: "animation",
+            type: '"none" | "fade" | "scale" | "slide" | "bounce" | "flip" | "blur" | "elastic"',
+            default: '"fade"',
+            description: "Sets the animation preset.",
+            example: 'animation="bounce"',
+          },
+          {
+            name: "side",
+            type: '"top" | "bottom" | "left" | "right"',
+            default: '"top"',
+            description: "Sets slide animation direction.",
+            example: 'side="bottom"',
+          },
+          {
+            name: "open",
+            type: "boolean",
+            description: "Controls visibility. Omit to always render.",
+            example: "open={isOpen}",
+          },
+          {
+            name: "className",
+            type: "string",
+            description: "Adds CSS classes to the component.",
+            example: 'className="rounded-xl"',
+          },
+          {
+            name: "children",
+            type: "React.ReactNode",
+            description:
+              "Alert content, including icons, text, and AlertAction.",
+            example: "<AlertTitle>Saved</AlertTitle>",
+          },
+        ],
+      },
+      {
+        name: "Spinner",
+        tags: ["spinner", "loader", "loading", "progress"],
+        description:
+          "Spinner primitive with 6 variants — default border spin, ring (12-line opacity), dots (translateY bounce), pulse (ring expansion), gradient (conic rotate). 4 sizes, 5 tones, optional label, plus a SpinnerOverlay wrapper.",
+        items: [
+          { itemName: "Default Spinner" },
+          { itemName: "Label Spinner" },
+          { itemName: "Ring Spinner" },
+          { itemName: "Dots Spinner" },
+          { itemName: "Pulse Spinner" },
+          { itemName: "Overlay Spinner" },
+        ],
+        usage: `import { Spinner, SpinnerOverlay } from "./index";
+      
+<Spinner variant="default" size="md" tone="brand" />
+<Spinner variant="dots" tone="success" label="Saving…" showLabel />
+<SpinnerOverlay label="Fetching dashboard…" tone="brand">
+  <YourContent />
+</SpinnerOverlay>`,
+        props: [
+          {
+            name: "variant",
+            type: '"default" | "ring" | "dots" | "pulse" | "gradient"',
+            default: '"default"',
+            description:
+              "Sets the spinner style. SpinnerOverlay always uses ring.",
+            example: 'variant="dots"',
+          },
+          {
+            name: "size",
+            type: '"sm" | "md" | "lg" | "xl"',
+            default: 'Spinner: "md"; SpinnerOverlay: "sm"',
+            description: "Sets spinner size. Gradient uses larger dimensions.",
+            example: 'size="lg"',
+          },
+          {
+            name: "tone",
+            type: '"neutral" | "success" | "warning" | "danger"',
+            default: '"neutral"',
+            description: "Sets spinner color. Does not affect gradient colors.",
+            example: 'tone="success"',
+          },
+          {
+            name: "label",
+            type: "string",
+            description: "Adds visible loading text and an accessible label.",
+            example: 'label="Saving…"',
+          },
+          {
+            name: "className",
+            type: "string",
+            description: "Adds CSS classes to the component.",
+            example: 'className="gap-3"',
+          },
+          {
+            name: "children",
+            type: "React.ReactNode",
+            description:
+              "SpinnerOverlay content shown blurred behind the spinner.",
+            example: "<Dashboard />",
+          },
+        ],
+        moreExamples: ["Gradient Spinner"],
+      },
+    ],
+  },
+
+  // ─── FORMS ───────────────────────────────────────────────
+  {
+    category: "Forms",
+    icon: "text-cursor-input",
+    description: "Inputs, selects, comboboxes, and commands for form building.",
+    tags: ["form", "input"],
+    subcategories: [
+      {
+        name: "Command",
+        tags: ["command", "palette", "search", "cmdk", "spotlight"],
+        description:
+          "Command palette primitive with per-item stagger, selection pulse, direction-aware slide, and 8 motion presets including clip-path reveal and drifting aurora.",
+        items: [
+          { itemName: "Default Command" },
+          { itemName: "Grouped Command" },
+          { itemName: "Slide Command" },
+          { itemName: "Animated Dialog Command" },
+        ],
+        usage: `import { Command, CommandInput, CommandList, CommandEmpty, CommandGroup, CommandItem, CommandSeparator, CommandShortcut, CommandDialog } 
+        "./index";
+  
+<Command animation="reveal" side="top">
+  <CommandInput placeholder="Search…" />
+  <CommandList>
+    <CommandEmpty>No results.</CommandEmpty>
+    <CommandGroup heading="Suggestions">
+      <CommandItem>Calendar</CommandItem>
+      <CommandItem>Calculator</CommandItem>
+    </CommandGroup>
+  </CommandList>
+</Command>
+
+<CommandDialog open={open} onOpenChange={setOpen} animation="scale">
+  <CommandInput placeholder="Type a command…" />
+  <CommandList>…</CommandList>
+</CommandDialog>`,
+        props: [
+          {
+            name: "size",
+            type: '"sm" | "default" | "lg" | null',
+            default: '"default"',
+            description: "Sets command size, input height, and list height.",
+            example: 'size="lg"',
+          },
+          {
+            name: "variant",
+            type: '"default" | "ghost" | null',
+            default: '"default"',
+            description: "Sets the command appearance.",
+            example: 'variant="ghost"',
+          },
+          {
+            name: "animation",
+            type: '"none" | "scale" | "slide" | "elastic"',
+            default: '"scale"',
+            description: "Sets the root animation preset.",
+            example: 'animation="slide"',
+          },
+          {
+            name: "side",
+            type: '"top" | "bottom" | "left" | "right"',
+            default: '"top"',
+            description: "Sets slide direction, not positioning.",
+            example: 'side="bottom"',
+          },
+          {
+            name: "animateItems",
+            type: "boolean",
+            default: "true",
+            description: "Enables staggered item animations.",
+            example: "animateItems={false}",
+          },
+          {
+            name: "animate",
+            type: "boolean",
+            default: "true",
+            description:
+              "Enables one CommandItem's animation when animateItems is true.",
+            example: "animate={false}",
+          },
+          {
+            name: "motionOverrides",
+            type: "CommandProps['motionOverrides']",
+            description: "Overrides root motion settings. Command only.",
+            example: "motionOverrides={{ transition: { duration: 0.2 } }}",
+          },
+          {
+            name: "className",
+            type: "string",
+            description: "Adds CSS classes to the component.",
+            example: 'className="rounded-2xl"',
+          },
+          {
+            name: "children",
+            type: "React.ReactNode",
+            description: "Component content. Required for CommandDialog.",
+            example: "<CommandItem>Calendar</CommandItem>",
+          },
+        ],
+      },
+    ],
+  },
+
+  // ─── LAYOUTS ─────────────────────────────────────────────
+  {
+    category: "Layouts",
+    icon: "layout-dashboard",
+    description: "Inputs, selects, comboboxes, and commands for form building.",
+    tags: ["form", "input"],
+    subcategories: [
+      {
+        name: "Aspect Ratio",
+        tags: ["aspect-ratio", "media", "image", "video"],
+        description:
+          "Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.",
+        items: [
+          { itemName: "Inbuilt Aspect Ratio" },
+          { itemName: "Custom Ratio" },
+          { itemName: "Video Aspect Ratio" },
+          { itemName: "Captioned Aspect Ratio" },
+          { itemName: "Wipe Aspect Ratio" },
+          { itemName: "Animated Aspect Ratio" },
+        ],
+        usage: `import { Aspect Ratio, Aspect RatioImage } from "./index";
+      
+<AspectRatio variant="video" animation="wipe-right">
+  <Aspect RatioImage src="/poster.jpg" alt="Demo" />
+</AspectRatio Ratio>
+
+<AspectRatio ratio={3 / 2} animation="shimmer">
+  <Aspect RatioImage src="/photo.jpg" alt="" />
+</AspectRatio Ratio>`,
+        props: [
+          {
+            name: "variant",
+            type: '"video" | "portrait" | "square" | "cinema" | "photo" | string',
+            default: '"video"',
+            description: "AspectRatio preset or custom ratio string.",
+            example: 'variant="3/2"',
+          },
+          {
+            name: "ratio",
+            type: "number",
+            description: "AspectRatio numeric ratio. Overrides variant.",
+            example: "ratio={3 / 2}",
+          },
+          {
+            name: "src",
+            type: "string",
+            description: "Image URL for AspectRatioImage.",
+            example: 'src="/photo.jpg"',
+          },
+          {
+            name: "alt",
+            type: "string",
+            description: "Alternative text for AspectRatioImage.",
+            example: 'alt="Mountain landscape"',
+          },
+          {
+            name: "fallback",
+            type: "React.ReactNode",
+            description: "Content shown until the image loads.",
+            example: 'fallback={<AnimationBar animation="shimmer" />}',
+          },
+          {
+            name: "animation",
+            type: '"none" | "shimmer" | "wipe-right" | "wipe-up" | "wipe-down" | "wipe-left"',
+            default: '"shimmer"',
+            description: "AnimationBar effect. Not an AspectRatio prop.",
+            example: 'animation="wipe-right"',
+          },
+          {
+            name: "duration",
+            type: "number",
+            default: "Shimmer: 1.65; wipe: 1.6",
+            description: "AnimationBar duration in seconds.",
+            example: "duration={2}",
+          },
+          {
+            name: "repeat",
+            type: '"infinite" | "none"',
+            default: '"infinite"',
+            description: "Controls AnimationBar repetition.",
+            example: 'repeat="none"',
+          },
+          {
+            name: "delay",
+            type: "number",
+            default: "0",
+            description: "AnimationBar delay in seconds.",
+            example: "delay={0.3}",
+          },
+          {
+            name: "className",
+            type: "string",
+            description: "Adds CSS classes to the component.",
+            example: 'className="rounded-2xl"',
+          },
+          {
+            name: "style",
+            type: "React.CSSProperties",
+            description: "Inline styles. Can override the container ratio.",
+            example: "style={{ aspectRatio: 1 }}",
+          },
+          {
+            name: "children",
+            type: "React.ReactNode",
+            description: "Media or content inside AspectRatio.",
+            example: '<AspectRatioImage src="/photo.jpg" alt="Landscape" />',
+          },
+        ],
+      },
+      {
+        name: "Card",
+        newItem: true,
+        thumbnail: "card",
+        tags: [
+          "card",
+          "container",
+          "media",
+          "stats",
+          "action",
+          "notification",
+          "thumbnail",
+        ],
+        description:
+          "Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
+        items: [
+          { itemName: "Media Card" },
+          { itemName: "Action Card" },
+          { itemName: "Stats Card" },
+          { itemName: "Notification Card" },
+          { itemName: "Settings Card" },
+          { itemName: "Product Card" },
+          { itemName: "Update Card" },
+          { itemName: "Overview Card" },
+        ],
+        usage: `import { Card, CardTitle, CardImage, CardFooter, CardHeader, CardContent, CardDescription } from "@/components/venumity/card";
+import { Badge } from "@/components/venumity/badge";
+      
+<Card>
+  <CardHeader>
+    <CardTitle className="pb-1.5">Workspace Setup</CardTitle>
+    <CardImage src="/banner2.webp" alt="Workspace Banner" />
+  </CardHeader>
+  <CardContent>
+    <CardDescription>
+      A minimal workspace layout optimized for focus and modern desktop
+      productivity.
+    </CardDescription>
+  </CardContent>
+  <CardFooter>
+    <Badge>#design</Badge>
+    <Badge>#workspace</Badge>
+    <Badge>#setup</Badge>
+  </CardFooter>
+</Card>`,
+        props: [
+          {
+            name: "size",
+            type: '"default" | "sm"',
+            default: '"default"',
+            description: "Card spacing density. Sm reduces gap and padding.",
+            example: 'size="sm"',
+          },
+          {
+            name: "className",
+            type: "string",
+            description: "Additional CSS classes for the Card container.",
+            example: 'className="max-w-md"',
+          },
+          {
+            name: "src",
+            type: "string",
+            description: "Image source URL for CardImage.",
+            example: 'src="/banner2.webp"',
+          },
+          {
+            name: "alt",
+            type: "string",
+            description: "Alt text for CardImage.",
+            example: 'alt="Workspace Banner"',
+          },
+          {
+            name: "width",
+            type: "number",
+            default: "2000",
+            description: "Image width for CardImage.",
+            example: "width={500}",
+          },
+          {
+            name: "height",
+            type: "number",
+            default: "2000",
+            description: "Image height for CardImage.",
+            example: "height={500}",
+          },
+          {
+            name: "className (CardImage)",
+            type: "string",
+            description: "Additional CSS classes for CardImage.",
+            example: 'className="rounded-xl"',
+          },
+          {
+            name: "children",
+            type: "React.ReactNode",
+            description:
+              "Card content, headers, footers, and other primitives.",
+            example: "<CardHeader>...</CardHeader>",
+          },
+          {
+            name: "data-slot",
+            type: "string",
+            description:
+              "Slot identifier for CSS targeting (card, card-header, card-title, card-description, card-content, card-footer).",
+            example: 'data-slot="card-content"',
+          },
+        ],
+      },
+      {
+        name: "Carousel",
+        newItem: true,
+        thumbnail: "carousel",
+        tags: [
+          "carousel",
+          "slider",
+          "autoplay",
+          "thumbnails",
+          "vertical",
+          "motion",
+          "drag",
+          "swipe",
+        ],
+        description:
+          "Carousel primitive with directional slide motion, optional drag/swipe gestures, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.",
+        items: [
+          { itemName: "Default Carousel" },
+          { itemName: "Autoplay Carousel" },
+          { itemName: "Thumbnails Carousel" },
+          { itemName: "Vertical Carousel" },
+          { itemName: "Split Showcase Carousel" },
+          { itemName: "Compact Counter Carousel" },
+        ],
+        usage: `import { Carousel, CarouselBar, CarouselDots, CarouselItem, CarouselNext, CarouselTitle, CarouselImage,        
+CarouselContent, CarouselCounter, CarouselPrevious, CarouselProgress, CarouselSubtitle, CarouselTimestamp, 
+CarouselThumbnails, CarouselDescription,
+} from "@/components/ui/carousel";
+
+<Carousel loop draggable>
+  <div className="relative">
+    <CarouselContent>
+      <CarouselItem>
+        <CarouselImage
+          src="/banner.webp"
+          alt="Banner Image"
+          width={2000}
+          height={2000}
+        />
+      </CarouselItem>
+    </CarouselContent>
+
+    <CarouselPrevious className="absolute top-1/2 left-3 -translate-y-1/2" />
+    <CarouselNext className="absolute top-1/2 right-3 -translate-y-1/2" />
+  </div>
+
+  <CarouselBar>
+    <CarouselCounter />
+    <CarouselDots />
+  </CarouselBar>
+</Carousel>`,
+        props: [
+          {
+            name: "index",
+            type: "number",
+            default: "undefined",
+            description: "Controlled active slide index.",
+          },
+          {
+            name: "defaultIndex",
+            type: "number",
+            default: "0",
+            description: "Initial slide index when uncontrolled.",
+          },
+          {
+            name: "onIndexChange",
+            type: "(index: number) => void",
+            default: "undefined",
+            description:
+              "Callback fired whenever the active slide index changes.",
+          },
+          {
+            name: "loop",
+            type: "boolean",
+            default: "false",
+            description:
+              "Wraps navigation continuously from the last slide to the first and vice versa.",
+          },
+          {
+            name: "autoplay",
+            type: "boolean",
+            default: "false",
+            description: "Automatically advances slides on a timer.",
+          },
+          {
+            name: "autoplayInterval",
+            type: "number",
+            default: "4000",
+            description:
+              "Interval between automatic slide advances in milliseconds.",
+          },
+          {
+            name: "pauseOnHover",
+            type: "boolean",
+            default: "true",
+            description:
+              "Pauses autoplay while hovered, focused, or actively dragged.",
+          },
+          {
+            name: "orientation",
+            type: '"horizontal" | "vertical"',
+            default: '"horizontal"',
+            description:
+              "Sets slide transition axis, drag axis, chevron direction, and arrow-key navigation.",
+          },
+          {
+            name: "draggable",
+            type: "boolean",
+            default: "true",
+            description:
+              "Enables pointer drag and swipe navigation. Drag axis follows the selected orientation.",
+          },
+        ],
+      },
+      // {
+      //   name: "Containers",
+      //   thumbnail: "premium-container",
+      //   description:
+      //     "Professional, responsive container systems for structuring page content with consistent spacing, alignment, and max-width control.",
+      //   tags: [
+      //     "layout",
+      //     "wrapper",
+      //     "spacing",
+      //     "container",
+      //     "alignment",
+      //     "structure",
+      //   ],
+      //   items: [
+      //     { itemName: "Basic Container" },
+      //     { itemName: "Standard Container" },
+      //     { itemName: "Premium Container" },
+      //   ],
+      // },
+      // {
+      //   name: "Grid Systems",
+      //   description:
+      //     "Flexible grid-based layout components for creating balanced columns, structured content sections, galleries, and responsive card layouts.",
+      //   tags: [
+      //     "grid",
+      //     "columns",
+      //     "layout",
+      //     "gallery",
+      //     "cards",
+      //     "masonry",
+      //     "animated",
+      //     "responsive",
+      //   ],
+      //   items: [
+      //     { itemName: "Basic Grid" },
+      //     { itemName: "Standard Grid" },
+      //     { itemName: "Animated Grid" },
+      //   ],
+      // },
+      // {
+      //   name: "Masonry Layouts",
+      //   thumbnail: "masonry-image-gallery",
+      //   description:
+      //     "Responsive masonry layout components for building image galleries, content feeds, portfolios, and Pinterest-style card layouts.",
+      //   tags: [
+      //     "masonry",
+      //     "grid",
+      //     "gallery",
+      //     "portfolio",
+      //     "feed",
+      //     "cards",
+      //     "images",
+      //   ],
+      //   items: [
+      //     { itemName: "Basic Masonry Layout" },
+      //     { itemName: "Standard Masonry Layout" },
+      //     { itemName: "Masonry Image Gallery" },
+      //   ],
+      // },
+      //       {
+      //         name: "Sidebars",
+      //         description: "Intelligent sidebar systems.",
+      //         tags: ["sidebar", "admin", "navigation", "collapsible", "drawer"],
+      //         items: [{ itemName: "Sidebar 1" }],
+      //       },
+      //       {
+      //         name: "Split Layouts",
+      //         description: "Responsive split-screen layouts.",
+      //         tags: [
+      //           "split-layout",
+      //           "two-column",
+      //           "responsive",
+      //           "comparison",
+      //           "dashboard",
+      //         ],
+      //         items: [
+      //           { itemName: "Basic Split Layout" },
+      //           {
+      //             itemName: "Standard Split Layout",
+      //           },
+      //           {
+      //             itemName: "Animated Split Layout",
+      //           },
+      //           {
+      //             itemName: "Premium Split Layout",
+      //           },
+      //         ],
+      //       },
+      //       {
+      //         name: "Stacks",
+      //         description: "Vertical stacking layouts.",
+      //         tags: [
+      //           "stack",
+      //           "vertical-layout",
+      //           "spacing",
+      //           "content-flow",
+      //           "responsive",
+      //         ],
+      //         items: [
+      //           { itemName: "Basic Stack" },
+      //           { itemName: "Standard Stack" },
+      //           { itemName: "Moderate Stack" },
+      //           { itemName: "Complex Stack" },
+      //           { itemName: "Animated Stack" },
+      //         ],
+      //       },
+    ],
+  },
+
   // ─── MEDIA ───────────────────────────────────────────────
   {
     category: "Media",
@@ -1911,126 +1808,6 @@ CarouselThumbnails, CarouselDescription,
     description: "Images, videos, audio, galleries, lightboxes, and carousels.",
     tags: ["media"],
     subcategories: [
-      {
-        name: "Video",
-        tags: ["video", "player", "media", "fullscreen"],
-        description:
-          "Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.",
-        items: [
-          { itemName: "Default Video" },
-          { itemName: "Minimal Video" },
-          { itemName: "Compact Video" },
-          { itemName: "Theater Video" },
-          { itemName: "Hero Video" },
-        ],
-        usage: `import { Video } from "./index";
-      
-<Video src="/video.mp4" poster="/poster.jpg" title="Product Launch" />`,
-        props: [
-          {
-            name: "src",
-            type: "string",
-            required: true,
-            description: "Video source URL.",
-            example: 'src="/video.mp4"',
-          },
-          {
-            name: "poster",
-            type: "string",
-            description: "Poster image URL shown before playback.",
-            example: 'poster="/poster.jpg"',
-          },
-          {
-            name: "title",
-            type: "string",
-            description: "Title overlay shown at the top of the player.",
-            example: 'title="Product Launch"',
-          },
-          {
-            name: "variant",
-            type: '"default" | "minimal" | "compact" | "theater" | "hero"',
-            default: '"default"',
-            description: "Sets the player layout and control behavior.",
-            example: 'variant="theater"',
-          },
-          {
-            name: "aspectRatio",
-            type: '"video" | "square" | "wide" | "vertical" | string',
-            default: '"video"',
-            description:
-              'Sets the player aspect ratio. Supports presets, strings such as "4/3", or plain numbers.',
-            example: 'aspectRatio="vertical"',
-          },
-          {
-            name: "tone",
-            type: '"neutral" | "brand" | "success" | "warning" | "danger"',
-            default: '"neutral"',
-            description: "Sets the progress bar fill color.",
-            example: 'tone="success"',
-          },
-          {
-            name: "autoPlay",
-            type: "boolean",
-            default: "false",
-            description: "Starts playback automatically.",
-            example: "autoPlay",
-          },
-          {
-            name: "loop",
-            type: "boolean",
-            default: "false",
-            description: "Restarts playback after it ends.",
-            example: "loop",
-          },
-          {
-            name: "muted",
-            type: "boolean",
-            default: "false",
-            description: "Starts the video muted.",
-            example: "muted",
-          },
-          {
-            name: "playsInline",
-            type: "boolean",
-            default: "true",
-            description: "Prevents fullscreen playback on mobile devices.",
-            example: "playsInline={false}",
-          },
-          {
-            name: "showSettings",
-            type: "boolean",
-            default: "true",
-            description: "Shows the settings menu for speed and quality.",
-            example: "showSettings={false}",
-          },
-          {
-            name: "showPip",
-            type: "boolean",
-            default: "true",
-            description: "Shows the picture-in-picture button when supported.",
-            example: "showPip={false}",
-          },
-          {
-            name: "className",
-            type: "string",
-            description: "Adds CSS classes to the player container.",
-            example: 'className="max-w-3xl"',
-          },
-          {
-            name: "style",
-            type: "React.CSSProperties",
-            description:
-              "Inline styles. Can override the container aspect ratio.",
-            example: "style={{ aspectRatio: '4 / 3' }}",
-          },
-          {
-            name: "children",
-            type: "React.ReactNode",
-            description: "Custom overlay content inside the player.",
-            example: '<span className="absolute top-2 right-2">HD</span>',
-          },
-        ],
-      },
       {
         name: "Audio",
         tags: ["audio", "player", "music", "podcast", "waveform"],
@@ -2173,105 +1950,123 @@ CarouselThumbnails, CarouselDescription,
           },
         ],
       },
-    ],
-  },
-
-  // ─── TYPOGRAPHY ──────────────────────────────────────────
-  {
-    category: "Typography",
-    icon: "type",
-    description:
-      "Headings, paragraphs, labels, code snippets, and blockquotes.",
-    tags: ["typography", "text"],
-    subcategories: [
       {
-        name: "Blockquote",
-        tags: [
-          "blockquote",
-          "quote",
-          "testimonial",
-          "pull-quote",
-          "typography",
-        ],
+        name: "Video",
+        tags: ["video", "player", "media", "fullscreen"],
         description:
-          "Blockquote primitive with 7 variants (default, bordered, card, pull, testimonial, verse, highlight), 4 sizes, 5 tones, avatar + rating support, and a BlockquoteList helper for grids. 6 structural animations — stroke draw, underline, shimmer, scanline, corner, none.",
+          "Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.",
         items: [
-          { itemName: "Verse Blockquote" },
-          { itemName: "Pull Quote" },
-          { itemName: "Tone Quote" },
-          { itemName: "Card Blockquote" },
-          { itemName: "Shiny Quote" },
-          { itemName: "Testimonial Blockquote" },
+          { itemName: "Default Video" },
+          { itemName: "Minimal Video" },
+          { itemName: "Compact Video" },
+          { itemName: "Theater Video" },
+          { itemName: "Hero Video" },
         ],
-        usage: `import { Blockquote } from "./index";
+        usage: `import { Video } from "./index";
       
-<Blockquote
-  variant="card"
-  animation="shiny"
-  className="w-xl"
-  cite="✨ Buddha"
-  quote="An idea that is developed and put into action is more important than an idea that exists only as an idea."
-/>`,
+<Video src="/video.mp4" poster="/poster.jpg" title="Product Launch" />`,
         props: [
           {
-            name: "variant",
-            type: '"default" | "with-icons" | "expandable" | "dropdown" | "custom-separator"',
-            default: '"default"',
-            description: "Sets the Breadcrumb layout and separator behavior.",
-            example: 'variant="with-icons"',
-          },
-          {
-            name: "separator",
-            type: "React.ReactNode",
-            default: "Variant-specific icon or arrow",
-            description: "Custom separator between breadcrumb items.",
-            example: "separator={<span>→</span>}",
-          },
-          {
-            name: "maxItems",
-            type: "number",
-            default: "3",
-            description:
-              "Maximum visible items before collapsing. Minimum is 3.",
-            example: "maxItems={4}",
-          },
-          {
-            name: "underline",
-            type: '"none" | "slide" | "center" | "dot" | "dashed" | "double" | "pulse" | "grow-up" | "ink-fill"',
-            default: '"slide"',
-            description: "Sets the hover underline animation for links.",
-            example: 'underline="center"',
-          },
-          {
-            name: "href",
+            name: "src",
             type: "string",
-            description: "BreadcrumbItem link URL. Omit for a non-link item.",
-            example: 'href="/dashboard"',
+            required: true,
+            description: "Video source URL.",
+            example: 'src="/video.mp4"',
           },
           {
-            name: "icon",
-            type: "React.ReactNode",
-            description: "Icon shown when Breadcrumb variant is with-icons.",
-            example: 'icon={<Home className="size-3.5" />}',
+            name: "poster",
+            type: "string",
+            description: "Poster image URL shown before playback.",
+            example: 'poster="/poster.jpg"',
           },
           {
-            name: "isCurrentPage",
+            name: "title",
+            type: "string",
+            description: "Title overlay shown at the top of the player.",
+            example: 'title="Product Launch"',
+          },
+          {
+            name: "variant",
+            type: '"default" | "minimal" | "compact" | "theater" | "hero"',
+            default: '"default"',
+            description: "Sets the player layout and control behavior.",
+            example: 'variant="theater"',
+          },
+          {
+            name: "aspectRatio",
+            type: '"video" | "square" | "wide" | "vertical" | string',
+            default: '"video"',
+            description:
+              'Sets the player aspect ratio. Supports presets, strings such as "4/3", or plain numbers.',
+            example: 'aspectRatio="vertical"',
+          },
+          {
+            name: "tone",
+            type: '"neutral" | "brand" | "success" | "warning" | "danger"',
+            default: '"neutral"',
+            description: "Sets the progress bar fill color.",
+            example: 'tone="success"',
+          },
+          {
+            name: "autoPlay",
             type: "boolean",
             default: "false",
-            description: "Marks the current BreadcrumbItem.",
-            example: "isCurrentPage",
+            description: "Starts playback automatically.",
+            example: "autoPlay",
+          },
+          {
+            name: "loop",
+            type: "boolean",
+            default: "false",
+            description: "Restarts playback after it ends.",
+            example: "loop",
+          },
+          {
+            name: "muted",
+            type: "boolean",
+            default: "false",
+            description: "Starts the video muted.",
+            example: "muted",
+          },
+          {
+            name: "playsInline",
+            type: "boolean",
+            default: "true",
+            description: "Prevents fullscreen playback on mobile devices.",
+            example: "playsInline={false}",
+          },
+          {
+            name: "showSettings",
+            type: "boolean",
+            default: "true",
+            description: "Shows the settings menu for speed and quality.",
+            example: "showSettings={false}",
+          },
+          {
+            name: "showPip",
+            type: "boolean",
+            default: "true",
+            description: "Shows the picture-in-picture button when supported.",
+            example: "showPip={false}",
           },
           {
             name: "className",
             type: "string",
-            description: "Adds CSS classes to the component.",
-            example: 'className="text-sm"',
+            description: "Adds CSS classes to the player container.",
+            example: 'className="max-w-3xl"',
+          },
+          {
+            name: "style",
+            type: "React.CSSProperties",
+            description:
+              "Inline styles. Can override the container aspect ratio.",
+            example: "style={{ aspectRatio: '4 / 3' }}",
           },
           {
             name: "children",
             type: "React.ReactNode",
-            description: "Breadcrumb items or item content.",
-            example: "<BreadcrumbItem>Home</BreadcrumbItem>",
+            description: "Custom overlay content inside the player.",
+            example: '<span className="absolute top-2 right-2">HD</span>',
           },
         ],
       },
@@ -2373,7 +2168,7 @@ CarouselThumbnails, CarouselDescription,
         newItem: true,
         thumbnail: "grouped-pagination",
         description:
-          "Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
+          "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
         tags: [
           "pagination",
           "navigation",
@@ -2484,6 +2279,580 @@ export function ExamplePagination() {
       //           { itemName: "Scrollable Tab" },
       //         ],
       //       },
+    ],
+  },
+
+  // ─── OVERLAY ─────────────────────────────────────────────
+  {
+    category: "Overlay",
+    icon: "layers",
+    description:
+      "Modals, sheets, drawers, popovers, toasts, tooltips, and menus that layer above the main interface.",
+    tags: ["overlay", "popup", "modal", "floating", "portal"],
+    subcategories: [
+      {
+        name: "Context Menu",
+        tags: ["context-menu", "right-click", "menu", "overlay"],
+        description:
+          "Context menu primitive with 8 structural reveal animations — panel clip-path wipe plus staggered row reveals via wipe, typewriter, shimmer, stroke, scanline, and cascade. No scale, blur, flip, fade, slide, or elastic.",
+        items: [
+          { itemName: "Default Context Menu" },
+          { itemName: "Grouped Context Menu" },
+          { itemName: "Nested Context Menu" },
+        ],
+        usage: `import {
+          ContextMenu,
+          ContextMenuItem,
+          ContextMenuContent,
+          ContextMenuTrigger,
+          ContextMenuSeparator,
+        } from "./index";
+        
+        <ContextMenu>
+          <ContextMenuTrigger>Right-click here</ContextMenuTrigger>
+          <ContextMenuContent>
+            <ContextMenuItem>Open</ContextMenuItem>
+            <ContextMenuItem>New</ContextMenuItem>
+            <ContextMenuSeparator />
+            <ContextMenuItem destructive>Delete</ContextMenuItem>
+          </ContextMenuContent>
+        </ContextMenu>`,
+        props: [
+          {
+            name: "onOpenChange",
+            type: "(open: boolean) => void",
+            description: "Called when the root menu opens or closes.",
+            example: "onOpenChange={setOpen}",
+          },
+          {
+            name: "asChild",
+            type: "boolean",
+            default: "false",
+            description: "Uses the trigger's child element as its root.",
+            example: "asChild",
+          },
+          {
+            name: "align",
+            type: '"start" | "center" | "end"',
+            default: 'Content: inherited; SubContent: "start"',
+            description: "Sets popup alignment.",
+            example: 'align="start"',
+          },
+          {
+            name: "side",
+            type: '"top" | "right" | "bottom" | "left"',
+            default: 'Content: inherited; SubContent: "right"',
+            description: "Sets the preferred popup side.",
+            example: 'side="right"',
+          },
+          {
+            name: "sideOffset",
+            type: "number",
+            default: "Content: 4; SubContent: 2",
+            description: "Sets the popup offset in pixels.",
+            example: "sideOffset={8}",
+          },
+          {
+            name: "collisionPadding",
+            type: "number",
+            default: "12",
+            description: "Sets popup collision padding in pixels.",
+            example: "collisionPadding={16}",
+          },
+          {
+            name: "container",
+            type: 'React.ComponentProps<typeof BaseContextMenu.Portal>["container"]',
+            description: "Sets the portal container for popup content.",
+            example: "container={containerRef}",
+          },
+          {
+            name: "inset",
+            type: "boolean",
+            description:
+              "Adds left padding to items, labels, and submenu triggers.",
+            example: "inset",
+          },
+          {
+            name: "destructive",
+            type: "boolean",
+            description: "Applies destructive styling to ContextMenuItem.",
+            example: "destructive",
+          },
+          {
+            name: "className",
+            type: "string",
+            description: "Adds CSS classes to supported components.",
+            example: 'className="rounded-xl"',
+          },
+          {
+            name: "children",
+            type: "React.ReactNode",
+            description: "Content rendered inside supported components.",
+            example: "<ContextMenuItem>Open</ContextMenuItem>",
+          },
+        ],
+        moreExamples: ["File Context Menu"],
+      },
+      {
+        name: "Dialog",
+        newItem: true,
+        thumbnail: "dialog",
+        tags: [
+          "dialog",
+          "overlay",
+          "confirmation",
+          "form-dialog",
+          "fullscreen",
+          "scrollable",
+        ],
+        description:
+          "Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.",
+        items: [
+          { itemName: "Blur Dialog" },
+          { itemName: "No Blur Dialog" },
+          { itemName: "Motion Disabled Dialog" },
+          { itemName: "Confirmation Dialog" },
+          { itemName: "Destructive Dialog" },
+          { itemName: "Edit Form Dialog" },
+          { itemName: "Scrollable Dialog" },
+          { itemName: "Fullscreen Dialog" },
+          { itemName: "Controlled Dialog" },
+          { itemName: "Consent Dialog" },
+          { itemName: "Nested Dialog" },
+        ],
+        usage: `import {
+Dialog,
+DialogBody,
+DialogClose,
+DialogTitle,
+DialogHeader,
+DialogFooter,
+DialogContent,
+DialogTrigger,
+DialogDescription,
+} from "@/components/venumity/overlays/dialog";
+
+export function Dialog() {
+  return (
+    <Dialog>
+      <DialogTrigger asChild>
+        <button type="button">Open Dialog</button>
+      </DialogTrigger>
+      <DialogContent>
+        <DialogHeader blurIndex={0}>
+          <DialogTitle>Dialog Title</DialogTitle>
+          <DialogDescription>Dialog description copy.</DialogDescription>
+        </DialogHeader>
+        <DialogBody blurIndex={1}>Dialog body content.</DialogBody>
+        <DialogFooter blurIndex={2}>
+          <DialogClose asChild>
+            <button type="button">Close</button>
+          </DialogClose>
+        </DialogFooter>
+      </DialogContent>
+    </Dialog>
+  );
+}`,
+        props: [
+          {
+            name: "open",
+            type: "boolean",
+            required: false,
+            description: "Controls the open state of the dialog.",
+          },
+          {
+            name: "defaultOpen",
+            type: "boolean",
+            default: "false",
+            required: false,
+            description: "Initial open state when uncontrolled.",
+          },
+          {
+            name: "onOpenChange",
+            type: "(open: boolean) => void",
+            required: false,
+            description: "Callback fired when the dialog opens or closes.",
+          },
+          {
+            name: "animated",
+            type: "boolean",
+            default: "true",
+            required: false,
+            description:
+              "Enables layered outer/inner motion shells and entrance animation.",
+          },
+          {
+            name: "staggerBlur",
+            type: "boolean",
+            default: "true",
+            required: false,
+            description:
+              "Enables sequential blur-to-sharp reveal on headers, bodies, footers, and items.",
+          },
+          {
+            name: "variant",
+            type: '"default" | "confirmation" | "form" | "fullscreen" | "scrollable"',
+            default: '"default"',
+            required: false,
+            description:
+              "Layout sizing and scroll behavior applied to DialogContent.",
+          },
+          {
+            name: "showClose",
+            type: "boolean",
+            default: "true",
+            required: false,
+            description:
+              "Shows or hides the top-right close button inside DialogContent.",
+          },
+        ],
+      },
+      {
+        name: "Drawer",
+        newItem: true,
+        tags: [
+          "drawer",
+          "mobile",
+          "bottom-sheet",
+          "overlay",
+          "side-panel",
+          "fullscreen",
+          "gesture",
+        ],
+        description:
+          "Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.",
+        items: [
+          { itemName: "Bottom Drawer" },
+          { itemName: "Top Drawer" },
+          { itemName: "Left Drawer" },
+          { itemName: "Right Drawer" },
+          { itemName: "Scrollable Drawer" },
+          { itemName: "Action Drawer" },
+          { itemName: "Instant Drawer" },
+          { itemName: "Fullscreen Drawer" },
+        ],
+        usage: `import {
+Drawer,
+DrawerBody,
+DrawerClose,
+DrawerContent,
+DrawerFooter,
+DrawerTrigger,
+} from "@/components/venumity/overlay/drawer";
+import { Button } from "@/components/venumity/actions/button";
+      
+export function Example() {
+  return (
+    <Drawer side="bottom">
+      <DrawerTrigger asChild>
+        <Button variant="outline">Open Drawer</Button>
+      </DrawerTrigger>
+      <DrawerContent
+        title="Release Notes"
+        description="Review deployment readiness before publishing."
+      >
+        <DrawerBody>
+          All 31 overlay and layout primitives passed automated checks.
+        </DrawerBody>
+        <DrawerFooter>
+          <DrawerClose asChild>
+            <Button>Done</Button>
+          </DrawerClose>
+        </DrawerFooter>
+      </DrawerContent>
+    </Drawer>
+  );
+}`,
+        props: [
+          {
+            name: "side",
+            type: '"bottom" | "top" | "left" | "right" | "fullscreen"',
+            default: '"bottom"',
+            description:
+              "Viewport edge or fullscreen container where the drawer anchors and animates from.",
+          },
+          {
+            name: "swipeDirection",
+            type: '"up" | "down" | "left" | "right"',
+            default: "Derived from side",
+            description:
+              "Overrides the directional swipe axis used by Base UI gesture tracking.",
+          },
+          {
+            name: "animated",
+            type: "boolean",
+            default: "true",
+            description:
+              "Enables layered Framer Motion outer shell and inner panel entrance transitions.",
+          },
+          {
+            name: "staggerBlur",
+            type: "boolean",
+            default: "true",
+            description:
+              "Applies sequential blur(10px) reveal animations across DrawerHeader, DrawerBody, DrawerFooter, and DrawerBlurItem.",
+          },
+          {
+            name: "snapPoints",
+            type: "(number | string)[]",
+            default: "undefined",
+            description:
+              "Optional height snap points supported when side is set to bottom or top.",
+          },
+          {
+            name: "modal",
+            type: "boolean",
+            default: "true",
+            description:
+              "Locks outside pointer interaction and traps focus within the active drawer.",
+          },
+          {
+            name: "showHandle",
+            type: "boolean",
+            default: "true",
+            description:
+              "Displays the interactive pointer-drag grab handle on bottom and top drawers (DrawerContent prop).",
+          },
+          {
+            name: "showClose",
+            type: "boolean",
+            default: "true",
+            description:
+              "Renders the top-right dismiss button inside DrawerContent.",
+          },
+        ],
+      },
+      // {
+      //   name: "Popover",
+      //   tags: ["popover", "floating", "anchor", "overlay", "menu"],
+      //   description:
+      //     "Popover primitive for anchored floating panels with collision-aware positioning, focus management, and structural reveal animations — no scale, blur, flip, or elastic.",
+      //   items: [],
+      //   usage: ``,
+      //   props: [],
+      // },
+      {
+        name: "Sheet",
+        newItem: true,
+        thumbnail: "top-sheet",
+        tags: [
+          "sheet",
+          "slide-over",
+          "panel",
+          "side-panel",
+          "drawer",
+          "blur",
+          "persistent",
+        ],
+        description:
+          "Sheet primitive built on Base UI Dialog and Framer Motion for left, right, top, and bottom slide-over panels with focus trapping, backdrop dismissal or persistent lock, and staggered blur reveal animations.",
+        items: [
+          { itemName: "Left Sheet" },
+          { itemName: "Right Sheet" },
+          { itemName: "Top Sheet" },
+          { itemName: "Bottom Sheet" },
+          { itemName: "Persistent Sheet" },
+          { itemName: "Controlled Sheet" },
+        ],
+        usage: `import {
+  Sheet,
+  SheetTrigger,
+  SheetContent,
+  SheetHeader,
+  SheetTitle,
+  SheetDescription,
+  SheetScrollBody,
+  SheetSection,
+  SheetBlurItem,
+  SheetInset,
+  SheetFooter,
+  SheetClose,
+} from "./index";
+
+export function ExampleSheet() {
+  return (
+    <Sheet persistent={false}>
+      <SheetTrigger asChild>
+        <button type="button">Open Sheet</button>
+      </SheetTrigger>
+      <SheetContent side="right" staggerBlur>
+        <SheetHeader>
+          <SheetTitle>Sheet Title</SheetTitle>
+          <SheetDescription>Supporting panel description.</SheetDescription>
+        </SheetHeader>
+        <SheetScrollBody>
+          <SheetSection label="Section" blurIndex={0}>
+            <SheetBlurItem index={0}>
+              <SheetInset>Sheet content item</SheetInset>
+            </SheetBlurItem>
+          </SheetSection>
+        </SheetScrollBody>
+        <SheetFooter>
+          <SheetClose asChild>
+            <button type="button">Close</button>
+          </SheetClose>
+        </SheetFooter>
+      </SheetContent>
+    </Sheet>
+  );
+}`,
+        props: [
+          {
+            name: "side",
+            type: '"left" | "right" | "top" | "bottom"',
+            default: '"right"',
+            description: "Edge anchor and slide direction for SheetContent.",
+          },
+          {
+            name: "persistent",
+            type: "boolean",
+            default: "false",
+            description:
+              "Disables outside backdrop pointer dismissal on the Sheet root.",
+          },
+          {
+            name: "staggerBlur",
+            type: "boolean",
+            default: "true",
+            description:
+              "Enables staggered blur, fade, and vertical motion on sheet items.",
+          },
+          {
+            name: "showClose",
+            type: "boolean",
+            default: "true",
+            description:
+              "Toggles the top-right close button inside SheetContent.",
+          },
+          {
+            name: "asChild",
+            type: "boolean",
+            default: "false",
+            description:
+              "Forwards trigger/close behavior to a child element via Base UI render.",
+          },
+        ],
+      },
+      // {
+      //   name: "Toast",
+      //   tags: ["toast", "notification", "snackbar", "status", "queue"],
+      //   description:
+      //     "Toast primitive with stacked queueing, timeout, swipe-to-dismiss, tones, action buttons, and structural reveal animations — no scale, blur, flip, or elastic.",
+      //   items: [],
+      //   usage: ``,
+      //   props: [],
+      // },
+      // {
+      //   name: "Tooltip",
+      //   tags: ["tooltip", "hint", "hover", "floating", "label"],
+      //   description:
+      //     "Tooltip primitive for small contextual hints on hover or focus, with collision-aware positioning, delay groups, and structural reveal animations — no scale, blur, flip, or elastic.",
+      //   items: [],
+      //   usage: ``,
+      //   props: [],
+      // },
+    ],
+  },
+
+  // ─── TYPOGRAPHY ──────────────────────────────────────────
+  {
+    category: "Typography",
+    icon: "type",
+    description:
+      "Headings, paragraphs, labels, code snippets, and blockquotes.",
+    tags: ["typography", "text"],
+    subcategories: [
+      {
+        name: "Blockquote",
+        tags: [
+          "blockquote",
+          "quote",
+          "testimonial",
+          "pull-quote",
+          "typography",
+        ],
+        description:
+          "Blockquote primitive with 7 variants (default, bordered, card, pull, testimonial, verse, highlight), 4 sizes, 5 tones, avatar + rating support, and a BlockquoteList helper for grids. 6 structural animations — stroke draw, underline, shimmer, scanline, corner, none.",
+        items: [
+          { itemName: "Verse Blockquote" },
+          { itemName: "Pull Quote" },
+          { itemName: "Tone Quote" },
+          { itemName: "Card Blockquote" },
+          { itemName: "Shiny Quote" },
+          { itemName: "Testimonial Blockquote" },
+        ],
+        usage: `import { Blockquote } from "./index";
+      
+<Blockquote
+  variant="card"
+  animation="shiny"
+  className="w-xl"
+  cite="✨ Buddha"
+  quote="An idea that is developed and put into action is more important than an idea that exists only as an idea."
+/>`,
+        props: [
+          {
+            name: "variant",
+            type: '"default" | "with-icons" | "expandable" | "dropdown" | "custom-separator"',
+            default: '"default"',
+            description: "Sets the Breadcrumb layout and separator behavior.",
+            example: 'variant="with-icons"',
+          },
+          {
+            name: "separator",
+            type: "React.ReactNode",
+            default: "Variant-specific icon or arrow",
+            description: "Custom separator between breadcrumb items.",
+            example: "separator={<span>→</span>}",
+          },
+          {
+            name: "maxItems",
+            type: "number",
+            default: "3",
+            description:
+              "Maximum visible items before collapsing. Minimum is 3.",
+            example: "maxItems={4}",
+          },
+          {
+            name: "underline",
+            type: '"none" | "slide" | "center" | "dot" | "dashed" | "double" | "pulse" | "grow-up" | "ink-fill"',
+            default: '"slide"',
+            description: "Sets the hover underline animation for links.",
+            example: 'underline="center"',
+          },
+          {
+            name: "href",
+            type: "string",
+            description: "BreadcrumbItem link URL. Omit for a non-link item.",
+            example: 'href="/dashboard"',
+          },
+          {
+            name: "icon",
+            type: "React.ReactNode",
+            description: "Icon shown when Breadcrumb variant is with-icons.",
+            example: 'icon={<Home className="size-3.5" />}',
+          },
+          {
+            name: "isCurrentPage",
+            type: "boolean",
+            default: "false",
+            description: "Marks the current BreadcrumbItem.",
+            example: "isCurrentPage",
+          },
+          {
+            name: "className",
+            type: "string",
+            description: "Adds CSS classes to the component.",
+            example: 'className="text-sm"',
+          },
+          {
+            name: "children",
+            type: "React.ReactNode",
+            description: "Breadcrumb items or item content.",
+            example: "<BreadcrumbItem>Home</BreadcrumbItem>",
+          },
+        ],
+      },
     ],
   },
 ]);
