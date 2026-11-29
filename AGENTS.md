@@ -18,11 +18,11 @@ Venumity UI is an **MIT-licensed, open-source React component library** built wi
 **GitHub:** https://github.com/thevinayakgore/ui.venumity
 **Author:** Vinayak Gore (https://github.com/thevinayakgore)
 **License:** MIT
-**Last updated:** 2026-11-28
+**Last updated:** 2026-11-29
 **Total components:** 31
-**Total primitives:** 144
+**Total primitives:** 169
 **Total categories:** 7
-**Total thumbnails:** 104
+**Total thumbnails:** 132
 
 ---
 
@@ -74,10 +74,11 @@ The CLI auto-detects your Next.js project, initializes shadcn/ui if needed, and 
 - **Charts** — 18 primitives
 - **Data Display** — 43 primitives
 - **Feedback** — 11 primitives
-- **Forms** — 7 primitives
+- **Forms** — 4 primitives
 - **Layouts** — 20 primitives
 - **Media** — 10 primitives
 - **Navigations** — 21 primitives
+- **Overlay** — 28 primitives
 - **Typography** — 6 primitives
 
 ---
@@ -660,26 +661,6 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 - **Thumbnail page:** https://ui.venumity.com/thumbnails/stacked-bar-chart
 - **Tags:** bar, chart, comparison, categorical
 
-#### Standard Pie Chart
-- **Slug:** `standard-pie-chart`
-- **Subcategory:** Pie Chart
-- **Description:** Interactive pie and donut chart for visualizing proportional breakdowns and interactive slices.
-- **Docs:** https://ui.venumity.com/primitives/charts/pie-chart/standard-pie-chart
-- **Preview:** https://ui.venumity.com/preview/charts/pie-chart/standard-pie-chart
-- **Thumbnail:** https://ui.venumity.com/thumbnails/donut-pie-chart.webp
-- **Thumbnail page:** https://ui.venumity.com/thumbnails/standard-pie-chart
-- **Tags:** pie, donut, chart, proportion
-
-#### Donut Pie Chart
-- **Slug:** `donut-pie-chart`
-- **Subcategory:** Pie Chart
-- **Description:** Interactive pie and donut chart for visualizing proportional breakdowns and interactive slices.
-- **Docs:** https://ui.venumity.com/primitives/charts/pie-chart/donut-pie-chart
-- **Preview:** https://ui.venumity.com/preview/charts/pie-chart/donut-pie-chart
-- **Thumbnail:** https://ui.venumity.com/thumbnails/donut-pie-chart.webp
-- **Thumbnail page:** https://ui.venumity.com/thumbnails/donut-pie-chart
-- **Tags:** pie, donut, chart, proportion
-
 #### Natural Line Chart
 - **Slug:** `natural-line-chart`
 - **Subcategory:** Line Chart
@@ -739,6 +720,26 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 - **Thumbnail:** https://ui.venumity.com/thumbnails/line-chart.webp
 - **Thumbnail page:** https://ui.venumity.com/thumbnails/label-line-chart
 - **Tags:** line, chart, trend, time-series
+
+#### Standard Pie Chart
+- **Slug:** `standard-pie-chart`
+- **Subcategory:** Pie Chart
+- **Description:** Interactive pie and donut chart for visualizing proportional breakdowns and interactive slices.
+- **Docs:** https://ui.venumity.com/primitives/charts/pie-chart/standard-pie-chart
+- **Preview:** https://ui.venumity.com/preview/charts/pie-chart/standard-pie-chart
+- **Thumbnail:** https://ui.venumity.com/thumbnails/donut-pie-chart.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/standard-pie-chart
+- **Tags:** pie, donut, chart, proportion
+
+#### Donut Pie Chart
+- **Slug:** `donut-pie-chart`
+- **Subcategory:** Pie Chart
+- **Description:** Interactive pie and donut chart for visualizing proportional breakdowns and interactive slices.
+- **Docs:** https://ui.venumity.com/primitives/charts/pie-chart/donut-pie-chart
+- **Preview:** https://ui.venumity.com/preview/charts/pie-chart/donut-pie-chart
+- **Thumbnail:** https://ui.venumity.com/thumbnails/donut-pie-chart.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/donut-pie-chart
+- **Tags:** pie, donut, chart, proportion
 
 ### Data Display
 
@@ -1105,7 +1106,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Sortable Table
 - **Slug:** `sortable-table`
 - **Subcategory:** Table
-- **Description:** Composable React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.
+- **Description:** React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.
 - **Docs:** https://ui.venumity.com/primitives/data-display/table/sortable-table
 - **Preview:** https://ui.venumity.com/preview/data-display/table/sortable-table
 - **Thumbnail:** https://ui.venumity.com/thumbnails/filterable-table.webp
@@ -1115,7 +1116,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Selectable Table
 - **Slug:** `selectable-table`
 - **Subcategory:** Table
-- **Description:** Composable React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.
+- **Description:** React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.
 - **Docs:** https://ui.venumity.com/primitives/data-display/table/selectable-table
 - **Preview:** https://ui.venumity.com/preview/data-display/table/selectable-table
 - **Thumbnail:** https://ui.venumity.com/thumbnails/filterable-table.webp
@@ -1125,7 +1126,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Expandable Table
 - **Slug:** `expandable-table`
 - **Subcategory:** Table
-- **Description:** Composable React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.
+- **Description:** React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.
 - **Docs:** https://ui.venumity.com/primitives/data-display/table/expandable-table
 - **Preview:** https://ui.venumity.com/preview/data-display/table/expandable-table
 - **Thumbnail:** https://ui.venumity.com/thumbnails/filterable-table.webp
@@ -1135,7 +1136,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Editable Table
 - **Slug:** `editable-table`
 - **Subcategory:** Table
-- **Description:** Composable React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.
+- **Description:** React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.
 - **Docs:** https://ui.venumity.com/primitives/data-display/table/editable-table
 - **Preview:** https://ui.venumity.com/preview/data-display/table/editable-table
 - **Thumbnail:** https://ui.venumity.com/thumbnails/filterable-table.webp
@@ -1145,7 +1146,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Filterable Table
 - **Slug:** `filterable-table`
 - **Subcategory:** Table
-- **Description:** Composable React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.
+- **Description:** React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.
 - **Docs:** https://ui.venumity.com/primitives/data-display/table/filterable-table
 - **Preview:** https://ui.venumity.com/preview/data-display/table/filterable-table
 - **Thumbnail:** https://ui.venumity.com/thumbnails/filterable-table.webp
@@ -1155,7 +1156,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Paginated Table
 - **Slug:** `paginated-table`
 - **Subcategory:** Table
-- **Description:** Composable React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.
+- **Description:** React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.
 - **Docs:** https://ui.venumity.com/primitives/data-display/table/paginated-table
 - **Preview:** https://ui.venumity.com/preview/data-display/table/paginated-table
 - **Thumbnail:** https://ui.venumity.com/thumbnails/filterable-table.webp
@@ -1165,7 +1166,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Footer Table
 - **Slug:** `footer-table`
 - **Subcategory:** Table
-- **Description:** Composable React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.
+- **Description:** React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.
 - **Docs:** https://ui.venumity.com/primitives/data-display/table/footer-table
 - **Preview:** https://ui.venumity.com/preview/data-display/table/footer-table
 - **Thumbnail:** https://ui.venumity.com/thumbnails/filterable-table.webp
@@ -1326,36 +1327,6 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 - **Thumbnail page:** https://ui.venumity.com/thumbnails/animated-dialog-command
 - **Tags:** command, palette, search, cmdk, spotlight
 
-#### Default Context Menu
-- **Slug:** `default-context-menu`
-- **Subcategory:** Context Menu
-- **Description:** Context menu primitive with 8 structural reveal animations — panel clip-path wipe plus staggered row reveals via wipe, typewriter, shimmer, stroke, scanline, and cascade. No scale, blur, flip, fade, slide, or elastic.
-- **Docs:** https://ui.venumity.com/primitives/forms/context-menu/default-context-menu
-- **Preview:** https://ui.venumity.com/preview/forms/context-menu/default-context-menu
-- **Thumbnail:** https://ui.venumity.com/thumbnails/context-menu.webp
-- **Thumbnail page:** https://ui.venumity.com/thumbnails/default-context-menu
-- **Tags:** context-menu, right-click, menu, overlay
-
-#### Grouped Context Menu
-- **Slug:** `grouped-context-menu`
-- **Subcategory:** Context Menu
-- **Description:** Context menu primitive with 8 structural reveal animations — panel clip-path wipe plus staggered row reveals via wipe, typewriter, shimmer, stroke, scanline, and cascade. No scale, blur, flip, fade, slide, or elastic.
-- **Docs:** https://ui.venumity.com/primitives/forms/context-menu/grouped-context-menu
-- **Preview:** https://ui.venumity.com/preview/forms/context-menu/grouped-context-menu
-- **Thumbnail:** https://ui.venumity.com/thumbnails/context-menu.webp
-- **Thumbnail page:** https://ui.venumity.com/thumbnails/grouped-context-menu
-- **Tags:** context-menu, right-click, menu, overlay
-
-#### Nested Context Menu
-- **Slug:** `nested-context-menu`
-- **Subcategory:** Context Menu
-- **Description:** Context menu primitive with 8 structural reveal animations — panel clip-path wipe plus staggered row reveals via wipe, typewriter, shimmer, stroke, scanline, and cascade. No scale, blur, flip, fade, slide, or elastic.
-- **Docs:** https://ui.venumity.com/primitives/forms/context-menu/nested-context-menu
-- **Preview:** https://ui.venumity.com/preview/forms/context-menu/nested-context-menu
-- **Thumbnail:** https://ui.venumity.com/thumbnails/context-menu.webp
-- **Thumbnail page:** https://ui.venumity.com/thumbnails/nested-context-menu
-- **Tags:** context-menu, right-click, menu, overlay
-
 ### Layouts
 
 #### Inbuilt Aspect Ratio
@@ -1421,7 +1392,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Media Card
 - **Slug:** `media-card`
 - **Subcategory:** Card
-- **Description:** Composable card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.
+- **Description:** Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.
 - **Docs:** https://ui.venumity.com/primitives/layouts/card/media-card
 - **Preview:** https://ui.venumity.com/preview/layouts/card/media-card
 - **Thumbnail:** https://ui.venumity.com/thumbnails/card.webp
@@ -1431,7 +1402,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Action Card
 - **Slug:** `action-card`
 - **Subcategory:** Card
-- **Description:** Composable card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.
+- **Description:** Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.
 - **Docs:** https://ui.venumity.com/primitives/layouts/card/action-card
 - **Preview:** https://ui.venumity.com/preview/layouts/card/action-card
 - **Thumbnail:** https://ui.venumity.com/thumbnails/card.webp
@@ -1441,7 +1412,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Stats Card
 - **Slug:** `stats-card`
 - **Subcategory:** Card
-- **Description:** Composable card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.
+- **Description:** Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.
 - **Docs:** https://ui.venumity.com/primitives/layouts/card/stats-card
 - **Preview:** https://ui.venumity.com/preview/layouts/card/stats-card
 - **Thumbnail:** https://ui.venumity.com/thumbnails/card.webp
@@ -1451,7 +1422,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Notification Card
 - **Slug:** `notification-card`
 - **Subcategory:** Card
-- **Description:** Composable card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.
+- **Description:** Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.
 - **Docs:** https://ui.venumity.com/primitives/layouts/card/notification-card
 - **Preview:** https://ui.venumity.com/preview/layouts/card/notification-card
 - **Thumbnail:** https://ui.venumity.com/thumbnails/card.webp
@@ -1461,7 +1432,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Settings Card
 - **Slug:** `settings-card`
 - **Subcategory:** Card
-- **Description:** Composable card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.
+- **Description:** Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.
 - **Docs:** https://ui.venumity.com/primitives/layouts/card/settings-card
 - **Preview:** https://ui.venumity.com/preview/layouts/card/settings-card
 - **Thumbnail:** https://ui.venumity.com/thumbnails/card.webp
@@ -1471,7 +1442,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Product Card
 - **Slug:** `product-card`
 - **Subcategory:** Card
-- **Description:** Composable card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.
+- **Description:** Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.
 - **Docs:** https://ui.venumity.com/primitives/layouts/card/product-card
 - **Preview:** https://ui.venumity.com/preview/layouts/card/product-card
 - **Thumbnail:** https://ui.venumity.com/thumbnails/card.webp
@@ -1481,7 +1452,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Update Card
 - **Slug:** `update-card`
 - **Subcategory:** Card
-- **Description:** Composable card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.
+- **Description:** Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.
 - **Docs:** https://ui.venumity.com/primitives/layouts/card/update-card
 - **Preview:** https://ui.venumity.com/preview/layouts/card/update-card
 - **Thumbnail:** https://ui.venumity.com/thumbnails/card.webp
@@ -1491,7 +1462,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Overview Card
 - **Slug:** `overview-card`
 - **Subcategory:** Card
-- **Description:** Composable card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.
+- **Description:** Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.
 - **Docs:** https://ui.venumity.com/primitives/layouts/card/overview-card
 - **Preview:** https://ui.venumity.com/preview/layouts/card/overview-card
 - **Thumbnail:** https://ui.venumity.com/thumbnails/card.webp
@@ -1501,7 +1472,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Default Carousel
 - **Slug:** `default-carousel`
 - **Subcategory:** Carousel
-- **Description:** Composable carousel primitive with directional slide motion, optional drag/swipe gestures, keyboard roving navigation, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.
+- **Description:** Carousel primitive with directional slide motion, optional drag/swipe gestures, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.
 - **Docs:** https://ui.venumity.com/primitives/layouts/carousel/default-carousel
 - **Preview:** https://ui.venumity.com/preview/layouts/carousel/default-carousel
 - **Thumbnail:** https://ui.venumity.com/thumbnails/carousel.webp
@@ -1511,7 +1482,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Autoplay Carousel
 - **Slug:** `autoplay-carousel`
 - **Subcategory:** Carousel
-- **Description:** Composable carousel primitive with directional slide motion, optional drag/swipe gestures, keyboard roving navigation, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.
+- **Description:** Carousel primitive with directional slide motion, optional drag/swipe gestures, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.
 - **Docs:** https://ui.venumity.com/primitives/layouts/carousel/autoplay-carousel
 - **Preview:** https://ui.venumity.com/preview/layouts/carousel/autoplay-carousel
 - **Thumbnail:** https://ui.venumity.com/thumbnails/carousel.webp
@@ -1521,7 +1492,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Thumbnails Carousel
 - **Slug:** `thumbnails-carousel`
 - **Subcategory:** Carousel
-- **Description:** Composable carousel primitive with directional slide motion, optional drag/swipe gestures, keyboard roving navigation, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.
+- **Description:** Carousel primitive with directional slide motion, optional drag/swipe gestures, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.
 - **Docs:** https://ui.venumity.com/primitives/layouts/carousel/thumbnails-carousel
 - **Preview:** https://ui.venumity.com/preview/layouts/carousel/thumbnails-carousel
 - **Thumbnail:** https://ui.venumity.com/thumbnails/carousel.webp
@@ -1531,7 +1502,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Vertical Carousel
 - **Slug:** `vertical-carousel`
 - **Subcategory:** Carousel
-- **Description:** Composable carousel primitive with directional slide motion, optional drag/swipe gestures, keyboard roving navigation, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.
+- **Description:** Carousel primitive with directional slide motion, optional drag/swipe gestures, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.
 - **Docs:** https://ui.venumity.com/primitives/layouts/carousel/vertical-carousel
 - **Preview:** https://ui.venumity.com/preview/layouts/carousel/vertical-carousel
 - **Thumbnail:** https://ui.venumity.com/thumbnails/carousel.webp
@@ -1541,7 +1512,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Split Showcase Carousel
 - **Slug:** `split-showcase-carousel`
 - **Subcategory:** Carousel
-- **Description:** Composable carousel primitive with directional slide motion, optional drag/swipe gestures, keyboard roving navigation, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.
+- **Description:** Carousel primitive with directional slide motion, optional drag/swipe gestures, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.
 - **Docs:** https://ui.venumity.com/primitives/layouts/carousel/split-showcase-carousel
 - **Preview:** https://ui.venumity.com/preview/layouts/carousel/split-showcase-carousel
 - **Thumbnail:** https://ui.venumity.com/thumbnails/carousel.webp
@@ -1551,7 +1522,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Compact Counter Carousel
 - **Slug:** `compact-counter-carousel`
 - **Subcategory:** Carousel
-- **Description:** Composable carousel primitive with directional slide motion, optional drag/swipe gestures, keyboard roving navigation, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.
+- **Description:** Carousel primitive with directional slide motion, optional drag/swipe gestures, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.
 - **Docs:** https://ui.venumity.com/primitives/layouts/carousel/compact-counter-carousel
 - **Preview:** https://ui.venumity.com/preview/layouts/carousel/compact-counter-carousel
 - **Thumbnail:** https://ui.venumity.com/thumbnails/carousel.webp
@@ -1559,56 +1530,6 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 - **Tags:** carousel, slider, autoplay, thumbnails, vertical, motion, drag, swipe
 
 ### Media
-
-#### Default Video
-- **Slug:** `default-video`
-- **Subcategory:** Video
-- **Description:** Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.
-- **Docs:** https://ui.venumity.com/primitives/media/video/default-video
-- **Preview:** https://ui.venumity.com/preview/media/video/default-video
-- **Thumbnail:** https://ui.venumity.com/thumbnails/video.webp
-- **Thumbnail page:** https://ui.venumity.com/thumbnails/default-video
-- **Tags:** video, player, media, fullscreen
-
-#### Minimal Video
-- **Slug:** `minimal-video`
-- **Subcategory:** Video
-- **Description:** Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.
-- **Docs:** https://ui.venumity.com/primitives/media/video/minimal-video
-- **Preview:** https://ui.venumity.com/preview/media/video/minimal-video
-- **Thumbnail:** https://ui.venumity.com/thumbnails/video.webp
-- **Thumbnail page:** https://ui.venumity.com/thumbnails/minimal-video
-- **Tags:** video, player, media, fullscreen
-
-#### Compact Video
-- **Slug:** `compact-video`
-- **Subcategory:** Video
-- **Description:** Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.
-- **Docs:** https://ui.venumity.com/primitives/media/video/compact-video
-- **Preview:** https://ui.venumity.com/preview/media/video/compact-video
-- **Thumbnail:** https://ui.venumity.com/thumbnails/video.webp
-- **Thumbnail page:** https://ui.venumity.com/thumbnails/compact-video
-- **Tags:** video, player, media, fullscreen
-
-#### Theater Video
-- **Slug:** `theater-video`
-- **Subcategory:** Video
-- **Description:** Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.
-- **Docs:** https://ui.venumity.com/primitives/media/video/theater-video
-- **Preview:** https://ui.venumity.com/preview/media/video/theater-video
-- **Thumbnail:** https://ui.venumity.com/thumbnails/video.webp
-- **Thumbnail page:** https://ui.venumity.com/thumbnails/theater-video
-- **Tags:** video, player, media, fullscreen
-
-#### Hero Video
-- **Slug:** `hero-video`
-- **Subcategory:** Video
-- **Description:** Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.
-- **Docs:** https://ui.venumity.com/primitives/media/video/hero-video
-- **Preview:** https://ui.venumity.com/preview/media/video/hero-video
-- **Thumbnail:** https://ui.venumity.com/thumbnails/video.webp
-- **Thumbnail page:** https://ui.venumity.com/thumbnails/hero-video
-- **Tags:** video, player, media, fullscreen
 
 #### Audio Player
 - **Slug:** `audio-player`
@@ -1659,6 +1580,56 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 - **Thumbnail:** https://ui.venumity.com/thumbnails/audio.webp
 - **Thumbnail page:** https://ui.venumity.com/thumbnails/podcast-audio
 - **Tags:** audio, player, music, podcast, waveform
+
+#### Default Video
+- **Slug:** `default-video`
+- **Subcategory:** Video
+- **Description:** Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.
+- **Docs:** https://ui.venumity.com/primitives/media/video/default-video
+- **Preview:** https://ui.venumity.com/preview/media/video/default-video
+- **Thumbnail:** https://ui.venumity.com/thumbnails/video.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/default-video
+- **Tags:** video, player, media, fullscreen
+
+#### Minimal Video
+- **Slug:** `minimal-video`
+- **Subcategory:** Video
+- **Description:** Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.
+- **Docs:** https://ui.venumity.com/primitives/media/video/minimal-video
+- **Preview:** https://ui.venumity.com/preview/media/video/minimal-video
+- **Thumbnail:** https://ui.venumity.com/thumbnails/video.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/minimal-video
+- **Tags:** video, player, media, fullscreen
+
+#### Compact Video
+- **Slug:** `compact-video`
+- **Subcategory:** Video
+- **Description:** Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.
+- **Docs:** https://ui.venumity.com/primitives/media/video/compact-video
+- **Preview:** https://ui.venumity.com/preview/media/video/compact-video
+- **Thumbnail:** https://ui.venumity.com/thumbnails/video.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/compact-video
+- **Tags:** video, player, media, fullscreen
+
+#### Theater Video
+- **Slug:** `theater-video`
+- **Subcategory:** Video
+- **Description:** Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.
+- **Docs:** https://ui.venumity.com/primitives/media/video/theater-video
+- **Preview:** https://ui.venumity.com/preview/media/video/theater-video
+- **Thumbnail:** https://ui.venumity.com/thumbnails/video.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/theater-video
+- **Tags:** video, player, media, fullscreen
+
+#### Hero Video
+- **Slug:** `hero-video`
+- **Subcategory:** Video
+- **Description:** Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.
+- **Docs:** https://ui.venumity.com/primitives/media/video/hero-video
+- **Preview:** https://ui.venumity.com/preview/media/video/hero-video
+- **Thumbnail:** https://ui.venumity.com/thumbnails/video.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/hero-video
+- **Tags:** video, player, media, fullscreen
 
 ### Navigations
 
@@ -1725,7 +1696,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Compact Pagination
 - **Slug:** `compact-pagination`
 - **Subcategory:** Pagination
-- **Description:** Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
+- **Description:** Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination/compact-pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/compact-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1735,7 +1706,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Boundary Jump Pagination
 - **Slug:** `boundary-jump-pagination`
 - **Subcategory:** Pagination
-- **Description:** Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
+- **Description:** Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination/boundary-jump-pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/boundary-jump-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1745,7 +1716,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Max Num Pagination
 - **Slug:** `max-num-pagination`
 - **Subcategory:** Pagination
-- **Description:** Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
+- **Description:** Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination/max-num-pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/max-num-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1755,7 +1726,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Named Pagination
 - **Slug:** `named-pagination`
 - **Subcategory:** Pagination
-- **Description:** Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
+- **Description:** Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination/named-pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/named-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1765,7 +1736,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Progress Pagination
 - **Slug:** `progress-pagination`
 - **Subcategory:** Pagination
-- **Description:** Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
+- **Description:** Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination/progress-pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/progress-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1775,7 +1746,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Load More Pagination
 - **Slug:** `load-more-pagination`
 - **Subcategory:** Pagination
-- **Description:** Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
+- **Description:** Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination/load-more-pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/load-more-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1785,7 +1756,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Jump Pagination
 - **Slug:** `jump-pagination`
 - **Subcategory:** Pagination
-- **Description:** Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
+- **Description:** Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination/jump-pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/jump-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1795,7 +1766,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Ellipsis Pagination
 - **Slug:** `ellipsis-pagination`
 - **Subcategory:** Pagination
-- **Description:** Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
+- **Description:** Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination/ellipsis-pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/ellipsis-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1805,7 +1776,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Grouped Pagination
 - **Slug:** `grouped-pagination`
 - **Subcategory:** Pagination
-- **Description:** Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
+- **Description:** Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination/grouped-pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/grouped-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1815,7 +1786,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Disabled Pagination
 - **Slug:** `disabled-pagination`
 - **Subcategory:** Pagination
-- **Description:** Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
+- **Description:** Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination/disabled-pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/disabled-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1825,7 +1796,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Carousel Pagination
 - **Slug:** `carousel-pagination`
 - **Subcategory:** Pagination
-- **Description:** Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
+- **Description:** Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination/carousel-pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/carousel-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1835,7 +1806,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Timeline Pagination
 - **Slug:** `timeline-pagination`
 - **Subcategory:** Pagination
-- **Description:** Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
+- **Description:** Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination/timeline-pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/timeline-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1845,7 +1816,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Setup Pagination
 - **Slug:** `setup-pagination`
 - **Subcategory:** Pagination
-- **Description:** Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
+- **Description:** Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination/setup-pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/setup-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1855,7 +1826,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Dual Pagination
 - **Slug:** `dual-pagination`
 - **Subcategory:** Pagination
-- **Description:** Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
+- **Description:** Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination/dual-pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/dual-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1865,12 +1836,294 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 #### Table Pagination
 - **Slug:** `table-pagination`
 - **Subcategory:** Pagination
-- **Description:** Composable pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
+- **Description:** Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination/table-pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/table-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
 - **Thumbnail page:** https://ui.venumity.com/thumbnails/table-pagination
 - **Tags:** pagination, navigation, paging, data-table, carousel, timeline, load more
+
+### Overlay
+
+#### Default Context Menu
+- **Slug:** `default-context-menu`
+- **Subcategory:** Context Menu
+- **Description:** Context menu primitive with 8 structural reveal animations — panel clip-path wipe plus staggered row reveals via wipe, typewriter, shimmer, stroke, scanline, and cascade. No scale, blur, flip, fade, slide, or elastic.
+- **Docs:** https://ui.venumity.com/primitives/overlay/context-menu/default-context-menu
+- **Preview:** https://ui.venumity.com/preview/overlay/context-menu/default-context-menu
+- **Thumbnail:** https://ui.venumity.com/thumbnails/context-menu.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/default-context-menu
+- **Tags:** context-menu, right-click, menu, overlay
+
+#### Grouped Context Menu
+- **Slug:** `grouped-context-menu`
+- **Subcategory:** Context Menu
+- **Description:** Context menu primitive with 8 structural reveal animations — panel clip-path wipe plus staggered row reveals via wipe, typewriter, shimmer, stroke, scanline, and cascade. No scale, blur, flip, fade, slide, or elastic.
+- **Docs:** https://ui.venumity.com/primitives/overlay/context-menu/grouped-context-menu
+- **Preview:** https://ui.venumity.com/preview/overlay/context-menu/grouped-context-menu
+- **Thumbnail:** https://ui.venumity.com/thumbnails/context-menu.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/grouped-context-menu
+- **Tags:** context-menu, right-click, menu, overlay
+
+#### Nested Context Menu
+- **Slug:** `nested-context-menu`
+- **Subcategory:** Context Menu
+- **Description:** Context menu primitive with 8 structural reveal animations — panel clip-path wipe plus staggered row reveals via wipe, typewriter, shimmer, stroke, scanline, and cascade. No scale, blur, flip, fade, slide, or elastic.
+- **Docs:** https://ui.venumity.com/primitives/overlay/context-menu/nested-context-menu
+- **Preview:** https://ui.venumity.com/preview/overlay/context-menu/nested-context-menu
+- **Thumbnail:** https://ui.venumity.com/thumbnails/context-menu.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/nested-context-menu
+- **Tags:** context-menu, right-click, menu, overlay
+
+#### Blur Dialog
+- **Slug:** `blur-dialog`
+- **Subcategory:** Dialog
+- **Description:** Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.
+- **Docs:** https://ui.venumity.com/primitives/overlay/dialog/blur-dialog
+- **Preview:** https://ui.venumity.com/preview/overlay/dialog/blur-dialog
+- **Thumbnail:** https://ui.venumity.com/thumbnails/dialog.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/blur-dialog
+- **Tags:** dialog, overlay, confirmation, form-dialog, fullscreen, scrollable
+
+#### No Blur Dialog
+- **Slug:** `no-blur-dialog`
+- **Subcategory:** Dialog
+- **Description:** Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.
+- **Docs:** https://ui.venumity.com/primitives/overlay/dialog/no-blur-dialog
+- **Preview:** https://ui.venumity.com/preview/overlay/dialog/no-blur-dialog
+- **Thumbnail:** https://ui.venumity.com/thumbnails/dialog.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/no-blur-dialog
+- **Tags:** dialog, overlay, confirmation, form-dialog, fullscreen, scrollable
+
+#### Motion Disabled Dialog
+- **Slug:** `motion-disabled-dialog`
+- **Subcategory:** Dialog
+- **Description:** Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.
+- **Docs:** https://ui.venumity.com/primitives/overlay/dialog/motion-disabled-dialog
+- **Preview:** https://ui.venumity.com/preview/overlay/dialog/motion-disabled-dialog
+- **Thumbnail:** https://ui.venumity.com/thumbnails/dialog.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/motion-disabled-dialog
+- **Tags:** dialog, overlay, confirmation, form-dialog, fullscreen, scrollable
+
+#### Confirmation Dialog
+- **Slug:** `confirmation-dialog`
+- **Subcategory:** Dialog
+- **Description:** Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.
+- **Docs:** https://ui.venumity.com/primitives/overlay/dialog/confirmation-dialog
+- **Preview:** https://ui.venumity.com/preview/overlay/dialog/confirmation-dialog
+- **Thumbnail:** https://ui.venumity.com/thumbnails/dialog.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/confirmation-dialog
+- **Tags:** dialog, overlay, confirmation, form-dialog, fullscreen, scrollable
+
+#### Destructive Dialog
+- **Slug:** `destructive-dialog`
+- **Subcategory:** Dialog
+- **Description:** Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.
+- **Docs:** https://ui.venumity.com/primitives/overlay/dialog/destructive-dialog
+- **Preview:** https://ui.venumity.com/preview/overlay/dialog/destructive-dialog
+- **Thumbnail:** https://ui.venumity.com/thumbnails/dialog.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/destructive-dialog
+- **Tags:** dialog, overlay, confirmation, form-dialog, fullscreen, scrollable
+
+#### Edit Form Dialog
+- **Slug:** `edit-form-dialog`
+- **Subcategory:** Dialog
+- **Description:** Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.
+- **Docs:** https://ui.venumity.com/primitives/overlay/dialog/edit-form-dialog
+- **Preview:** https://ui.venumity.com/preview/overlay/dialog/edit-form-dialog
+- **Thumbnail:** https://ui.venumity.com/thumbnails/dialog.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/edit-form-dialog
+- **Tags:** dialog, overlay, confirmation, form-dialog, fullscreen, scrollable
+
+#### Scrollable Dialog
+- **Slug:** `scrollable-dialog`
+- **Subcategory:** Dialog
+- **Description:** Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.
+- **Docs:** https://ui.venumity.com/primitives/overlay/dialog/scrollable-dialog
+- **Preview:** https://ui.venumity.com/preview/overlay/dialog/scrollable-dialog
+- **Thumbnail:** https://ui.venumity.com/thumbnails/dialog.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/scrollable-dialog
+- **Tags:** dialog, overlay, confirmation, form-dialog, fullscreen, scrollable
+
+#### Fullscreen Dialog
+- **Slug:** `fullscreen-dialog`
+- **Subcategory:** Dialog
+- **Description:** Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.
+- **Docs:** https://ui.venumity.com/primitives/overlay/dialog/fullscreen-dialog
+- **Preview:** https://ui.venumity.com/preview/overlay/dialog/fullscreen-dialog
+- **Thumbnail:** https://ui.venumity.com/thumbnails/dialog.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/fullscreen-dialog
+- **Tags:** dialog, overlay, confirmation, form-dialog, fullscreen, scrollable
+
+#### Controlled Dialog
+- **Slug:** `controlled-dialog`
+- **Subcategory:** Dialog
+- **Description:** Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.
+- **Docs:** https://ui.venumity.com/primitives/overlay/dialog/controlled-dialog
+- **Preview:** https://ui.venumity.com/preview/overlay/dialog/controlled-dialog
+- **Thumbnail:** https://ui.venumity.com/thumbnails/dialog.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/controlled-dialog
+- **Tags:** dialog, overlay, confirmation, form-dialog, fullscreen, scrollable
+
+#### Consent Dialog
+- **Slug:** `consent-dialog`
+- **Subcategory:** Dialog
+- **Description:** Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.
+- **Docs:** https://ui.venumity.com/primitives/overlay/dialog/consent-dialog
+- **Preview:** https://ui.venumity.com/preview/overlay/dialog/consent-dialog
+- **Thumbnail:** https://ui.venumity.com/thumbnails/dialog.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/consent-dialog
+- **Tags:** dialog, overlay, confirmation, form-dialog, fullscreen, scrollable
+
+#### Nested Dialog
+- **Slug:** `nested-dialog`
+- **Subcategory:** Dialog
+- **Description:** Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.
+- **Docs:** https://ui.venumity.com/primitives/overlay/dialog/nested-dialog
+- **Preview:** https://ui.venumity.com/preview/overlay/dialog/nested-dialog
+- **Thumbnail:** https://ui.venumity.com/thumbnails/dialog.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/nested-dialog
+- **Tags:** dialog, overlay, confirmation, form-dialog, fullscreen, scrollable
+
+#### Bottom Drawer
+- **Slug:** `bottom-drawer`
+- **Subcategory:** Drawer
+- **Description:** Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.
+- **Docs:** https://ui.venumity.com/primitives/overlay/drawer/bottom-drawer
+- **Preview:** https://ui.venumity.com/preview/overlay/drawer/bottom-drawer
+- **Thumbnail:** https://ui.venumity.com/thumbnails/bottom-drawer.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/bottom-drawer
+- **Tags:** drawer, mobile, bottom-sheet, overlay, side-panel, fullscreen, gesture
+
+#### Top Drawer
+- **Slug:** `top-drawer`
+- **Subcategory:** Drawer
+- **Description:** Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.
+- **Docs:** https://ui.venumity.com/primitives/overlay/drawer/top-drawer
+- **Preview:** https://ui.venumity.com/preview/overlay/drawer/top-drawer
+- **Thumbnail:** https://ui.venumity.com/thumbnails/top-drawer.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/top-drawer
+- **Tags:** drawer, mobile, bottom-sheet, overlay, side-panel, fullscreen, gesture
+
+#### Left Drawer
+- **Slug:** `left-drawer`
+- **Subcategory:** Drawer
+- **Description:** Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.
+- **Docs:** https://ui.venumity.com/primitives/overlay/drawer/left-drawer
+- **Preview:** https://ui.venumity.com/preview/overlay/drawer/left-drawer
+- **Thumbnail:** https://ui.venumity.com/thumbnails/left-drawer.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/left-drawer
+- **Tags:** drawer, mobile, bottom-sheet, overlay, side-panel, fullscreen, gesture
+
+#### Right Drawer
+- **Slug:** `right-drawer`
+- **Subcategory:** Drawer
+- **Description:** Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.
+- **Docs:** https://ui.venumity.com/primitives/overlay/drawer/right-drawer
+- **Preview:** https://ui.venumity.com/preview/overlay/drawer/right-drawer
+- **Thumbnail:** https://ui.venumity.com/thumbnails/right-drawer.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/right-drawer
+- **Tags:** drawer, mobile, bottom-sheet, overlay, side-panel, fullscreen, gesture
+
+#### Scrollable Drawer
+- **Slug:** `scrollable-drawer`
+- **Subcategory:** Drawer
+- **Description:** Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.
+- **Docs:** https://ui.venumity.com/primitives/overlay/drawer/scrollable-drawer
+- **Preview:** https://ui.venumity.com/preview/overlay/drawer/scrollable-drawer
+- **Thumbnail:** https://ui.venumity.com/thumbnails/scrollable-drawer.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/scrollable-drawer
+- **Tags:** drawer, mobile, bottom-sheet, overlay, side-panel, fullscreen, gesture
+
+#### Action Drawer
+- **Slug:** `action-drawer`
+- **Subcategory:** Drawer
+- **Description:** Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.
+- **Docs:** https://ui.venumity.com/primitives/overlay/drawer/action-drawer
+- **Preview:** https://ui.venumity.com/preview/overlay/drawer/action-drawer
+- **Thumbnail:** https://ui.venumity.com/thumbnails/action-drawer.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/action-drawer
+- **Tags:** drawer, mobile, bottom-sheet, overlay, side-panel, fullscreen, gesture
+
+#### Instant Drawer
+- **Slug:** `instant-drawer`
+- **Subcategory:** Drawer
+- **Description:** Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.
+- **Docs:** https://ui.venumity.com/primitives/overlay/drawer/instant-drawer
+- **Preview:** https://ui.venumity.com/preview/overlay/drawer/instant-drawer
+- **Thumbnail:** https://ui.venumity.com/thumbnails/instant-drawer.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/instant-drawer
+- **Tags:** drawer, mobile, bottom-sheet, overlay, side-panel, fullscreen, gesture
+
+#### Fullscreen Drawer
+- **Slug:** `fullscreen-drawer`
+- **Subcategory:** Drawer
+- **Description:** Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.
+- **Docs:** https://ui.venumity.com/primitives/overlay/drawer/fullscreen-drawer
+- **Preview:** https://ui.venumity.com/preview/overlay/drawer/fullscreen-drawer
+- **Thumbnail:** https://ui.venumity.com/thumbnails/fullscreen-drawer.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/fullscreen-drawer
+- **Tags:** drawer, mobile, bottom-sheet, overlay, side-panel, fullscreen, gesture
+
+#### Left Sheet
+- **Slug:** `left-sheet`
+- **Subcategory:** Sheet
+- **Description:** Sheet primitive built on Base UI Dialog and Framer Motion for left, right, top, and bottom slide-over panels with focus trapping, backdrop dismissal or persistent lock, and staggered blur reveal animations.
+- **Docs:** https://ui.venumity.com/primitives/overlay/sheet/left-sheet
+- **Preview:** https://ui.venumity.com/preview/overlay/sheet/left-sheet
+- **Thumbnail:** https://ui.venumity.com/thumbnails/top-sheet.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/left-sheet
+- **Tags:** sheet, slide-over, panel, side-panel, drawer, blur, persistent
+
+#### Right Sheet
+- **Slug:** `right-sheet`
+- **Subcategory:** Sheet
+- **Description:** Sheet primitive built on Base UI Dialog and Framer Motion for left, right, top, and bottom slide-over panels with focus trapping, backdrop dismissal or persistent lock, and staggered blur reveal animations.
+- **Docs:** https://ui.venumity.com/primitives/overlay/sheet/right-sheet
+- **Preview:** https://ui.venumity.com/preview/overlay/sheet/right-sheet
+- **Thumbnail:** https://ui.venumity.com/thumbnails/top-sheet.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/right-sheet
+- **Tags:** sheet, slide-over, panel, side-panel, drawer, blur, persistent
+
+#### Top Sheet
+- **Slug:** `top-sheet`
+- **Subcategory:** Sheet
+- **Description:** Sheet primitive built on Base UI Dialog and Framer Motion for left, right, top, and bottom slide-over panels with focus trapping, backdrop dismissal or persistent lock, and staggered blur reveal animations.
+- **Docs:** https://ui.venumity.com/primitives/overlay/sheet/top-sheet
+- **Preview:** https://ui.venumity.com/preview/overlay/sheet/top-sheet
+- **Thumbnail:** https://ui.venumity.com/thumbnails/top-sheet.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/top-sheet
+- **Tags:** sheet, slide-over, panel, side-panel, drawer, blur, persistent
+
+#### Bottom Sheet
+- **Slug:** `bottom-sheet`
+- **Subcategory:** Sheet
+- **Description:** Sheet primitive built on Base UI Dialog and Framer Motion for left, right, top, and bottom slide-over panels with focus trapping, backdrop dismissal or persistent lock, and staggered blur reveal animations.
+- **Docs:** https://ui.venumity.com/primitives/overlay/sheet/bottom-sheet
+- **Preview:** https://ui.venumity.com/preview/overlay/sheet/bottom-sheet
+- **Thumbnail:** https://ui.venumity.com/thumbnails/top-sheet.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/bottom-sheet
+- **Tags:** sheet, slide-over, panel, side-panel, drawer, blur, persistent
+
+#### Persistent Sheet
+- **Slug:** `persistent-sheet`
+- **Subcategory:** Sheet
+- **Description:** Sheet primitive built on Base UI Dialog and Framer Motion for left, right, top, and bottom slide-over panels with focus trapping, backdrop dismissal or persistent lock, and staggered blur reveal animations.
+- **Docs:** https://ui.venumity.com/primitives/overlay/sheet/persistent-sheet
+- **Preview:** https://ui.venumity.com/preview/overlay/sheet/persistent-sheet
+- **Thumbnail:** https://ui.venumity.com/thumbnails/top-sheet.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/persistent-sheet
+- **Tags:** sheet, slide-over, panel, side-panel, drawer, blur, persistent
+
+#### Controlled Sheet
+- **Slug:** `controlled-sheet`
+- **Subcategory:** Sheet
+- **Description:** Sheet primitive built on Base UI Dialog and Framer Motion for left, right, top, and bottom slide-over panels with focus trapping, backdrop dismissal or persistent lock, and staggered blur reveal animations.
+- **Docs:** https://ui.venumity.com/primitives/overlay/sheet/controlled-sheet
+- **Preview:** https://ui.venumity.com/preview/overlay/sheet/controlled-sheet
+- **Thumbnail:** https://ui.venumity.com/thumbnails/top-sheet.webp
+- **Thumbnail page:** https://ui.venumity.com/thumbnails/controlled-sheet
+- **Tags:** sheet, slide-over, panel, side-panel, drawer, blur, persistent
 
 ### Typography
 
@@ -1938,7 +2191,7 @@ Every component below can be installed with `npx venumityui@latest add <slug>`.
 
 ## Thumbnail library
 
-Every component ships with a `.webp` thumbnail. There are **104 thumbnails** currently available.
+Every component ships with a `.webp` thumbnail. There are **132 thumbnails** currently available.
 
 - **Gallery page:** https://ui.venumity.com/thumbnails
 - **Direct image:** https://ui.venumity.com/thumbnails/<slug>.webp
@@ -1990,6 +2243,7 @@ Install:      npx venumityui@latest add user-profile
 
 ### Changelog
 
+- [🧩 Added Primitives : Dialog, Drawer & Sheet](https://ui.venumity.com/changelog#added-primitives-dialog-drawer-sheet) — Nov-29-2026
 - [🧩 Added Primitives : Card, Carousel & Pagination](https://ui.venumity.com/changelog#added-primitives-card-carousel-pagination) — Nov-29-2026
 - [📊 New Charts : Line Charts & Pie Charts](https://ui.venumity.com/changelog#new-charts-line-charts-pie-charts) — Nov-26-2026
 - [🧹 Cleaned Unused Thumbnails](https://ui.venumity.com/changelog#cleaned-unused-thumbnails) — Nov-26-2026
@@ -2097,4 +2351,4 @@ Preview:   https://ui.venumity.com/thumbnails/user-profile.webp
 
 ---
 
-_Generated on 2026-11-28. Do not edit manually._
+_Generated on 2026-11-29. Do not edit manually._

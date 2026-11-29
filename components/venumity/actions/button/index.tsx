@@ -22,7 +22,7 @@ const buttonVariants = cva(
         default: "h-9 gap-1.5 px-4 py-2",
         sm: "h-8 gap-1.5 rounded-md px-3 text-xs",
         xs: "h-6 gap-1 px-2 text-[0.65rem] rounded-sm",
-        lg: "h-10 gap-2 rounded-md px-5",
+        lg: "h-10 gap-2 rounded-lg px-5",
         icon: "h-9 w-9",
       },
     },
