@@ -6,14 +6,21 @@ import { PRIMITIVES } from "@/registry/primitives";
 export const dynamic = "force-static";
 export const revalidate = 60;
 
+const CORS_HEADERS = {
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Methods": "GET, OPTIONS",
+  "Access-Control-Allow-Headers": "Content-Type, Accept",
+};
+
 export async function GET() {
   try {
     const primitives = PRIMITIVES.flatMap((category) =>
       category.subcategories.flatMap((subcategory) => {
-        // Determine the thumbnail for the subcategory
         const thumbCandidates = [
           subcategory.thumbnail,
-          subcategory.items[0]?.itemName ? toKebabCase(subcategory.items[0].itemName) : null,
+          subcategory.items[0]?.itemName
+            ? toKebabCase(subcategory.items[0].itemName)
+            : null,
           toKebabCase(subcategory.name),
         ].filter(Boolean);
 
@@ -33,8 +40,12 @@ export async function GET() {
           subcategoryUsage: subcategory.usage || null,
           subcategoryProps: subcategory.props || [],
           subcategoryMoreExamples: subcategory.moreExamples || [],
-          thumbnail: thumbnailName ? `/api/thumbnails?name=${thumbnailName}` : null,
-          thumbnailCandidates: thumbCandidates.map((c) => `/api/thumbnails?name=${c}`),
+          thumbnail: thumbnailName
+            ? `/api/thumbnails?name=${thumbnailName}`
+            : null,
+          thumbnailCandidates: thumbCandidates.map(
+            (c) => `/api/thumbnails?name=${c}`,
+          ),
           path: `${category.slug}/${subcategory.slug}/${item.slug}`,
           type: "primitive" as const,
         }));
@@ -45,6 +56,7 @@ export async function GET() {
       { primitives, total: primitives.length },
       {
         headers: {
+          ...CORS_HEADERS,
           "Cache-Control": "public, max-age=60, s-maxage=60, must-revalidate",
         },
       },
@@ -54,7 +66,14 @@ export async function GET() {
       error instanceof Error ? error.message : "Unknown error";
     return NextResponse.json(
       { error: `Failed to fetch primitives: ${errorMessage}` },
-      { status: 500 },
+      { status: 500, headers: CORS_HEADERS },
     );
   }
+}
+
+export async function OPTIONS() {
+  return new NextResponse(null, {
+    status: 200,
+    headers: CORS_HEADERS,
+  });
 }

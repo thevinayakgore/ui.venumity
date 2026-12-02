@@ -22,6 +22,10 @@ export const CHANGELOGS: ChangelogCategory[] = [
     year: "2026",
     items: [
       {
+        title: "🔌 Registry API Updates, CORS & MCP Preparation",
+        date: "Dec-02-2026",
+      },
+      {
         title: "🧩 Added Primitives : Dialog, Drawer & Sheet",
         date: "Nov-29-2026",
         covers: ["dialog", "bottom-drawer", "sheet"],

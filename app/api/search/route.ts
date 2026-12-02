@@ -39,10 +39,15 @@ interface IndexItem {
   type: SearchType;
 }
 
+const CORS_HEADERS = {
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Methods": "GET, OPTIONS",
+  "Access-Control-Allow-Headers": "Content-Type, Accept",
+};
+
 function buildSearchIndex(): IndexItem[] {
   const items: IndexItem[] = [];
 
-  /* ---------- 1. Components ---------- */
   COMPONENTS.forEach((category) => {
     const catSlug = category.slug;
     const catName = category.name;
@@ -91,7 +96,6 @@ function buildSearchIndex(): IndexItem[] {
     });
   });
 
-  /* ---------- 2. Primitives ---------- */
   PRIMITIVES.forEach((category) => {
     const catSlug = category.slug;
     const catName = category.name;
@@ -140,7 +144,6 @@ function buildSearchIndex(): IndexItem[] {
     });
   });
 
-  /* ---------- 3. Resources ---------- */
   RESOURCES.forEach((cat) => {
     cat.pages.forEach((page) => {
       const pageSlug = toKebabCase(page.title);
@@ -165,7 +168,6 @@ function buildSearchIndex(): IndexItem[] {
     });
   });
 
-  /* ---------- 4. Changelog ---------- */
   CHANGELOGS.forEach((group) => {
     group.items.forEach((entry) => {
       const anchor = toKebabCase(entry.title);
@@ -182,7 +184,6 @@ function buildSearchIndex(): IndexItem[] {
     });
   });
 
-  /* ---------- 5. Docs ---------- */
   DOCS_DATA.forEach((section) => {
     section.pages.forEach((page) => {
       const slug = toKebabCase(page.page);
@@ -201,7 +202,6 @@ function buildSearchIndex(): IndexItem[] {
     });
   });
 
-  /* ---------- 6. FAQ ---------- */
   FAQ_DATA.forEach((faq) => {
     items.push({
       id: `faq-${toKebabCase(faq.question).slice(0, 40)}`,
@@ -216,7 +216,6 @@ function buildSearchIndex(): IndexItem[] {
     });
   });
 
-  /* ---------- 7. Videos ---------- */
   VIDEOS.forEach((video) => {
     items.push({
       id: `video-${video.id}`,
@@ -276,23 +275,27 @@ function setCache(key: string, results: SearchResult[]) {
 
 export async function GET(request: NextRequest) {
   const searchParams = request.nextUrl.searchParams;
-  const rawQuery = searchParams.get("q")?.trim() ?? "";
-  const query = rawQuery;
+  const query = searchParams.get("q")?.trim() ?? "";
   const queryLower = query.toLowerCase();
-  const cacheKey = queryLower;
 
   if (!query) {
-    return NextResponse.json({ results: [], total: 0, query: "" });
+    return NextResponse.json(
+      { results: [], total: 0, query: "" },
+      { headers: CORS_HEADERS },
+    );
   }
 
-  const cached = getCached(cacheKey);
+  const cached = getCached(queryLower);
   if (cached) {
-    return NextResponse.json({
-      results: cached,
-      total: cached.length,
-      query,
-      cached: true,
-    });
+    return NextResponse.json(
+      {
+        results: cached,
+        total: cached.length,
+        query,
+        cached: true,
+      },
+      { headers: CORS_HEADERS },
+    );
   }
 
   const exactMatches = searchIndex.filter(
@@ -300,14 +303,17 @@ export async function GET(request: NextRequest) {
   );
   if (exactMatches.length > 0) {
     const results = exactMatches.slice(0, 20).map(toResult);
-    setCache(cacheKey, results);
-    return NextResponse.json({
-      results,
-      total: exactMatches.length,
-      query,
-      cached: false,
-      matchType: "exact",
-    });
+    setCache(queryLower, results);
+    return NextResponse.json(
+      {
+        results,
+        total: exactMatches.length,
+        query,
+        cached: false,
+        matchType: "exact",
+      },
+      { headers: CORS_HEADERS },
+    );
   }
 
   const startsWithMatches = searchIndex.filter((item) =>
@@ -315,14 +321,17 @@ export async function GET(request: NextRequest) {
   );
   if (startsWithMatches.length > 0) {
     const results = startsWithMatches.slice(0, 20).map(toResult);
-    setCache(cacheKey, results);
-    return NextResponse.json({
-      results,
-      total: startsWithMatches.length,
-      query,
-      cached: false,
-      matchType: "starts-with",
-    });
+    setCache(queryLower, results);
+    return NextResponse.json(
+      {
+        results,
+        total: startsWithMatches.length,
+        query,
+        cached: false,
+        matchType: "starts-with",
+      },
+      { headers: CORS_HEADERS },
+    );
   }
 
   const raw = fuse.search(query);
@@ -331,14 +340,24 @@ export async function GET(request: NextRequest) {
     .slice(0, 20)
     .map(({ item }) => toResult(item));
 
-  setCache(cacheKey, results);
+  setCache(queryLower, results);
 
-  return NextResponse.json({
-    results,
-    total: results.length,
-    query,
-    cached: false,
-    matchType: "fuzzy",
+  return NextResponse.json(
+    {
+      results,
+      total: results.length,
+      query,
+      cached: false,
+      matchType: "fuzzy",
+    },
+    { headers: CORS_HEADERS },
+  );
+}
+
+export async function OPTIONS() {
+  return new NextResponse(null, {
+    status: 200,
+    headers: CORS_HEADERS,
   });
 }
 

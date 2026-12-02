@@ -18,7 +18,7 @@ Venumity UI is an **MIT-licensed, open-source React component library** built wi
 **GitHub:** https://github.com/thevinayakgore/ui.venumity
 **Author:** Vinayak Gore (https://github.com/thevinayakgore)
 **License:** MIT
-**Last updated:** 2026-11-29
+**Last updated:** 2026-12-02
 **Total components:** 31
 **Total primitives:** 169
 **Total categories:** 7
@@ -2243,6 +2243,7 @@ Install:      npx venumityui@latest add user-profile
 
 ### Changelog
 
+- [🔌 Registry API Updates, CORS & MCP Preparation](https://ui.venumity.com/changelog#registry-api-updates-cors-mcp-preparation) — Dec-02-2026
 - [🧩 Added Primitives : Dialog, Drawer & Sheet](https://ui.venumity.com/changelog#added-primitives-dialog-drawer-sheet) — Nov-29-2026
 - [🧩 Added Primitives : Card, Carousel & Pagination](https://ui.venumity.com/changelog#added-primitives-card-carousel-pagination) — Nov-29-2026
 - [📊 New Charts : Line Charts & Pie Charts](https://ui.venumity.com/changelog#new-charts-line-charts-pie-charts) — Nov-26-2026
@@ -2351,4 +2352,4 @@ Preview:   https://ui.venumity.com/thumbnails/user-profile.webp
 
 ---
 
-_Generated on 2026-11-29. Do not edit manually._
+_Generated on 2026-12-02. Do not edit manually._
