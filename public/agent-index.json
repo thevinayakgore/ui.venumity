@@ -4,7 +4,7 @@
   "author": "Vinayak Gore",
   "authorUrl": "https://github.com/thevinayakgore",
   "license": "MIT",
-  "generatedAt": "2026-11-29T18:05:54.587Z",
+  "generatedAt": "2026-12-02T13:24:31.899Z",
   "cli": {
     "command": "npx venumityui@latest",
     "install": "npx venumityui@latest add <slug>",
@@ -27,7 +27,7 @@
     "faqs": 9,
     "docs": 5,
     "resources": 15,
-    "changelog": 17
+    "changelog": 18
   },
   "endpoints": {
     "llms": "https://ui.venumity.com/llms.txt",
@@ -331,6 +331,11 @@
     }
   ],
   "changelog": [
+    {
+      "title": "🔌 Registry API Updates, CORS & MCP Preparation",
+      "date": "Dec-02-2026",
+      "url": "https://ui.venumity.com/changelog#registry-api-updates-cors-mcp-preparation"
+    },
     {
       "title": "🧩 Added Primitives : Dialog, Drawer & Sheet",
       "date": "Nov-29-2026",

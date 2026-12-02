@@ -660,7 +660,7 @@ function SearchModal({
                       if (section.items.length === 0) return null;
                       return (
                         <div key={section.key} className="flex flex-col gap-1">
-                          <div className="flex items-center justify-between p-3 mb-2 border-y border-dashed border-foreground/15 w-full">
+                          <div className="flex items-center justify-between p-2 mb-2 border-y border-dashed border-foreground/15 w-full">
                             <span className="flex items-center gap-3 text-sm uppercase tracking-wider font-medium">
                               <Icon className="size-4" />
                               {section.label}

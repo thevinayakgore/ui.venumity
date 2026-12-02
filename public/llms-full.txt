@@ -754,6 +754,7 @@ _Additional examples: `File Context Menu`_
 ## Changelog
 
 ### 2026
+- **🔌 Registry API Updates, CORS & MCP Preparation** — Dec-02-2026 — https://ui.venumity.com/changelog#registry-api-updates-cors-mcp-preparation
 - **🧩 Added Primitives : Dialog, Drawer & Sheet** — Nov-29-2026 — https://ui.venumity.com/changelog#added-primitives-dialog-drawer-sheet
 - **🧩 Added Primitives : Card, Carousel & Pagination** — Nov-29-2026 — https://ui.venumity.com/changelog#added-primitives-card-carousel-pagination
 - **📊 New Charts : Line Charts & Pie Charts** — Nov-26-2026 — https://ui.venumity.com/changelog#new-charts-line-charts-pie-charts

@@ -5,11 +5,32 @@ import path from "path";
 import { toKebabCase } from "@/utils/slug-kebab";
 import { NextRequest, NextResponse } from "next/server";
 
-// All flattened under one root now
 const VENUMITY_BASE = path.join(process.cwd(), "components", "venumity");
 const SOURCE_BASE = path.join(process.cwd(), "components", "ui");
 
-// ── ETag / response helpers ──────────────────────────────
+const CORS_HEADERS = {
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Methods": "GET, OPTIONS",
+  "Access-Control-Allow-Headers": "Content-Type, Accept, If-None-Match",
+};
+
+function resolveInside(baseDir: string, relativePath: string): string | null {
+  try {
+    const cleaned = decodeURIComponent(relativePath).replace(/^\/+/, "");
+    const resolvedBase = path.resolve(baseDir);
+    const resolvedTarget = path.resolve(resolvedBase, cleaned);
+    if (
+      resolvedTarget !== resolvedBase &&
+      !resolvedTarget.startsWith(`${resolvedBase}${path.sep}`)
+    ) {
+      return null;
+    }
+    return resolvedTarget;
+  } catch {
+    return null;
+  }
+}
+
 function mtimeOf(fileOrFolder: string): string {
   try {
     const stat = fs.statSync(/*turbopackIgnore: true*/ fileOrFolder);
@@ -30,6 +51,7 @@ function jsonWithETag(
     return new NextResponse(null, {
       status: 304,
       headers: {
+        ...CORS_HEADERS,
         ETag: etag,
         "Cache-Control": "private, no-cache, must-revalidate",
       },
@@ -38,6 +60,7 @@ function jsonWithETag(
   return NextResponse.json(data, {
     status,
     headers: {
+      ...CORS_HEADERS,
       ETag: etag,
       "Cache-Control": "private, no-cache, must-revalidate",
     },
@@ -47,11 +70,13 @@ function jsonWithETag(
 function jsonError(message: string, status = 400) {
   return NextResponse.json(
     { error: message },
-    { status, headers: { "Cache-Control": "no-store" } },
+    {
+      status,
+      headers: { ...CORS_HEADERS, "Cache-Control": "no-store" },
+    },
   );
 }
 
-// ── Helpers ───────────────────────────────────────────────
 function readAllFiles(
   folderPath: string,
   basePath: string,
@@ -80,7 +105,6 @@ function readAllFiles(
   return files;
 }
 
-// Find the subcategory folder in the unified base
 function findSubcategoryDir(
   category: string,
   subcategory: string,
@@ -275,34 +299,35 @@ function findSourceWithFallback(
   return null;
 }
 
-// ── GET with ?action= ─────────────────────────────────────
 export async function GET(request: NextRequest) {
   try {
     const sp = request.nextUrl.searchParams;
     const action = sp.get("action");
 
     if (!action) {
-      return NextResponse.json({
-        name: "Venumity Components API",
-        message: "Provide an action query parameter.",
-        actions: [
-          "cli-list",
-          "cli-source",
-          "source",
-          "primitive-source",
-          "primitive-demo",
-          "list",
-          "file",
-          "structure",
-          "component-folder",
-          "item-files",
-          "check",
-          "registry-summary",
-        ],
-      });
+      return NextResponse.json(
+        {
+          name: "Venumity Components API",
+          message: "Provide an action query parameter.",
+          actions: [
+            "cli-list",
+            "cli-source",
+            "source",
+            "primitive-source",
+            "primitive-demo",
+            "list",
+            "file",
+            "structure",
+            "component-folder",
+            "item-files",
+            "check",
+            "registry-summary",
+          ],
+        },
+        { headers: CORS_HEADERS },
+      );
     }
 
-    // ── action=registry-summary (components + primitives counts) ──
     if (action === "registry-summary") {
       const origin = request.nextUrl.origin;
 
@@ -335,11 +360,10 @@ export async function GET(request: NextRequest) {
           components: componentsList,
           primitives: primitivesList,
         },
-        { headers: { "Cache-Control": "no-store" } },
+        { headers: { ...CORS_HEADERS, "Cache-Control": "no-store" } },
       );
     }
 
-    // ── action=cli-list (for CLI whole-subcategory install) ──
     if (action === "cli-list") {
       const category = sp.get("category") || "";
       const subcategory = sp.get("subcategory") || "";
@@ -398,7 +422,6 @@ export async function GET(request: NextRequest) {
               ),
             });
           } else {
-            // Fallback: if folder has no index.tsx but has .tsx files
             const tsxFiles = fs
               .readdirSync(
                 /*turbopackIgnore: true*/ path.join(
@@ -428,11 +451,10 @@ export async function GET(request: NextRequest) {
 
       return NextResponse.json(
         { components: out },
-        { headers: { "Cache-Control": "no-store" } },
+        { headers: { ...CORS_HEADERS, "Cache-Control": "no-store" } },
       );
     }
 
-    // ── action=cli-source (for CLI single-file fetch) ──
     if (action === "cli-source") {
       const category = sp.get("category") || "";
       const subcategory = sp.get("subcategory") || "";
@@ -451,7 +473,6 @@ export async function GET(request: NextRequest) {
       );
       const folder = path.join(/*turbopackIgnore: true*/ subPath, itemKebab);
 
-      // Case 1: flat file
       if (
         fs.existsSync(/*turbopackIgnore: true*/ flat) &&
         fs.statSync(/*turbopackIgnore: true*/ flat).isFile()
@@ -463,11 +484,10 @@ export async function GET(request: NextRequest) {
             code: fs.readFileSync(/*turbopackIgnore: true*/ flat, "utf-8"),
             files: [],
           },
-          { headers: { "Cache-Control": "no-store" } },
+          { headers: { ...CORS_HEADERS, "Cache-Control": "no-store" } },
         );
       }
 
-      // Case 2: folder with index.tsx or tsx files
       if (
         fs.existsSync(/*turbopackIgnore: true*/ folder) &&
         fs.statSync(/*turbopackIgnore: true*/ folder).isDirectory()
@@ -483,14 +503,13 @@ export async function GET(request: NextRequest) {
             code: entry?.content || files[0]?.content || "",
             files,
           },
-          { headers: { "Cache-Control": "no-store" } },
+          { headers: { ...CORS_HEADERS, "Cache-Control": "no-store" } },
         );
       }
 
       return jsonError("Item not found", 404);
     }
 
-    // ── action=demo (legacy) ───────────────────────────────
     if (action === "demo") {
       const category = sp.get("category") || "";
       const subcategory = sp.get("subcategory") || "";
@@ -504,7 +523,6 @@ export async function GET(request: NextRequest) {
       return jsonError("Use action=item-files instead", 400);
     }
 
-    // ── action=source (legacy) ─────────────────────────────
     if (action === "source") {
       const item = sp.get("item") || "";
       const category = sp.get("category") || "";
@@ -514,17 +532,16 @@ export async function GET(request: NextRequest) {
       const source = findSourceWithFallback(item, category, subcategory);
       if (!source) return jsonError("Source not found", 404);
       return NextResponse.json(source, {
-        headers: { "Cache-Control": "no-store" },
+        headers: { ...CORS_HEADERS, "Cache-Control": "no-store" },
       });
     }
 
-    // ── action=primitive-source ────────────────────────────
     if (action === "primitive-source") {
       const filePath = sp.get("filePath") || "";
       if (!filePath) return jsonError("filePath required", 400);
 
-      // Now we just use the unified VENUMITY_BASE
-      const full = path.join(/*turbopackIgnore: true*/ VENUMITY_BASE, filePath);
+      const full = resolveInside(VENUMITY_BASE, filePath);
+      if (!full) return jsonError("Invalid filePath", 400);
 
       let resolved: string | null = null;
 
@@ -569,7 +586,6 @@ export async function GET(request: NextRequest) {
       );
     }
 
-    // ── action=primitive-demo ──────────────────────────────
     if (action === "primitive-demo") {
       const category = sp.get("category") || "";
       const subcategory = sp.get("subcategory") || "";
@@ -606,7 +622,6 @@ export async function GET(request: NextRequest) {
       return jsonWithETag(request, { code: rawCode, isDemo: true }, etag);
     }
 
-    // ── action=list (original, unchanged) ──────────────────
     if (action === "list") {
       const category = sp.get("category") || "";
       const subcategory = sp.get("subcategory") || "";
@@ -621,7 +636,7 @@ export async function GET(request: NextRequest) {
       if (!fs.existsSync(/*turbopackIgnore: true*/ subPath)) {
         return NextResponse.json(
           { components: [] },
-          { headers: { "Cache-Control": "no-store" } },
+          { headers: { ...CORS_HEADERS, "Cache-Control": "no-store" } },
         );
       }
 
@@ -678,18 +693,15 @@ export async function GET(request: NextRequest) {
 
       return NextResponse.json(
         { components: out },
-        { headers: { "Cache-Control": "no-store" } },
+        { headers: { ...CORS_HEADERS, "Cache-Control": "no-store" } },
       );
     }
 
-    // ── action=file (unchanged) ───────────────────────────
     if (action === "file") {
       const filePath = sp.get("path") || "";
       if (!filePath) return jsonError("path required", 400);
-      const full = path.join(
-        /*turbopackIgnore: true*/ SOURCE_BASE,
-        decodeURIComponent(filePath),
-      );
+      const full = resolveInside(SOURCE_BASE, filePath);
+      if (!full) return jsonError("Invalid path", 400);
       if (
         !fs.existsSync(/*turbopackIgnore: true*/ full) ||
         !fs.statSync(/*turbopackIgnore: true*/ full).isFile()
@@ -707,10 +719,10 @@ export async function GET(request: NextRequest) {
       );
     }
 
-    // ── action=structure (unchanged) ──────────────────────
     if (action === "structure") {
       const p = sp.get("path") || "";
-      const full = path.join(/*turbopackIgnore: true*/ SOURCE_BASE, p);
+      const full = resolveInside(SOURCE_BASE, p);
+      if (!full) return jsonError("Invalid path", 400);
       if (!fs.existsSync(/*turbopackIgnore: true*/ full)) {
         return jsonError("Path not found", 404);
       }
@@ -735,19 +747,16 @@ export async function GET(request: NextRequest) {
       };
 
       return NextResponse.json(buildTree(full, SOURCE_BASE), {
-        headers: { "Cache-Control": "no-store" },
+        headers: { ...CORS_HEADERS, "Cache-Control": "no-store" },
       });
     }
 
-    // ── action=component-folder (unchanged) ───────────────
     if (action === "component-folder") {
       const filePath = sp.get("folderPath") || "";
       if (!filePath) return jsonError("folderPath required", 400);
 
-      const folder = path.join(
-        /*turbopackIgnore: true*/ VENUMITY_BASE,
-        filePath,
-      );
+      const folder = resolveInside(VENUMITY_BASE, filePath);
+      if (!folder) return jsonError("Invalid folderPath", 400);
       if (
         !fs.existsSync(/*turbopackIgnore: true*/ folder) ||
         !fs.statSync(/*turbopackIgnore: true*/ folder).isDirectory()
@@ -761,7 +770,6 @@ export async function GET(request: NextRequest) {
       return jsonWithETag(request, { isFolder: true, files }, etag);
     }
 
-    // ── action=item-files (unchanged) ─────────────────────
     if (action === "item-files") {
       const category = sp.get("category") || "";
       const subcategory = sp.get("subcategory") || "";
@@ -844,7 +852,6 @@ export async function GET(request: NextRequest) {
       return jsonError("Item not found", 404);
     }
 
-    // ── action=check (unchanged) ──────────────────────────
     if (action === "check") {
       const category = sp.get("category") || "";
       const subcategory = sp.get("subcategory") || "";
@@ -860,7 +867,7 @@ export async function GET(request: NextRequest) {
 
       return NextResponse.json(
         { hasDemo, hasSource },
-        { headers: { "Cache-Control": "no-store" } },
+        { headers: { ...CORS_HEADERS, "Cache-Control": "no-store" } },
       );
     }
 
@@ -869,4 +876,11 @@ export async function GET(request: NextRequest) {
     console.error("Components API error:", error);
     return jsonError("Failed", 500);
   }
+}
+
+export async function OPTIONS() {
+  return new NextResponse(null, {
+    status: 200,
+    headers: CORS_HEADERS,
+  });
 }

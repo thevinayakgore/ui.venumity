@@ -4,6 +4,7 @@ import Image from "next/image";
 import { cn } from "@/lib/utils";
 import Icons from "../common/icons";
 import { motion } from "motion/react";
+import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { handle, username } from "@/lib/brand";
 import { toKebabCase } from "@/utils/slug-kebab";
@@ -11,7 +12,6 @@ import { RESOURCES } from "@/registry/resources";
 import { PRIMITIVES } from "@/registry/primitives";
 import { COMPONENTS } from "@/registry/components";
 import Shimmer from "@/components/utility/shimmer";
-import { useEffect, useState } from "react";
 import { Separator } from "@/components/ui/separator";
 import { ThreeDMarquee } from "@/components/ui/3d-marquee";
 import { GridLineVertical } from "@/components/utility/grid-lines";
@@ -22,6 +22,7 @@ import {
   HatGlasses,
   ChevronsRight,
   HeartHandshake,
+  ArrowUpRight,
 } from "lucide-react";
 import {
   Tooltip,
@@ -257,7 +258,7 @@ export default function Footer() {
 
   return (
     <footer className="px-3 py-5 sm:px-5 md:p-10 lg:pt-20 w-full">
-      <div className="bg-foreground/5 border rounded-2xl md:rounded-3xl lg:rounded-[2rem] m-auto max-w-400 overflow-hidden">
+      <div className="bg-foreground/5 border shadow-xl/5 rounded-2xl md:rounded-3xl lg:rounded-[2rem] m-auto max-w-400 overflow-hidden">
         <div className="lg:p-3 w-full">
           {/* 3D Morquee Banner */}
           <section className="relative lg:border rounded-2xl lg:rounded-3xl overflow-hidden w-full lg:min-h-150">
@@ -370,13 +371,11 @@ export default function Footer() {
           </section>
 
           {/* Link Columns */}
-          <section className="relative grid grid-cols-2 lg:grid-cols-3 items-start justify-center m-auto gap-5 p-5 md:p-0 lg:my-3 bg-background border-y lg:border border-foreground/15 rounded-2xl lg:rounded-3xl overflow-hidden w-full">
+          <section className="relative grid grid-cols-2 lg:grid-cols-3 items-start justify-center m-auto gap-5 p-5 md:p-0 lg:my-3 font-medium bg-background border-y lg:border border-foreground/15 shadow-xl/5 rounded-2xl lg:rounded-3xl overflow-hidden w-full">
             {/* ── PRIMITIVES ────────────────────────────────────── */}
             <div className="flex flex-col items-start md:justify-center md:mx-auto gap-3 p-1 sm:p-5 md:p-8 w-full">
-              <p className="text-sm sm:text-base font-semibold pb-2 border-b-2 border-primary w-fit">
-                Primitives
-              </p>
-              <div className="flex flex-col sm:flex-row items-start gap-5 md:gap-10 lg:gap-15 font-medium w-full">
+              <p className="text-sm sm:text-base w-fit">Primitives</p>
+              <div className="flex flex-col sm:flex-row items-start gap-5 md:gap-10 lg:gap-15 w-full">
                 <ul className="space-y-1 sm:space-y-1.5 w-full">
                   {firstHalfPrimitives.map((sub) => (
                     <FooterLink
@@ -404,10 +403,8 @@ export default function Footer() {
 
             {/* ── COMPONENTS ───────────────────────────────────── */}
             <div className="flex flex-col items-start md:justify-center md:mx-auto gap-3 p-1 sm:p-5 md:p-8 w-full">
-              <p className="text-sm sm:text-base font-semibold pb-2 border-b-2 border-primary w-fit">
-                Components
-              </p>
-              <div className="flex flex-col sm:flex-row items-start gap-5 md:gap-10 lg:gap-15 font-medium w-full">
+              <p className="text-sm sm:text-base w-fit">Components</p>
+              <div className="flex flex-col sm:flex-row items-start gap-5 md:gap-10 lg:gap-15 w-full">
                 <ul className="space-y-1 sm:space-y-1.5 w-full">
                   {firstHalfComponents.map((sub) => (
                     <FooterLink
@@ -435,11 +432,9 @@ export default function Footer() {
 
             {/* ── RESOURCES ───────────────────────────────────── */}
             <div className="flex flex-col items-start md:justify-center md:mx-auto gap-3 p-1 sm:p-5 md:p-8 w-full">
-              <p className="text-sm sm:text-base font-semibold pb-2 border-b-2 border-primary w-fit">
-                Resources
-              </p>
+              <p className="text-sm sm:text-base w-fit">Resources</p>
 
-              <div className="flex flex-col sm:flex-row items-start gap-5 md:gap-10 lg:gap-15 font-medium w-full">
+              <div className="flex flex-col sm:flex-row items-start gap-5 md:gap-10 lg:gap-15 w-full">
                 <ul className="space-y-1 sm:space-y-1.5 w-full">
                   {firstHalfResources.map((page) => (
                     <FooterLink
@@ -465,34 +460,87 @@ export default function Footer() {
             </div>
           </section>
 
-          <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-3 p-3 lg:p-0 w-full">
-            <p className="lg:pl-1.5 text-sm lg:text-base font-medium text-muted-foreground font-serif italic md:leading-none">
-              &quot;The best way to learn is to build and the best way to build
-              is with tools that empower rather than overwhelm.&quot;
-            </p>
-            <div className="flex flex-wrap items-center gap-1 p-1 bg-background border border-foreground/20 font-medium list-none rounded-full">
-              <FooterLink
-                href="/legal/privacy"
-                className={insetButtonVariants("text-white! rounded-full")}
-              >
-                <HatGlasses className="size-3 sm:size-4" />
-                Privacy
-              </FooterLink>
-              <FooterLink
-                href="/legal/terms"
-                className={insetButtonVariants("text-white! rounded-full")}
-              >
-                <HeartHandshake className="size-3 sm:size-4" />
-                Terms
-              </FooterLink>
-              <FooterLink
-                href="/legal/license"
-                className={insetButtonVariants("text-white! rounded-full")}
-              >
-                <Scale className="size-3 sm:size-4" />
-                License
-              </FooterLink>
+          <div className="relative flex items-start justify-between gap-3 p-2 lg:p-0 w-full">
+            <div className="z-20 flex flex-col items-center md:items-end justify-center md:justify-end gap-3 w-full">
+              <div className="flex flex-col gap-5 p-1 md:pl-3 lg:pl-5 w-full">
+                <p className="font-mono text-xs md:text-sm text-muted-foreground font-normal tracking-wide leading-tight whitespace-pre-wrap w-full">
+                  ☘️ The best way to learn is to build and the best way to build
+                  is with tools that empower rather than overwhelm...
+                </p>
+                <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2 md:gap-5 font-semibold list-none w-full">
+                  <Link
+                    href="/legal/privacy"
+                    className="flex items-center gap-1.5 text-sm underline underline-offset-2 text-foreground/50 hover:text-primary"
+                  >
+                    Venumity
+                    <ArrowUpRight className="size-4" />
+                  </Link>
+                  <Link
+                    href="/legal/privacy"
+                    className="flex items-center gap-1.5 text-sm underline underline-offset-2 text-foreground/50 hover:text-primary"
+                  >
+                    Venumity Dev
+                    <ArrowUpRight className="size-4" />
+                  </Link>
+                  <Link
+                    href="/legal/privacy"
+                    className="flex items-center gap-1.5 text-sm underline underline-offset-2 text-foreground/50 hover:text-primary"
+                  >
+                    Venumity Tools
+                    <ArrowUpRight className="size-4" />
+                  </Link>
+                </div>
+              </div>
+              <div className="flex flex-col items-end justify-end gap-3 p-2 sm:p-3 bg-background/60 backdrop-blur-[2px] border border-foreground/20 font-medium list-none sm:ml-auto rounded-xl md:rounded-2xl lg:rounded-[1.35rem] w-fit">
+                <div className="flex flex-wrap items-center justify-center md:justify-between gap-2 md:gap-1.5 w-full">
+                  <FooterLink
+                    href="/legal/privacy"
+                    className={insetButtonVariants(
+                      "text-white! shadow-md shadow-primary/30 rounded-lg",
+                    )}
+                  >
+                    <HatGlasses className="size-3 sm:size-4" />
+                    Privacy
+                  </FooterLink>
+                  <FooterLink
+                    href="/legal/terms"
+                    className={insetButtonVariants(
+                      "text-white! shadow-md shadow-primary/30 rounded-lg",
+                    )}
+                  >
+                    <HeartHandshake className="size-3 sm:size-4" />
+                    Terms
+                  </FooterLink>
+                  <FooterLink
+                    href="/legal/license"
+                    className={insetButtonVariants(
+                      "text-white! shadow-md shadow-primary/30 rounded-lg",
+                    )}
+                  >
+                    <Scale className="size-3 sm:size-4" />
+                    License
+                  </FooterLink>
+                </div>
+                <div className="flex flex-wrap items-center justify-between gap-2 px-1 text-xs font-medium text-muted-foreground w-full">
+                  <Link href="/robots.txt" className="hover:text-primary">
+                    robots.txt
+                  </Link>
+                  <Link href="/agent-index.json" className="hover:text-primary">
+                    agent-index.json
+                  </Link>
+                  <Link href="/llms.txt" className="hover:text-primary">
+                    llms.txt
+                  </Link>
+                  <Link href="/sitemap.xml" className="hover:text-primary">
+                    sitemap.xml
+                  </Link>
+                </div>
+              </div>
             </div>
+
+            <p className="absolute -bottom-1/3 left-5 hidden lg:flex items-center uppercase lg:text-9xl font-extrabold text-foreground/5 tracking-wide">
+              Venumity
+            </p>
           </div>
         </div>
       </div>

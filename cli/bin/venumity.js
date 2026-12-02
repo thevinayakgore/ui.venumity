@@ -18,7 +18,7 @@ const pkg = JSON.parse(
 );
 
 const API_BASE_URL =
-  process.env.NEXT_PUBLIC_API_BASE_URL || "https://ui.venumity.com";
+  process.env.NEXT_PUBLIC_SITE_URL || "https://ui.venumity.com";
 
 // ============================================================
 // API — SOURCE FETCH

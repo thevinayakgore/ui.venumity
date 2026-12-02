@@ -21,9 +21,9 @@ export default function MainLayout({ children }: MainLayoutProps) {
   ) : (
     <ScrollContainerContext.Provider value={scrollContainerRef}>
       <NextTopLoader
-        color="oklch(0.73 0.21 47)"
-        height={1.5}
+        height={3}
         showSpinner={false}
+        color="oklch(0.73 0.21 47)"
       />
       <main className="fixed inset-0 h-full w-full overflow-auto bg-foreground/5 px-2 sm:px-2.5">
         <Navbar />
