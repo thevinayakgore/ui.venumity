@@ -4,11 +4,11 @@ import { website } from "@/lib/brand";
 import Components from "./page.client";
 import { toKebabCase } from "@/utils/slug-kebab";
 import { COMPONENTS } from "@/registry/components";
+import { getMdxDescriptionsMap } from "@/registry/mdx-descriptions.server";
 
 export async function generateMetadata(): Promise<Metadata> {
   const baseUrl = website || "https://ui.venumity.com";
 
-  // Collect every component item name from the registry
   const allComponentNames: string[] = [];
   for (const cat of COMPONENTS) {
     for (const sub of cat.subcategories) {
@@ -21,7 +21,6 @@ export async function generateMetadata(): Promise<Metadata> {
   const title = "Amazing React & Next.js Components | Venumity UI";
   const description = `Browse ${allComponentNames.length} free, open-source UI components and subcategories. Build faster with copy-paste React, Next.js, and Tailwind CSS components.`;
 
-  // Absolute OG images for the first 20 component items
   const images = allComponentNames.slice(0, 20).map((itemName) => ({
     url: `${baseUrl}/thumbnails/${toKebabCase(itemName)}.webp`,
     width: 1200,
@@ -68,5 +67,6 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default function ComponentsPage() {
-  return <Components />;
+  const mdxOverrides = getMdxDescriptionsMap("components");
+  return <Components mdxOverrides={mdxOverrides} />;
 }

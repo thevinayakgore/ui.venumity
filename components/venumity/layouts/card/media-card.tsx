@@ -15,7 +15,7 @@ export default function MediaCardDemo() {
       <CardHeader>
         <CardTitle className="pb-1.5">Workspace Setup</CardTitle>
         <CardImage
-          src="/banner2.webp"
+          src="/banner.webp"
           alt="Workspace Banner"
           width={2000}
           priority

@@ -1,0 +1,47 @@
+---
+title: Sheet
+description: Sheet primitives for left, right, top, bottom, persistent, and controlled overlay panels.
+tags: [sheet, overlay, panel, sidebar, dialog]
+keywords: [react sheet, tailwind sheet, top sheet, controlled sheet, persistent sheet, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import {
+  Sheet,
+  SheetTrigger,
+  SheetContent,
+  SheetHeader,
+  SheetTitle,
+} from "@/components/venumity/sheet";
+
+export default function ExampleSheet() {
+  return (
+    <Sheet>
+      <SheetTrigger>Open sheet</SheetTrigger>
+      <SheetContent side="right">
+        <SheetHeader>
+          <SheetTitle>Settings</SheetTitle>
+        </SheetHeader>
+      </SheetContent>
+    </Sheet>
+  );
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `side` | `"left" \| "right" \| "top" \| "bottom"` | `"right"` | Edge anchor and slide direction for `SheetContent`. |
+| `persistent` | `boolean` | `false` | Disables outside backdrop pointer dismissal on the Sheet root. |
+| `staggerBlur` | `boolean` | `true` | Enables staggered blur, fade, and vertical motion on sheet items. |
+| `showClose` | `boolean` | `true` | Toggles the top-right close button inside `SheetContent`. |
+| `asChild` | `boolean` | `false` | Forwards trigger/close behavior to a child element via Base UI render. |

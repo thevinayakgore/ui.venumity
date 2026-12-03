@@ -198,7 +198,7 @@ export default function StandardNavbar() {
           {/* Logo */}
           <div className="flex items-center gap-3">
             <Image
-              src="/logo.png"
+              src="/logo.webp"
               alt={brandName}
               width={500}
               height={500}

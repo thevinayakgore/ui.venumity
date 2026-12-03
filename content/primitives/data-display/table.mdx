@@ -1,0 +1,60 @@
+---
+title: Table
+description: Data table primitives with sorting, selection, expansion, editing, filtering, pagination, and footer summaries.
+tags: [table, data table, sorting, filtering, pagination]
+keywords: [react table, tailwind table, sortable table, filterable table, paginated table, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import {
+  Table,
+  TableHeader,
+  TableBody,
+  TableRow,
+  TableHead,
+  TableCell,
+} from "@/components/venumity/table";
+
+export default function ExampleTable() {
+  return (
+    <Table>
+      <TableHeader>
+        <TableRow>
+          <TableHead>Name</TableHead>
+          <TableHead>Status</TableHead>
+        </TableRow>
+      </TableHeader>
+      <TableBody>
+        <TableRow>
+          <TableCell>Venumity UI</TableCell>
+          <TableCell>Active</TableCell>
+        </TableRow>
+      </TableBody>
+    </Table>
+  );
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `density` | `"compact" \| "comfortable" \| "spacious"` | `"comfortable"` | Sets row height, padding, and text size. |
+| `stickyHeader` | `boolean` | `false` | Keeps the header fixed while the body scrolls. |
+| `animatedSort` | `boolean` | `false` | Set on `TableBody` to animate row reordering when sort changes. |
+| `sortable` / `sortDirection` / `onSort` | `boolean` / `SortDirection` / `() => void` | `false` / `null` / `undefined` | Set on `TableHead` for sortable columns with an animated indicator. |
+| `selectable` / `selected` / `onSelectedChange` | `boolean` / `boolean` / `(selected: boolean) => void` | `false` / `false` / `undefined` | Set on `TableRow` for row selection; pair with `TableSelectCell`. |
+| `expandable` / `expanded` / `onExpandedChange` | `boolean` / `boolean` / `(expanded: boolean) => void` | `false` / `false` / `undefined` | Set on `TableRow` for expansion; pair with `TableExpandTriggerCell` and `TableExpandableContent`. |
+| `checked` / `indeterminate` / `onCheckedChange` | `boolean` / `boolean` / `(checked: boolean) => void` | `false` / `false` / `undefined` | Props on `TableSelectCell` for checkbox state; `indeterminate` shows a dash. |
+| `open` / `colSpan` | `boolean` / `number` | `false` / required | Props on `TableExpandableContent`; animates height via `grid-rows 0fr → 1fr`. |
+| `search` / `onSearchChange` | `string` / `(v: string) => void` | — | Props on `TableToolbar` for the search input. |
+| `page` / `totalPages` / `pageSize` / `total` / `onPageChange` | `number` / `number` / `number` / `number` / `(page: number) => void` | — | Props on `TablePagination` for range label and `Previous` / `Next`. |
+| `className` | `string` | — | Additional classes applied to the wrapper `div`. |

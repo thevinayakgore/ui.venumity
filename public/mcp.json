@@ -4,7 +4,7 @@
   "name": "venumity-ui",
   "title": "Venumity UI Component Registry",
   "description": "Open-source React + Next.js + Tailwind CSS component library with copy-paste components and primitives. Use `search_components` to find components by category, tag, or tech, and `get_component` to fetch full metadata for one component.",
-  "version": "2026-12-02",
+  "version": "2026-12-03",
   "homepage": "https://ui.venumity.com",
   "repository": "https://github.com/thevinayakgore/ui.venumity",
   "license": "MIT",
@@ -267,14 +267,8 @@
         "categorySlug": "ai-features",
         "subcategory": "AI Chat Panels",
         "subcategorySlug": "ai-chat-panels",
-        "description": "Intelligent chat interfaces featuring NLP, real-time messaging, and smart assistant capabilities.",
-        "tags": [
-          "ai",
-          "chat",
-          "assistant",
-          "conversation",
-          "messaging"
-        ],
+        "description": "Gemini Style Chat Shell — a production-ready ai chat panels component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add gemini-style-chat-shell",
         "source": "https://ui.venumity.com/components/ai-features/ai-chat-panels/gemini-style-chat-shell",
@@ -289,14 +283,8 @@
         "categorySlug": "ai-features",
         "subcategory": "AI Chat Panels",
         "subcategorySlug": "ai-chat-panels",
-        "description": "Intelligent chat interfaces featuring NLP, real-time messaging, and smart assistant capabilities.",
-        "tags": [
-          "ai",
-          "chat",
-          "assistant",
-          "conversation",
-          "messaging"
-        ],
+        "description": "Cursor Style AI Prompt Panel — a production-ready ai chat panels component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add cursor-style-ai-prompt-panel",
         "source": "https://ui.venumity.com/components/ai-features/ai-chat-panels/cursor-style-ai-prompt-panel",
@@ -311,16 +299,8 @@
         "categorySlug": "ai-features",
         "subcategory": "AI Chat Suggestion",
         "subcategorySlug": "ai-chat-suggestion",
-        "description": "AI chat suggestion interface with floating cards, boxed lists, skeleton loading, typewriter text reveals, click-outside closing, and automatic chat scrolling.",
-        "tags": [
-          "ai",
-          "chat",
-          "prompts",
-          "skeleton",
-          "auto-reply",
-          "typewriter",
-          "suggestions"
-        ],
+        "description": "Floating Cards — a production-ready ai chat suggestion component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add floating-cards",
         "source": "https://ui.venumity.com/components/ai-features/ai-chat-suggestion/floating-cards",
@@ -335,16 +315,8 @@
         "categorySlug": "ai-features",
         "subcategory": "AI Chat Suggestion",
         "subcategorySlug": "ai-chat-suggestion",
-        "description": "AI chat suggestion interface with floating cards, boxed lists, skeleton loading, typewriter text reveals, click-outside closing, and automatic chat scrolling.",
-        "tags": [
-          "ai",
-          "chat",
-          "prompts",
-          "skeleton",
-          "auto-reply",
-          "typewriter",
-          "suggestions"
-        ],
+        "description": "Suggestion Box — a production-ready ai chat suggestion component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add suggestion-box",
         "source": "https://ui.venumity.com/components/ai-features/ai-chat-suggestion/suggestion-box",
@@ -359,16 +331,8 @@
         "categorySlug": "ai-features",
         "subcategory": "AI Summary",
         "subcategorySlug": "ai-summary",
-        "description": "AI-powered summary interfaces that transform long documents into clear insights, key topics, and actionable takeaways.",
-        "tags": [
-          "ai",
-          "summary",
-          "insights",
-          "dashboard",
-          "analytics",
-          "content",
-          "productivity"
-        ],
+        "description": "AI Summary Page — a production-ready ai summary component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add ai-summary-page",
         "source": "https://ui.venumity.com/components/ai-features/ai-summary/ai-summary-page",
@@ -383,19 +347,8 @@
         "categorySlug": "sections",
         "subcategory": "Auth Forms",
         "subcategorySlug": "auth-forms",
-        "description": "Conversion-optimized authentication forms for modern SaaS products — sign-in, sign-up, OTP verification, password reset, and multi-step onboarding.",
-        "tags": [
-          "auth",
-          "authentication",
-          "signin",
-          "signup",
-          "login",
-          "otp",
-          "password",
-          "onboarding",
-          "saas",
-          "form"
-        ],
+        "description": "Standard Sign In Form — a production-ready auth forms component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add standard-sign-in-form",
         "source": "https://ui.venumity.com/components/sections/auth-forms/standard-sign-in-form",
@@ -410,15 +363,8 @@
         "categorySlug": "sections",
         "subcategory": "Bento Grids",
         "subcategorySlug": "bento-grids",
-        "description": "Explore modern, responsive bento grid layouts for dashboards, product overviews, feature showcases, and analytics interfaces.",
-        "tags": [
-          "grid",
-          "bento",
-          "layout",
-          "overview",
-          "features",
-          "analytics"
-        ],
+        "description": "Product Overview Bento — a production-ready bento grids component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add product-overview-bento",
         "source": "https://ui.venumity.com/components/sections/bento-grids/product-overview-bento",
@@ -433,15 +379,8 @@
         "categorySlug": "sections",
         "subcategory": "Bento Grids",
         "subcategorySlug": "bento-grids",
-        "description": "Explore modern, responsive bento grid layouts for dashboards, product overviews, feature showcases, and analytics interfaces.",
-        "tags": [
-          "grid",
-          "bento",
-          "layout",
-          "overview",
-          "features",
-          "analytics"
-        ],
+        "description": "Analytics Stats Bento — a production-ready bento grids component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add analytics-stats-bento",
         "source": "https://ui.venumity.com/components/sections/bento-grids/analytics-stats-bento",
@@ -456,15 +395,8 @@
         "categorySlug": "sections",
         "subcategory": "Bento Grids",
         "subcategorySlug": "bento-grids",
-        "description": "Explore modern, responsive bento grid layouts for dashboards, product overviews, feature showcases, and analytics interfaces.",
-        "tags": [
-          "grid",
-          "bento",
-          "layout",
-          "overview",
-          "features",
-          "analytics"
-        ],
+        "description": "Aurora Feature Bento — a production-ready bento grids component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add aurora-feature-bento",
         "source": "https://ui.venumity.com/components/sections/bento-grids/aurora-feature-bento",
@@ -479,15 +411,8 @@
         "categorySlug": "sections",
         "subcategory": "Profiles",
         "subcategorySlug": "profiles",
-        "description": "Profile card components designed to present user identities, roles, and key metadata in a clean, engaging layout.",
-        "tags": [
-          "profile",
-          "user",
-          "identity",
-          "section",
-          "avatar",
-          "member"
-        ],
+        "description": "User Profile — a production-ready profiles component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add user-profile",
         "source": "https://ui.venumity.com/components/sections/profiles/user-profile",
@@ -502,14 +427,8 @@
         "categorySlug": "sections",
         "subcategory": "Testimonials",
         "subcategorySlug": "testimonials",
-        "description": "Build trust and accelerate conversions with compelling testimonial displays that showcase social proof.",
-        "tags": [
-          "testimonial",
-          "social",
-          "reviews",
-          "trust",
-          "carousel"
-        ],
+        "description": "Minimal Testimonial — a production-ready testimonials component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add minimal-testimonial",
         "source": "https://ui.venumity.com/components/sections/testimonials/minimal-testimonial",
@@ -524,14 +443,8 @@
         "categorySlug": "sections",
         "subcategory": "Testimonials",
         "subcategorySlug": "testimonials",
-        "description": "Build trust and accelerate conversions with compelling testimonial displays that showcase social proof.",
-        "tags": [
-          "testimonial",
-          "social",
-          "reviews",
-          "trust",
-          "carousel"
-        ],
+        "description": "Social Testimonial — a production-ready testimonials component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add social-testimonial",
         "source": "https://ui.venumity.com/components/sections/testimonials/social-testimonial",
@@ -546,14 +459,8 @@
         "categorySlug": "sections",
         "subcategory": "Testimonials",
         "subcategorySlug": "testimonials",
-        "description": "Build trust and accelerate conversions with compelling testimonial displays that showcase social proof.",
-        "tags": [
-          "testimonial",
-          "social",
-          "reviews",
-          "trust",
-          "carousel"
-        ],
+        "description": "Company Testimonial — a production-ready testimonials component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add company-testimonial",
         "source": "https://ui.venumity.com/components/sections/testimonials/company-testimonial",
@@ -568,14 +475,8 @@
         "categorySlug": "sections",
         "subcategory": "Testimonials",
         "subcategorySlug": "testimonials",
-        "description": "Build trust and accelerate conversions with compelling testimonial displays that showcase social proof.",
-        "tags": [
-          "testimonial",
-          "social",
-          "reviews",
-          "trust",
-          "carousel"
-        ],
+        "description": "Carousel Testimonial 1 — a production-ready testimonials component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add carousel-testimonial-1",
         "source": "https://ui.venumity.com/components/sections/testimonials/carousel-testimonial-1",
@@ -590,14 +491,8 @@
         "categorySlug": "sections",
         "subcategory": "Testimonials",
         "subcategorySlug": "testimonials",
-        "description": "Build trust and accelerate conversions with compelling testimonial displays that showcase social proof.",
-        "tags": [
-          "testimonial",
-          "social",
-          "reviews",
-          "trust",
-          "carousel"
-        ],
+        "description": "Carousel Testimonial 2 — a production-ready testimonials component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add carousel-testimonial-2",
         "source": "https://ui.venumity.com/components/sections/testimonials/carousel-testimonial-2",
@@ -612,13 +507,8 @@
         "categorySlug": "commerce",
         "subcategory": "Pricing Tables",
         "subcategorySlug": "pricing-tables",
-        "description": "Accelerate revenue growth with conversion-optimized pricing tables that maximize subscription sign-ups.",
-        "tags": [
-          "pricing",
-          "comparison",
-          "subscription",
-          "features"
-        ],
+        "description": "Simple Pricing Table — a production-ready pricing tables component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add simple-pricing-table",
         "source": "https://ui.venumity.com/components/commerce/pricing-tables/simple-pricing-table",
@@ -633,13 +523,8 @@
         "categorySlug": "commerce",
         "subcategory": "Pricing Tables",
         "subcategorySlug": "pricing-tables",
-        "description": "Accelerate revenue growth with conversion-optimized pricing tables that maximize subscription sign-ups.",
-        "tags": [
-          "pricing",
-          "comparison",
-          "subscription",
-          "features"
-        ],
+        "description": "Standard Pricing Table — a production-ready pricing tables component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add standard-pricing-table",
         "source": "https://ui.venumity.com/components/commerce/pricing-tables/standard-pricing-table",
@@ -654,13 +539,8 @@
         "categorySlug": "commerce",
         "subcategory": "Pricing Tables",
         "subcategorySlug": "pricing-tables",
-        "description": "Accelerate revenue growth with conversion-optimized pricing tables that maximize subscription sign-ups.",
-        "tags": [
-          "pricing",
-          "comparison",
-          "subscription",
-          "features"
-        ],
+        "description": "Tiered Pricing Table — a production-ready pricing tables component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add tiered-pricing-table",
         "source": "https://ui.venumity.com/components/commerce/pricing-tables/tiered-pricing-table",
@@ -675,13 +555,8 @@
         "categorySlug": "commerce",
         "subcategory": "Product Cards",
         "subcategorySlug": "product-cards",
-        "description": "Commerce-ready card components designed to showcase products with clarity and impact.",
-        "tags": [
-          "product",
-          "ecommerce",
-          "card",
-          "catalog"
-        ],
+        "description": "Interactive Product Card — a production-ready product cards component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add interactive-product-card",
         "source": "https://ui.venumity.com/components/commerce/product-cards/interactive-product-card",
@@ -696,13 +571,8 @@
         "categorySlug": "commerce",
         "subcategory": "Product Cards",
         "subcategorySlug": "product-cards",
-        "description": "Commerce-ready card components designed to showcase products with clarity and impact.",
-        "tags": [
-          "product",
-          "ecommerce",
-          "card",
-          "catalog"
-        ],
+        "description": "Detailed Product Card — a production-ready product cards component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add detailed-product-card",
         "source": "https://ui.venumity.com/components/commerce/product-cards/detailed-product-card",
@@ -717,18 +587,8 @@
         "categorySlug": "background-effects",
         "subcategory": "Gradient Spotlight",
         "subcategorySlug": "gradient-spotlight",
-        "description": "Modern background effects featuring dynamic gradient spotlight animations for depth, focus, and visual hierarchy.",
-        "tags": [
-          "background",
-          "gradient",
-          "spotlight",
-          "animation",
-          "effects",
-          "ui",
-          "visual",
-          "hero",
-          "landing"
-        ],
+        "description": "Background Gradient Spotlight — a production-ready gradient spotlight component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add background-gradient-spotlight",
         "source": "https://ui.venumity.com/components/background-effects/gradient-spotlight/background-gradient-spotlight",
@@ -743,14 +603,8 @@
         "categorySlug": "navigations",
         "subcategory": "Footers",
         "subcategorySlug": "footers",
-        "description": "Maximize site engagement with comprehensive footer systems that improve navigation and conversion.",
-        "tags": [
-          "footer",
-          "sitemap",
-          "bottom",
-          "legal",
-          "branding"
-        ],
+        "description": "Simple Footer — a production-ready footers component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add simple-footer",
         "source": "https://ui.venumity.com/components/navigations/footers/simple-footer",
@@ -765,14 +619,8 @@
         "categorySlug": "navigations",
         "subcategory": "Footers",
         "subcategorySlug": "footers",
-        "description": "Maximize site engagement with comprehensive footer systems that improve navigation and conversion.",
-        "tags": [
-          "footer",
-          "sitemap",
-          "bottom",
-          "legal",
-          "branding"
-        ],
+        "description": "Standard Footer — a production-ready footers component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add standard-footer",
         "source": "https://ui.venumity.com/components/navigations/footers/standard-footer",
@@ -787,14 +635,8 @@
         "categorySlug": "navigations",
         "subcategory": "Navbars",
         "subcategorySlug": "navbars",
-        "description": "Establish strong navigation foundations with professional navbar systems that guide users effectively.",
-        "tags": [
-          "navbar",
-          "header",
-          "navigation",
-          "top",
-          "branding"
-        ],
+        "description": "Standard Navbar — a production-ready navbars component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add standard-navbar",
         "source": "https://ui.venumity.com/components/navigations/navbars/standard-navbar",
@@ -809,14 +651,8 @@
         "categorySlug": "navigations",
         "subcategory": "Navbars",
         "subcategorySlug": "navbars",
-        "description": "Establish strong navigation foundations with professional navbar systems that guide users effectively.",
-        "tags": [
-          "navbar",
-          "header",
-          "navigation",
-          "top",
-          "branding"
-        ],
+        "description": "Sticky Glass Navbar — a production-ready navbars component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add sticky-glass-navbar",
         "source": "https://ui.venumity.com/components/navigations/navbars/sticky-glass-navbar",
@@ -831,14 +667,8 @@
         "categorySlug": "dashboards",
         "subcategory": "Financial",
         "subcategorySlug": "financial",
-        "description": "Professional financial dashboard layouts for tracking income and expenses.",
-        "tags": [
-          "finance",
-          "personal-finance",
-          "analytics",
-          "metrics",
-          "charts"
-        ],
+        "description": "Analytics Dashboard — a production-ready financial component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add analytics-dashboard",
         "source": "https://ui.venumity.com/components/dashboards/financial/analytics-dashboard",
@@ -853,14 +683,8 @@
         "categorySlug": "dashboards",
         "subcategory": "Financial",
         "subcategorySlug": "financial",
-        "description": "Professional financial dashboard layouts for tracking income and expenses.",
-        "tags": [
-          "finance",
-          "personal-finance",
-          "analytics",
-          "metrics",
-          "charts"
-        ],
+        "description": "Personal Finance Dashboard — a production-ready financial component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add personal-finance-dashboard",
         "source": "https://ui.venumity.com/components/dashboards/financial/personal-finance-dashboard",
@@ -875,14 +699,8 @@
         "categorySlug": "support",
         "subcategory": "FAQ",
         "subcategorySlug": "faq",
-        "description": "Reduce support overhead with intelligent FAQ sections that answer questions before they're asked.",
-        "tags": [
-          "faq",
-          "accordion",
-          "collapsible",
-          "support",
-          "help"
-        ],
+        "description": "Single Open FAQ — a production-ready faq component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add single-open-faq",
         "source": "https://ui.venumity.com/components/support/faq/single-open-faq",
@@ -897,14 +715,8 @@
         "categorySlug": "support",
         "subcategory": "FAQ",
         "subcategorySlug": "faq",
-        "description": "Reduce support overhead with intelligent FAQ sections that answer questions before they're asked.",
-        "tags": [
-          "faq",
-          "accordion",
-          "collapsible",
-          "support",
-          "help"
-        ],
+        "description": "Multiple Open FAQ — a production-ready faq component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add multiple-open-faq",
         "source": "https://ui.venumity.com/components/support/faq/multiple-open-faq",
@@ -919,14 +731,8 @@
         "categorySlug": "support",
         "subcategory": "FAQ",
         "subcategorySlug": "faq",
-        "description": "Reduce support overhead with intelligent FAQ sections that answer questions before they're asked.",
-        "tags": [
-          "faq",
-          "accordion",
-          "collapsible",
-          "support",
-          "help"
-        ],
+        "description": "Masonry grid FAQ — a production-ready faq component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add masonry-grid-faq",
         "source": "https://ui.venumity.com/components/support/faq/masonry-grid-faq",
@@ -941,14 +747,8 @@
         "categorySlug": "support",
         "subcategory": "FAQ",
         "subcategorySlug": "faq",
-        "description": "Reduce support overhead with intelligent FAQ sections that answer questions before they're asked.",
-        "tags": [
-          "faq",
-          "accordion",
-          "collapsible",
-          "support",
-          "help"
-        ],
+        "description": "Icon Style FAQ — a production-ready faq component from Venumity UI.",
+        "tags": [],
         "techs": [],
         "install": "npx venumityui@latest add icon-style-faq",
         "source": "https://ui.venumity.com/components/support/faq/icon-style-faq",
@@ -964,12 +764,13 @@
         "categorySlug": "actions",
         "subcategory": "Button",
         "subcategorySlug": "button",
-        "description": "Interactive button primitives with motion-driven behaviors.",
-        "tags": [
-          "button",
-          "click"
+        "description": "Variants — a foundational button primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/actions/button/variants",
         "preview": "https://ui.venumity.com/preview/actions/button/variants",
         "thumbnail": "https://ui.venumity.com/thumbnails/button.webp"
@@ -981,12 +782,13 @@
         "categorySlug": "actions",
         "subcategory": "Button",
         "subcategorySlug": "button",
-        "description": "Interactive button primitives with motion-driven behaviors.",
-        "tags": [
-          "button",
-          "click"
+        "description": "Sizes — a foundational button primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/actions/button/sizes",
         "preview": "https://ui.venumity.com/preview/actions/button/sizes",
         "thumbnail": "https://ui.venumity.com/thumbnails/button.webp"
@@ -998,12 +800,13 @@
         "categorySlug": "actions",
         "subcategory": "Button",
         "subcategorySlug": "button",
-        "description": "Interactive button primitives with motion-driven behaviors.",
-        "tags": [
-          "button",
-          "click"
+        "description": "Custom Icon — a foundational button primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/actions/button/custom-icon",
         "preview": "https://ui.venumity.com/preview/actions/button/custom-icon",
         "thumbnail": "https://ui.venumity.com/thumbnails/button.webp"
@@ -1015,12 +818,13 @@
         "categorySlug": "actions",
         "subcategory": "Button",
         "subcategorySlug": "button",
-        "description": "Interactive button primitives with motion-driven behaviors.",
-        "tags": [
-          "button",
-          "click"
+        "description": "Icon Motion — a foundational button primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/actions/button/icon-motion",
         "preview": "https://ui.venumity.com/preview/actions/button/icon-motion",
         "thumbnail": "https://ui.venumity.com/thumbnails/button.webp"
@@ -1032,12 +836,13 @@
         "categorySlug": "actions",
         "subcategory": "Button",
         "subcategorySlug": "button",
-        "description": "Interactive button primitives with motion-driven behaviors.",
-        "tags": [
-          "button",
-          "click"
+        "description": "Scale Effect — a foundational button primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/actions/button/scale-effect",
         "preview": "https://ui.venumity.com/preview/actions/button/scale-effect",
         "thumbnail": "https://ui.venumity.com/thumbnails/button.webp"
@@ -1049,12 +854,13 @@
         "categorySlug": "actions",
         "subcategory": "Button",
         "subcategorySlug": "button",
-        "description": "Interactive button primitives with motion-driven behaviors.",
-        "tags": [
-          "button",
-          "click"
+        "description": "Bounce Effect — a foundational button primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/actions/button/bounce-effect",
         "preview": "https://ui.venumity.com/preview/actions/button/bounce-effect",
         "thumbnail": "https://ui.venumity.com/thumbnails/button.webp"
@@ -1066,12 +872,13 @@
         "categorySlug": "actions",
         "subcategory": "Button",
         "subcategorySlug": "button",
-        "description": "Interactive button primitives with motion-driven behaviors.",
-        "tags": [
-          "button",
-          "click"
+        "description": "Shimmer Effect — a foundational button primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/actions/button/shimmer-effect",
         "preview": "https://ui.venumity.com/preview/actions/button/shimmer-effect",
         "thumbnail": "https://ui.venumity.com/thumbnails/button.webp"
@@ -1083,12 +890,13 @@
         "categorySlug": "actions",
         "subcategory": "Button",
         "subcategorySlug": "button",
-        "description": "Interactive button primitives with motion-driven behaviors.",
-        "tags": [
-          "button",
-          "click"
+        "description": "Ripple Effect — a foundational button primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/actions/button/ripple-effect",
         "preview": "https://ui.venumity.com/preview/actions/button/ripple-effect",
         "thumbnail": "https://ui.venumity.com/thumbnails/button.webp"
@@ -1100,14 +908,13 @@
         "categorySlug": "charts",
         "subcategory": "Area Chart",
         "subcategorySlug": "area-chart",
-        "description": "Interactive area chart for visualizing trends and cumulative values over time.",
-        "tags": [
-          "area",
-          "chart",
-          "trend",
-          "time-series"
+        "description": "Line Area Chart — a foundational area chart primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/charts/area-chart/line-area-chart",
         "preview": "https://ui.venumity.com/preview/charts/area-chart/line-area-chart",
         "thumbnail": "https://ui.venumity.com/thumbnails/area-chart.webp"
@@ -1119,14 +926,13 @@
         "categorySlug": "charts",
         "subcategory": "Area Chart",
         "subcategorySlug": "area-chart",
-        "description": "Interactive area chart for visualizing trends and cumulative values over time.",
-        "tags": [
-          "area",
-          "chart",
-          "trend",
-          "time-series"
+        "description": "Monotone Area Chart — a foundational area chart primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/charts/area-chart/monotone-area-chart",
         "preview": "https://ui.venumity.com/preview/charts/area-chart/monotone-area-chart",
         "thumbnail": "https://ui.venumity.com/thumbnails/area-chart.webp"
@@ -1138,14 +944,13 @@
         "categorySlug": "charts",
         "subcategory": "Area Chart",
         "subcategorySlug": "area-chart",
-        "description": "Interactive area chart for visualizing trends and cumulative values over time.",
-        "tags": [
-          "area",
-          "chart",
-          "trend",
-          "time-series"
+        "description": "Gradient Area Chart — a foundational area chart primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/charts/area-chart/gradient-area-chart",
         "preview": "https://ui.venumity.com/preview/charts/area-chart/gradient-area-chart",
         "thumbnail": "https://ui.venumity.com/thumbnails/area-chart.webp"
@@ -1157,14 +962,13 @@
         "categorySlug": "charts",
         "subcategory": "Area Chart",
         "subcategorySlug": "area-chart",
-        "description": "Interactive area chart for visualizing trends and cumulative values over time.",
-        "tags": [
-          "area",
-          "chart",
-          "trend",
-          "time-series"
+        "description": "Overlap Area Chart — a foundational area chart primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/charts/area-chart/overlap-area-chart",
         "preview": "https://ui.venumity.com/preview/charts/area-chart/overlap-area-chart",
         "thumbnail": "https://ui.venumity.com/thumbnails/area-chart.webp"
@@ -1176,14 +980,13 @@
         "categorySlug": "charts",
         "subcategory": "Area Chart",
         "subcategorySlug": "area-chart",
-        "description": "Interactive area chart for visualizing trends and cumulative values over time.",
-        "tags": [
-          "area",
-          "chart",
-          "trend",
-          "time-series"
+        "description": "Stacked Area Chart — a foundational area chart primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/charts/area-chart/stacked-area-chart",
         "preview": "https://ui.venumity.com/preview/charts/area-chart/stacked-area-chart",
         "thumbnail": "https://ui.venumity.com/thumbnails/area-chart.webp"
@@ -1195,14 +998,13 @@
         "categorySlug": "charts",
         "subcategory": "Bar Chart",
         "subcategorySlug": "bar-chart",
-        "description": "Interactive bar chart for comparing categorical values, groupings, horizontal budgets, mixed axes, and stacks.",
-        "tags": [
-          "bar",
-          "chart",
-          "comparison",
-          "categorical"
+        "description": "Single Bar Chart — a foundational bar chart primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/charts/bar-chart/single-bar-chart",
         "preview": "https://ui.venumity.com/preview/charts/bar-chart/single-bar-chart",
         "thumbnail": "https://ui.venumity.com/thumbnails/mixed-bar-chart.webp"
@@ -1214,14 +1016,13 @@
         "categorySlug": "charts",
         "subcategory": "Bar Chart",
         "subcategorySlug": "bar-chart",
-        "description": "Interactive bar chart for comparing categorical values, groupings, horizontal budgets, mixed axes, and stacks.",
-        "tags": [
-          "bar",
-          "chart",
-          "comparison",
-          "categorical"
+        "description": "Grouped Bar Chart — a foundational bar chart primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/charts/bar-chart/grouped-bar-chart",
         "preview": "https://ui.venumity.com/preview/charts/bar-chart/grouped-bar-chart",
         "thumbnail": "https://ui.venumity.com/thumbnails/mixed-bar-chart.webp"
@@ -1233,14 +1034,13 @@
         "categorySlug": "charts",
         "subcategory": "Bar Chart",
         "subcategorySlug": "bar-chart",
-        "description": "Interactive bar chart for comparing categorical values, groupings, horizontal budgets, mixed axes, and stacks.",
-        "tags": [
-          "bar",
-          "chart",
-          "comparison",
-          "categorical"
+        "description": "Horizontal Bar Chart — a foundational bar chart primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/charts/bar-chart/horizontal-bar-chart",
         "preview": "https://ui.venumity.com/preview/charts/bar-chart/horizontal-bar-chart",
         "thumbnail": "https://ui.venumity.com/thumbnails/mixed-bar-chart.webp"
@@ -1252,14 +1052,13 @@
         "categorySlug": "charts",
         "subcategory": "Bar Chart",
         "subcategorySlug": "bar-chart",
-        "description": "Interactive bar chart for comparing categorical values, groupings, horizontal budgets, mixed axes, and stacks.",
-        "tags": [
-          "bar",
-          "chart",
-          "comparison",
-          "categorical"
+        "description": "Mixed Bar Chart — a foundational bar chart primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/charts/bar-chart/mixed-bar-chart",
         "preview": "https://ui.venumity.com/preview/charts/bar-chart/mixed-bar-chart",
         "thumbnail": "https://ui.venumity.com/thumbnails/mixed-bar-chart.webp"
@@ -1271,14 +1070,13 @@
         "categorySlug": "charts",
         "subcategory": "Bar Chart",
         "subcategorySlug": "bar-chart",
-        "description": "Interactive bar chart for comparing categorical values, groupings, horizontal budgets, mixed axes, and stacks.",
-        "tags": [
-          "bar",
-          "chart",
-          "comparison",
-          "categorical"
+        "description": "Stacked Bar Chart — a foundational bar chart primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/charts/bar-chart/stacked-bar-chart",
         "preview": "https://ui.venumity.com/preview/charts/bar-chart/stacked-bar-chart",
         "thumbnail": "https://ui.venumity.com/thumbnails/mixed-bar-chart.webp"
@@ -1290,14 +1088,13 @@
         "categorySlug": "charts",
         "subcategory": "Line Chart",
         "subcategorySlug": "line-chart",
-        "description": "Interactive line chart for visualizing trends, curves, steps, multi-series comparisons, custom dots, and data labels over time.",
-        "tags": [
-          "line",
-          "chart",
-          "trend",
-          "time-series"
+        "description": "Natural Line Chart — a foundational line chart primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/charts/line-chart/natural-line-chart",
         "preview": "https://ui.venumity.com/preview/charts/line-chart/natural-line-chart",
         "thumbnail": "https://ui.venumity.com/thumbnails/line-chart.webp"
@@ -1309,14 +1106,13 @@
         "categorySlug": "charts",
         "subcategory": "Line Chart",
         "subcategorySlug": "line-chart",
-        "description": "Interactive line chart for visualizing trends, curves, steps, multi-series comparisons, custom dots, and data labels over time.",
-        "tags": [
-          "line",
-          "chart",
-          "trend",
-          "time-series"
+        "description": "Linear Line Chart — a foundational line chart primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/charts/line-chart/linear-line-chart",
         "preview": "https://ui.venumity.com/preview/charts/line-chart/linear-line-chart",
         "thumbnail": "https://ui.venumity.com/thumbnails/line-chart.webp"
@@ -1328,14 +1124,13 @@
         "categorySlug": "charts",
         "subcategory": "Line Chart",
         "subcategorySlug": "line-chart",
-        "description": "Interactive line chart for visualizing trends, curves, steps, multi-series comparisons, custom dots, and data labels over time.",
-        "tags": [
-          "line",
-          "chart",
-          "trend",
-          "time-series"
+        "description": "Step Line Chart — a foundational line chart primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/charts/line-chart/step-line-chart",
         "preview": "https://ui.venumity.com/preview/charts/line-chart/step-line-chart",
         "thumbnail": "https://ui.venumity.com/thumbnails/line-chart.webp"
@@ -1347,14 +1142,13 @@
         "categorySlug": "charts",
         "subcategory": "Line Chart",
         "subcategorySlug": "line-chart",
-        "description": "Interactive line chart for visualizing trends, curves, steps, multi-series comparisons, custom dots, and data labels over time.",
-        "tags": [
-          "line",
-          "chart",
-          "trend",
-          "time-series"
+        "description": "Multiple Line Chart — a foundational line chart primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/charts/line-chart/multiple-line-chart",
         "preview": "https://ui.venumity.com/preview/charts/line-chart/multiple-line-chart",
         "thumbnail": "https://ui.venumity.com/thumbnails/line-chart.webp"
@@ -1366,14 +1160,13 @@
         "categorySlug": "charts",
         "subcategory": "Line Chart",
         "subcategorySlug": "line-chart",
-        "description": "Interactive line chart for visualizing trends, curves, steps, multi-series comparisons, custom dots, and data labels over time.",
-        "tags": [
-          "line",
-          "chart",
-          "trend",
-          "time-series"
+        "description": "Dots Line Chart — a foundational line chart primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/charts/line-chart/dots-line-chart",
         "preview": "https://ui.venumity.com/preview/charts/line-chart/dots-line-chart",
         "thumbnail": "https://ui.venumity.com/thumbnails/line-chart.webp"
@@ -1385,14 +1178,13 @@
         "categorySlug": "charts",
         "subcategory": "Line Chart",
         "subcategorySlug": "line-chart",
-        "description": "Interactive line chart for visualizing trends, curves, steps, multi-series comparisons, custom dots, and data labels over time.",
-        "tags": [
-          "line",
-          "chart",
-          "trend",
-          "time-series"
+        "description": "Label Line Chart — a foundational line chart primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/charts/line-chart/label-line-chart",
         "preview": "https://ui.venumity.com/preview/charts/line-chart/label-line-chart",
         "thumbnail": "https://ui.venumity.com/thumbnails/line-chart.webp"
@@ -1404,14 +1196,13 @@
         "categorySlug": "charts",
         "subcategory": "Pie Chart",
         "subcategorySlug": "pie-chart",
-        "description": "Interactive pie and donut chart for visualizing proportional breakdowns and interactive slices.",
-        "tags": [
-          "pie",
-          "donut",
-          "chart",
-          "proportion"
+        "description": "Standard Pie Chart — a foundational pie chart primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/charts/pie-chart/standard-pie-chart",
         "preview": "https://ui.venumity.com/preview/charts/pie-chart/standard-pie-chart",
         "thumbnail": "https://ui.venumity.com/thumbnails/donut-pie-chart.webp"
@@ -1423,14 +1214,13 @@
         "categorySlug": "charts",
         "subcategory": "Pie Chart",
         "subcategorySlug": "pie-chart",
-        "description": "Interactive pie and donut chart for visualizing proportional breakdowns and interactive slices.",
-        "tags": [
-          "pie",
-          "donut",
-          "chart",
-          "proportion"
+        "description": "Donut Pie Chart — a foundational pie chart primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/charts/pie-chart/donut-pie-chart",
         "preview": "https://ui.venumity.com/preview/charts/pie-chart/donut-pie-chart",
         "thumbnail": "https://ui.venumity.com/thumbnails/donut-pie-chart.webp"
@@ -1442,15 +1232,13 @@
         "categorySlug": "data-display",
         "subcategory": "Accordion",
         "subcategorySlug": "accordion",
-        "description": "Accordion with the 3 variants (minimal, separated, default), single + multiple behavior, nested support, controlled + uncontrolled modes and per-item defaultOpen.",
-        "tags": [
-          "accordion",
-          "collapsible",
-          "expandable",
-          "hierarchical",
-          "dashboard"
+        "description": "Single Minimal Accordion — a foundational accordion primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/accordion/single-minimal-accordion",
         "preview": "https://ui.venumity.com/preview/data-display/accordion/single-minimal-accordion",
         "thumbnail": "https://ui.venumity.com/thumbnails/accordion.webp"
@@ -1462,15 +1250,13 @@
         "categorySlug": "data-display",
         "subcategory": "Accordion",
         "subcategorySlug": "accordion",
-        "description": "Accordion with the 3 variants (minimal, separated, default), single + multiple behavior, nested support, controlled + uncontrolled modes and per-item defaultOpen.",
-        "tags": [
-          "accordion",
-          "collapsible",
-          "expandable",
-          "hierarchical",
-          "dashboard"
+        "description": "Minimal Separated Accordion — a foundational accordion primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/accordion/minimal-separated-accordion",
         "preview": "https://ui.venumity.com/preview/data-display/accordion/minimal-separated-accordion",
         "thumbnail": "https://ui.venumity.com/thumbnails/accordion.webp"
@@ -1482,15 +1268,13 @@
         "categorySlug": "data-display",
         "subcategory": "Accordion",
         "subcategorySlug": "accordion",
-        "description": "Accordion with the 3 variants (minimal, separated, default), single + multiple behavior, nested support, controlled + uncontrolled modes and per-item defaultOpen.",
-        "tags": [
-          "accordion",
-          "collapsible",
-          "expandable",
-          "hierarchical",
-          "dashboard"
+        "description": "Multiple Minimal Accordion — a foundational accordion primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/accordion/multiple-minimal-accordion",
         "preview": "https://ui.venumity.com/preview/data-display/accordion/multiple-minimal-accordion",
         "thumbnail": "https://ui.venumity.com/thumbnails/accordion.webp"
@@ -1502,15 +1286,13 @@
         "categorySlug": "data-display",
         "subcategory": "Accordion",
         "subcategorySlug": "accordion",
-        "description": "Accordion with the 3 variants (minimal, separated, default), single + multiple behavior, nested support, controlled + uncontrolled modes and per-item defaultOpen.",
-        "tags": [
-          "accordion",
-          "collapsible",
-          "expandable",
-          "hierarchical",
-          "dashboard"
+        "description": "Multiple Separated Accordion — a foundational accordion primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/accordion/multiple-separated-accordion",
         "preview": "https://ui.venumity.com/preview/data-display/accordion/multiple-separated-accordion",
         "thumbnail": "https://ui.venumity.com/thumbnails/accordion.webp"
@@ -1522,15 +1304,13 @@
         "categorySlug": "data-display",
         "subcategory": "Accordion",
         "subcategorySlug": "accordion",
-        "description": "Accordion with the 3 variants (minimal, separated, default), single + multiple behavior, nested support, controlled + uncontrolled modes and per-item defaultOpen.",
-        "tags": [
-          "accordion",
-          "collapsible",
-          "expandable",
-          "hierarchical",
-          "dashboard"
+        "description": "Nested Minimal Accordion — a foundational accordion primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/accordion/nested-minimal-accordion",
         "preview": "https://ui.venumity.com/preview/data-display/accordion/nested-minimal-accordion",
         "thumbnail": "https://ui.venumity.com/thumbnails/accordion.webp"
@@ -1542,15 +1322,13 @@
         "categorySlug": "data-display",
         "subcategory": "Accordion",
         "subcategorySlug": "accordion",
-        "description": "Accordion with the 3 variants (minimal, separated, default), single + multiple behavior, nested support, controlled + uncontrolled modes and per-item defaultOpen.",
-        "tags": [
-          "accordion",
-          "collapsible",
-          "expandable",
-          "hierarchical",
-          "dashboard"
+        "description": "Nested Separated Accordion — a foundational accordion primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/accordion/nested-separated-accordion",
         "preview": "https://ui.venumity.com/preview/data-display/accordion/nested-separated-accordion",
         "thumbnail": "https://ui.venumity.com/thumbnails/accordion.webp"
@@ -1562,14 +1340,13 @@
         "categorySlug": "data-display",
         "subcategory": "Attachment",
         "subcategorySlug": "attachment",
-        "description": "Attachment primitive with file-type icons, upload progress, retry, removal via height collapse, and preview thumbnails. Animations are restricted to wipes, draws, and collapses — no scale, blur, flip, fade, slide, or elastic.",
-        "tags": [
-          "attachment",
-          "file",
-          "upload",
-          "removable"
+        "description": "Status Attachment — a foundational attachment primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/attachment/status-attachment",
         "preview": "https://ui.venumity.com/preview/data-display/attachment/status-attachment",
         "thumbnail": "https://ui.venumity.com/thumbnails/attachment.webp"
@@ -1581,14 +1358,13 @@
         "categorySlug": "data-display",
         "subcategory": "Attachment",
         "subcategorySlug": "attachment",
-        "description": "Attachment primitive with file-type icons, upload progress, retry, removal via height collapse, and preview thumbnails. Animations are restricted to wipes, draws, and collapses — no scale, blur, flip, fade, slide, or elastic.",
-        "tags": [
-          "attachment",
-          "file",
-          "upload",
-          "removable"
+        "description": "File Type Attachment — a foundational attachment primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/attachment/file-type-attachment",
         "preview": "https://ui.venumity.com/preview/data-display/attachment/file-type-attachment",
         "thumbnail": "https://ui.venumity.com/thumbnails/attachment.webp"
@@ -1600,14 +1376,13 @@
         "categorySlug": "data-display",
         "subcategory": "Attachment",
         "subcategorySlug": "attachment",
-        "description": "Attachment primitive with file-type icons, upload progress, retry, removal via height collapse, and preview thumbnails. Animations are restricted to wipes, draws, and collapses — no scale, blur, flip, fade, slide, or elastic.",
-        "tags": [
-          "attachment",
-          "file",
-          "upload",
-          "removable"
+        "description": "Upload Attachment — a foundational attachment primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/attachment/upload-attachment",
         "preview": "https://ui.venumity.com/preview/data-display/attachment/upload-attachment",
         "thumbnail": "https://ui.venumity.com/thumbnails/attachment.webp"
@@ -1619,14 +1394,13 @@
         "categorySlug": "data-display",
         "subcategory": "Attachment",
         "subcategorySlug": "attachment",
-        "description": "Attachment primitive with file-type icons, upload progress, retry, removal via height collapse, and preview thumbnails. Animations are restricted to wipes, draws, and collapses — no scale, blur, flip, fade, slide, or elastic.",
-        "tags": [
-          "attachment",
-          "file",
-          "upload",
-          "removable"
+        "description": "Removable Attachment — a foundational attachment primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/attachment/removable-attachment",
         "preview": "https://ui.venumity.com/preview/data-display/attachment/removable-attachment",
         "thumbnail": "https://ui.venumity.com/thumbnails/attachment.webp"
@@ -1638,14 +1412,13 @@
         "categorySlug": "data-display",
         "subcategory": "Attachment",
         "subcategorySlug": "attachment",
-        "description": "Attachment primitive with file-type icons, upload progress, retry, removal via height collapse, and preview thumbnails. Animations are restricted to wipes, draws, and collapses — no scale, blur, flip, fade, slide, or elastic.",
-        "tags": [
-          "attachment",
-          "file",
-          "upload",
-          "removable"
+        "description": "Preview Attachment — a foundational attachment primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/attachment/preview-attachment",
         "preview": "https://ui.venumity.com/preview/data-display/attachment/preview-attachment",
         "thumbnail": "https://ui.venumity.com/thumbnails/attachment.webp"
@@ -1657,15 +1430,13 @@
         "categorySlug": "data-display",
         "subcategory": "Avatar",
         "subcategorySlug": "avatar",
-        "description": "Avatar primitive with 5 sizes, 4 statuses, 8 fallback tones, tooltips, groups, upload, and 7 purposeful motion presets.",
-        "tags": [
-          "avatar",
-          "profile",
-          "user",
-          "image",
-          "group"
+        "description": "Size Avatar — a foundational avatar primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/avatar/size-avatar",
         "preview": "https://ui.venumity.com/preview/data-display/avatar/size-avatar",
         "thumbnail": "https://ui.venumity.com/thumbnails/avatar.webp"
@@ -1677,15 +1448,13 @@
         "categorySlug": "data-display",
         "subcategory": "Avatar",
         "subcategorySlug": "avatar",
-        "description": "Avatar primitive with 5 sizes, 4 statuses, 8 fallback tones, tooltips, groups, upload, and 7 purposeful motion presets.",
-        "tags": [
-          "avatar",
-          "profile",
-          "user",
-          "image",
-          "group"
+        "description": "Status Avatar — a foundational avatar primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/avatar/status-avatar",
         "preview": "https://ui.venumity.com/preview/data-display/avatar/status-avatar",
         "thumbnail": "https://ui.venumity.com/thumbnails/avatar.webp"
@@ -1697,15 +1466,13 @@
         "categorySlug": "data-display",
         "subcategory": "Avatar",
         "subcategorySlug": "avatar",
-        "description": "Avatar primitive with 5 sizes, 4 statuses, 8 fallback tones, tooltips, groups, upload, and 7 purposeful motion presets.",
-        "tags": [
-          "avatar",
-          "profile",
-          "user",
-          "image",
-          "group"
+        "description": "Tone Avatar — a foundational avatar primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/avatar/tone-avatar",
         "preview": "https://ui.venumity.com/preview/data-display/avatar/tone-avatar",
         "thumbnail": "https://ui.venumity.com/thumbnails/avatar.webp"
@@ -1717,15 +1484,13 @@
         "categorySlug": "data-display",
         "subcategory": "Avatar",
         "subcategorySlug": "avatar",
-        "description": "Avatar primitive with 5 sizes, 4 statuses, 8 fallback tones, tooltips, groups, upload, and 7 purposeful motion presets.",
-        "tags": [
-          "avatar",
-          "profile",
-          "user",
-          "image",
-          "group"
+        "description": "Group Avatar — a foundational avatar primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/avatar/group-avatar",
         "preview": "https://ui.venumity.com/preview/data-display/avatar/group-avatar",
         "thumbnail": "https://ui.venumity.com/thumbnails/avatar.webp"
@@ -1737,15 +1502,13 @@
         "categorySlug": "data-display",
         "subcategory": "Avatar",
         "subcategorySlug": "avatar",
-        "description": "Avatar primitive with 5 sizes, 4 statuses, 8 fallback tones, tooltips, groups, upload, and 7 purposeful motion presets.",
-        "tags": [
-          "avatar",
-          "profile",
-          "user",
-          "image",
-          "group"
+        "description": "Tooltip Avatar — a foundational avatar primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/avatar/tooltip-avatar",
         "preview": "https://ui.venumity.com/preview/data-display/avatar/tooltip-avatar",
         "thumbnail": "https://ui.venumity.com/thumbnails/avatar.webp"
@@ -1757,15 +1520,13 @@
         "categorySlug": "data-display",
         "subcategory": "Avatar",
         "subcategorySlug": "avatar",
-        "description": "Avatar primitive with 5 sizes, 4 statuses, 8 fallback tones, tooltips, groups, upload, and 7 purposeful motion presets.",
-        "tags": [
-          "avatar",
-          "profile",
-          "user",
-          "image",
-          "group"
+        "description": "Upload Avatar — a foundational avatar primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/avatar/upload-avatar",
         "preview": "https://ui.venumity.com/preview/data-display/avatar/upload-avatar",
         "thumbnail": "https://ui.venumity.com/thumbnails/avatar.webp"
@@ -1777,15 +1538,13 @@
         "categorySlug": "data-display",
         "subcategory": "Avatar",
         "subcategorySlug": "avatar",
-        "description": "Avatar primitive with 5 sizes, 4 statuses, 8 fallback tones, tooltips, groups, upload, and 7 purposeful motion presets.",
-        "tags": [
-          "avatar",
-          "profile",
-          "user",
-          "image",
-          "group"
+        "description": "Animated Avatar — a foundational avatar primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/avatar/animated-avatar",
         "preview": "https://ui.venumity.com/preview/data-display/avatar/animated-avatar",
         "thumbnail": "https://ui.venumity.com/thumbnails/avatar.webp"
@@ -1797,15 +1556,13 @@
         "categorySlug": "data-display",
         "subcategory": "Badge",
         "subcategorySlug": "badge",
-        "description": "Badge primitive with 6 variants (default, secondary, outline, destructive, ghost, link), 5 sizes (sm, default, lg, icon, icon-sm), 4 shapes (pill, square, circle, dot), 5 semantic tones, auto-sized icons, removable/clickable patterns, and asChild support.",
-        "tags": [
-          "badge",
-          "label",
-          "chip",
-          "tag",
-          "status"
+        "description": "Size Badge — a foundational badge primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/badge/size-badge",
         "preview": "https://ui.venumity.com/preview/data-display/badge/size-badge",
         "thumbnail": "https://ui.venumity.com/thumbnails/badge.webp"
@@ -1817,15 +1574,13 @@
         "categorySlug": "data-display",
         "subcategory": "Badge",
         "subcategorySlug": "badge",
-        "description": "Badge primitive with 6 variants (default, secondary, outline, destructive, ghost, link), 5 sizes (sm, default, lg, icon, icon-sm), 4 shapes (pill, square, circle, dot), 5 semantic tones, auto-sized icons, removable/clickable patterns, and asChild support.",
-        "tags": [
-          "badge",
-          "label",
-          "chip",
-          "tag",
-          "status"
+        "description": "Variant Badge — a foundational badge primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/badge/variant-badge",
         "preview": "https://ui.venumity.com/preview/data-display/badge/variant-badge",
         "thumbnail": "https://ui.venumity.com/thumbnails/badge.webp"
@@ -1837,15 +1592,13 @@
         "categorySlug": "data-display",
         "subcategory": "Badge",
         "subcategorySlug": "badge",
-        "description": "Badge primitive with 6 variants (default, secondary, outline, destructive, ghost, link), 5 sizes (sm, default, lg, icon, icon-sm), 4 shapes (pill, square, circle, dot), 5 semantic tones, auto-sized icons, removable/clickable patterns, and asChild support.",
-        "tags": [
-          "badge",
-          "label",
-          "chip",
-          "tag",
-          "status"
+        "description": "Tone Badge — a foundational badge primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/badge/tone-badge",
         "preview": "https://ui.venumity.com/preview/data-display/badge/tone-badge",
         "thumbnail": "https://ui.venumity.com/thumbnails/badge.webp"
@@ -1857,15 +1610,13 @@
         "categorySlug": "data-display",
         "subcategory": "Badge",
         "subcategorySlug": "badge",
-        "description": "Badge primitive with 6 variants (default, secondary, outline, destructive, ghost, link), 5 sizes (sm, default, lg, icon, icon-sm), 4 shapes (pill, square, circle, dot), 5 semantic tones, auto-sized icons, removable/clickable patterns, and asChild support.",
-        "tags": [
-          "badge",
-          "label",
-          "chip",
-          "tag",
-          "status"
+        "description": "Icon Badge — a foundational badge primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/badge/icon-badge",
         "preview": "https://ui.venumity.com/preview/data-display/badge/icon-badge",
         "thumbnail": "https://ui.venumity.com/thumbnails/badge.webp"
@@ -1877,15 +1628,13 @@
         "categorySlug": "data-display",
         "subcategory": "Badge",
         "subcategorySlug": "badge",
-        "description": "Badge primitive with 6 variants (default, secondary, outline, destructive, ghost, link), 5 sizes (sm, default, lg, icon, icon-sm), 4 shapes (pill, square, circle, dot), 5 semantic tones, auto-sized icons, removable/clickable patterns, and asChild support.",
-        "tags": [
-          "badge",
-          "label",
-          "chip",
-          "tag",
-          "status"
+        "description": "Shape Badge — a foundational badge primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/badge/shape-badge",
         "preview": "https://ui.venumity.com/preview/data-display/badge/shape-badge",
         "thumbnail": "https://ui.venumity.com/thumbnails/badge.webp"
@@ -1897,15 +1646,13 @@
         "categorySlug": "data-display",
         "subcategory": "Badge",
         "subcategorySlug": "badge",
-        "description": "Badge primitive with 6 variants (default, secondary, outline, destructive, ghost, link), 5 sizes (sm, default, lg, icon, icon-sm), 4 shapes (pill, square, circle, dot), 5 semantic tones, auto-sized icons, removable/clickable patterns, and asChild support.",
-        "tags": [
-          "badge",
-          "label",
-          "chip",
-          "tag",
-          "status"
+        "description": "Pulse Status Badge — a foundational badge primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/badge/pulse-status-badge",
         "preview": "https://ui.venumity.com/preview/data-display/badge/pulse-status-badge",
         "thumbnail": "https://ui.venumity.com/thumbnails/badge.webp"
@@ -1917,15 +1664,13 @@
         "categorySlug": "data-display",
         "subcategory": "Badge",
         "subcategorySlug": "badge",
-        "description": "Badge primitive with 6 variants (default, secondary, outline, destructive, ghost, link), 5 sizes (sm, default, lg, icon, icon-sm), 4 shapes (pill, square, circle, dot), 5 semantic tones, auto-sized icons, removable/clickable patterns, and asChild support.",
-        "tags": [
-          "badge",
-          "label",
-          "chip",
-          "tag",
-          "status"
+        "description": "System Status Badge — a foundational badge primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/badge/system-status-badge",
         "preview": "https://ui.venumity.com/preview/data-display/badge/system-status-badge",
         "thumbnail": "https://ui.venumity.com/thumbnails/system-status-badge.webp"
@@ -1937,15 +1682,13 @@
         "categorySlug": "data-display",
         "subcategory": "Badge",
         "subcategorySlug": "badge",
-        "description": "Badge primitive with 6 variants (default, secondary, outline, destructive, ghost, link), 5 sizes (sm, default, lg, icon, icon-sm), 4 shapes (pill, square, circle, dot), 5 semantic tones, auto-sized icons, removable/clickable patterns, and asChild support.",
-        "tags": [
-          "badge",
-          "label",
-          "chip",
-          "tag",
-          "status"
+        "description": "Priority Badge — a foundational badge primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/badge/priority-badge",
         "preview": "https://ui.venumity.com/preview/data-display/badge/priority-badge",
         "thumbnail": "https://ui.venumity.com/thumbnails/badge.webp"
@@ -1957,15 +1700,13 @@
         "categorySlug": "data-display",
         "subcategory": "Badge",
         "subcategorySlug": "badge",
-        "description": "Badge primitive with 6 variants (default, secondary, outline, destructive, ghost, link), 5 sizes (sm, default, lg, icon, icon-sm), 4 shapes (pill, square, circle, dot), 5 semantic tones, auto-sized icons, removable/clickable patterns, and asChild support.",
-        "tags": [
-          "badge",
-          "label",
-          "chip",
-          "tag",
-          "status"
+        "description": "Shiny Badge — a foundational badge primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/badge/shiny-badge",
         "preview": "https://ui.venumity.com/preview/data-display/badge/shiny-badge",
         "thumbnail": "https://ui.venumity.com/thumbnails/badge.webp"
@@ -1977,15 +1718,13 @@
         "categorySlug": "data-display",
         "subcategory": "Badge",
         "subcategorySlug": "badge",
-        "description": "Badge primitive with 6 variants (default, secondary, outline, destructive, ghost, link), 5 sizes (sm, default, lg, icon, icon-sm), 4 shapes (pill, square, circle, dot), 5 semantic tones, auto-sized icons, removable/clickable patterns, and asChild support.",
-        "tags": [
-          "badge",
-          "label",
-          "chip",
-          "tag",
-          "status"
+        "description": "Interactive Badge — a foundational badge primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/badge/interactive-badge",
         "preview": "https://ui.venumity.com/preview/data-display/badge/interactive-badge",
         "thumbnail": "https://ui.venumity.com/thumbnails/badge.webp"
@@ -1997,14 +1736,13 @@
         "categorySlug": "data-display",
         "subcategory": "Skeleton",
         "subcategorySlug": "skeleton",
-        "description": "Skeleton primitive with 5 variants (custom, text, avatar, card, table), 3 tones (neutral, soft, contrast), and preset compositions for Basic, Card grid, Table, Profile, and Dashboard layouts. Uses only shimmer sweep and opacity pulse.",
-        "tags": [
-          "skeleton",
-          "loading",
-          "placeholder",
-          "shimmer"
+        "description": "Text Skeleton — a foundational skeleton primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/skeleton/text-skeleton",
         "preview": "https://ui.venumity.com/preview/data-display/skeleton/text-skeleton",
         "thumbnail": "https://ui.venumity.com/thumbnails/skeleton.webp"
@@ -2016,14 +1754,13 @@
         "categorySlug": "data-display",
         "subcategory": "Skeleton",
         "subcategorySlug": "skeleton",
-        "description": "Skeleton primitive with 5 variants (custom, text, avatar, card, table), 3 tones (neutral, soft, contrast), and preset compositions for Basic, Card grid, Table, Profile, and Dashboard layouts. Uses only shimmer sweep and opacity pulse.",
-        "tags": [
-          "skeleton",
-          "loading",
-          "placeholder",
-          "shimmer"
+        "description": "Avatar Skeleton — a foundational skeleton primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/skeleton/avatar-skeleton",
         "preview": "https://ui.venumity.com/preview/data-display/skeleton/avatar-skeleton",
         "thumbnail": "https://ui.venumity.com/thumbnails/skeleton.webp"
@@ -2035,14 +1772,13 @@
         "categorySlug": "data-display",
         "subcategory": "Skeleton",
         "subcategorySlug": "skeleton",
-        "description": "Skeleton primitive with 5 variants (custom, text, avatar, card, table), 3 tones (neutral, soft, contrast), and preset compositions for Basic, Card grid, Table, Profile, and Dashboard layouts. Uses only shimmer sweep and opacity pulse.",
-        "tags": [
-          "skeleton",
-          "loading",
-          "placeholder",
-          "shimmer"
+        "description": "Button Skeleton — a foundational skeleton primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/skeleton/button-skeleton",
         "preview": "https://ui.venumity.com/preview/data-display/skeleton/button-skeleton",
         "thumbnail": "https://ui.venumity.com/thumbnails/skeleton.webp"
@@ -2054,14 +1790,13 @@
         "categorySlug": "data-display",
         "subcategory": "Skeleton",
         "subcategorySlug": "skeleton",
-        "description": "Skeleton primitive with 5 variants (custom, text, avatar, card, table), 3 tones (neutral, soft, contrast), and preset compositions for Basic, Card grid, Table, Profile, and Dashboard layouts. Uses only shimmer sweep and opacity pulse.",
-        "tags": [
-          "skeleton",
-          "loading",
-          "placeholder",
-          "shimmer"
+        "description": "Badge Skeleton — a foundational skeleton primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/skeleton/badge-skeleton",
         "preview": "https://ui.venumity.com/preview/data-display/skeleton/badge-skeleton",
         "thumbnail": "https://ui.venumity.com/thumbnails/skeleton.webp"
@@ -2073,14 +1808,13 @@
         "categorySlug": "data-display",
         "subcategory": "Skeleton",
         "subcategorySlug": "skeleton",
-        "description": "Skeleton primitive with 5 variants (custom, text, avatar, card, table), 3 tones (neutral, soft, contrast), and preset compositions for Basic, Card grid, Table, Profile, and Dashboard layouts. Uses only shimmer sweep and opacity pulse.",
-        "tags": [
-          "skeleton",
-          "loading",
-          "placeholder",
-          "shimmer"
+        "description": "Card Skeleton — a foundational skeleton primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/skeleton/card-skeleton",
         "preview": "https://ui.venumity.com/preview/data-display/skeleton/card-skeleton",
         "thumbnail": "https://ui.venumity.com/thumbnails/skeleton.webp"
@@ -2092,14 +1826,13 @@
         "categorySlug": "data-display",
         "subcategory": "Skeleton",
         "subcategorySlug": "skeleton",
-        "description": "Skeleton primitive with 5 variants (custom, text, avatar, card, table), 3 tones (neutral, soft, contrast), and preset compositions for Basic, Card grid, Table, Profile, and Dashboard layouts. Uses only shimmer sweep and opacity pulse.",
-        "tags": [
-          "skeleton",
-          "loading",
-          "placeholder",
-          "shimmer"
+        "description": "Profile Skeleton — a foundational skeleton primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/skeleton/profile-skeleton",
         "preview": "https://ui.venumity.com/preview/data-display/skeleton/profile-skeleton",
         "thumbnail": "https://ui.venumity.com/thumbnails/skeleton.webp"
@@ -2111,14 +1844,13 @@
         "categorySlug": "data-display",
         "subcategory": "Skeleton",
         "subcategorySlug": "skeleton",
-        "description": "Skeleton primitive with 5 variants (custom, text, avatar, card, table), 3 tones (neutral, soft, contrast), and preset compositions for Basic, Card grid, Table, Profile, and Dashboard layouts. Uses only shimmer sweep and opacity pulse.",
-        "tags": [
-          "skeleton",
-          "loading",
-          "placeholder",
-          "shimmer"
+        "description": "Table Skeleton — a foundational skeleton primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/skeleton/table-skeleton",
         "preview": "https://ui.venumity.com/preview/data-display/skeleton/table-skeleton",
         "thumbnail": "https://ui.venumity.com/thumbnails/skeleton.webp"
@@ -2130,14 +1862,13 @@
         "categorySlug": "data-display",
         "subcategory": "Skeleton",
         "subcategorySlug": "skeleton",
-        "description": "Skeleton primitive with 5 variants (custom, text, avatar, card, table), 3 tones (neutral, soft, contrast), and preset compositions for Basic, Card grid, Table, Profile, and Dashboard layouts. Uses only shimmer sweep and opacity pulse.",
-        "tags": [
-          "skeleton",
-          "loading",
-          "placeholder",
-          "shimmer"
+        "description": "Dashboard Skeleton — a foundational skeleton primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/skeleton/dashboard-skeleton",
         "preview": "https://ui.venumity.com/preview/data-display/skeleton/dashboard-skeleton",
         "thumbnail": "https://ui.venumity.com/thumbnails/skeleton.webp"
@@ -2149,19 +1880,13 @@
         "categorySlug": "data-display",
         "subcategory": "Table",
         "subcategorySlug": "table",
-        "description": "React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.",
-        "tags": [
-          "table",
-          "sortable",
-          "selectable",
-          "expandable",
-          "editable",
-          "filterable",
-          "paginated",
-          "footer",
-          "sticky"
+        "description": "Sortable Table — a foundational table primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/table/sortable-table",
         "preview": "https://ui.venumity.com/preview/data-display/table/sortable-table",
         "thumbnail": "https://ui.venumity.com/thumbnails/filterable-table.webp"
@@ -2173,19 +1898,13 @@
         "categorySlug": "data-display",
         "subcategory": "Table",
         "subcategorySlug": "table",
-        "description": "React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.",
-        "tags": [
-          "table",
-          "sortable",
-          "selectable",
-          "expandable",
-          "editable",
-          "filterable",
-          "paginated",
-          "footer",
-          "sticky"
+        "description": "Selectable Table — a foundational table primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/table/selectable-table",
         "preview": "https://ui.venumity.com/preview/data-display/table/selectable-table",
         "thumbnail": "https://ui.venumity.com/thumbnails/filterable-table.webp"
@@ -2197,19 +1916,13 @@
         "categorySlug": "data-display",
         "subcategory": "Table",
         "subcategorySlug": "table",
-        "description": "React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.",
-        "tags": [
-          "table",
-          "sortable",
-          "selectable",
-          "expandable",
-          "editable",
-          "filterable",
-          "paginated",
-          "footer",
-          "sticky"
+        "description": "Expandable Table — a foundational table primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/table/expandable-table",
         "preview": "https://ui.venumity.com/preview/data-display/table/expandable-table",
         "thumbnail": "https://ui.venumity.com/thumbnails/filterable-table.webp"
@@ -2221,19 +1934,13 @@
         "categorySlug": "data-display",
         "subcategory": "Table",
         "subcategorySlug": "table",
-        "description": "React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.",
-        "tags": [
-          "table",
-          "sortable",
-          "selectable",
-          "expandable",
-          "editable",
-          "filterable",
-          "paginated",
-          "footer",
-          "sticky"
+        "description": "Editable Table — a foundational table primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/table/editable-table",
         "preview": "https://ui.venumity.com/preview/data-display/table/editable-table",
         "thumbnail": "https://ui.venumity.com/thumbnails/filterable-table.webp"
@@ -2245,19 +1952,13 @@
         "categorySlug": "data-display",
         "subcategory": "Table",
         "subcategorySlug": "table",
-        "description": "React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.",
-        "tags": [
-          "table",
-          "sortable",
-          "selectable",
-          "expandable",
-          "editable",
-          "filterable",
-          "paginated",
-          "footer",
-          "sticky"
+        "description": "Filterable Table — a foundational table primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/table/filterable-table",
         "preview": "https://ui.venumity.com/preview/data-display/table/filterable-table",
         "thumbnail": "https://ui.venumity.com/thumbnails/filterable-table.webp"
@@ -2269,19 +1970,13 @@
         "categorySlug": "data-display",
         "subcategory": "Table",
         "subcategorySlug": "table",
-        "description": "React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.",
-        "tags": [
-          "table",
-          "sortable",
-          "selectable",
-          "expandable",
-          "editable",
-          "filterable",
-          "paginated",
-          "footer",
-          "sticky"
+        "description": "Paginated Table — a foundational table primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/table/paginated-table",
         "preview": "https://ui.venumity.com/preview/data-display/table/paginated-table",
         "thumbnail": "https://ui.venumity.com/thumbnails/filterable-table.webp"
@@ -2293,19 +1988,13 @@
         "categorySlug": "data-display",
         "subcategory": "Table",
         "subcategorySlug": "table",
-        "description": "React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.",
-        "tags": [
-          "table",
-          "sortable",
-          "selectable",
-          "expandable",
-          "editable",
-          "filterable",
-          "paginated",
-          "footer",
-          "sticky"
+        "description": "Footer Table — a foundational table primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/data-display/table/footer-table",
         "preview": "https://ui.venumity.com/preview/data-display/table/footer-table",
         "thumbnail": "https://ui.venumity.com/thumbnails/filterable-table.webp"
@@ -2317,14 +2006,13 @@
         "categorySlug": "feedback",
         "subcategory": "Alert",
         "subcategorySlug": "alert",
-        "description": "Alert primitives with tones, sizes and 8 entrance animations.",
-        "tags": [
-          "alert",
-          "notification",
-          "action",
-          "animated"
+        "description": "Default Alert — a foundational alert primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/feedback/alert/default-alert",
         "preview": "https://ui.venumity.com/preview/feedback/alert/default-alert",
         "thumbnail": "https://ui.venumity.com/thumbnails/alert.webp"
@@ -2336,14 +2024,13 @@
         "categorySlug": "feedback",
         "subcategory": "Alert",
         "subcategorySlug": "alert",
-        "description": "Alert primitives with tones, sizes and 8 entrance animations.",
-        "tags": [
-          "alert",
-          "notification",
-          "action",
-          "animated"
+        "description": "Destructive Alert — a foundational alert primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/feedback/alert/destructive-alert",
         "preview": "https://ui.venumity.com/preview/feedback/alert/destructive-alert",
         "thumbnail": "https://ui.venumity.com/thumbnails/alert.webp"
@@ -2355,14 +2042,13 @@
         "categorySlug": "feedback",
         "subcategory": "Alert",
         "subcategorySlug": "alert",
-        "description": "Alert primitives with tones, sizes and 8 entrance animations.",
-        "tags": [
-          "alert",
-          "notification",
-          "action",
-          "animated"
+        "description": "Tone Alert — a foundational alert primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/feedback/alert/tone-alert",
         "preview": "https://ui.venumity.com/preview/feedback/alert/tone-alert",
         "thumbnail": "https://ui.venumity.com/thumbnails/alert.webp"
@@ -2374,14 +2060,13 @@
         "categorySlug": "feedback",
         "subcategory": "Alert",
         "subcategorySlug": "alert",
-        "description": "Alert primitives with tones, sizes and 8 entrance animations.",
-        "tags": [
-          "alert",
-          "notification",
-          "action",
-          "animated"
+        "description": "Action Alert — a foundational alert primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/feedback/alert/action-alert",
         "preview": "https://ui.venumity.com/preview/feedback/alert/action-alert",
         "thumbnail": "https://ui.venumity.com/thumbnails/alert.webp"
@@ -2393,14 +2078,13 @@
         "categorySlug": "feedback",
         "subcategory": "Alert",
         "subcategorySlug": "alert",
-        "description": "Alert primitives with tones, sizes and 8 entrance animations.",
-        "tags": [
-          "alert",
-          "notification",
-          "action",
-          "animated"
+        "description": "Animated Alert — a foundational alert primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/feedback/alert/animated-alert",
         "preview": "https://ui.venumity.com/preview/feedback/alert/animated-alert",
         "thumbnail": "https://ui.venumity.com/thumbnails/alert.webp"
@@ -2412,14 +2096,13 @@
         "categorySlug": "feedback",
         "subcategory": "Spinner",
         "subcategorySlug": "spinner",
-        "description": "Spinner primitive with 6 variants — default border spin, ring (12-line opacity), dots (translateY bounce), pulse (ring expansion), gradient (conic rotate). 4 sizes, 5 tones, optional label, plus a SpinnerOverlay wrapper.",
-        "tags": [
-          "spinner",
-          "loader",
-          "loading",
-          "progress"
+        "description": "Default Spinner — a foundational spinner primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/feedback/spinner/default-spinner",
         "preview": "https://ui.venumity.com/preview/feedback/spinner/default-spinner",
         "thumbnail": "https://ui.venumity.com/thumbnails/spinner.webp"
@@ -2431,14 +2114,13 @@
         "categorySlug": "feedback",
         "subcategory": "Spinner",
         "subcategorySlug": "spinner",
-        "description": "Spinner primitive with 6 variants — default border spin, ring (12-line opacity), dots (translateY bounce), pulse (ring expansion), gradient (conic rotate). 4 sizes, 5 tones, optional label, plus a SpinnerOverlay wrapper.",
-        "tags": [
-          "spinner",
-          "loader",
-          "loading",
-          "progress"
+        "description": "Label Spinner — a foundational spinner primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/feedback/spinner/label-spinner",
         "preview": "https://ui.venumity.com/preview/feedback/spinner/label-spinner",
         "thumbnail": "https://ui.venumity.com/thumbnails/spinner.webp"
@@ -2450,14 +2132,13 @@
         "categorySlug": "feedback",
         "subcategory": "Spinner",
         "subcategorySlug": "spinner",
-        "description": "Spinner primitive with 6 variants — default border spin, ring (12-line opacity), dots (translateY bounce), pulse (ring expansion), gradient (conic rotate). 4 sizes, 5 tones, optional label, plus a SpinnerOverlay wrapper.",
-        "tags": [
-          "spinner",
-          "loader",
-          "loading",
-          "progress"
+        "description": "Ring Spinner — a foundational spinner primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/feedback/spinner/ring-spinner",
         "preview": "https://ui.venumity.com/preview/feedback/spinner/ring-spinner",
         "thumbnail": "https://ui.venumity.com/thumbnails/ring-spinner.webp"
@@ -2469,14 +2150,13 @@
         "categorySlug": "feedback",
         "subcategory": "Spinner",
         "subcategorySlug": "spinner",
-        "description": "Spinner primitive with 6 variants — default border spin, ring (12-line opacity), dots (translateY bounce), pulse (ring expansion), gradient (conic rotate). 4 sizes, 5 tones, optional label, plus a SpinnerOverlay wrapper.",
-        "tags": [
-          "spinner",
-          "loader",
-          "loading",
-          "progress"
+        "description": "Dots Spinner — a foundational spinner primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/feedback/spinner/dots-spinner",
         "preview": "https://ui.venumity.com/preview/feedback/spinner/dots-spinner",
         "thumbnail": "https://ui.venumity.com/thumbnails/spinner.webp"
@@ -2488,14 +2168,13 @@
         "categorySlug": "feedback",
         "subcategory": "Spinner",
         "subcategorySlug": "spinner",
-        "description": "Spinner primitive with 6 variants — default border spin, ring (12-line opacity), dots (translateY bounce), pulse (ring expansion), gradient (conic rotate). 4 sizes, 5 tones, optional label, plus a SpinnerOverlay wrapper.",
-        "tags": [
-          "spinner",
-          "loader",
-          "loading",
-          "progress"
+        "description": "Pulse Spinner — a foundational spinner primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/feedback/spinner/pulse-spinner",
         "preview": "https://ui.venumity.com/preview/feedback/spinner/pulse-spinner",
         "thumbnail": "https://ui.venumity.com/thumbnails/spinner.webp"
@@ -2507,14 +2186,13 @@
         "categorySlug": "feedback",
         "subcategory": "Spinner",
         "subcategorySlug": "spinner",
-        "description": "Spinner primitive with 6 variants — default border spin, ring (12-line opacity), dots (translateY bounce), pulse (ring expansion), gradient (conic rotate). 4 sizes, 5 tones, optional label, plus a SpinnerOverlay wrapper.",
-        "tags": [
-          "spinner",
-          "loader",
-          "loading",
-          "progress"
+        "description": "Overlay Spinner — a foundational spinner primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/feedback/spinner/overlay-spinner",
         "preview": "https://ui.venumity.com/preview/feedback/spinner/overlay-spinner",
         "thumbnail": "https://ui.venumity.com/thumbnails/spinner.webp"
@@ -2526,15 +2204,13 @@
         "categorySlug": "forms",
         "subcategory": "Command",
         "subcategorySlug": "command",
-        "description": "Command palette primitive with per-item stagger, selection pulse, direction-aware slide, and 8 motion presets including clip-path reveal and drifting aurora.",
-        "tags": [
-          "command",
-          "palette",
-          "search",
-          "cmdk",
-          "spotlight"
+        "description": "Default Command — a foundational command primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/forms/command/default-command",
         "preview": "https://ui.venumity.com/preview/forms/command/default-command",
         "thumbnail": "https://ui.venumity.com/thumbnails/command.webp"
@@ -2546,15 +2222,13 @@
         "categorySlug": "forms",
         "subcategory": "Command",
         "subcategorySlug": "command",
-        "description": "Command palette primitive with per-item stagger, selection pulse, direction-aware slide, and 8 motion presets including clip-path reveal and drifting aurora.",
-        "tags": [
-          "command",
-          "palette",
-          "search",
-          "cmdk",
-          "spotlight"
+        "description": "Grouped Command — a foundational command primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/forms/command/grouped-command",
         "preview": "https://ui.venumity.com/preview/forms/command/grouped-command",
         "thumbnail": "https://ui.venumity.com/thumbnails/command.webp"
@@ -2566,15 +2240,13 @@
         "categorySlug": "forms",
         "subcategory": "Command",
         "subcategorySlug": "command",
-        "description": "Command palette primitive with per-item stagger, selection pulse, direction-aware slide, and 8 motion presets including clip-path reveal and drifting aurora.",
-        "tags": [
-          "command",
-          "palette",
-          "search",
-          "cmdk",
-          "spotlight"
+        "description": "Slide Command — a foundational command primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/forms/command/slide-command",
         "preview": "https://ui.venumity.com/preview/forms/command/slide-command",
         "thumbnail": "https://ui.venumity.com/thumbnails/command.webp"
@@ -2586,15 +2258,13 @@
         "categorySlug": "forms",
         "subcategory": "Command",
         "subcategorySlug": "command",
-        "description": "Command palette primitive with per-item stagger, selection pulse, direction-aware slide, and 8 motion presets including clip-path reveal and drifting aurora.",
-        "tags": [
-          "command",
-          "palette",
-          "search",
-          "cmdk",
-          "spotlight"
+        "description": "Animated Dialog Command — a foundational command primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/forms/command/animated-dialog-command",
         "preview": "https://ui.venumity.com/preview/forms/command/animated-dialog-command",
         "thumbnail": "https://ui.venumity.com/thumbnails/command.webp"
@@ -2606,14 +2276,13 @@
         "categorySlug": "layouts",
         "subcategory": "Aspect Ratio",
         "subcategorySlug": "aspect-ratio",
-        "description": "Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.",
-        "tags": [
-          "aspect-ratio",
-          "media",
-          "image",
-          "video"
+        "description": "Inbuilt Aspect Ratio — a foundational aspect ratio primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio/inbuilt-aspect-ratio",
         "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/inbuilt-aspect-ratio",
         "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
@@ -2625,14 +2294,13 @@
         "categorySlug": "layouts",
         "subcategory": "Aspect Ratio",
         "subcategorySlug": "aspect-ratio",
-        "description": "Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.",
-        "tags": [
-          "aspect-ratio",
-          "media",
-          "image",
-          "video"
+        "description": "Custom Ratio — a foundational aspect ratio primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio/custom-ratio",
         "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/custom-ratio",
         "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
@@ -2644,14 +2312,13 @@
         "categorySlug": "layouts",
         "subcategory": "Aspect Ratio",
         "subcategorySlug": "aspect-ratio",
-        "description": "Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.",
-        "tags": [
-          "aspect-ratio",
-          "media",
-          "image",
-          "video"
+        "description": "Video Aspect Ratio — a foundational aspect ratio primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio/video-aspect-ratio",
         "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/video-aspect-ratio",
         "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
@@ -2663,14 +2330,13 @@
         "categorySlug": "layouts",
         "subcategory": "Aspect Ratio",
         "subcategorySlug": "aspect-ratio",
-        "description": "Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.",
-        "tags": [
-          "aspect-ratio",
-          "media",
-          "image",
-          "video"
+        "description": "Captioned Aspect Ratio — a foundational aspect ratio primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio/captioned-aspect-ratio",
         "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/captioned-aspect-ratio",
         "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
@@ -2682,14 +2348,13 @@
         "categorySlug": "layouts",
         "subcategory": "Aspect Ratio",
         "subcategorySlug": "aspect-ratio",
-        "description": "Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.",
-        "tags": [
-          "aspect-ratio",
-          "media",
-          "image",
-          "video"
+        "description": "Wipe Aspect Ratio — a foundational aspect ratio primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio/wipe-aspect-ratio",
         "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/wipe-aspect-ratio",
         "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
@@ -2701,14 +2366,13 @@
         "categorySlug": "layouts",
         "subcategory": "Aspect Ratio",
         "subcategorySlug": "aspect-ratio",
-        "description": "Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.",
-        "tags": [
-          "aspect-ratio",
-          "media",
-          "image",
-          "video"
+        "description": "Animated Aspect Ratio — a foundational aspect ratio primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio/animated-aspect-ratio",
         "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/animated-aspect-ratio",
         "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
@@ -2720,17 +2384,13 @@
         "categorySlug": "layouts",
         "subcategory": "Card",
         "subcategorySlug": "card",
-        "description": "Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
-        "tags": [
-          "card",
-          "container",
-          "media",
-          "stats",
-          "action",
-          "notification",
-          "thumbnail"
+        "description": "Media Card — a foundational card primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/layouts/card/media-card",
         "preview": "https://ui.venumity.com/preview/layouts/card/media-card",
         "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
@@ -2742,17 +2402,13 @@
         "categorySlug": "layouts",
         "subcategory": "Card",
         "subcategorySlug": "card",
-        "description": "Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
-        "tags": [
-          "card",
-          "container",
-          "media",
-          "stats",
-          "action",
-          "notification",
-          "thumbnail"
+        "description": "Action Card — a foundational card primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/layouts/card/action-card",
         "preview": "https://ui.venumity.com/preview/layouts/card/action-card",
         "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
@@ -2764,17 +2420,13 @@
         "categorySlug": "layouts",
         "subcategory": "Card",
         "subcategorySlug": "card",
-        "description": "Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
-        "tags": [
-          "card",
-          "container",
-          "media",
-          "stats",
-          "action",
-          "notification",
-          "thumbnail"
+        "description": "Stats Card — a foundational card primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/layouts/card/stats-card",
         "preview": "https://ui.venumity.com/preview/layouts/card/stats-card",
         "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
@@ -2786,17 +2438,13 @@
         "categorySlug": "layouts",
         "subcategory": "Card",
         "subcategorySlug": "card",
-        "description": "Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
-        "tags": [
-          "card",
-          "container",
-          "media",
-          "stats",
-          "action",
-          "notification",
-          "thumbnail"
+        "description": "Notification Card — a foundational card primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/layouts/card/notification-card",
         "preview": "https://ui.venumity.com/preview/layouts/card/notification-card",
         "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
@@ -2808,17 +2456,13 @@
         "categorySlug": "layouts",
         "subcategory": "Card",
         "subcategorySlug": "card",
-        "description": "Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
-        "tags": [
-          "card",
-          "container",
-          "media",
-          "stats",
-          "action",
-          "notification",
-          "thumbnail"
+        "description": "Settings Card — a foundational card primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/layouts/card/settings-card",
         "preview": "https://ui.venumity.com/preview/layouts/card/settings-card",
         "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
@@ -2830,17 +2474,13 @@
         "categorySlug": "layouts",
         "subcategory": "Card",
         "subcategorySlug": "card",
-        "description": "Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
-        "tags": [
-          "card",
-          "container",
-          "media",
-          "stats",
-          "action",
-          "notification",
-          "thumbnail"
+        "description": "Product Card — a foundational card primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/layouts/card/product-card",
         "preview": "https://ui.venumity.com/preview/layouts/card/product-card",
         "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
@@ -2852,17 +2492,13 @@
         "categorySlug": "layouts",
         "subcategory": "Card",
         "subcategorySlug": "card",
-        "description": "Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
-        "tags": [
-          "card",
-          "container",
-          "media",
-          "stats",
-          "action",
-          "notification",
-          "thumbnail"
+        "description": "Update Card — a foundational card primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/layouts/card/update-card",
         "preview": "https://ui.venumity.com/preview/layouts/card/update-card",
         "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
@@ -2874,17 +2510,13 @@
         "categorySlug": "layouts",
         "subcategory": "Card",
         "subcategorySlug": "card",
-        "description": "Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.",
-        "tags": [
-          "card",
-          "container",
-          "media",
-          "stats",
-          "action",
-          "notification",
-          "thumbnail"
+        "description": "Overview Card — a foundational card primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/layouts/card/overview-card",
         "preview": "https://ui.venumity.com/preview/layouts/card/overview-card",
         "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
@@ -2896,18 +2528,13 @@
         "categorySlug": "layouts",
         "subcategory": "Carousel",
         "subcategorySlug": "carousel",
-        "description": "Carousel primitive with directional slide motion, optional drag/swipe gestures, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.",
-        "tags": [
-          "carousel",
-          "slider",
-          "autoplay",
-          "thumbnails",
-          "vertical",
-          "motion",
-          "drag",
-          "swipe"
+        "description": "Default Carousel — a foundational carousel primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/layouts/carousel/default-carousel",
         "preview": "https://ui.venumity.com/preview/layouts/carousel/default-carousel",
         "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
@@ -2919,18 +2546,13 @@
         "categorySlug": "layouts",
         "subcategory": "Carousel",
         "subcategorySlug": "carousel",
-        "description": "Carousel primitive with directional slide motion, optional drag/swipe gestures, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.",
-        "tags": [
-          "carousel",
-          "slider",
-          "autoplay",
-          "thumbnails",
-          "vertical",
-          "motion",
-          "drag",
-          "swipe"
+        "description": "Autoplay Carousel — a foundational carousel primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/layouts/carousel/autoplay-carousel",
         "preview": "https://ui.venumity.com/preview/layouts/carousel/autoplay-carousel",
         "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
@@ -2942,18 +2564,13 @@
         "categorySlug": "layouts",
         "subcategory": "Carousel",
         "subcategorySlug": "carousel",
-        "description": "Carousel primitive with directional slide motion, optional drag/swipe gestures, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.",
-        "tags": [
-          "carousel",
-          "slider",
-          "autoplay",
-          "thumbnails",
-          "vertical",
-          "motion",
-          "drag",
-          "swipe"
+        "description": "Thumbnails Carousel — a foundational carousel primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/layouts/carousel/thumbnails-carousel",
         "preview": "https://ui.venumity.com/preview/layouts/carousel/thumbnails-carousel",
         "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
@@ -2965,18 +2582,13 @@
         "categorySlug": "layouts",
         "subcategory": "Carousel",
         "subcategorySlug": "carousel",
-        "description": "Carousel primitive with directional slide motion, optional drag/swipe gestures, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.",
-        "tags": [
-          "carousel",
-          "slider",
-          "autoplay",
-          "thumbnails",
-          "vertical",
-          "motion",
-          "drag",
-          "swipe"
+        "description": "Vertical Carousel — a foundational carousel primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/layouts/carousel/vertical-carousel",
         "preview": "https://ui.venumity.com/preview/layouts/carousel/vertical-carousel",
         "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
@@ -2988,18 +2600,13 @@
         "categorySlug": "layouts",
         "subcategory": "Carousel",
         "subcategorySlug": "carousel",
-        "description": "Carousel primitive with directional slide motion, optional drag/swipe gestures, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.",
-        "tags": [
-          "carousel",
-          "slider",
-          "autoplay",
-          "thumbnails",
-          "vertical",
-          "motion",
-          "drag",
-          "swipe"
+        "description": "Split Showcase Carousel — a foundational carousel primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/layouts/carousel/split-showcase-carousel",
         "preview": "https://ui.venumity.com/preview/layouts/carousel/split-showcase-carousel",
         "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
@@ -3011,18 +2618,13 @@
         "categorySlug": "layouts",
         "subcategory": "Carousel",
         "subcategorySlug": "carousel",
-        "description": "Carousel primitive with directional slide motion, optional drag/swipe gestures, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.",
-        "tags": [
-          "carousel",
-          "slider",
-          "autoplay",
-          "thumbnails",
-          "vertical",
-          "motion",
-          "drag",
-          "swipe"
+        "description": "Compact Counter Carousel — a foundational carousel primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/layouts/carousel/compact-counter-carousel",
         "preview": "https://ui.venumity.com/preview/layouts/carousel/compact-counter-carousel",
         "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
@@ -3034,15 +2636,13 @@
         "categorySlug": "media",
         "subcategory": "Audio",
         "subcategorySlug": "audio",
-        "description": "Audio player primitive with 5 variants (default, compact, minimal, waveform, podcast), 3 sizes, 5 tones, and 5 structural playing-indicator animations — pulse, bars, ring, scanline, none.",
-        "tags": [
-          "audio",
-          "player",
-          "music",
-          "podcast",
-          "waveform"
+        "description": "Audio Player — a foundational audio primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/media/audio/audio-player",
         "preview": "https://ui.venumity.com/preview/media/audio/audio-player",
         "thumbnail": "https://ui.venumity.com/thumbnails/audio.webp"
@@ -3054,15 +2654,13 @@
         "categorySlug": "media",
         "subcategory": "Audio",
         "subcategorySlug": "audio",
-        "description": "Audio player primitive with 5 variants (default, compact, minimal, waveform, podcast), 3 sizes, 5 tones, and 5 structural playing-indicator animations — pulse, bars, ring, scanline, none.",
-        "tags": [
-          "audio",
-          "player",
-          "music",
-          "podcast",
-          "waveform"
+        "description": "Compact Audio — a foundational audio primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/media/audio/compact-audio",
         "preview": "https://ui.venumity.com/preview/media/audio/compact-audio",
         "thumbnail": "https://ui.venumity.com/thumbnails/audio.webp"
@@ -3074,15 +2672,13 @@
         "categorySlug": "media",
         "subcategory": "Audio",
         "subcategorySlug": "audio",
-        "description": "Audio player primitive with 5 variants (default, compact, minimal, waveform, podcast), 3 sizes, 5 tones, and 5 structural playing-indicator animations — pulse, bars, ring, scanline, none.",
-        "tags": [
-          "audio",
-          "player",
-          "music",
-          "podcast",
-          "waveform"
+        "description": "Minimal Audio — a foundational audio primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/media/audio/minimal-audio",
         "preview": "https://ui.venumity.com/preview/media/audio/minimal-audio",
         "thumbnail": "https://ui.venumity.com/thumbnails/audio.webp"
@@ -3094,15 +2690,13 @@
         "categorySlug": "media",
         "subcategory": "Audio",
         "subcategorySlug": "audio",
-        "description": "Audio player primitive with 5 variants (default, compact, minimal, waveform, podcast), 3 sizes, 5 tones, and 5 structural playing-indicator animations — pulse, bars, ring, scanline, none.",
-        "tags": [
-          "audio",
-          "player",
-          "music",
-          "podcast",
-          "waveform"
+        "description": "Waveform Audio — a foundational audio primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/media/audio/waveform-audio",
         "preview": "https://ui.venumity.com/preview/media/audio/waveform-audio",
         "thumbnail": "https://ui.venumity.com/thumbnails/audio.webp"
@@ -3114,15 +2708,13 @@
         "categorySlug": "media",
         "subcategory": "Audio",
         "subcategorySlug": "audio",
-        "description": "Audio player primitive with 5 variants (default, compact, minimal, waveform, podcast), 3 sizes, 5 tones, and 5 structural playing-indicator animations — pulse, bars, ring, scanline, none.",
-        "tags": [
-          "audio",
-          "player",
-          "music",
-          "podcast",
-          "waveform"
+        "description": "Podcast Audio — a foundational audio primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/media/audio/podcast-audio",
         "preview": "https://ui.venumity.com/preview/media/audio/podcast-audio",
         "thumbnail": "https://ui.venumity.com/thumbnails/audio.webp"
@@ -3134,14 +2726,13 @@
         "categorySlug": "media",
         "subcategory": "Video",
         "subcategorySlug": "video",
-        "description": "Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.",
-        "tags": [
-          "video",
-          "player",
-          "media",
-          "fullscreen"
+        "description": "Default Video — a foundational video primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/media/video/default-video",
         "preview": "https://ui.venumity.com/preview/media/video/default-video",
         "thumbnail": "https://ui.venumity.com/thumbnails/video.webp"
@@ -3153,14 +2744,13 @@
         "categorySlug": "media",
         "subcategory": "Video",
         "subcategorySlug": "video",
-        "description": "Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.",
-        "tags": [
-          "video",
-          "player",
-          "media",
-          "fullscreen"
+        "description": "Minimal Video — a foundational video primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/media/video/minimal-video",
         "preview": "https://ui.venumity.com/preview/media/video/minimal-video",
         "thumbnail": "https://ui.venumity.com/thumbnails/video.webp"
@@ -3172,14 +2762,13 @@
         "categorySlug": "media",
         "subcategory": "Video",
         "subcategorySlug": "video",
-        "description": "Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.",
-        "tags": [
-          "video",
-          "player",
-          "media",
-          "fullscreen"
+        "description": "Compact Video — a foundational video primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/media/video/compact-video",
         "preview": "https://ui.venumity.com/preview/media/video/compact-video",
         "thumbnail": "https://ui.venumity.com/thumbnails/video.webp"
@@ -3191,14 +2780,13 @@
         "categorySlug": "media",
         "subcategory": "Video",
         "subcategorySlug": "video",
-        "description": "Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.",
-        "tags": [
-          "video",
-          "player",
-          "media",
-          "fullscreen"
+        "description": "Theater Video — a foundational video primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/media/video/theater-video",
         "preview": "https://ui.venumity.com/preview/media/video/theater-video",
         "thumbnail": "https://ui.venumity.com/thumbnails/video.webp"
@@ -3210,14 +2798,13 @@
         "categorySlug": "media",
         "subcategory": "Video",
         "subcategorySlug": "video",
-        "description": "Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.",
-        "tags": [
-          "video",
-          "player",
-          "media",
-          "fullscreen"
+        "description": "Hero Video — a foundational video primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/media/video/hero-video",
         "preview": "https://ui.venumity.com/preview/media/video/hero-video",
         "thumbnail": "https://ui.venumity.com/thumbnails/video.webp"
@@ -3229,14 +2816,13 @@
         "categorySlug": "navigations",
         "subcategory": "Breadcrumb",
         "subcategorySlug": "breadcrumb",
-        "description": "Breadcrumb primitive with 8 single-axis underline animations, collapsed overflow, dropdown overflow, icons, and custom separators. No scale/blur/flip/fade anywhere.",
-        "tags": [
-          "breadcrumb",
-          "navigation",
-          "path",
-          "underline"
+        "description": "Default Breadcrumb — a foundational breadcrumb primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/navigations/breadcrumb/default-breadcrumb",
         "preview": "https://ui.venumity.com/preview/navigations/breadcrumb/default-breadcrumb",
         "thumbnail": "https://ui.venumity.com/thumbnails/breadcrumb.webp"
@@ -3248,14 +2834,13 @@
         "categorySlug": "navigations",
         "subcategory": "Breadcrumb",
         "subcategorySlug": "breadcrumb",
-        "description": "Breadcrumb primitive with 8 single-axis underline animations, collapsed overflow, dropdown overflow, icons, and custom separators. No scale/blur/flip/fade anywhere.",
-        "tags": [
-          "breadcrumb",
-          "navigation",
-          "path",
-          "underline"
+        "description": "Icon Breadcrumb — a foundational breadcrumb primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/navigations/breadcrumb/icon-breadcrumb",
         "preview": "https://ui.venumity.com/preview/navigations/breadcrumb/icon-breadcrumb",
         "thumbnail": "https://ui.venumity.com/thumbnails/breadcrumb.webp"
@@ -3267,14 +2852,13 @@
         "categorySlug": "navigations",
         "subcategory": "Breadcrumb",
         "subcategorySlug": "breadcrumb",
-        "description": "Breadcrumb primitive with 8 single-axis underline animations, collapsed overflow, dropdown overflow, icons, and custom separators. No scale/blur/flip/fade anywhere.",
-        "tags": [
-          "breadcrumb",
-          "navigation",
-          "path",
-          "underline"
+        "description": "Expandable Breadcrumb — a foundational breadcrumb primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/navigations/breadcrumb/expandable-breadcrumb",
         "preview": "https://ui.venumity.com/preview/navigations/breadcrumb/expandable-breadcrumb",
         "thumbnail": "https://ui.venumity.com/thumbnails/breadcrumb.webp"
@@ -3286,14 +2870,13 @@
         "categorySlug": "navigations",
         "subcategory": "Breadcrumb",
         "subcategorySlug": "breadcrumb",
-        "description": "Breadcrumb primitive with 8 single-axis underline animations, collapsed overflow, dropdown overflow, icons, and custom separators. No scale/blur/flip/fade anywhere.",
-        "tags": [
-          "breadcrumb",
-          "navigation",
-          "path",
-          "underline"
+        "description": "Dropdown Breadcrumb — a foundational breadcrumb primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/navigations/breadcrumb/dropdown-breadcrumb",
         "preview": "https://ui.venumity.com/preview/navigations/breadcrumb/dropdown-breadcrumb",
         "thumbnail": "https://ui.venumity.com/thumbnails/breadcrumb.webp"
@@ -3305,14 +2888,13 @@
         "categorySlug": "navigations",
         "subcategory": "Breadcrumb",
         "subcategorySlug": "breadcrumb",
-        "description": "Breadcrumb primitive with 8 single-axis underline animations, collapsed overflow, dropdown overflow, icons, and custom separators. No scale/blur/flip/fade anywhere.",
-        "tags": [
-          "breadcrumb",
-          "navigation",
-          "path",
-          "underline"
+        "description": "Custom Separator Breadcrumb — a foundational breadcrumb primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/navigations/breadcrumb/custom-separator-breadcrumb",
         "preview": "https://ui.venumity.com/preview/navigations/breadcrumb/custom-separator-breadcrumb",
         "thumbnail": "https://ui.venumity.com/thumbnails/breadcrumb.webp"
@@ -3324,14 +2906,13 @@
         "categorySlug": "navigations",
         "subcategory": "Breadcrumb",
         "subcategorySlug": "breadcrumb",
-        "description": "Breadcrumb primitive with 8 single-axis underline animations, collapsed overflow, dropdown overflow, icons, and custom separators. No scale/blur/flip/fade anywhere.",
-        "tags": [
-          "breadcrumb",
-          "navigation",
-          "path",
-          "underline"
+        "description": "Animated Breadcrumb — a foundational breadcrumb primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/navigations/breadcrumb/animated-breadcrumb",
         "preview": "https://ui.venumity.com/preview/navigations/breadcrumb/animated-breadcrumb",
         "thumbnail": "https://ui.venumity.com/thumbnails/breadcrumb.webp"
@@ -3343,17 +2924,13 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
-        "tags": [
-          "pagination",
-          "navigation",
-          "paging",
-          "data-table",
-          "carousel",
-          "timeline",
-          "load more"
+        "description": "Compact Pagination — a foundational pagination primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/navigations/pagination/compact-pagination",
         "preview": "https://ui.venumity.com/preview/navigations/pagination/compact-pagination",
         "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3365,17 +2942,13 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
-        "tags": [
-          "pagination",
-          "navigation",
-          "paging",
-          "data-table",
-          "carousel",
-          "timeline",
-          "load more"
+        "description": "Boundary Jump Pagination — a foundational pagination primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/navigations/pagination/boundary-jump-pagination",
         "preview": "https://ui.venumity.com/preview/navigations/pagination/boundary-jump-pagination",
         "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3387,17 +2960,13 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
-        "tags": [
-          "pagination",
-          "navigation",
-          "paging",
-          "data-table",
-          "carousel",
-          "timeline",
-          "load more"
+        "description": "Max Num Pagination — a foundational pagination primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/navigations/pagination/max-num-pagination",
         "preview": "https://ui.venumity.com/preview/navigations/pagination/max-num-pagination",
         "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3409,17 +2978,13 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
-        "tags": [
-          "pagination",
-          "navigation",
-          "paging",
-          "data-table",
-          "carousel",
-          "timeline",
-          "load more"
+        "description": "Named Pagination — a foundational pagination primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/navigations/pagination/named-pagination",
         "preview": "https://ui.venumity.com/preview/navigations/pagination/named-pagination",
         "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3431,17 +2996,13 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
-        "tags": [
-          "pagination",
-          "navigation",
-          "paging",
-          "data-table",
-          "carousel",
-          "timeline",
-          "load more"
+        "description": "Progress Pagination — a foundational pagination primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/navigations/pagination/progress-pagination",
         "preview": "https://ui.venumity.com/preview/navigations/pagination/progress-pagination",
         "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3453,17 +3014,13 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
-        "tags": [
-          "pagination",
-          "navigation",
-          "paging",
-          "data-table",
-          "carousel",
-          "timeline",
-          "load more"
+        "description": "Load More Pagination — a foundational pagination primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/navigations/pagination/load-more-pagination",
         "preview": "https://ui.venumity.com/preview/navigations/pagination/load-more-pagination",
         "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3475,17 +3032,13 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
-        "tags": [
-          "pagination",
-          "navigation",
-          "paging",
-          "data-table",
-          "carousel",
-          "timeline",
-          "load more"
+        "description": "Jump Pagination — a foundational pagination primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/navigations/pagination/jump-pagination",
         "preview": "https://ui.venumity.com/preview/navigations/pagination/jump-pagination",
         "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3497,17 +3050,13 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
-        "tags": [
-          "pagination",
-          "navigation",
-          "paging",
-          "data-table",
-          "carousel",
-          "timeline",
-          "load more"
+        "description": "Ellipsis Pagination — a foundational pagination primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/navigations/pagination/ellipsis-pagination",
         "preview": "https://ui.venumity.com/preview/navigations/pagination/ellipsis-pagination",
         "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3519,17 +3068,13 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
-        "tags": [
-          "pagination",
-          "navigation",
-          "paging",
-          "data-table",
-          "carousel",
-          "timeline",
-          "load more"
+        "description": "Grouped Pagination — a foundational pagination primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/navigations/pagination/grouped-pagination",
         "preview": "https://ui.venumity.com/preview/navigations/pagination/grouped-pagination",
         "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3541,17 +3086,13 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
-        "tags": [
-          "pagination",
-          "navigation",
-          "paging",
-          "data-table",
-          "carousel",
-          "timeline",
-          "load more"
+        "description": "Disabled Pagination — a foundational pagination primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/navigations/pagination/disabled-pagination",
         "preview": "https://ui.venumity.com/preview/navigations/pagination/disabled-pagination",
         "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3563,17 +3104,13 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
-        "tags": [
-          "pagination",
-          "navigation",
-          "paging",
-          "data-table",
-          "carousel",
-          "timeline",
-          "load more"
+        "description": "Carousel Pagination — a foundational pagination primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/navigations/pagination/carousel-pagination",
         "preview": "https://ui.venumity.com/preview/navigations/pagination/carousel-pagination",
         "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3585,17 +3122,13 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
-        "tags": [
-          "pagination",
-          "navigation",
-          "paging",
-          "data-table",
-          "carousel",
-          "timeline",
-          "load more"
+        "description": "Timeline Pagination — a foundational pagination primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/navigations/pagination/timeline-pagination",
         "preview": "https://ui.venumity.com/preview/navigations/pagination/timeline-pagination",
         "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3607,17 +3140,13 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
-        "tags": [
-          "pagination",
-          "navigation",
-          "paging",
-          "data-table",
-          "carousel",
-          "timeline",
-          "load more"
+        "description": "Setup Pagination — a foundational pagination primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/navigations/pagination/setup-pagination",
         "preview": "https://ui.venumity.com/preview/navigations/pagination/setup-pagination",
         "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3629,17 +3158,13 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
-        "tags": [
-          "pagination",
-          "navigation",
-          "paging",
-          "data-table",
-          "carousel",
-          "timeline",
-          "load more"
+        "description": "Dual Pagination — a foundational pagination primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/navigations/pagination/dual-pagination",
         "preview": "https://ui.venumity.com/preview/navigations/pagination/dual-pagination",
         "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3651,17 +3176,13 @@
         "categorySlug": "navigations",
         "subcategory": "Pagination",
         "subcategorySlug": "pagination",
-        "description": "Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.",
-        "tags": [
-          "pagination",
-          "navigation",
-          "paging",
-          "data-table",
-          "carousel",
-          "timeline",
-          "load more"
+        "description": "Table Pagination — a foundational pagination primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/navigations/pagination/table-pagination",
         "preview": "https://ui.venumity.com/preview/navigations/pagination/table-pagination",
         "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3673,14 +3194,13 @@
         "categorySlug": "overlay",
         "subcategory": "Context Menu",
         "subcategorySlug": "context-menu",
-        "description": "Context menu primitive with 8 structural reveal animations — panel clip-path wipe plus staggered row reveals via wipe, typewriter, shimmer, stroke, scanline, and cascade. No scale, blur, flip, fade, slide, or elastic.",
-        "tags": [
-          "context-menu",
-          "right-click",
-          "menu",
-          "overlay"
+        "description": "Default Context Menu — a foundational context menu primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/context-menu/default-context-menu",
         "preview": "https://ui.venumity.com/preview/overlay/context-menu/default-context-menu",
         "thumbnail": "https://ui.venumity.com/thumbnails/context-menu.webp"
@@ -3692,14 +3212,13 @@
         "categorySlug": "overlay",
         "subcategory": "Context Menu",
         "subcategorySlug": "context-menu",
-        "description": "Context menu primitive with 8 structural reveal animations — panel clip-path wipe plus staggered row reveals via wipe, typewriter, shimmer, stroke, scanline, and cascade. No scale, blur, flip, fade, slide, or elastic.",
-        "tags": [
-          "context-menu",
-          "right-click",
-          "menu",
-          "overlay"
+        "description": "Grouped Context Menu — a foundational context menu primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/context-menu/grouped-context-menu",
         "preview": "https://ui.venumity.com/preview/overlay/context-menu/grouped-context-menu",
         "thumbnail": "https://ui.venumity.com/thumbnails/context-menu.webp"
@@ -3711,14 +3230,13 @@
         "categorySlug": "overlay",
         "subcategory": "Context Menu",
         "subcategorySlug": "context-menu",
-        "description": "Context menu primitive with 8 structural reveal animations — panel clip-path wipe plus staggered row reveals via wipe, typewriter, shimmer, stroke, scanline, and cascade. No scale, blur, flip, fade, slide, or elastic.",
-        "tags": [
-          "context-menu",
-          "right-click",
-          "menu",
-          "overlay"
+        "description": "Nested Context Menu — a foundational context menu primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/context-menu/nested-context-menu",
         "preview": "https://ui.venumity.com/preview/overlay/context-menu/nested-context-menu",
         "thumbnail": "https://ui.venumity.com/thumbnails/context-menu.webp"
@@ -3730,16 +3248,13 @@
         "categorySlug": "overlay",
         "subcategory": "Dialog",
         "subcategorySlug": "dialog",
-        "description": "Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.",
-        "tags": [
-          "dialog",
-          "overlay",
-          "confirmation",
-          "form-dialog",
-          "fullscreen",
-          "scrollable"
+        "description": "Blur Dialog — a foundational dialog primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/dialog/blur-dialog",
         "preview": "https://ui.venumity.com/preview/overlay/dialog/blur-dialog",
         "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
@@ -3751,16 +3266,13 @@
         "categorySlug": "overlay",
         "subcategory": "Dialog",
         "subcategorySlug": "dialog",
-        "description": "Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.",
-        "tags": [
-          "dialog",
-          "overlay",
-          "confirmation",
-          "form-dialog",
-          "fullscreen",
-          "scrollable"
+        "description": "No Blur Dialog — a foundational dialog primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/dialog/no-blur-dialog",
         "preview": "https://ui.venumity.com/preview/overlay/dialog/no-blur-dialog",
         "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
@@ -3772,16 +3284,13 @@
         "categorySlug": "overlay",
         "subcategory": "Dialog",
         "subcategorySlug": "dialog",
-        "description": "Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.",
-        "tags": [
-          "dialog",
-          "overlay",
-          "confirmation",
-          "form-dialog",
-          "fullscreen",
-          "scrollable"
+        "description": "Motion Disabled Dialog — a foundational dialog primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/dialog/motion-disabled-dialog",
         "preview": "https://ui.venumity.com/preview/overlay/dialog/motion-disabled-dialog",
         "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
@@ -3793,16 +3302,13 @@
         "categorySlug": "overlay",
         "subcategory": "Dialog",
         "subcategorySlug": "dialog",
-        "description": "Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.",
-        "tags": [
-          "dialog",
-          "overlay",
-          "confirmation",
-          "form-dialog",
-          "fullscreen",
-          "scrollable"
+        "description": "Confirmation Dialog — a foundational dialog primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/dialog/confirmation-dialog",
         "preview": "https://ui.venumity.com/preview/overlay/dialog/confirmation-dialog",
         "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
@@ -3814,16 +3320,13 @@
         "categorySlug": "overlay",
         "subcategory": "Dialog",
         "subcategorySlug": "dialog",
-        "description": "Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.",
-        "tags": [
-          "dialog",
-          "overlay",
-          "confirmation",
-          "form-dialog",
-          "fullscreen",
-          "scrollable"
+        "description": "Destructive Dialog — a foundational dialog primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/dialog/destructive-dialog",
         "preview": "https://ui.venumity.com/preview/overlay/dialog/destructive-dialog",
         "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
@@ -3835,16 +3338,13 @@
         "categorySlug": "overlay",
         "subcategory": "Dialog",
         "subcategorySlug": "dialog",
-        "description": "Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.",
-        "tags": [
-          "dialog",
-          "overlay",
-          "confirmation",
-          "form-dialog",
-          "fullscreen",
-          "scrollable"
+        "description": "Edit Form Dialog — a foundational dialog primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/dialog/edit-form-dialog",
         "preview": "https://ui.venumity.com/preview/overlay/dialog/edit-form-dialog",
         "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
@@ -3856,16 +3356,13 @@
         "categorySlug": "overlay",
         "subcategory": "Dialog",
         "subcategorySlug": "dialog",
-        "description": "Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.",
-        "tags": [
-          "dialog",
-          "overlay",
-          "confirmation",
-          "form-dialog",
-          "fullscreen",
-          "scrollable"
+        "description": "Scrollable Dialog — a foundational dialog primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/dialog/scrollable-dialog",
         "preview": "https://ui.venumity.com/preview/overlay/dialog/scrollable-dialog",
         "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
@@ -3877,16 +3374,13 @@
         "categorySlug": "overlay",
         "subcategory": "Dialog",
         "subcategorySlug": "dialog",
-        "description": "Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.",
-        "tags": [
-          "dialog",
-          "overlay",
-          "confirmation",
-          "form-dialog",
-          "fullscreen",
-          "scrollable"
+        "description": "Fullscreen Dialog — a foundational dialog primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/dialog/fullscreen-dialog",
         "preview": "https://ui.venumity.com/preview/overlay/dialog/fullscreen-dialog",
         "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
@@ -3898,16 +3392,13 @@
         "categorySlug": "overlay",
         "subcategory": "Dialog",
         "subcategorySlug": "dialog",
-        "description": "Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.",
-        "tags": [
-          "dialog",
-          "overlay",
-          "confirmation",
-          "form-dialog",
-          "fullscreen",
-          "scrollable"
+        "description": "Controlled Dialog — a foundational dialog primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/dialog/controlled-dialog",
         "preview": "https://ui.venumity.com/preview/overlay/dialog/controlled-dialog",
         "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
@@ -3919,16 +3410,13 @@
         "categorySlug": "overlay",
         "subcategory": "Dialog",
         "subcategorySlug": "dialog",
-        "description": "Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.",
-        "tags": [
-          "dialog",
-          "overlay",
-          "confirmation",
-          "form-dialog",
-          "fullscreen",
-          "scrollable"
+        "description": "Consent Dialog — a foundational dialog primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/dialog/consent-dialog",
         "preview": "https://ui.venumity.com/preview/overlay/dialog/consent-dialog",
         "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
@@ -3940,16 +3428,13 @@
         "categorySlug": "overlay",
         "subcategory": "Dialog",
         "subcategorySlug": "dialog",
-        "description": "Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.",
-        "tags": [
-          "dialog",
-          "overlay",
-          "confirmation",
-          "form-dialog",
-          "fullscreen",
-          "scrollable"
+        "description": "Nested Dialog — a foundational dialog primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/dialog/nested-dialog",
         "preview": "https://ui.venumity.com/preview/overlay/dialog/nested-dialog",
         "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
@@ -3961,17 +3446,13 @@
         "categorySlug": "overlay",
         "subcategory": "Drawer",
         "subcategorySlug": "drawer",
-        "description": "Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.",
-        "tags": [
-          "drawer",
-          "mobile",
-          "bottom-sheet",
-          "overlay",
-          "side-panel",
-          "fullscreen",
-          "gesture"
+        "description": "Bottom Drawer — a foundational drawer primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/drawer/bottom-drawer",
         "preview": "https://ui.venumity.com/preview/overlay/drawer/bottom-drawer",
         "thumbnail": "https://ui.venumity.com/thumbnails/bottom-drawer.webp"
@@ -3983,17 +3464,13 @@
         "categorySlug": "overlay",
         "subcategory": "Drawer",
         "subcategorySlug": "drawer",
-        "description": "Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.",
-        "tags": [
-          "drawer",
-          "mobile",
-          "bottom-sheet",
-          "overlay",
-          "side-panel",
-          "fullscreen",
-          "gesture"
+        "description": "Top Drawer — a foundational drawer primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/drawer/top-drawer",
         "preview": "https://ui.venumity.com/preview/overlay/drawer/top-drawer",
         "thumbnail": "https://ui.venumity.com/thumbnails/top-drawer.webp"
@@ -4005,17 +3482,13 @@
         "categorySlug": "overlay",
         "subcategory": "Drawer",
         "subcategorySlug": "drawer",
-        "description": "Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.",
-        "tags": [
-          "drawer",
-          "mobile",
-          "bottom-sheet",
-          "overlay",
-          "side-panel",
-          "fullscreen",
-          "gesture"
+        "description": "Left Drawer — a foundational drawer primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/drawer/left-drawer",
         "preview": "https://ui.venumity.com/preview/overlay/drawer/left-drawer",
         "thumbnail": "https://ui.venumity.com/thumbnails/left-drawer.webp"
@@ -4027,17 +3500,13 @@
         "categorySlug": "overlay",
         "subcategory": "Drawer",
         "subcategorySlug": "drawer",
-        "description": "Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.",
-        "tags": [
-          "drawer",
-          "mobile",
-          "bottom-sheet",
-          "overlay",
-          "side-panel",
-          "fullscreen",
-          "gesture"
+        "description": "Right Drawer — a foundational drawer primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/drawer/right-drawer",
         "preview": "https://ui.venumity.com/preview/overlay/drawer/right-drawer",
         "thumbnail": "https://ui.venumity.com/thumbnails/right-drawer.webp"
@@ -4049,17 +3518,13 @@
         "categorySlug": "overlay",
         "subcategory": "Drawer",
         "subcategorySlug": "drawer",
-        "description": "Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.",
-        "tags": [
-          "drawer",
-          "mobile",
-          "bottom-sheet",
-          "overlay",
-          "side-panel",
-          "fullscreen",
-          "gesture"
+        "description": "Scrollable Drawer — a foundational drawer primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/drawer/scrollable-drawer",
         "preview": "https://ui.venumity.com/preview/overlay/drawer/scrollable-drawer",
         "thumbnail": "https://ui.venumity.com/thumbnails/scrollable-drawer.webp"
@@ -4071,17 +3536,13 @@
         "categorySlug": "overlay",
         "subcategory": "Drawer",
         "subcategorySlug": "drawer",
-        "description": "Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.",
-        "tags": [
-          "drawer",
-          "mobile",
-          "bottom-sheet",
-          "overlay",
-          "side-panel",
-          "fullscreen",
-          "gesture"
+        "description": "Action Drawer — a foundational drawer primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/drawer/action-drawer",
         "preview": "https://ui.venumity.com/preview/overlay/drawer/action-drawer",
         "thumbnail": "https://ui.venumity.com/thumbnails/action-drawer.webp"
@@ -4093,17 +3554,13 @@
         "categorySlug": "overlay",
         "subcategory": "Drawer",
         "subcategorySlug": "drawer",
-        "description": "Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.",
-        "tags": [
-          "drawer",
-          "mobile",
-          "bottom-sheet",
-          "overlay",
-          "side-panel",
-          "fullscreen",
-          "gesture"
+        "description": "Instant Drawer — a foundational drawer primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/drawer/instant-drawer",
         "preview": "https://ui.venumity.com/preview/overlay/drawer/instant-drawer",
         "thumbnail": "https://ui.venumity.com/thumbnails/instant-drawer.webp"
@@ -4115,17 +3572,13 @@
         "categorySlug": "overlay",
         "subcategory": "Drawer",
         "subcategorySlug": "drawer",
-        "description": "Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.",
-        "tags": [
-          "drawer",
-          "mobile",
-          "bottom-sheet",
-          "overlay",
-          "side-panel",
-          "fullscreen",
-          "gesture"
+        "description": "Fullscreen Drawer — a foundational drawer primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/drawer/fullscreen-drawer",
         "preview": "https://ui.venumity.com/preview/overlay/drawer/fullscreen-drawer",
         "thumbnail": "https://ui.venumity.com/thumbnails/fullscreen-drawer.webp"
@@ -4137,17 +3590,13 @@
         "categorySlug": "overlay",
         "subcategory": "Sheet",
         "subcategorySlug": "sheet",
-        "description": "Sheet primitive built on Base UI Dialog and Framer Motion for left, right, top, and bottom slide-over panels with focus trapping, backdrop dismissal or persistent lock, and staggered blur reveal animations.",
-        "tags": [
-          "sheet",
-          "slide-over",
-          "panel",
-          "side-panel",
-          "drawer",
-          "blur",
-          "persistent"
+        "description": "Left Sheet — a foundational sheet primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/sheet/left-sheet",
         "preview": "https://ui.venumity.com/preview/overlay/sheet/left-sheet",
         "thumbnail": "https://ui.venumity.com/thumbnails/top-sheet.webp"
@@ -4159,17 +3608,13 @@
         "categorySlug": "overlay",
         "subcategory": "Sheet",
         "subcategorySlug": "sheet",
-        "description": "Sheet primitive built on Base UI Dialog and Framer Motion for left, right, top, and bottom slide-over panels with focus trapping, backdrop dismissal or persistent lock, and staggered blur reveal animations.",
-        "tags": [
-          "sheet",
-          "slide-over",
-          "panel",
-          "side-panel",
-          "drawer",
-          "blur",
-          "persistent"
+        "description": "Right Sheet — a foundational sheet primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/sheet/right-sheet",
         "preview": "https://ui.venumity.com/preview/overlay/sheet/right-sheet",
         "thumbnail": "https://ui.venumity.com/thumbnails/top-sheet.webp"
@@ -4181,17 +3626,13 @@
         "categorySlug": "overlay",
         "subcategory": "Sheet",
         "subcategorySlug": "sheet",
-        "description": "Sheet primitive built on Base UI Dialog and Framer Motion for left, right, top, and bottom slide-over panels with focus trapping, backdrop dismissal or persistent lock, and staggered blur reveal animations.",
-        "tags": [
-          "sheet",
-          "slide-over",
-          "panel",
-          "side-panel",
-          "drawer",
-          "blur",
-          "persistent"
+        "description": "Top Sheet — a foundational sheet primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/sheet/top-sheet",
         "preview": "https://ui.venumity.com/preview/overlay/sheet/top-sheet",
         "thumbnail": "https://ui.venumity.com/thumbnails/top-sheet.webp"
@@ -4203,17 +3644,13 @@
         "categorySlug": "overlay",
         "subcategory": "Sheet",
         "subcategorySlug": "sheet",
-        "description": "Sheet primitive built on Base UI Dialog and Framer Motion for left, right, top, and bottom slide-over panels with focus trapping, backdrop dismissal or persistent lock, and staggered blur reveal animations.",
-        "tags": [
-          "sheet",
-          "slide-over",
-          "panel",
-          "side-panel",
-          "drawer",
-          "blur",
-          "persistent"
+        "description": "Bottom Sheet — a foundational sheet primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/sheet/bottom-sheet",
         "preview": "https://ui.venumity.com/preview/overlay/sheet/bottom-sheet",
         "thumbnail": "https://ui.venumity.com/thumbnails/top-sheet.webp"
@@ -4225,17 +3662,13 @@
         "categorySlug": "overlay",
         "subcategory": "Sheet",
         "subcategorySlug": "sheet",
-        "description": "Sheet primitive built on Base UI Dialog and Framer Motion for left, right, top, and bottom slide-over panels with focus trapping, backdrop dismissal or persistent lock, and staggered blur reveal animations.",
-        "tags": [
-          "sheet",
-          "slide-over",
-          "panel",
-          "side-panel",
-          "drawer",
-          "blur",
-          "persistent"
+        "description": "Persistent Sheet — a foundational sheet primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/sheet/persistent-sheet",
         "preview": "https://ui.venumity.com/preview/overlay/sheet/persistent-sheet",
         "thumbnail": "https://ui.venumity.com/thumbnails/top-sheet.webp"
@@ -4247,17 +3680,13 @@
         "categorySlug": "overlay",
         "subcategory": "Sheet",
         "subcategorySlug": "sheet",
-        "description": "Sheet primitive built on Base UI Dialog and Framer Motion for left, right, top, and bottom slide-over panels with focus trapping, backdrop dismissal or persistent lock, and staggered blur reveal animations.",
-        "tags": [
-          "sheet",
-          "slide-over",
-          "panel",
-          "side-panel",
-          "drawer",
-          "blur",
-          "persistent"
+        "description": "Controlled Sheet — a foundational sheet primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/overlay/sheet/controlled-sheet",
         "preview": "https://ui.venumity.com/preview/overlay/sheet/controlled-sheet",
         "thumbnail": "https://ui.venumity.com/thumbnails/top-sheet.webp"
@@ -4269,15 +3698,13 @@
         "categorySlug": "typography",
         "subcategory": "Blockquote",
         "subcategorySlug": "blockquote",
-        "description": "Blockquote primitive with 7 variants (default, bordered, card, pull, testimonial, verse, highlight), 4 sizes, 5 tones, avatar + rating support, and a BlockquoteList helper for grids. 6 structural animations — stroke draw, underline, shimmer, scanline, corner, none.",
-        "tags": [
-          "blockquote",
-          "quote",
-          "testimonial",
-          "pull-quote",
-          "typography"
+        "description": "Verse Blockquote — a foundational blockquote primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/typography/blockquote/verse-blockquote",
         "preview": "https://ui.venumity.com/preview/typography/blockquote/verse-blockquote",
         "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
@@ -4289,15 +3716,13 @@
         "categorySlug": "typography",
         "subcategory": "Blockquote",
         "subcategorySlug": "blockquote",
-        "description": "Blockquote primitive with 7 variants (default, bordered, card, pull, testimonial, verse, highlight), 4 sizes, 5 tones, avatar + rating support, and a BlockquoteList helper for grids. 6 structural animations — stroke draw, underline, shimmer, scanline, corner, none.",
-        "tags": [
-          "blockquote",
-          "quote",
-          "testimonial",
-          "pull-quote",
-          "typography"
+        "description": "Pull Quote — a foundational blockquote primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/typography/blockquote/pull-quote",
         "preview": "https://ui.venumity.com/preview/typography/blockquote/pull-quote",
         "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
@@ -4309,15 +3734,13 @@
         "categorySlug": "typography",
         "subcategory": "Blockquote",
         "subcategorySlug": "blockquote",
-        "description": "Blockquote primitive with 7 variants (default, bordered, card, pull, testimonial, verse, highlight), 4 sizes, 5 tones, avatar + rating support, and a BlockquoteList helper for grids. 6 structural animations — stroke draw, underline, shimmer, scanline, corner, none.",
-        "tags": [
-          "blockquote",
-          "quote",
-          "testimonial",
-          "pull-quote",
-          "typography"
+        "description": "Tone Quote — a foundational blockquote primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/typography/blockquote/tone-quote",
         "preview": "https://ui.venumity.com/preview/typography/blockquote/tone-quote",
         "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
@@ -4329,15 +3752,13 @@
         "categorySlug": "typography",
         "subcategory": "Blockquote",
         "subcategorySlug": "blockquote",
-        "description": "Blockquote primitive with 7 variants (default, bordered, card, pull, testimonial, verse, highlight), 4 sizes, 5 tones, avatar + rating support, and a BlockquoteList helper for grids. 6 structural animations — stroke draw, underline, shimmer, scanline, corner, none.",
-        "tags": [
-          "blockquote",
-          "quote",
-          "testimonial",
-          "pull-quote",
-          "typography"
+        "description": "Card Blockquote — a foundational blockquote primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/typography/blockquote/card-blockquote",
         "preview": "https://ui.venumity.com/preview/typography/blockquote/card-blockquote",
         "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
@@ -4349,15 +3770,13 @@
         "categorySlug": "typography",
         "subcategory": "Blockquote",
         "subcategorySlug": "blockquote",
-        "description": "Blockquote primitive with 7 variants (default, bordered, card, pull, testimonial, verse, highlight), 4 sizes, 5 tones, avatar + rating support, and a BlockquoteList helper for grids. 6 structural animations — stroke draw, underline, shimmer, scanline, corner, none.",
-        "tags": [
-          "blockquote",
-          "quote",
-          "testimonial",
-          "pull-quote",
-          "typography"
+        "description": "Shiny Quote — a foundational blockquote primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/typography/blockquote/shiny-quote",
         "preview": "https://ui.venumity.com/preview/typography/blockquote/shiny-quote",
         "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
@@ -4369,15 +3788,13 @@
         "categorySlug": "typography",
         "subcategory": "Blockquote",
         "subcategorySlug": "blockquote",
-        "description": "Blockquote primitive with 7 variants (default, bordered, card, pull, testimonial, verse, highlight), 4 sizes, 5 tones, avatar + rating support, and a BlockquoteList helper for grids. 6 structural animations — stroke draw, underline, shimmer, scanline, corner, none.",
-        "tags": [
-          "blockquote",
-          "quote",
-          "testimonial",
-          "pull-quote",
-          "typography"
+        "description": "Testimonial Blockquote — a foundational blockquote primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
         ],
-        "techs": [],
         "source": "https://ui.venumity.com/primitives/typography/blockquote/testimonial-blockquote",
         "preview": "https://ui.venumity.com/preview/typography/blockquote/testimonial-blockquote",
         "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
@@ -4390,5 +3807,5 @@
     "categories": 7,
     "primitiveCategories": 10
   },
-  "generatedAt": "2026-12-02T13:24:31.900Z"
+  "generatedAt": "2026-12-03T09:52:35.198Z"
 }

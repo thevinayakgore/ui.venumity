@@ -13,13 +13,18 @@ const CORS_HEADERS = {
 };
 
 let cachedIndex: McpIndex | null = null;
+let cachedMtimeMs = 0;
 
 function loadIndex(): McpIndex | null {
-  if (cachedIndex) return cachedIndex;
   try {
     const filePath = path.join(process.cwd(), "public", "mcp.json");
+    const stat = fs.statSync(filePath);
+    if (cachedIndex && cachedMtimeMs === stat.mtimeMs) {
+      return cachedIndex;
+    }
     const raw = fs.readFileSync(filePath, "utf-8");
     cachedIndex = JSON.parse(raw) as McpIndex;
+    cachedMtimeMs = stat.mtimeMs;
     return cachedIndex;
   } catch {
     return null;

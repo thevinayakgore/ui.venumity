@@ -1,0 +1,44 @@
+---
+title: Audio
+description: Audio player primitives with compact, minimal, waveform, and podcast-focused playback interfaces.
+tags: [audio, player, waveform, podcast, media]
+keywords: [react audio player, tailwind audio player, waveform player, podcast player, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import { AudioPlayer } from "@/components/venumity/audio";
+
+export default function ExampleAudio() {
+  return <AudioPlayer src="/audio.mp3" title="Venumity UI" />;
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `src` | `string` | — | Audio source URL. |
+| `title` | `string` | `"Audio"` | Audio title. |
+| `artist` | `string` | — | Artist or creator name. |
+| `artwork` | `string` | — | Cover image URL for `default` and `podcast` variants. |
+| `duration` | `number` | — | Fallback duration in seconds before metadata loads. |
+| `variant` | `"default" \| "compact" \| "minimal" \| "waveform" \| "podcast"` | `"default"` | Sets the Audio player layout. |
+| `size` | `"sm" \| "default" \| "lg"` | `"default"` | Sets the text and play button size. |
+| `tone` | `"neutral" \| "brand" \| "success" \| "warning" \| "danger"` | `"neutral"` | Sets the border and progress fill color. |
+| `animation` | `"none" \| "pulse" \| "bars" \| "ring" \| "scanline"` | `"bars"` | Sets the playing indicator animation. |
+| `showVolume` | `boolean` | `true` | Shows the volume control. |
+| `showTime` | `boolean` | `true` | Shows elapsed and total time. |
+| `showDownload` | `boolean` | `false` | Shows the download button. |
+| `onDownload` | `() => void` | — | Called when the download button is clicked. |
+| `onEnded` | `() => void` | — | Called when audio playback ends. |
+| `autoPlay` | `boolean` | `false` | Starts playback automatically. |
+| `loop` | `boolean` | `false` | Restarts playback after it ends. |
+| `className` | `string` | — | Adds CSS classes to the player container. |

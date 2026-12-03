@@ -1,16 +1,31 @@
-MIT License
+MIT License with Venumity UI Component Terms
 
-Copyright (c) 2026 Venumity UI
+Copyright (c) 2026 Venumity UI (https://ui.venumity.com)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+of this software, UI components, primitives, templates, and associated
+documentation files (the "Software"), to deal in the Software without
+restriction, including without limitation the rights to use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell larger applications,
+websites, or products built using the Software, subject to the following
+conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Attribution & Copyright Notice:
+The above copyright notice, author/contributor attribution where applicable,
+and this permission notice shall be included in all copies or substantial
+portions of the Software.
+
+2. No Resale As-Is or Competing Library / Marketplace Distribution:
+You may NOT sell, license, rent, sub-license, or redistribute the components,
+primitives, or source code from this repository on their own (as-is or with
+trivial modifications) as a competing UI library, component kit, template
+pack, design system, or marketplace product.
+
+3. No False Ownership or Authorship Claims:
+You may NOT claim authorship or ownership of any component, primitive, or
+code file in the Software except for code you personally created and
+contributed to Venumity UI. Original authorship remains with Venumity UI
+and the respective contributing developers.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,

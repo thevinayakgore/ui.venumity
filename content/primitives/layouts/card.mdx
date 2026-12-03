@@ -1,0 +1,52 @@
+---
+title: Card
+description: Flexible card primitives for media, actions, statistics, notifications, settings, products, updates, and overviews.
+tags: [card, layout, content, dashboard, ui]
+keywords: [react card, tailwind card, stats card, product card, notification card, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import {
+  Card,
+  CardHeader,
+  CardTitle,
+  CardDescription,
+  CardContent,
+  CardFooter,
+} from "@/components/venumity/card";
+
+export default function ExampleCard() {
+  return (
+    <Card>
+      <CardHeader>
+        <CardTitle>Venumity UI</CardTitle>
+        <CardDescription>Reusable components for modern interfaces.</CardDescription>
+      </CardHeader>
+      <CardContent>Content goes here.</CardContent>
+      <CardFooter>Footer actions.</CardFooter>
+    </Card>
+  );
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `size` | `"default" \| "sm"` | `"default"` | Card spacing density. `sm` reduces gap and padding. |
+| `className` | `string` | — | Additional CSS classes for the `Card` container. |
+| `src` | `string` | — | Image source URL for `CardImage`. |
+| `alt` | `string` | — | Alt text for `CardImage`. |
+| `width` | `number` | `2000` | Image width for `CardImage`. |
+| `height` | `number` | `2000` | Image height for `CardImage`. |
+| `className (CardImage)` | `string` | — | Additional CSS classes for `CardImage`. |
+| `children` | `React.ReactNode` | — | Card content, headers, footers, and other primitives. |
+| `data-slot` | `string` | — | Slot identifier for CSS targeting: `card`, `card-header`, `card-title`, `card-description`, `card-content`, and `card-footer`. |

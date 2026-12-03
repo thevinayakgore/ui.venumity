@@ -11,10 +11,6 @@ import {
   type ErrorInfo,
 } from "react";
 
-/* -------------------------------------------------------------------------- */
-/*                            Error Boundary                                  */
-/* -------------------------------------------------------------------------- */
-
 interface ErrorBoundaryState {
   hasError: boolean;
   message: string | null;
@@ -41,10 +37,6 @@ class PreviewErrorBoundary extends Component<
   }
 }
 
-/* -------------------------------------------------------------------------- */
-/*                              Preview                                       */
-/* -------------------------------------------------------------------------- */
-
 interface ComponentPreviewProps {
   category: string;
   subcategory?: string | null;
@@ -57,12 +49,6 @@ type PreviewStatus = "loading" | "ready" | "missing";
 
 const PREVIEW_MODULE_CACHE = new Map<string, React.ComponentType | null>();
 
-/**
- * A module export is only treated as a preview candidate if it:
- *  1. is a function or a forwardRef/memo object, AND
- *  2. looks like a component (has a name that starts with an uppercase letter,
- *     or is a forwardRef/memo wrapper — `.$$typeof` is present).
- */
 function isRenderableComponent(value: unknown): boolean {
   if (typeof value === "function") {
     const name =
@@ -70,22 +56,20 @@ function isRenderableComponent(value: unknown): boolean {
       (value as { displayName?: string }).displayName ??
       "";
     if (!name) return true;
-    if (name.startsWith("use")) return false;
-    if (name.startsWith("_")) return false;
+    if (name.startsWith("use") || name.startsWith("_")) return false;
     return true;
   }
   if (value && typeof value === "object") {
-    const any = value as { $$typeof?: symbol };
-    return Boolean(any.$$typeof);
+    return Boolean((value as { $$typeof?: symbol }).$$typeof);
   }
   return false;
 }
 
 function pickPreviewExport(
   mod: Record<string, unknown>,
-  componentName: string,
+  targetName: string,
 ): React.ComponentType | null {
-  const pascalName = componentName
+  const pascalName = targetName
     .split("-")
     .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
     .join("");
@@ -93,7 +77,7 @@ function pickPreviewExport(
   const candidates: unknown[] = [
     mod.default,
     mod[pascalName],
-    mod[toKebabCase(componentName)],
+    mod[toKebabCase(targetName)],
   ];
 
   for (const candidate of candidates) {
@@ -115,121 +99,128 @@ export default function ComponentPreview({
   const [Component, setComponent] = useState<React.ComponentType | null>(null);
   const [refreshKey, setRefreshKey] = useState(0);
 
-  const cacheKey = `${source || "both"}|${toKebabCase(category)}|${toKebabCase(
-    subcategory || "",
-  )}|${toKebabCase(componentName)}|${toKebabCase(demoName || "")}`;
+  const kebabCategory = toKebabCase(category);
+  const kebabSubcategory = subcategory ? toKebabCase(subcategory) : "";
+  const kebabComponentName = toKebabCase(componentName);
+  const kebabDemoName = demoName ? toKebabCase(demoName) : "";
+  const activeTarget =
+    kebabDemoName && kebabDemoName !== "default"
+      ? kebabDemoName
+      : kebabComponentName;
 
-  const loadComponent = useCallback(async () => {
-    setStatus("loading");
-    setComponent(null);
+  const cacheKey = `${source || "both"}|${kebabCategory}|${kebabSubcategory}|${kebabComponentName}|${kebabDemoName}`;
 
-    // 0. Module cache
-    if (PREVIEW_MODULE_CACHE.has(cacheKey)) {
-      const cached = PREVIEW_MODULE_CACHE.get(cacheKey);
-      if (cached) {
-        setComponent(() => cached);
-        setStatus("ready");
-      } else {
+  const loadComponent = useCallback(
+    async (isCancelled: () => boolean) => {
+      if (PREVIEW_MODULE_CACHE.has(cacheKey)) {
+        const cached = PREVIEW_MODULE_CACHE.get(cacheKey);
+        if (isCancelled()) return;
+        if (cached) {
+          setComponent(() => cached);
+          setStatus("ready");
+        } else {
+          setComponent(null);
+          setStatus("missing");
+        }
+        return;
+      }
+
+      setStatus("loading");
+      setComponent(null);
+
+      let importedModule: Record<string, unknown> | null = null;
+
+      const tryImport = async (filePath: string) => {
+        try {
+          return (await import(`@/components/venumity/${filePath}`)) as Record<
+            string,
+            unknown
+          >;
+        } catch {
+          return null;
+        }
+      };
+
+      if (kebabSubcategory) {
+        if (!importedModule && kebabDemoName && kebabDemoName !== "default") {
+          importedModule = await tryImport(
+            `${kebabCategory}/${kebabSubcategory}/${kebabDemoName}.tsx`,
+          );
+        }
+        if (!importedModule && kebabComponentName) {
+          importedModule = await tryImport(
+            `${kebabCategory}/${kebabSubcategory}/${kebabComponentName}.tsx`,
+          );
+        }
+        if (!importedModule && kebabComponentName) {
+          importedModule = await tryImport(
+            `${kebabCategory}/${kebabSubcategory}/${kebabComponentName}/index.tsx`,
+          );
+        }
+        if (!importedModule) {
+          importedModule = await tryImport(
+            `${kebabCategory}/${kebabSubcategory}/demo.tsx`,
+          );
+        }
+        if (!importedModule) {
+          importedModule = await tryImport(
+            `${kebabCategory}/${kebabSubcategory}/index.tsx`,
+          );
+        }
+      }
+
+      if (!importedModule && kebabComponentName) {
+        importedModule = await tryImport(`ui/${kebabComponentName}.tsx`);
+      }
+
+      if (isCancelled()) return;
+
+      if (!importedModule) {
+        PREVIEW_MODULE_CACHE.set(cacheKey, null);
         setStatus("missing");
-      }
-      return;
-    }
-
-    const kebabCategory = toKebabCase(category);
-    const kebabSubcategory = subcategory ? toKebabCase(subcategory) : "";
-    const kebabComponentName = toKebabCase(componentName);
-    const kebabDemoName = demoName ? toKebabCase(demoName) : "";
-
-    let importedModule: Record<string, unknown> | null = null;
-
-    // Helper to safely import from the new flat unified path
-    const tryImport = async (path: string) => {
-      try {
-        return (await import(`@/components/venumity/${path}`)) as Record<
-          string,
-          unknown
-        >;
-      } catch {
-        return null;
-      }
-    };
-
-    if (kebabSubcategory) {
-      // 1. Exact Variant / Item File
-      // e.g. @/components/venumity/data-display/accordion/single-minimal-accordion.tsx
-      if (!importedModule && kebabComponentName) {
-        importedModule = await tryImport(
-          `${kebabCategory}/${kebabSubcategory}/${kebabComponentName}.tsx`,
-        );
+        return;
       }
 
-      // 2. Multi-file Component Folder
-      // e.g. @/components/venumity/data-display/accordion/index.tsx
-      if (!importedModule && kebabComponentName) {
-        importedModule = await tryImport(
-          `${kebabCategory}/${kebabSubcategory}/${kebabComponentName}/index.tsx`,
-        );
+      const picked = pickPreviewExport(importedModule, activeTarget);
+      if (!picked) {
+        PREVIEW_MODULE_CACHE.set(cacheKey, null);
+        setStatus("missing");
+        return;
       }
 
-      // 3. Named Demo File
-      // e.g. @/components/venumity/data-display/accordion/my-demo.tsx
-      if (!importedModule && kebabDemoName && kebabDemoName !== "default") {
-        importedModule = await tryImport(
-          `${kebabCategory}/${kebabSubcategory}/${kebabDemoName}.tsx`,
-        );
-      }
-
-      // 4. Default demo.tsx
-      // e.g. @/components/venumity/data-display/accordion/demo.tsx
-      if (!importedModule) {
-        importedModule = await tryImport(
-          `${kebabCategory}/${kebabSubcategory}/demo.tsx`,
-        );
-      }
-
-      // 5. Subcategory Root Index
-      // e.g. @/components/venumity/data-display/accordion/index.tsx
-      if (!importedModule) {
-        importedModule = await tryImport(
-          `${kebabCategory}/${kebabSubcategory}/index.tsx`,
-        );
-      }
-    }
-
-    // 6. Fallback to shadcn ui directory
-    if (!importedModule && kebabComponentName) {
-      importedModule = await tryImport(`ui/${kebabComponentName}.tsx`);
-    }
-
-    if (!importedModule) {
-      PREVIEW_MODULE_CACHE.set(cacheKey, null);
-      setStatus("missing");
-      return;
-    }
-
-    const picked = pickPreviewExport(importedModule, componentName);
-    if (!picked) {
-      PREVIEW_MODULE_CACHE.set(cacheKey, null);
-      setStatus("missing");
-      return;
-    }
-
-    PREVIEW_MODULE_CACHE.set(cacheKey, picked);
-    setComponent(() => picked);
-    setStatus("ready");
-  }, [category, subcategory, componentName, demoName, cacheKey]);
+      PREVIEW_MODULE_CACHE.set(cacheKey, picked);
+      setComponent(() => picked);
+      setStatus("ready");
+    },
+    [
+      cacheKey,
+      kebabCategory,
+      kebabSubcategory,
+      kebabComponentName,
+      kebabDemoName,
+      activeTarget,
+    ],
+  );
 
   useEffect(() => {
-    const id = setTimeout(() => void loadComponent(), 0);
-    return () => clearTimeout(id);
+    let cancelled = false;
+    const timeoutId = setTimeout(() => {
+      if (!cancelled) {
+        void loadComponent(() => cancelled);
+      }
+    }, 0);
+    return () => {
+      cancelled = true;
+      clearTimeout(timeoutId);
+    };
   }, [loadComponent, refreshKey]);
 
   const handleRefresh = () => {
     PREVIEW_MODULE_CACHE.delete(cacheKey);
+    setStatus("loading");
     setRefreshKey((p) => p + 1);
   };
 
-  /* ---------- Loading ---------- */
   if (status === "loading") {
     return (
       <div className="flex min-h-full w-full items-center justify-center bg-background p-4">
@@ -243,22 +234,16 @@ export default function ComponentPreview({
     );
   }
 
-  /* ---------- Missing / fallback ---------- */
   if (status === "missing" || !Component) {
     return <NoPreviewFallback onRetry={handleRefresh} />;
   }
 
-  /* ---------- Ready: render inside an error boundary ---------- */
   return (
     <PreviewErrorBoundary key={refreshKey} onError={() => setStatus("missing")}>
       <Component />
     </PreviewErrorBoundary>
   );
 }
-
-/* -------------------------------------------------------------------------- */
-/*                          Fallback UI                                       */
-/* -------------------------------------------------------------------------- */
 
 function NoPreviewFallback({ onRetry }: { onRetry: () => void }) {
   return (

@@ -2,8 +2,8 @@
 import { NextResponse } from "next/server";
 import { toKebabCase } from "@/utils/slug-kebab";
 import { COMPONENTS } from "@/registry/components";
+import { getMdxDescriptionsMap } from "@/registry/mdx-descriptions.server";
 
-export const dynamic = "force-static";
 export const revalidate = 60;
 
 const CORS_HEADERS = {
@@ -14,13 +14,26 @@ const CORS_HEADERS = {
 
 export async function GET() {
   try {
+    const componentMdx = getMdxDescriptionsMap("components");
+
     const components = COMPONENTS.flatMap((cat) =>
       cat.subcategories.flatMap((sub) => {
+        const override = componentMdx[`${cat.slug}/${sub.slug}`];
+        const subTitle = override?.title?.trim() || sub.name || "";
+        const subDescription =
+          override?.description?.trim() ||
+          sub.description?.trim() ||
+          `${sub.items.length} component${sub.items.length !== 1 ? "s" : ""} for ${subTitle.toLowerCase()}`;
+        const subTags =
+          override?.tags && override.tags.length > 0
+            ? override.tags
+            : sub.tags || [];
+
         const thumbCandidates = [
           sub.thumbnail,
           sub.items[0]?.itemName ? toKebabCase(sub.items[0].itemName) : null,
           toKebabCase(sub.name),
-        ].filter(Boolean);
+        ].filter(Boolean) as string[];
 
         const thumbnailName = thumbCandidates[0] || null;
 
@@ -31,10 +44,10 @@ export async function GET() {
           categorySlug: cat.slug || "",
           categoryIcon: cat.icon || "",
           categoryTags: cat.tags || [],
-          subcategory: sub.name || "",
+          subcategory: subTitle,
           subcategorySlug: sub.slug || "",
-          subcategoryDescription: sub.description || "",
-          subcategoryTags: sub.tags || [],
+          subcategoryDescription: subDescription,
+          subcategoryTags: subTags,
           subcategoryKind: sub.kind || "variant",
           thumbnail: thumbnailName
             ? `/api/thumbnails?name=${thumbnailName}`

@@ -14,7 +14,7 @@ export default function ProjectOverviewCardDemo() {
         <CardTitle>Project Overview</CardTitle>
       </CardHeader>
       <CardContent>
-        <CardImage src="/banner2.webp" alt="Project Banner" />
+        <CardImage src="/bg.webp" alt="Project Banner" />
         <CardDescription>
           Complete overview of the Q3 project metrics and team performance.
         </CardDescription>

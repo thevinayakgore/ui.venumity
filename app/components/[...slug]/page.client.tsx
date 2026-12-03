@@ -1,12 +1,15 @@
 // app/components/[...slug]/page.client.tsx
 "use client";
 import { Badge } from "@/components/ui/badge";
+import type { PropDefinition } from "@/types";
 import { toKebabCase } from "@/utils/slug-kebab";
-import NoComponent from "@/app/no-component/page";
+import Usage from "@/components/site/content/usage";
 import { useEffect, useMemo, useState } from "react";
 import Overview from "@/components/site/content/overview";
 import PropsTable from "@/components/site/content/props-table";
+import type { ComponentMdxMeta, ServerItemFile } from "./page";
 import Installation from "@/components/site/content/installation";
+import { MarkdownRenderer } from "@/components/site/common/markdown";
 import type {
   ComponentItem,
   ComponentCategory,
@@ -21,6 +24,15 @@ import {
 interface Props {
   category: ComponentCategory;
   subcategory: ComponentSubcategory;
+  mdxMeta?: ComponentMdxMeta;
+  mdxBody?: string | null;
+  usageCode?: string | null;
+  propsData?: PropDefinition[];
+  initialDemoCode?: string;
+  initialSources?: Record<string, string>;
+  itemFilesMap?: Record<string, ServerItemFile[]>;
+  multiFileSlugs?: string[];
+  hasSubcategoryEntryFile?: boolean;
 }
 
 interface SourceResponse {
@@ -35,6 +47,15 @@ interface ItemFiles {
   entryCode: string;
   files: { path: string; content: string }[];
 }
+
+type MdxSegment =
+  | { type: "markdown"; content: string }
+  | { type: "overview" }
+  | { type: "installations" }
+  | { type: "usage" }
+  | { type: "examples" }
+  | { type: "props" }
+  | { type: "more-components" };
 
 /* -------------------------------------------------------------------------- */
 /*                                  Hooks                                      */
@@ -51,15 +72,21 @@ function readETagFromSession(key: string): string | null {
   }
 }
 
-function useVariantSource(item: ComponentItem | null) {
-  const [code, setCode] = useState("");
-  const [loaded, setLoaded] = useState(false);
+function useVariantSource(item: ComponentItem | null, initialCode = "") {
+  const [code, setCode] = useState(initialCode);
 
   useEffect(() => {
-    if (!item || item.kind !== "variant") {
-      const id = setTimeout(() => setLoaded(true), 0);
-      return () => clearTimeout(id);
-    }
+    if (!initialCode) return;
+    const timer = setTimeout(() => {
+      setCode(initialCode);
+    }, 0);
+    return () => {
+      clearTimeout(timer);
+    };
+  }, [initialCode]);
+
+  useEffect(() => {
+    if (!item || item.kind !== "variant") return;
 
     let cancelled = false;
     const timer = window.setTimeout(async () => {
@@ -76,12 +103,11 @@ function useVariantSource(item: ComponentItem | null) {
         etag,
       );
       if (cancelled) return;
-      if (fresh) setCode(fresh.code || "");
+      if (fresh?.code) setCode(fresh.code);
       else {
         const hit = getCached<SourceResponse>(key, etag || "");
-        if (hit) setCode(hit.code || "");
+        if (hit?.code) setCode(hit.code);
       }
-      setLoaded(true);
     }, 0);
 
     return () => {
@@ -90,21 +116,28 @@ function useVariantSource(item: ComponentItem | null) {
     };
   }, [item]);
 
-  return { code, loaded };
+  return { code };
 }
 
 function useDemoSource(
   categorySlug: string | null,
   subcategorySlug: string | null,
+  initialCode = "",
 ) {
-  const [code, setCode] = useState("");
-  const [loaded, setLoaded] = useState(false);
+  const [code, setCode] = useState(initialCode);
 
   useEffect(() => {
-    if (!categorySlug || !subcategorySlug) {
-      const id = setTimeout(() => setLoaded(true), 0);
-      return () => clearTimeout(id);
-    }
+    if (!initialCode) return;
+    const timer = setTimeout(() => {
+      setCode(initialCode);
+    }, 0);
+    return () => {
+      clearTimeout(timer);
+    };
+  }, [initialCode]);
+
+  useEffect(() => {
+    if (!categorySlug || !subcategorySlug) return;
 
     let cancelled = false;
     const timer = window.setTimeout(async () => {
@@ -128,12 +161,11 @@ function useDemoSource(
         etag,
       );
       if (cancelled) return;
-      if (fresh) setCode(fresh.code || "");
+      if (fresh?.code) setCode(fresh.code);
       else {
         const hit = getCached<SourceResponse>(key, etag || "");
-        if (hit) setCode(hit.code || "");
+        if (hit?.code) setCode(hit.code);
       }
-      setLoaded(true);
     }, 0);
 
     return () => {
@@ -142,24 +174,51 @@ function useDemoSource(
     };
   }, [categorySlug, subcategorySlug]);
 
-  return { code, loaded };
+  return { code };
 }
 
 function useItemFiles(
   categorySlug: string | null,
   subcategorySlug: string | null,
   itemSlug: string | null,
+  initialFiles?: ServerItemFile[],
 ) {
-  const [data, setData] = useState<ItemFiles | null>(null);
-  const [loading, setLoading] = useState(true);
+  const initialEntry = initialFiles?.[0];
+  const [data, setData] = useState<ItemFiles | null>(
+    initialFiles && initialFiles.length > 0
+      ? {
+          kind: initialFiles.length > 1 ? "multi" : "single",
+          entry: initialEntry?.path || `${itemSlug || "index"}.tsx`,
+          entryCode: initialEntry?.content || "",
+          files: initialFiles,
+        }
+      : null,
+  );
+
+  useEffect(() => {
+    if (!initialFiles || initialFiles.length === 0 || !itemSlug) return;
+    const timer = setTimeout(() => {
+      const first = initialFiles[0];
+      setData((prev) =>
+        prev
+          ? prev
+          : {
+              kind: initialFiles.length > 1 ? "multi" : "single",
+              entry: first?.path || `${itemSlug}.tsx`,
+              entryCode: first?.content || "",
+              files: initialFiles,
+            },
+      );
+    }, 0);
+    return () => {
+      clearTimeout(timer);
+    };
+  }, [initialFiles, itemSlug]);
 
   useEffect(() => {
     let cancelled = false;
     const timer = window.setTimeout(async () => {
-      if (!categorySlug || !subcategorySlug || !itemSlug) {
-        setLoading(false);
-        return;
-      }
+      if (!categorySlug || !subcategorySlug || !itemSlug) return;
       const key = buildCacheKey(
         "item-files",
         "components",
@@ -182,7 +241,6 @@ function useItemFiles(
         const hit = getCached<ItemFiles>(key, etag || "");
         if (hit) setData(hit);
       }
-      setLoading(false);
     }, 0);
     return () => {
       cancelled = true;
@@ -190,7 +248,59 @@ function useItemFiles(
     };
   }, [categorySlug, subcategorySlug, itemSlug]);
 
-  return { data, loading };
+  return { data };
+}
+
+/* -------------------------------------------------------------------------- */
+/*                                MDX Parser                                  */
+/* -------------------------------------------------------------------------- */
+
+function parseMdxSegments(
+  body: string,
+  hasUsageCode: boolean,
+  hasPropsData: boolean,
+): MdxSegment[] {
+  const markerRegex =
+    /^\s*#(Overview|Installations?|Usage|Examples|Props|MoreComponents|MoreExamples)\s*$/gim;
+
+  const segments: MdxSegment[] = [];
+  let lastIndex = 0;
+  let match: RegExpExecArray | null;
+
+  while ((match = markerRegex.exec(body)) !== null) {
+    const before = body.slice(lastIndex, match.index).trim();
+    if (before) {
+      segments.push({ type: "markdown", content: before });
+    }
+
+    const token = match[1].toLowerCase();
+    if (token === "overview") {
+      segments.push({ type: "overview" });
+    } else if (token === "installation" || token === "installations") {
+      segments.push({ type: "installations" });
+    } else if (token === "usage") {
+      if (hasUsageCode) {
+        segments.push({ type: "usage" });
+      }
+    } else if (token === "examples") {
+      segments.push({ type: "examples" });
+    } else if (token === "props") {
+      if (hasPropsData) {
+        segments.push({ type: "props" });
+      }
+    } else if (token === "morecomponents" || token === "moreexamples") {
+      segments.push({ type: "more-components" });
+    }
+
+    lastIndex = match.index + match[0].length;
+  }
+
+  const tail = body.slice(lastIndex).trim();
+  if (tail) {
+    segments.push({ type: "markdown", content: tail });
+  }
+
+  return segments;
 }
 
 /* -------------------------------------------------------------------------- */
@@ -201,12 +311,32 @@ function VariantExampleBlock({
   item,
   category,
   subcategory,
+  initialCode = "",
+  initialFiles,
+  isMultiFile = false,
 }: {
   item: ComponentItem;
   category: ComponentCategory;
   subcategory: ComponentSubcategory;
+  initialCode?: string;
+  initialFiles?: ServerItemFile[];
+  isMultiFile?: boolean;
 }) {
-  const { code } = useVariantSource(item);
+  const { code } = useVariantSource(item, initialCode);
+  const { data } = useItemFiles(
+    isMultiFile ? category.slug : null,
+    isMultiFile ? subcategory.slug : null,
+    isMultiFile ? item.slug : null,
+    initialFiles,
+  );
+
+  const effectiveCode = data?.entryCode || code || initialCode || "";
+  const resolvedFiles = data?.files || initialFiles;
+  const showMultiInstall = Boolean(
+    isMultiFile ||
+    data?.kind === "multi" ||
+    (resolvedFiles && resolvedFiles.length > 1),
+  );
 
   return (
     <div id={item.slug} className="scroll-mt-24 flex flex-col gap-4 w-full">
@@ -215,7 +345,7 @@ function VariantExampleBlock({
       </h3>
       <Overview
         hideTitle
-        code={code}
+        code={effectiveCode}
         source="components"
         cliSlug={item.slug}
         title={item.itemName}
@@ -227,6 +357,14 @@ function VariantExampleBlock({
         githubUsername={item.githubUsername}
         slugPath={`${category.slug}/${subcategory.slug}/${item.slug}`}
       />
+      {showMultiInstall && resolvedFiles && resolvedFiles.length > 0 && (
+        <Installation
+          subcategorySlug={item.slug}
+          filePath={`${category.slug}/${subcategory.slug}/${item.slug}/index.tsx`}
+          registry="components"
+          itemFiles={resolvedFiles}
+        />
+      )}
     </div>
   );
 }
@@ -235,20 +373,25 @@ function MultiItemBlock({
   item,
   category,
   subcategory,
+  initialFiles,
 }: {
   item: ComponentItem;
   category: ComponentCategory;
   subcategory: ComponentSubcategory;
+  initialFiles?: ServerItemFile[];
 }) {
-  const { data, loading } = useItemFiles(
+  const { data } = useItemFiles(
     category.slug,
     subcategory.slug,
     item.slug,
+    initialFiles,
   );
-  const entryCode = data?.entryCode || "";
-  const isSingleFile = data?.kind === "single";
-  const isMultiFile = data?.kind === "multi";
-  const cliSlug = isSingleFile ? item.slug : undefined;
+  const entryCode = data?.entryCode || initialFiles?.[0]?.content || "";
+  const isSingleFile =
+    data?.kind === "single" || (!data && (initialFiles?.length ?? 0) <= 1);
+  const isMultiFile = data?.kind === "multi" || (initialFiles?.length ?? 0) > 1;
+  const cliSlug = isSingleFile ? item.slug : item.slug;
+  const resolvedFiles = data?.files || initialFiles;
 
   return (
     <div id={item.slug} className="scroll-mt-24 flex flex-col gap-4 w-full">
@@ -268,12 +411,12 @@ function MultiItemBlock({
         githubUsername={item.githubUsername}
         slugPath={`${category.slug}/${subcategory.slug}/${item.slug}`}
       />
-      {!loading && isMultiFile && data && (
+      {isMultiFile && resolvedFiles && resolvedFiles.length > 0 && (
         <Installation
           subcategorySlug={item.slug}
           filePath={`${category.slug}/${subcategory.slug}/${item.slug}/index.tsx`}
           registry="components"
-          itemFiles={data.files}
+          itemFiles={resolvedFiles}
         />
       )}
     </div>
@@ -284,10 +427,16 @@ function MoreExampleBlock({
   fileName,
   category,
   subcategory,
+  initialCode = "",
+  initialFiles,
+  isMultiFile = false,
 }: {
   fileName: string;
   category: ComponentCategory;
   subcategory: ComponentSubcategory;
+  initialCode?: string;
+  initialFiles?: ServerItemFile[];
+  isMultiFile?: boolean;
 }) {
   const slug = toKebabCase(fileName);
   const fakeItem: ComponentItem = useMemo(
@@ -305,7 +454,8 @@ function MoreExampleBlock({
     }),
     [fileName, slug, category.slug, subcategory.slug],
   );
-  const { code } = useVariantSource(fakeItem);
+  const { code } = useVariantSource(fakeItem, initialCode);
+  const resolvedFiles = initialFiles;
 
   return (
     <div id={slug} className="scroll-mt-24 flex flex-col gap-4 w-full">
@@ -315,6 +465,7 @@ function MoreExampleBlock({
       <Overview
         hideTitle
         code={code}
+        cliSlug={slug}
         source="components"
         title={fakeItem.itemName}
         previewComponentName={slug}
@@ -324,6 +475,14 @@ function MoreExampleBlock({
         subcategory={subcategory.slug}
         slugPath={`${category.slug}/${subcategory.slug}/${slug}`}
       />
+      {isMultiFile && resolvedFiles && resolvedFiles.length > 0 && (
+        <Installation
+          subcategorySlug={slug}
+          filePath={`${category.slug}/${subcategory.slug}/${slug}/index.tsx`}
+          registry="components"
+          itemFiles={resolvedFiles}
+        />
+      )}
     </div>
   );
 }
@@ -332,63 +491,95 @@ function MoreExampleBlock({
 /*                                  Page                                       */
 /* -------------------------------------------------------------------------- */
 
-export default function PageClient({ category, subcategory }: Props) {
+export default function PageClient({
+  category,
+  subcategory,
+  mdxMeta,
+  mdxBody,
+  usageCode,
+  propsData = [],
+  initialDemoCode = "",
+  initialSources = {},
+  itemFilesMap = {},
+  multiFileSlugs = [],
+  hasSubcategoryEntryFile = false,
+}: Props) {
   const isMulti = subcategory.kind === "multi";
   const primaryItem = subcategory.items[0];
+  const multiSet = useMemo(() => new Set(multiFileSlugs), [multiFileSlugs]);
+  const hideExamplesHeader = !hasSubcategoryEntryFile;
 
   const demo = useDemoSource(
     isMulti ? null : category.slug,
     isMulti ? null : subcategory.slug,
+    initialDemoCode,
   );
-  const firstItemSource = useVariantSource(
-    !isMulti ? (primaryItem ?? null) : null,
-  );
-  const firstMultiItemFiles = useItemFiles(
-    isMulti ? category.slug : null,
-    isMulti ? subcategory.slug : null,
-    isMulti ? (primaryItem?.slug ?? null) : null,
-  );
+
+  const primaryItemFiles = useMemo(() => {
+    if (!primaryItem) return undefined;
+    const files = itemFilesMap[primaryItem.slug];
+    if (files && files.length > 0) return files;
+    const content = initialSources[primaryItem.slug];
+    if (!content) return undefined;
+    return [{ path: `${primaryItem.slug}.tsx`, content }];
+  }, [primaryItem, itemFilesMap, initialSources]);
 
   const examples = useMemo(() => subcategory.items, [subcategory.items]);
-  const showProps =
-    !isMulti && !!subcategory.props && subcategory.props.length > 0;
+  const fallbackProps =
+    !isMulti && subcategory.props && subcategory.props.length > 0
+      ? subcategory.props
+      : [];
+  const effectiveProps = propsData.length > 0 ? propsData : fallbackProps;
   const moreExamples = subcategory.moreExamples ?? [];
 
-  const ready = isMulti
-    ? !firstMultiItemFiles.loading
-    : demo.loaded && firstItemSource.loaded;
+  const pageTitle = mdxMeta?.title || subcategory.name;
+  const pageDescription = mdxMeta?.description || subcategory.description;
+  const pageTags = mdxMeta?.tags || subcategory.tags || [];
 
-  if (!ready) {
-    return (
-      <section className="flex min-h-80 items-center justify-center w-full">
-        <div className="flex flex-col items-center gap-3">
-          <div className="size-10 animate-spin rounded-full border-3 border-primary border-t-transparent" />
-          <span className="text-sm text-foreground/50">Loading…</span>
-        </div>
-      </section>
-    );
-  }
+  const segments = useMemo<MdxSegment[]>(() => {
+    if (mdxBody && mdxBody.trim().length > 0) {
+      return parseMdxSegments(
+        mdxBody,
+        Boolean(usageCode),
+        effectiveProps.length > 0,
+      );
+    }
 
-  const hasCode = isMulti
-    ? Boolean(firstMultiItemFiles.data?.entryCode)
-    : Boolean(demo.code || firstItemSource.code);
+    if (isMulti) {
+      return [
+        { type: "examples" },
+        ...(usageCode ? [{ type: "usage" as const }] : []),
+        ...(effectiveProps.length > 0 ? [{ type: "props" as const }] : []),
+        { type: "more-components" },
+      ];
+    }
 
-  if (!hasCode) return <NoComponent />;
+    return [
+      { type: "overview" },
+      { type: "installations" },
+      ...(usageCode ? [{ type: "usage" as const }] : []),
+      { type: "examples" },
+      ...(effectiveProps.length > 0 ? [{ type: "props" as const }] : []),
+      { type: "more-components" },
+    ];
+  }, [mdxBody, usageCode, effectiveProps.length, isMulti]);
 
   return (
-    <section className="space-y-5 md:space-y-10 pb-5 md:pb-10 tracking-wide w-full">
-      <header className="md:px-3 w-full">
+    <section className="tracking-wide pb-3 sm:pb-5 md:pb-10 w-full">
+      <header className="mb-5 md:px-3 w-full">
         <h1 className="text-3xl md:text-4xl font-semibold tracking-tight leading-none">
-          {subcategory.name}
+          {pageTitle}
         </h1>
-        {subcategory.description && (
-          <p className="mt-3 max-w-lg text-sm text-foreground/50 md:text-base">
-            {subcategory.description}
+
+        {pageDescription && (
+          <p className="mt-3 max-w-3xl text-sm text-foreground/60 md:text-base">
+            {pageDescription}
           </p>
         )}
-        {subcategory.tags && subcategory.tags.length > 0 && (
+
+        {pageTags.length > 0 && (
           <div className="mt-4 flex flex-wrap gap-2">
-            {subcategory.tags.map((tag) => (
+            {pageTags.map((tag) => (
               <Badge
                 key={tag}
                 variant="outline"
@@ -401,100 +592,175 @@ export default function PageClient({ category, subcategory }: Props) {
         )}
       </header>
 
-      {isMulti &&
-        examples.map((item) => (
-          <MultiItemBlock
-            key={item.slug}
-            item={item}
-            category={category}
-            subcategory={subcategory}
-          />
-        ))}
+      {segments.map((segment, index) => {
+        if (segment.type === "markdown") {
+          return (
+            <section
+              key={`md-${index}`}
+              className="mb-5 md:mb-10 md:px-3 w-full"
+            >
+              <MarkdownRenderer content={segment.content} showHeader={false} />
+            </section>
+          );
+        }
 
-      {!isMulti && primaryItem && demo.code && (
-        <>
-          <Overview
-            code={demo.code}
-            source="components"
-            previewComponentName="demo"
-            componentName={category.slug}
-            itemName={primaryItem.itemName}
-            subcategory={subcategory.slug}
-            component={primaryItem.itemName}
-            githubUsername={primaryItem.githubUsername}
-            slugPath={`${category.slug}/${subcategory.slug}/${primaryItem.slug}`}
-          />
-          <Installation
-            subcategorySlug={subcategory.slug}
-            filePath={primaryItem.filePath}
-            registry="components"
-          />
-        </>
-      )}
-
-      {!isMulti && examples.length > 0 && firstItemSource.code && (
-        <div className="flex flex-col gap-5 w-full">
-          {demo.code && (
-            <header className="md:px-3">
-              <h2 className="text-2xl md:text-3xl font-semibold tracking-tight">
-                Examples
-              </h2>
-              <p className="mt-1 text-sm text-foreground/50 md:text-base">
-                All variants from this collection.
-              </p>
-            </header>
-          )}
-
-          <div className="flex w-full flex-col gap-5 md:gap-10">
-            {examples.map((example) => (
-              <VariantExampleBlock
-                key={example.slug}
-                item={example}
-                category={category}
-                subcategory={subcategory}
+        if (segment.type === "overview" && !isMulti && primaryItem) {
+          return (
+            <section key={`overview-${index}`} className="mb-5 md:mb-10 w-full">
+              <Overview
+                code={demo.code}
+                source="components"
+                cliSlug={primaryItem.slug}
+                previewComponentName="demo"
+                componentName={category.slug}
+                itemName={primaryItem.itemName}
+                subcategory={subcategory.slug}
+                component={primaryItem.itemName}
+                githubUsername={primaryItem.githubUsername}
+                slugPath={`${category.slug}/${subcategory.slug}/${primaryItem.slug}`}
               />
-            ))}
-          </div>
-        </div>
-      )}
+            </section>
+          );
+        }
 
-      {!isMulti && moreExamples.length > 0 && hasCode && (
-        <div className="flex flex-col gap-5 w-full">
-          <header className="md:px-3">
-            <h2 className="text-2xl md:text-3xl font-semibold tracking-tight">
-              More Examples
-            </h2>
-            <p className="mt-1 text-sm text-foreground/50 md:text-base">
-              Additional more useful examples.
-            </p>
-          </header>
-          <div className="flex flex-col gap-5 md:gap-10 w-full">
-            {moreExamples.map((f) => (
-              <MoreExampleBlock
-                key={f}
-                fileName={f}
-                category={category}
-                subcategory={subcategory}
+        if (segment.type === "installations" && !isMulti && primaryItem) {
+          return (
+            <section key={`install-${index}`} className="mb-5 md:mb-10 w-full">
+              <Installation
+                subcategorySlug={subcategory.slug}
+                filePath={primaryItem.filePath}
+                registry="components"
+                itemFiles={primaryItemFiles}
               />
-            ))}
-          </div>
-        </div>
-      )}
+            </section>
+          );
+        }
 
-      {showProps && hasCode && (
-        <div className="flex flex-col gap-5 w-full">
-          <header className="md:px-3">
-            <h2 className="text-2xl md:text-3xl font-semibold tracking-tight">
-              Props
-            </h2>
-            <p className="mt-1 text-sm text-foreground/50 md:text-base">
-              All available props across every {subcategory.name.toLowerCase()}{" "}
-              variant.
-            </p>
-          </header>
-          <PropsTable props={subcategory.props || []} />
-        </div>
-      )}
+        if (segment.type === "usage" && usageCode) {
+          return (
+            <section key={`usage-${index}`} className="mb-5 md:mb-10 w-full">
+              <Usage
+                code={usageCode}
+                categorySlug={category.slug}
+                subcategorySlug={subcategory.slug}
+              />
+            </section>
+          );
+        }
+
+        if (segment.type === "examples" && examples.length > 0) {
+          return (
+            <section
+              key={`examples-${index}`}
+              className="mb-5 md:mb-10 flex flex-col gap-5 w-full"
+            >
+              {!hideExamplesHeader && (
+                <header className="md:px-3">
+                  <h2 className="text-2xl md:text-3xl font-semibold tracking-tight">
+                    Examples
+                  </h2>
+                  <p className="mt-1 text-sm text-foreground/50 md:text-base">
+                    All variants from this collection.
+                  </p>
+                </header>
+              )}
+
+              <div className="flex w-full flex-col gap-5 md:gap-10">
+                {examples.map((example) =>
+                  isMulti ? (
+                    <MultiItemBlock
+                      key={example.slug}
+                      item={example}
+                      category={category}
+                      subcategory={subcategory}
+                      initialFiles={itemFilesMap[example.slug]}
+                    />
+                  ) : (
+                    <VariantExampleBlock
+                      key={example.slug}
+                      item={example}
+                      category={category}
+                      subcategory={subcategory}
+                      initialCode={initialSources[example.slug] || ""}
+                      initialFiles={itemFilesMap[example.slug]}
+                      isMultiFile={multiSet.has(example.slug)}
+                    />
+                  ),
+                )}
+              </div>
+            </section>
+          );
+        }
+
+        if (segment.type === "props" && effectiveProps.length > 0) {
+          return (
+            <section
+              key={`props-${index}`}
+              className="mb-5 md:mb-10 flex flex-col gap-5 w-full"
+            >
+              <header className="md:px-3">
+                <h2 className="text-2xl md:text-3xl font-semibold tracking-tight">
+                  Props
+                </h2>
+                <p className="flex items-center gap-1.5 mt-1 text-sm text-foreground/50 md:text-base">
+                  All available props across every{" "}
+                  <span className="px-1.5 pb-0.5 bg-foreground/10 text-foreground font-medium rounded-sm">
+                    {pageTitle}
+                  </span>{" "}
+                  variant.
+                </p>
+              </header>
+              <PropsTable props={effectiveProps} />
+            </section>
+          );
+        }
+
+        if (segment.type === "more-components") {
+          return (
+            <section
+              key={`more-${index}`}
+              className="my-5 md:my-10 flex flex-col gap-5 w-full"
+            >
+              <header className="md:px-3">
+                <h2 className="text-2xl md:text-3xl font-semibold tracking-tight">
+                  More Components
+                </h2>
+                <p className="flex items-center gap-1.5 mt-1 text-sm text-foreground/50 md:text-base">
+                  Additional useful{" "}
+                  <span className="px-1.5 pb-0.5 bg-foreground/10 text-foreground font-medium rounded-sm">
+                    {pageTitle}
+                  </span>{" "}
+                  examples.
+                </p>
+              </header>
+              {moreExamples.length > 0 ? (
+                <div className="flex w-full flex-col gap-5 md:gap-10">
+                  {moreExamples.map((f) => {
+                    const slug = toKebabCase(f);
+                    return (
+                      <MoreExampleBlock
+                        key={f}
+                        fileName={f}
+                        category={category}
+                        subcategory={subcategory}
+                        initialCode={initialSources[slug] || ""}
+                        initialFiles={itemFilesMap[slug]}
+                        isMultiFile={multiSet.has(slug)}
+                      />
+                    );
+                  })}
+                </div>
+              ) : (
+                <p className="md:px-3 text-sm text-muted-foreground">
+                  No additional examples yet.
+                </p>
+              )}
+            </section>
+          );
+        }
+
+        return null;
+      })}
     </section>
   );
 }

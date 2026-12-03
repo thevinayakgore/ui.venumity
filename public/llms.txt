@@ -26,27 +26,27 @@ Maintained by Vinayak Gore (@thevinayakgore). Component source is copied directl
 ## Components
 
 - [Browse all components](https://ui.venumity.com/components): human-facing component browser, organized by category
-- [AI Features](https://ui.venumity.com/components/ai-features): 5 components — ai, ml, assistant, intelligent
-- [Sections](https://ui.venumity.com/components/sections): 10 components — section, block, page, layout
-- [Commerce](https://ui.venumity.com/components/commerce): 5 components — commerce, ecommerce, shop, payment
-- [Background Effects](https://ui.venumity.com/components/background-effects): 1 components — background, effects, visual, gradient
-- [Navigations](https://ui.venumity.com/components/navigations): 4 components — navigation, menu, navbar, footer
-- [Dashboards](https://ui.venumity.com/components/dashboards): 2 components — dashboard, analytics, admin, finance
-- [Support](https://ui.venumity.com/components/support): 4 components — support, help, contact, faq
+- [AI Features](https://ui.venumity.com/components/ai-features): 5 components
+- [Sections](https://ui.venumity.com/components/sections): 10 components
+- [Commerce](https://ui.venumity.com/components/commerce): 5 components
+- [Background Effects](https://ui.venumity.com/components/background-effects): 1 components
+- [Navigations](https://ui.venumity.com/components/navigations): 4 components
+- [Dashboards](https://ui.venumity.com/components/dashboards): 2 components
+- [Support](https://ui.venumity.com/components/support): 4 components
 
 ## Primitives
 
 - [Browse all primitives](https://ui.venumity.com/primitives): foundational, lower-level building blocks
-- [Actions](https://ui.venumity.com/primitives/actions): 8 primitives — action, interactive, control
-- [Charts](https://ui.venumity.com/primitives/charts): 18 primitives — chart, data, visualization
-- [Data Display](https://ui.venumity.com/primitives/data-display): 43 primitives — data, display
-- [Feedback](https://ui.venumity.com/primitives/feedback): 11 primitives — feedback, notify
-- [Forms](https://ui.venumity.com/primitives/forms): 4 primitives — form, input
-- [Layouts](https://ui.venumity.com/primitives/layouts): 20 primitives — form, input
-- [Media](https://ui.venumity.com/primitives/media): 10 primitives — media
-- [Navigations](https://ui.venumity.com/primitives/navigations): 21 primitives — navigation, menu
-- [Overlay](https://ui.venumity.com/primitives/overlay): 28 primitives — overlay, popup, modal, floating
-- [Typography](https://ui.venumity.com/primitives/typography): 6 primitives — typography, text
+- [Actions](https://ui.venumity.com/primitives/actions): 8 primitives
+- [Charts](https://ui.venumity.com/primitives/charts): 18 primitives
+- [Data Display](https://ui.venumity.com/primitives/data-display): 43 primitives
+- [Feedback](https://ui.venumity.com/primitives/feedback): 11 primitives
+- [Forms](https://ui.venumity.com/primitives/forms): 4 primitives
+- [Layouts](https://ui.venumity.com/primitives/layouts): 20 primitives
+- [Media](https://ui.venumity.com/primitives/media): 10 primitives
+- [Navigations](https://ui.venumity.com/primitives/navigations): 21 primitives
+- [Overlay](https://ui.venumity.com/primitives/overlay): 28 primitives
+- [Typography](https://ui.venumity.com/primitives/typography): 6 primitives
 
 ## Documentation
 
@@ -65,5 +65,5 @@ Maintained by Vinayak Gore (@thevinayakgore). Component source is copied directl
 
 ## Optional
 
-- [Changelog](https://ui.venumity.com/changelog): version history, 18 entries
+- [Changelog](https://ui.venumity.com/changelog): version history, 20 entries
 - [Full detail dump](https://ui.venumity.com/llms-full.txt): every component, primitive, doc, resource, and changelog entry inlined in full markdown — fetch this instead of following individual links above when complete content in one request is preferred

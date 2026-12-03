@@ -26,7 +26,7 @@ export default function CardDemo() {
           </div>
           <Button variant="ghost" size="icon" leftIcon={<Settings />} iconMotion="wiggle" />
         </div>
-        <CardImage src="/banner2.webp" alt="Project Banner" />
+        <CardImage src="/banner.webp" alt="Project Banner" />
       </CardHeader>
 
       <CardContent>

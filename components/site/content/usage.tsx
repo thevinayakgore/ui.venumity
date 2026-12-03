@@ -1,17 +1,40 @@
 // components/site/content/usage.tsx
 "use client";
 import CodeBlock from "@/components/utility/code-block";
-import { rewriteVenumityImports } from "@/utils/import-rewrite";
 
 interface UsageProps {
   code: string;
   subcategorySlug?: string;
+  categorySlug?: string;
 }
 
-export default function Usage({ code, subcategorySlug }: UsageProps) {
-  const displayCode = code
-    ? rewriteVenumityImports(code, subcategorySlug || "")
-    : "";
+function normalizeUsageImports(
+  code: string,
+  categorySlug?: string,
+  subcategorySlug?: string,
+): string {
+  if (!code) return "";
+  if (!categorySlug || !subcategorySlug) return code.trim();
+
+  // If someone wrote "@/components/venumity/button" (without category), expand it to "@/components/venumity/<category>/<subcategory>"
+  const shortImportRegex = new RegExp(
+    `@/components/venumity/${subcategorySlug}(?=["'/])`,
+    "g",
+  );
+  return code
+    .replace(
+      shortImportRegex,
+      `@/components/venumity/${categorySlug}/${subcategorySlug}`,
+    )
+    .trim();
+}
+
+export default function Usage({
+  code,
+  subcategorySlug,
+  categorySlug,
+}: UsageProps) {
+  const displayCode = normalizeUsageImports(code, categorySlug, subcategorySlug);
 
   if (!code || !subcategorySlug) {
     return (

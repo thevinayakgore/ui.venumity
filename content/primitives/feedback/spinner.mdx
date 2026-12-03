@@ -1,0 +1,35 @@
+---
+title: Spinner
+description: Loading spinner primitives with labels, rings, dots, pulse motion, and overlay states.
+tags: [spinner, loading, loader, progress, feedback]
+keywords: [react spinner, tailwind spinner, loading spinner, overlay spinner, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import { Spinner } from "@/components/venumity/spinner";
+
+export default function ExampleSpinner() {
+  return <Spinner label="Loading" />;
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `variant` | `"default" \| "ring" \| "dots" \| "pulse" \| "gradient"` | `"default"` | Sets the spinner style. `SpinnerOverlay` always uses `ring`. |
+| `size` | `"sm" \| "md" \| "lg" \| "xl"` | `Spinner`: `"md"`; `SpinnerOverlay`: `"sm"` | Sets spinner size. `gradient` uses larger dimensions. |
+| `tone` | `"neutral" \| "success" \| "warning" \| "danger"` | `"neutral"` | Sets spinner color. Does not affect `gradient` colors. |
+| `label` | `string` | — | Adds visible loading text and an accessible label. |
+| `className` | `string` | — | Adds CSS classes to the component. |
+| `children` | `React.ReactNode` | — | `SpinnerOverlay` content shown blurred behind the spinner. |
+
+#MoreComponents

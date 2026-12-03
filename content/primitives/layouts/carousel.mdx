@@ -1,0 +1,51 @@
+---
+title: Carousel
+description: Carousel primitives for autoplay, thumbnails, vertical scrolling, split showcases, and compact counter navigation.
+tags: [carousel, slider, gallery, media, navigation]
+keywords: [react carousel, tailwind carousel, autoplay carousel, vertical carousel, thumbnail carousel, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselPrevious,
+  CarouselNext,
+} from "@/components/venumity/carousel";
+
+export default function ExampleCarousel() {
+  return (
+    <Carousel>
+      <CarouselContent>
+        <CarouselItem>Slide 1</CarouselItem>
+        <CarouselItem>Slide 2</CarouselItem>
+      </CarouselContent>
+      <CarouselPrevious />
+      <CarouselNext />
+    </Carousel>
+  );
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `index` | `number` | `undefined` | Controlled active slide index. |
+| `defaultIndex` | `number` | `0` | Initial slide index when uncontrolled. |
+| `onIndexChange` | `(index: number) => void` | `undefined` | Callback fired whenever the active slide index changes. |
+| `loop` | `boolean` | `false` | Wraps navigation continuously from the last slide to the first and vice versa. |
+| `autoplay` | `boolean` | `false` | Automatically advances slides on a timer. |
+| `autoplayInterval` | `number` | `4000` | Interval between automatic slide advances in milliseconds. |
+| `pauseOnHover` | `boolean` | `true` | Pauses autoplay while hovered, focused, or actively dragged. |
+| `orientation` | `"horizontal" \| "vertical"` | `"horizontal"` | Sets slide transition axis, drag axis, chevron direction, and arrow-key navigation. |
+| `draggable` | `boolean` | `true` | Enables pointer drag and swipe navigation. Drag axis follows the selected orientation. |

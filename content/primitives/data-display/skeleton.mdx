@@ -1,0 +1,33 @@
+---
+title: Skeleton
+description: Loading-state primitives for text, avatars, buttons, cards, profiles, tables, and dashboard layouts.
+tags: [skeleton, loading, placeholder, shimmer, ui]
+keywords: [react skeleton, tailwind skeleton, loading skeleton, dashboard skeleton, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import { Skeleton } from "@/components/venumity/skeleton";
+
+export default function ExampleSkeleton() {
+  return <Skeleton className="h-4 w-40" />;
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `tone` | `"neutral" \| "soft" \| "contrast"` | `"contrast"` | Sets the `Skeleton` fill intensity. |
+| `pulse` | `boolean` | `false` | Enables the opacity pulse animation. |
+| `width` | `string` | `SkeletonText`: `"w-full"`; `SkeletonBadge`: `"w-16"` | Width class for `SkeletonText` or `SkeletonBadge`. |
+| `size` | `"sm" \| "md" \| "lg"` | `"md"` | Sets `SkeletonAvatar` or `SkeletonButton` size. |
+| `ratio` | `"square" \| "video" \| "portrait"` | `"video"` | Sets the `SkeletonImage` aspect ratio. |
+| `className` | `string` | — | Adds CSS classes to the component. |

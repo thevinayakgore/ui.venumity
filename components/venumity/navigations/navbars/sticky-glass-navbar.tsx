@@ -51,7 +51,7 @@ export const GlassNavbar: React.FC<GlassNavbarProps> = ({ className }) => {
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2 md:gap-3 min-w-0">
           <Image
-            src="/logo.png"
+            src="/logo.webp"
             alt="Logo"
             width={200}
             height={200}

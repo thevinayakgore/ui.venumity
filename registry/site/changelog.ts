@@ -22,6 +22,16 @@ export const CHANGELOGS: ChangelogCategory[] = [
     year: "2026",
     items: [
       {
+        title: "⚡ CLI v1.0.7 : Folder-Based Resolution & README.md Update",
+        date: "Dec-03-2026",
+        covers: ["cli-v1.0.7"],
+      },
+      {
+        title: "🎉 Release Update : Static Generation with MDX Content & Updated Component Rendering",
+        date: "Dec-03-2026",
+        covers: ["content-folder", "contributors"],
+      },
+      {
         title: "🔌 Registry API Updates, CORS & MCP Preparation",
         date: "Dec-02-2026",
       },

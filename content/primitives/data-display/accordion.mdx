@@ -1,0 +1,48 @@
+---
+title: Accordion
+description: Accessible accordion primitives for single or multiple expansion, separated layouts, and nested content structures.
+tags: [accordion, disclosure, faq, content, accessibility]
+keywords: [react accordion, tailwind accordion, nested accordion, faq accordion, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import {
+  Accordion,
+  AccordionItem,
+  AccordionTrigger,
+  AccordionContent,
+} from "@/components/venumity/accordion";
+
+export default function ExampleAccordion() {
+  return (
+    <Accordion type="single" collapsible>
+      <AccordionItem value="item-1">
+        <AccordionTrigger>What is Venumity UI?</AccordionTrigger>
+        <AccordionContent>
+          Venumity UI provides reusable React, Next.js, and Tailwind components.
+        </AccordionContent>
+      </AccordionItem>
+    </Accordion>
+  );
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `behavior` | `"default" \| "multiple"` | `"default"` | Controls whether one item (`default`) or multiple items (`multiple`) can be open at the same time. |
+| `variant` | `"minimal" \| "separated" \| "default"` | `"minimal"` | Visual style of the accordion. `minimal` = plain dividers, `separated` = card-like boxes with gaps, `default` = bordered rounded box. |
+| `value` | `string \| string[]` | `undefined` | Controlled open value(s). Pass a string for single mode or an array for multiple mode. Makes the accordion fully controlled. |
+| `defaultOpen` | `boolean` | `false` | Set on `AccordionItem` to open that item on first mount (uncontrolled mode only). In single behavior, only the first `defaultOpen` item wins; in multiple behavior, all `defaultOpen` items open. |
+| `onValueChange` | `(value: string \| string[]) => void` | `undefined` | Callback fired when the open value(s) change. Receives a string in single mode or a `string[]` in multiple mode. |
+| `className` | `string` | `undefined` | Additional classes applied to the accordion root. |
+| `children` | `React.ReactNode` | `undefined` | `AccordionItem` elements — each containing an `AccordionTrigger` and `AccordionContent`. |

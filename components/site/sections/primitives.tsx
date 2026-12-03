@@ -2,12 +2,17 @@
 "use client";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { getPrimitiveCards } from "@/lib/library-cards";
 import { CategoryCard } from "@/app/components/page.client";
+import { getPrimitiveCards } from "@/app/primitives/page.client";
+import type { MdxCardOverride } from "@/registry/mdx-descriptions.server";
 
-export default function Primitives() {
+export default function Primitives({
+  mdxOverrides = {},
+}: {
+  mdxOverrides?: Record<string, MdxCardOverride>;
+}) {
   const router = useRouter();
-  const PRIMITIVE_DATA = getPrimitiveCards();
+  const PRIMITIVE_DATA = getPrimitiveCards(mdxOverrides);
 
   const handlePrimitiveClick = (path: string) => {
     router.push(path);

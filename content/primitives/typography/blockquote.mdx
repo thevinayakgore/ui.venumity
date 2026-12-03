@@ -1,0 +1,40 @@
+---
+title: Blockquote
+description: Typography primitives for verses, pull quotes, tonal quotes, cards, shiny highlights, and testimonials.
+tags: [blockquote, quote, typography, testimonial, content]
+keywords: [react blockquote, tailwind blockquote, testimonial quote, pull quote, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import { Blockquote } from "@/components/venumity/blockquote";
+
+export default function ExampleBlockquote() {
+  return (
+    <Blockquote>
+      Design is intelligence made visible.
+    </Blockquote>
+  );
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `variant` | `"default" \| "with-icons" \| "expandable" \| "dropdown" \| "custom-separator"` | `"default"` | Sets the Breadcrumb layout and separator behavior. |
+| `separator` | `React.ReactNode` | Variant-specific icon or arrow | Custom separator between breadcrumb items. |
+| `maxItems` | `number` | `3` | Maximum visible items before collapsing. Minimum is `3`. |
+| `underline` | `"none" \| "slide" \| "center" \| "dot" \| "dashed" \| "double" \| "pulse" \| "grow-up" \| "ink-fill"` | `"slide"` | Sets the hover underline animation for links. |
+| `href` | `string` | — | `BreadcrumbItem` link URL. Omit for a non-link item. |
+| `icon` | `React.ReactNode` | — | Icon shown when the Breadcrumb variant is `with-icons`. |
+| `isCurrentPage` | `boolean` | `false` | Marks the current `BreadcrumbItem`. |
+| `className` | `string` | — | Adds CSS classes to the component. |
+| `children` | `React.ReactNode` | — | Breadcrumb items or item content. |

@@ -1,19 +1,23 @@
 // components/site/sections/blocks.tsx
 "use client";
 import Link from "next/link";
-import { useEffect, useState } from "react";
 import { Loader2 } from "lucide-react";
 import { useRouter } from "next/navigation";
-import { getCategoryCards, CategoryCard } from "@/app/components/page.client";
+import { useEffect, useState } from "react";
 import { formatCount } from "@/utils/format-count";
+import type { MdxCardOverride } from "@/registry/mdx-descriptions.server";
+import { getCategoryCards, CategoryCard } from "@/app/components/page.client";
 
-export default function Blocks() {
+export default function Blocks({
+  mdxOverrides = {},
+}: {
+  mdxOverrides?: Record<string, MdxCardOverride>;
+}) {
   const router = useRouter();
-  const BLOCKS_DATA = getCategoryCards();
+  const BLOCKS_DATA = getCategoryCards(mdxOverrides);
   const [downloadsLoading, setDownloadsLoading] = useState(true);
   const [downloads, setDownloads] = useState<number | null>(null);
 
-  // Fetch npm downloads
   useEffect(() => {
     async function fetchDownloads() {
       try {
@@ -52,12 +56,10 @@ export default function Blocks() {
           blocks with the community.
         </p>
         <div className="group relative flex items-center justify-center mt-5 md:mt-10">
-          {/* Top drawer */}
           <div className="pointer-events-none absolute left-0 top-0 flex min-h-10 items-start justify-center rounded-t-xl bg-red-500 text-white px-3 py-1 text-[0.8em] font-semibold opacity-0 transition-all duration-300 ease-out group-hover:-translate-y-7 group-hover:rotate-[4deg] group-hover:opacity-100 group-hover:animate-hue group-active:translate-y-0 group-active:scale-50">
             ⏳ npx venumityui@latest
           </div>
 
-          {/* Bottom drawer */}
           {downloadsLoading ? (
             <Loader2 className="size-3.5 animate-spin text-blue-500 group-hover:text-white transition-all duration-500" />
           ) : (

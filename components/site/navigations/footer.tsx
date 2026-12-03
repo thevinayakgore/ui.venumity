@@ -476,6 +476,7 @@ export default function Footer() {
                 <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2 md:gap-5 font-semibold list-none w-full">
                   <Link
                     href={mainWebsite}
+                    target="_blank"
                     className="flex items-center gap-1.5 text-sm underline underline-offset-2 text-foreground/50 hover:text-primary"
                   >
                     Venumity
@@ -483,6 +484,7 @@ export default function Footer() {
                   </Link>
                   <Link
                     href={devWebsite}
+                    target="_blank"
                     className="flex items-center gap-1.5 text-sm underline underline-offset-2 text-foreground/50 hover:text-primary"
                   >
                     Venumity Dev
@@ -490,6 +492,7 @@ export default function Footer() {
                   </Link>
                   <Link
                     href={toolsWebsite}
+                    target="_blank"
                     className="flex items-center gap-1.5 text-sm underline underline-offset-2 text-foreground/50 hover:text-primary"
                   >
                     Venumity Tools
