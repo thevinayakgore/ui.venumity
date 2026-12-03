@@ -9,7 +9,7 @@ export default function SocialTestimonial() {
         <div className="flex items-start justify-between mb-6">
           <div className="flex items-center">
             <Image
-              src="/vinu.jpg"
+              src="/vinu.webp"
               alt={brandName}
               width={100}
               height={100}

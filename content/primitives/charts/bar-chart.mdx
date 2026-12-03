@@ -1,0 +1,33 @@
+---
+title: Bar Chart
+description: Flexible bar chart primitives for single values, grouped comparisons, horizontal layouts, mixed series, and stacked analysis.
+tags: [bar chart, chart, analytics, data visualization, recharts]
+keywords: [react bar chart, grouped bar chart, horizontal bar chart, stacked bar chart, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import { BarChart } from "@/components/venumity/charts/bar-chart";
+
+export default function ExampleBarChart() {
+  return <BarChart data={data} />;
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `variant` | `"single" \| "grouped" \| "horizontal" \| "mixed" \| "stacked"` | `"single"` | Selects the bar layout preset: single vertical, grouped, horizontal vertical-layout, mixed bar+line with dual Y-axes, or stacked. |
+| `data` | `BarChartDatum[]` | `VARIANT_CONFIGS[variant].data` | Array of data records (`Record<string, string \| number>`) rendered by bars and optional line series. |
+| `series` | `BarChartSeriesConfig[]` | `VARIANT_CONFIGS[variant].series` | Series configs supporting `key`, `label`, `color`, `className`, `gradientTo`, `stackId`, `type` (`"bar" \| "line"`), `yAxisId` (`"left" \| "right"`), and `radius`. |
+| `xAxisKey` | `string` | `VARIANT_CONFIGS[variant].xAxisKey` | Key used for category ticks on `XAxis` (or `YAxis` when `variant` is `"horizontal"`). |
+| `className` | `string` | `undefined` | Custom Tailwind CSS classes applied to the outer wrapper `div`. |
+| `children` | `React.ReactNode` | `<BarChartCanvas />` | Composable sub-components including `BarChartCanvas`, `BarChartGrid`, `BarChartXAxis`, `BarChartYAxis`, `BarChartSeries`, and `BarChartTooltip`. |

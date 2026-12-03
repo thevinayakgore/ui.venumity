@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./vui-badge.png" width="250" alt="Venumity UI Logo" />
+<img src="./vui.webp" width="250" alt="Venumity UI Logo" />
 
 # Security Policy for Venumity UI
 
@@ -8,49 +8,49 @@
 
 ## Which Versions Are Supported
 
-Venumity UI does not currently use version‑specific security support. To stay protected, we strongly advise using the most recent release at all times.
+Venumity UI does not currently maintain separate version-specific security branches. To stay protected, we recommend using the latest release of Venumity UI and the `venumityui` CLI at all times.
 
 ## How to Report a Security Issue
 
-Your safety matters to us. If you come across a security flaw in Venumity UI, please let us know as soon as possible.
+Your safety matters to us. If you discover a security vulnerability in Venumity UI or the `venumityui` CLI, please report it as soon as possible.
 
 **Where to send your report:**
 
-- Drop us an email - [thevinayakgore@gmail.com](mailto:thevinayakgore@gmail.com)  
-- Or send a direct message on X (Twitter) - [@thevinayakgore](https://twitter.com/thevinayakgore)
+- Email: [thevinayakgore@gmail.com](mailto:thevinayakgore@gmail.com)
+- Direct message on X: [@thevinayakgore](https://twitter.com/thevinayakgore)
 
-To help us investigate effectively, kindly include -
+To help us investigate effectively, please include:
 
-- Clear steps to reproduce the vulnerability  
-- What impact it could have  
-- Code extracts or screenshots that illustrate the issue  
+- Clear steps to reproduce the vulnerability
+- The potential impact
+- Relevant code snippets, logs, or screenshots illustrating the issue
 
-**What happens after you report -**
+**What happens after you report:**
 
-- We’ll acknowledge receipt within 48 hours  
-- You’ll receive ongoing updates about our progress  
-- If the vulnerability is confirmed, we’ll agree on a timeline for public disclosure  
-- We’ll publish a fix and an advisory (when applicable)  
-- If the issue is deemed out of scope, we’ll explain why  
+- We will acknowledge receipt within 48 hours
+- We will keep you updated as we investigate and resolve the issue
+- If confirmed, we will coordinate a reasonable timeline for disclosure
+- We will ship a fix and publish details when appropriate
+- If the report is out of scope, we will explain why
 
-We value responsible disclosure and will happily acknowledge contributors who report valid security findings.
+We appreciate responsible disclosure and gladly recognize contributors who report valid security findings.
 
 ## Where Contributions Are Welcome
 
-To maintain security and project stability, we only accept contributions in the following areas -
+To keep the codebase, registry, and CLI safe and reliable, contributions are welcome in:
 
-- **UI Components** – New components or improvements to existing ones  
-- **Resources & Documentation** – Guides, tutorials, and other learning content  
-- **CLI Tool** – Bug fixes and enhancements for the command‑line interface  
+- **UI Components & Primitives** — New components/primitives or fixes and improvements to existing ones
+- **Documentation & MDX Content** — Usage guides, props tables, examples, and documentation fixes
+- **CLI Tool (`venumityui`)** — Bug fixes and improvements for component installation and dependency resolution
 
-**We do NOT accept contributions for -**
+**We do NOT accept contributions for:**
 
-- Core infrastructure or build system changes (unless previously discussed)  
-- Registry API modifications without prior approval  
-- Anything that could introduce security vulnerabilities (e.g., embedding external scripts, tampering with authentication logic)  
+- Core infrastructure or build/deployment pipeline changes unless discussed in advance
+- Registry or API route changes without prior approval
+- Changes that introduce security risks (such as untrusted remote script execution, unsafe path handling, or tampering with auth/payment logic)
 
-If you’re unsure whether your idea fits, feel free to open a discussion or issue first.
+If you are unsure whether a change fits, open a discussion or issue first.
 
 ---
 
-*Last updated : June 2026*
+*Last updated : December 2026*

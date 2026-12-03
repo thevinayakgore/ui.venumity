@@ -3,6 +3,7 @@ import { Metadata } from "next";
 import { website } from "@/lib/brand";
 import Primitives from "./page.client";
 import { PRIMITIVES } from "@/registry/primitives";
+import { getMdxDescriptionsMap } from "@/registry/mdx-descriptions.server";
 
 export async function generateMetadata(): Promise<Metadata> {
   const baseUrl = website || "https://ui.venumity.com";
@@ -42,5 +43,6 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default function PrimitivesPage() {
-  return <Primitives />;
+  const mdxOverrides = getMdxDescriptionsMap("primitives");
+  return <Primitives mdxOverrides={mdxOverrides} />;
 }

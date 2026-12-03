@@ -1,0 +1,50 @@
+---
+title: Drawer
+description: Drawer primitives for bottom, top, left, right, scrollable, action-based, instant, and fullscreen side panels.
+tags: [drawer, sidebar, overlay, panel, navigation]
+keywords: [react drawer, tailwind drawer, bottom drawer, fullscreen drawer, action drawer, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import {
+  Drawer,
+  DrawerTrigger,
+  DrawerContent,
+  DrawerHeader,
+  DrawerTitle,
+} from "@/components/venumity/drawer";
+
+export default function ExampleDrawer() {
+  return (
+    <Drawer>
+      <DrawerTrigger>Open drawer</DrawerTrigger>
+      <DrawerContent>
+        <DrawerHeader>
+          <DrawerTitle>Filters</DrawerTitle>
+        </DrawerHeader>
+      </DrawerContent>
+    </Drawer>
+  );
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `side` | `"bottom" \| "top" \| "left" \| "right" \| "fullscreen"` | `"bottom"` | Viewport edge or fullscreen container where the drawer anchors and animates from. |
+| `swipeDirection` | `"up" \| "down" \| "left" \| "right"` | Derived from `side` | Overrides the directional swipe axis used by Base UI gesture tracking. |
+| `animated` | `boolean` | `true` | Enables layered Framer Motion outer shell and inner panel entrance transitions. |
+| `staggerBlur` | `boolean` | `true` | Applies sequential `blur(10px)` reveal animations across `DrawerHeader`, `DrawerBody`, `DrawerFooter`, and `DrawerBlurItem`. |
+| `snapPoints` | `(number \| string)[]` | `undefined` | Optional height snap points supported when `side` is set to `bottom` or `top`. |
+| `modal` | `boolean` | `true` | Locks outside pointer interaction and traps focus within the active drawer. |
+| `showHandle` | `boolean` | `true` | Displays the interactive pointer-drag grab handle on bottom and top drawers. `DrawerContent` prop. |
+| `showClose` | `boolean` | `true` | Renders the top-right dismiss button inside `DrawerContent`. |

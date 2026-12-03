@@ -21,7 +21,7 @@ export default function CompanyTestimonial() {
         <div className="mt-8 flex items-center justify-between p-2 bg-white/15 rounded-full">
           <div className="relative flex items-center">
             <Image
-              src="/vinu.jpg"
+              src="/vinu.webp"
               alt={authorName}
               width={500}
               height={500}
@@ -43,7 +43,7 @@ export default function CompanyTestimonial() {
             className="group rounded-full"
           >
             <Image
-              src="/logo.png"
+              src="/logo.webp"
               alt={authorName}
               width={500}
               height={500}

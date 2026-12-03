@@ -1,0 +1,47 @@
+---
+title: Aspect Ratio
+description: Layout primitives for consistent media ratios, custom proportions, video containers, captions, wipes, and animated reveals.
+tags: [aspect ratio, layout, media, video, responsive]
+keywords: [react aspect ratio, tailwind aspect ratio, video ratio, media layout, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import { AspectRatio } from "@/components/venumity/aspect-ratio";
+
+export default function ExampleAspectRatio() {
+  return (
+    <AspectRatio ratio={16 / 9}>
+      <img
+        src="/preview.png"
+        alt="Component preview"
+        className="h-full w-full object-cover"
+      />
+    </AspectRatio>
+  );
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `variant` | `"video" \| "portrait" \| "square" \| "cinema" \| "photo" \| string` | `"video"` | AspectRatio preset or custom ratio string. |
+| `ratio` | `number` | — | AspectRatio numeric ratio. Overrides `variant`. |
+| `src` | `string` | — | Image URL for `AspectRatioImage`. |
+| `alt` | `string` | — | Alternative text for `AspectRatioImage`. |
+| `fallback` | `React.ReactNode` | — | Content shown until the image loads. |
+| `animation` | `"none" \| "shimmer" \| "wipe-right" \| "wipe-up" \| "wipe-down" \| "wipe-left"` | `"shimmer"` | `AnimationBar` effect. Not an `AspectRatio` prop. |
+| `duration` | `number` | Shimmer: `1.65`; wipe: `1.6` | `AnimationBar` duration in seconds. |
+| `repeat` | `"infinite" \| "none"` | `"infinite"` | Controls `AnimationBar` repetition. |
+| `delay` | `number` | `0` | `AnimationBar` delay in seconds. |
+| `className` | `string` | — | Adds CSS classes to the component. |
+| `style` | `React.CSSProperties` | — | Inline styles. Can override the container ratio. |
+| `children` | `React.ReactNode` | — | Media or content inside `AspectRatio`. |

@@ -3,6 +3,8 @@ export const dynamic = "force-dynamic";
 import fs from "fs";
 import path from "path";
 import { toKebabCase } from "@/utils/slug-kebab";
+import { COMPONENTS } from "@/registry/components";
+import { PRIMITIVES } from "@/registry/primitives";
 import { NextRequest, NextResponse } from "next/server";
 
 const VENUMITY_BASE = path.join(process.cwd(), "components", "venumity");
@@ -329,26 +331,41 @@ export async function GET(request: NextRequest) {
     }
 
     if (action === "registry-summary") {
-      const origin = request.nextUrl.origin;
+      const componentsList = COMPONENTS.flatMap((cat) =>
+        cat.subcategories.flatMap((sub) =>
+          sub.items.map((item) => ({
+            name: toKebabCase(item.itemName || ""),
+            displayName: item.itemName || "",
+            slug: item.slug,
+            category: cat.name || "",
+            categorySlug: cat.slug || "",
+            subcategory: sub.name || "",
+            subcategorySlug: sub.slug || "",
+            subcategoryDescription: sub.description || "",
+            subcategoryTags: sub.tags || [],
+            subcategoryKind: sub.kind || "variant",
+            path: `${cat.slug}/${sub.slug}/${item.slug}`,
+            type: "component" as const,
+          })),
+        ),
+      );
 
-      const [compRes, primRes] = await Promise.all([
-        fetch(`${origin}/api/registry/components`, { cache: "no-store" }),
-        fetch(`${origin}/api/registry/primitives`, { cache: "no-store" }),
-      ]);
-
-      const compData = compRes.ok ? await compRes.json() : { components: [] };
-      const primData = primRes.ok
-        ? await primRes.json()
-        : { primitives: [], components: [] };
-
-      const componentsList = Array.isArray(compData.components)
-        ? compData.components
-        : [];
-      const primitivesList = Array.isArray(primData.primitives)
-        ? primData.primitives
-        : Array.isArray(primData.components)
-          ? primData.components
-          : [];
+      const primitivesList = PRIMITIVES.flatMap((cat) =>
+        cat.subcategories.flatMap((sub) =>
+          sub.items.map((item) => ({
+            name: item.itemName,
+            slug: item.slug,
+            category: cat.name || "",
+            categorySlug: cat.slug || "",
+            subcategory: sub.name || "",
+            subcategorySlug: sub.slug || "",
+            subcategoryDescription: sub.description || "",
+            subcategoryTags: sub.tags || [],
+            path: `${cat.slug}/${sub.slug}/${item.slug}`,
+            type: "primitive" as const,
+          })),
+        ),
+      );
 
       return NextResponse.json(
         {
@@ -385,63 +402,36 @@ export async function GET(request: NextRequest) {
         withFileTypes: true,
       })) {
         if (item.isFile() && item.name.endsWith(".tsx")) {
+          const flatFile = path.join(/*turbopackIgnore: true*/ subPath, item.name);
           out.push({
             name: item.name.replace(/\.tsx$/, ""),
-            code: fs.readFileSync(
-              /*turbopackIgnore: true*/ path.join(
-                /*turbopackIgnore: true*/ subPath,
-                item.name,
-              ),
-              "utf-8",
-            ),
+            code: fs.readFileSync(/*turbopackIgnore: true*/ flatFile, "utf-8"),
             isFolder: false,
           });
         } else if (item.isDirectory()) {
-          const indexPath = path.join(
-            /*turbopackIgnore: true*/ subPath,
-            item.name,
-            "index.tsx",
-          );
+          const itemFolder = path.join(/*turbopackIgnore: true*/ subPath, item.name);
+          const indexPath = path.join(/*turbopackIgnore: true*/ itemFolder, "index.tsx");
           if (fs.existsSync(/*turbopackIgnore: true*/ indexPath)) {
             out.push({
               name: item.name,
-              code: fs.readFileSync(
-                /*turbopackIgnore: true*/ indexPath,
-                "utf-8",
-              ),
+              code: fs.readFileSync(/*turbopackIgnore: true*/ indexPath, "utf-8"),
               isFolder: true,
-              files: readAllFiles(
-                /*turbopackIgnore: true*/ path.join(
-                  /*turbopackIgnore: true*/ subPath,
-                  item.name,
-                ),
-                /*turbopackIgnore: true*/ path.join(
-                  /*turbopackIgnore: true*/ subPath,
-                  item.name,
-                ),
-              ),
+              files: readAllFiles(itemFolder, itemFolder),
             });
           } else {
             const tsxFiles = fs
-              .readdirSync(
-                /*turbopackIgnore: true*/ path.join(
-                  /*turbopackIgnore: true*/ subPath,
-                  item.name,
-                ),
-                { withFileTypes: true },
-              )
+              .readdirSync(/*turbopackIgnore: true*/ itemFolder, {
+                withFileTypes: true,
+              })
               .filter((f) => f.isFile() && f.name.endsWith(".tsx"));
             for (const tsxFile of tsxFiles) {
+              const nestedFile = path.join(
+                /*turbopackIgnore: true*/ itemFolder,
+                tsxFile.name,
+              );
               out.push({
                 name: tsxFile.name.replace(/\.tsx$/, ""),
-                code: fs.readFileSync(
-                  /*turbopackIgnore: true*/ path.join(
-                    /*turbopackIgnore: true*/ subPath,
-                    item.name,
-                    tsxFile.name,
-                  ),
-                  "utf-8",
-                ),
+                code: fs.readFileSync(/*turbopackIgnore: true*/ nestedFile, "utf-8"),
                 isFolder: false,
               });
             }
@@ -467,10 +457,7 @@ export async function GET(request: NextRequest) {
       if (!subPath) return jsonError("Subcategory not found", 404);
 
       const itemKebab = toKebabCase(item);
-      const flat = path.join(
-        /*turbopackIgnore: true*/ subPath,
-        `${itemKebab}.tsx`,
-      );
+      const flat = path.join(/*turbopackIgnore: true*/ subPath, `${itemKebab}.tsx`);
       const folder = path.join(/*turbopackIgnore: true*/ subPath, itemKebab);
 
       if (
@@ -651,41 +638,21 @@ export async function GET(request: NextRequest) {
         withFileTypes: true,
       })) {
         if (item.isFile() && item.name.endsWith(".tsx")) {
+          const flatFile = path.join(/*turbopackIgnore: true*/ subPath, item.name);
           out.push({
             name: item.name.replace(/\.tsx$/, ""),
-            code: fs.readFileSync(
-              /*turbopackIgnore: true*/ path.join(
-                /*turbopackIgnore: true*/ subPath,
-                item.name,
-              ),
-              "utf-8",
-            ),
+            code: fs.readFileSync(/*turbopackIgnore: true*/ flatFile, "utf-8"),
             isFolder: false,
           });
         } else if (item.isDirectory()) {
-          const indexPath = path.join(
-            /*turbopackIgnore: true*/ subPath,
-            item.name,
-            "index.tsx",
-          );
+          const itemFolder = path.join(/*turbopackIgnore: true*/ subPath, item.name);
+          const indexPath = path.join(/*turbopackIgnore: true*/ itemFolder, "index.tsx");
           if (fs.existsSync(/*turbopackIgnore: true*/ indexPath)) {
             out.push({
               name: item.name,
-              code: fs.readFileSync(
-                /*turbopackIgnore: true*/ indexPath,
-                "utf-8",
-              ),
+              code: fs.readFileSync(/*turbopackIgnore: true*/ indexPath, "utf-8"),
               isFolder: true,
-              files: readAllFiles(
-                /*turbopackIgnore: true*/ path.join(
-                  /*turbopackIgnore: true*/ subPath,
-                  item.name,
-                ),
-                /*turbopackIgnore: true*/ path.join(
-                  /*turbopackIgnore: true*/ subPath,
-                  item.name,
-                ),
-              ),
+              files: readAllFiles(itemFolder, itemFolder),
             });
           }
         }
@@ -710,7 +677,10 @@ export async function GET(request: NextRequest) {
       }
 
       const etag = `"${mtimeOf(full)}-${path.basename(full)}"`;
-      const content = fs.readFileSync(/*turbopackIgnore: true*/ full, "utf-8");
+      const content = fs.readFileSync(
+        /*turbopackIgnore: true*/ full,
+        "utf-8",
+      );
 
       return jsonWithETag(
         request,
@@ -740,7 +710,10 @@ export async function GET(request: NextRequest) {
               withFileTypes: true,
             })
             .map((c) =>
-              buildTree(path.join(/*turbopackIgnore: true*/ dir, c.name), rel),
+              buildTree(
+                path.join(/*turbopackIgnore: true*/ dir, c.name),
+                rel,
+              ),
             );
         }
         return node;
@@ -831,19 +804,45 @@ export async function GET(request: NextRequest) {
         fs.existsSync(/*turbopackIgnore: true*/ flatFilePath) &&
         fs.statSync(/*turbopackIgnore: true*/ flatFilePath).isFile()
       ) {
-        const content = fs.readFileSync(
+        const siblings = fs.existsSync(/*turbopackIgnore: true*/ baseDir)
+          ? fs
+              .readdirSync(/*turbopackIgnore: true*/ baseDir, {
+                withFileTypes: true,
+              })
+              .filter(
+                (f) =>
+                  f.isFile() &&
+                  f.name.endsWith(".tsx") &&
+                  f.name !== `${itemKebab}.tsx` &&
+                  f.name.replace(/\.tsx$/, "").startsWith(`${itemKebab}-`),
+              )
+              .map((f) => ({
+                path: f.name,
+                content: fs.readFileSync(
+                  path.join(/*turbopackIgnore: true*/ baseDir, f.name),
+                  "utf-8",
+                ),
+              }))
+          : [];
+
+        const primaryContent = fs.readFileSync(
           /*turbopackIgnore: true*/ flatFilePath,
           "utf-8",
         );
-        const etag = `"${mtimeOf(flatFilePath)}-${itemKebab}-single-raw"`;
+        const allFiles = [
+          { path: `${itemKebab}.tsx`, content: primaryContent },
+          ...siblings,
+        ];
+        const isMulti = allFiles.length > 1;
+        const etag = `"${mtimeOf(flatFilePath)}-${itemKebab}-${isMulti ? "multi" : "single"}-raw"`;
 
         return jsonWithETag(
           request,
           {
-            kind: "single",
+            kind: isMulti ? "multi" : "single",
             entry: `${itemKebab}.tsx`,
-            entryCode: content,
-            files: [{ path: `${itemKebab}.tsx`, content }],
+            entryCode: primaryContent,
+            files: allFiles,
           },
           etag,
         );

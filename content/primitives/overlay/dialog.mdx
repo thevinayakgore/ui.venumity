@@ -1,0 +1,53 @@
+---
+title: Dialog
+description: Dialog primitives for blur effects, confirmations, destructive actions, forms, scrolling content, fullscreen views, and nested flows.
+tags: [dialog, modal, overlay, confirmation, form]
+keywords: [react dialog, tailwind dialog, confirmation dialog, fullscreen dialog, nested dialog, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import {
+  Dialog,
+  DialogTrigger,
+  DialogContent,
+  DialogHeader,
+  DialogTitle,
+  DialogDescription,
+} from "@/components/venumity/dialog";
+
+export default function ExampleDialog() {
+  return (
+    <Dialog>
+      <DialogTrigger>Open dialog</DialogTrigger>
+      <DialogContent>
+        <DialogHeader>
+          <DialogTitle>Confirm action</DialogTitle>
+          <DialogDescription>
+            This action cannot be undone.
+          </DialogDescription>
+        </DialogHeader>
+      </DialogContent>
+    </Dialog>
+  );
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `open` | `boolean` | — | Controls the open state of the dialog. |
+| `defaultOpen` | `boolean` | `false` | Initial open state when uncontrolled. |
+| `onOpenChange` | `(open: boolean) => void` | — | Callback fired when the dialog opens or closes. |
+| `animated` | `boolean` | `true` | Enables layered outer/inner motion shells and entrance animation. |
+| `staggerBlur` | `boolean` | `true` | Enables sequential blur-to-sharp reveal on headers, bodies, footers, and items. |
+| `variant` | `"default" \| "confirmation" \| "form" \| "fullscreen" \| "scrollable"` | `"default"` | Layout sizing and scroll behavior applied to `DialogContent`. |
+| `showClose` | `boolean` | `true` | Shows or hides the top-right close button inside `DialogContent`. |

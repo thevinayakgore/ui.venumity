@@ -315,7 +315,7 @@ export default async function Contributors() {
                     height={2000}
                     priority
                     unoptimized
-                    className="object-cover group-hover:scale-115 transition-all duration-500 w-full h-full"
+                    className="object-cover group-hover:scale-110 transition-all duration-500 w-full h-full"
                   />
                 </Link>
                 <div className="col-span-2 relative flex flex-col items-start justify-between gap-1 p-3.5 bg-background border rounded-xl sm:rounded-2xl overflow-hidden w-full h-full">
@@ -359,7 +359,7 @@ export default async function Contributors() {
                   <div className="absolute -top-9 -right-15 -rotate-20">
                     <svg
                       viewBox="0 0 438.549 438.549"
-                      className="size-40! text-sky-500/10 group-hover:scale-120 transition-all duration-[1.5s] rounded-full"
+                      className="size-40! text-sky-500/10 rounded-full"
                     >
                       <path
                         fill="currentColor"

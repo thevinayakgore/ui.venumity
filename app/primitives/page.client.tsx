@@ -6,8 +6,9 @@ import { Boxes, Loader2 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { PRIMITIVES } from "@/registry/primitives";
 import type { PrimitiveSubcategory } from "@/types/primitives";
-import { useEffect, useState, useRef, useCallback } from "react";
+import { useEffect, useState, useRef, useCallback, useMemo } from "react";
 import BadgeTextAnimate from "@/components/ui/badge-text-animate";
+import type { MdxCardOverride } from "@/registry/mdx-descriptions.server";
 
 const LEFT_WORDS = ["UI", "React", "Build", "Ship", "Design", "Code"];
 const RIGHT_WORDS = ["Primitives", "Blocks", "Basics", "Atoms", "Bits"];
@@ -26,7 +27,9 @@ export interface PrimitiveCard {
   type: "subcategory";
 }
 
-export function getPrimitiveCards(): PrimitiveCard[] {
+export function getPrimitiveCards(
+  mdxOverrides: Record<string, MdxCardOverride> = {},
+): PrimitiveCard[] {
   const cards: PrimitiveCard[] = [];
 
   PRIMITIVES.forEach((category) => {
@@ -35,11 +38,13 @@ export function getPrimitiveCards(): PrimitiveCard[] {
       if (itemCount === 0) return;
 
       const path = `/primitives/${category.slug}/${subcategory.slug}`;
+      const override = mdxOverrides[`${category.slug}/${subcategory.slug}`];
+      const title = override?.title?.trim() || subcategory.name;
       const description =
-        subcategory.description ||
-        `${itemCount} primitive${itemCount !== 1 ? "s" : ""} for ${subcategory.name.toLowerCase()}`;
+        override?.description?.trim() ||
+        subcategory.description?.trim() ||
+        `${itemCount} primitive${itemCount !== 1 ? "s" : ""} for ${title.toLowerCase()}`;
 
-      // Build exact file paths
       const candidates = [
         subcategory.thumbnail
           ? `/thumbnails/${subcategory.thumbnail}.webp`
@@ -56,13 +61,13 @@ export function getPrimitiveCards(): PrimitiveCard[] {
 
       cards.push({
         id: `${category.slug}-${subcategory.slug}`,
-        title: subcategory.name,
+        title,
         path,
         itemCount,
         description,
         thumbnailCandidates: candidates,
         type: "subcategory",
-        tags: subcategory.tags || [],
+        tags: override?.tags || subcategory.tags || [],
         parentCategory: category.name,
       });
     });
@@ -80,62 +85,54 @@ function PrimitiveCardView({
   card: PrimitiveCard;
   onClick: (path: string) => void;
 }) {
-  // 1. Fetch the list of existing thumbnails ONLY ONCE on mount
   const [availableThumbs, setAvailableThumbs] = useState<Set<string> | null>(
     null,
   );
-  const [finalThumbnail, setFinalThumbnail] = useState<string | null>(null);
   const [imgError, setImgError] = useState(false);
 
   useEffect(() => {
-    async function load() {
-      try {
-        // This endpoint is heavily cached (revalidate = 3600)
-        const res = await fetch("/api/thumbnails");
-        if (res.ok) {
-          const data = await res.json();
-          // data.names is an array of just the filenames (e.g., "button", "accordion")
+    let active = true;
+    fetch("/api/thumbnails")
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (active && Array.isArray(data?.names)) {
           setAvailableThumbs(new Set(data.names));
         }
-      } catch (e) {
-        console.error(e);
-      }
-    }
-    load();
+      })
+      .catch((e) => console.error(e));
+    return () => {
+      active = false;
+    };
   }, []);
 
-  // 2. Determine the correct thumbnail instantly without making extra network requests
-  useEffect(() => {
-    if (!availableThumbs) return;
-    const timeoutId = setTimeout(() => {
-      const found = card.thumbnailCandidates.find((candidate) => {
+  const finalThumbnail = useMemo(() => {
+    if (!availableThumbs) return null;
+    return (
+      card.thumbnailCandidates.find((candidate) => {
         const name = candidate.replace("/thumbnails/", "").replace(".webp", "");
         return availableThumbs.has(name);
-      });
-      setFinalThumbnail(found || null);
-    }, 500);
-    return () => clearTimeout(timeoutId);
+      }) || null
+    );
   }, [availableThumbs, card.thumbnailCandidates]);
 
   const showFallback = !finalThumbnail || imgError;
 
   return (
     <button
+      type="button"
       onClick={() => onClick(card.path)}
       className="relative cursor-pointer text-start p-0.5 group border-2 hover:border-primary rounded-4xl overflow-hidden transition-all w-full h-fit"
     >
       <div className="relative flex flex-col p-1 bg-accent dark:bg-card rounded-3xl overflow-hidden w-full h-full">
         <div className="aspect-square border relative w-full max-h-70 overflow-hidden rounded-[1.3rem] transition-all duration-500">
-          {!showFallback && availableThumbs ? (
+          {!showFallback && finalThumbnail ? (
             <Image
-              key={finalThumbnail!}
-              src={finalThumbnail!}
+              key={finalThumbnail}
+              src={finalThumbnail}
               alt={card.title}
-              width={5000}
-              height={5000}
-              priority
+              width={600}
+              height={600}
               unoptimized
-              loading="eager"
               onError={() => setImgError(true)}
               className="object-cover group-hover:scale-110 transition-all duration-500 w-full h-full"
             />
@@ -143,7 +140,6 @@ function PrimitiveCardView({
             <div className="bg-background w-full h-full" />
           )}
 
-          {/* Letter-avatar fallback overlay */}
           <div
             className={`absolute inset-0 flex items-center justify-center group-hover:scale-120 transition-all duration-500 ${
               showFallback ? "opacity-100" : "opacity-0 pointer-events-none"
@@ -159,9 +155,9 @@ function PrimitiveCardView({
         </div>
 
         <div className="p-4 pt-5">
-          <div className="flex items-start justify-between font-medium">
+          <div className="flex items-start justify-between gap-2 font-medium">
             <h2 className="text-xl whitespace-nowrap truncate">{card.title}</h2>
-            <span className="text-xs px-2 py-1 rounded bg-primary/10 text-primary/80">
+            <span className="shrink-0 rounded bg-primary/10 px-2 py-1 text-xs text-primary/80">
               {card.itemCount > 0 && card.itemCount <= 9 && "0"}
               {card.itemCount}
             </span>
@@ -203,54 +199,49 @@ function PrimitiveCardView({
   );
 }
 
-// ─────────────────────────────────────────────────────────────
-// Page
-// ─────────────────────────────────────────────────────────────
-export default function Primitives() {
+export default function Primitives({
+  mdxOverrides = {},
+}: {
+  mdxOverrides?: Record<string, MdxCardOverride>;
+}) {
   const router = useRouter();
-  const [page, setPage] = useState(0);
-  const [hasMore, setHasMore] = useState(true);
+  const initialCards = useMemo(
+    () => getPrimitiveCards(mdxOverrides),
+    [mdxOverrides],
+  );
+  const [page, setPage] = useState(1);
+  const [hasMore, setHasMore] = useState(() => initialCards.length > PAGE_SIZE);
   const loaderRef = useRef<HTMLDivElement>(null);
   const [loadingMore, setLoadingMore] = useState(false);
-  const [initialLoading, setInitialLoading] = useState(true);
-  const [allCards, setAllCards] = useState<PrimitiveCard[]>([]);
-  const [displayedCards, setDisplayedCards] = useState<PrimitiveCard[]>([]);
+  const [displayedCards, setDisplayedCards] = useState<PrimitiveCard[]>(() =>
+    initialCards.slice(0, PAGE_SIZE),
+  );
 
   useEffect(() => {
-    const timer = setTimeout(() => {
-      try {
-        const cards = getPrimitiveCards();
-        setAllCards(cards);
-        setDisplayedCards(cards.slice(0, PAGE_SIZE));
-        setPage(1);
-        setHasMore(cards.length > PAGE_SIZE);
-      } catch (e) {
-        console.error("Error loading primitives:", e);
-      } finally {
-        setInitialLoading(false);
-      }
-    }, 800);
-    return () => clearTimeout(timer);
-  }, []);
+    const timeout = setTimeout(() => {
+      setDisplayedCards(initialCards.slice(0, PAGE_SIZE));
+      setPage(1);
+      setHasMore(initialCards.length > PAGE_SIZE);
+    }, 0);
+    return () => clearTimeout(timeout);
+  }, [initialCards]);
 
   const loadMore = useCallback(() => {
     if (loadingMore || !hasMore) return;
     setLoadingMore(true);
-    setTimeout(() => {
-      const nextPage = page + 1;
-      const start = page * PAGE_SIZE;
-      const end = nextPage * PAGE_SIZE;
-      const nextBatch = allCards.slice(start, end);
-      if (nextBatch.length > 0) {
-        setDisplayedCards((prev) => [...prev, ...nextBatch]);
-        setPage(nextPage);
-        setHasMore(end < allCards.length);
-      } else {
-        setHasMore(false);
-      }
-      setLoadingMore(false);
-    }, 400);
-  }, [page, hasMore, loadingMore, allCards]);
+    const nextPage = page + 1;
+    const start = page * PAGE_SIZE;
+    const end = nextPage * PAGE_SIZE;
+    const nextBatch = initialCards.slice(start, end);
+    if (nextBatch.length > 0) {
+      setDisplayedCards((prev) => [...prev, ...nextBatch]);
+      setPage(nextPage);
+      setHasMore(end < initialCards.length);
+    } else {
+      setHasMore(false);
+    }
+    setLoadingMore(false);
+  }, [page, hasMore, loadingMore, initialCards]);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -298,22 +289,7 @@ export default function Primitives() {
         </p>
       </header>
 
-      {initialLoading && (
-        <section className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-3 w-full">
-          {Array.from({ length: 6 }).map((_, i) => (
-            <div
-              key={i}
-              className="p-3 bg-foreground/3 border border-foreground/5 rounded-[1.2rem] w-full h-fit animate-pulse"
-            >
-              <div className="aspect-square w-full bg-foreground/5 rounded-xl mb-3" />
-              <div className="h-5 w-1/2 bg-foreground/5 rounded mb-2" />
-              <div className="h-4 w-full bg-foreground/5 rounded" />
-            </div>
-          ))}
-        </section>
-      )}
-
-      {!initialLoading && displayedCards.length > 0 && (
+      {displayedCards.length > 0 && (
         <>
           <section className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-3 w-full">
             {displayedCards.map((card) => (
@@ -344,7 +320,7 @@ export default function Primitives() {
         </>
       )}
 
-      {!initialLoading && displayedCards.length === 0 && (
+      {displayedCards.length === 0 && (
         <div className="flex flex-col items-center justify-center py-16 text-center">
           <div className="size-20 rounded-full bg-foreground/5 flex items-center justify-center mb-4">
             <Boxes className="size-10 text-muted-foreground" />

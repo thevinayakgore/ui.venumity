@@ -1,0 +1,42 @@
+---
+title: Video
+description: Video player primitives with minimal, compact, theater, and hero-oriented playback layouts.
+tags: [video, player, media, hero, theater]
+keywords: [react video player, tailwind video player, hero video, theater video, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import { VideoPlayer } from "@/components/venumity/video";
+
+export default function ExampleVideo() {
+  return <VideoPlayer src="/video.mp4" title="Venumity UI" />;
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `src` | `string` | — | Video source URL. |
+| `poster` | `string` | — | Poster image URL shown before playback. |
+| `title` | `string` | — | Title overlay shown at the top of the player. |
+| `variant` | `"default" \| "minimal" \| "compact" \| "theater" \| "hero"` | `"default"` | Sets the player layout and control behavior. |
+| `aspectRatio` | `"video" \| "square" \| "wide" \| "vertical" \| string` | `"video"` | Sets the player aspect ratio. Supports presets, strings such as `"4/3"`, or plain numbers. |
+| `tone` | `"neutral" \| "brand" \| "success" \| "warning" \| "danger"` | `"neutral"` | Sets the progress bar fill color. |
+| `autoPlay` | `boolean` | `false` | Starts playback automatically. |
+| `loop` | `boolean` | `false` | Restarts playback after it ends. |
+| `muted` | `boolean` | `false` | Starts the video muted. |
+| `playsInline` | `boolean` | `true` | Prevents fullscreen playback on mobile devices. |
+| `showSettings` | `boolean` | `true` | Shows the settings menu for speed and quality. |
+| `showPip` | `boolean` | `true` | Shows the picture-in-picture button when supported. |
+| `className` | `string` | — | Adds CSS classes to the player container. |
+| `style` | `React.CSSProperties` | — | Inline styles. Can override the container aspect ratio. |
+| `children` | `React.ReactNode` | — | Custom overlay content inside the player. |

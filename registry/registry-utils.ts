@@ -6,13 +6,13 @@ import type { ResolvedPreview } from "@/types";
 import type { LucideIcon } from "lucide-react";
 import { toKebabCase } from "@/utils/slug-kebab";
 import type {
-  PrimitiveCategory,
   PrimitiveItem,
+  PrimitiveCategory,
   PrimitiveSubcategory,
 } from "@/types/primitives";
 import type {
-  ComponentCategory,
   ComponentItem,
+  ComponentCategory,
   ComponentSubcategory,
 } from "@/types/components";
 
@@ -20,13 +20,6 @@ import type {
 /*                              Thumbnails                                    */
 /* -------------------------------------------------------------------------- */
 
-/**
- * Returns a prioritized list of possible thumbnail paths.
- * 1. Explicit thumbnail prop
- * 2. First item's name/slug
- * 3. Subcategory name/slug
- * 4. Category name/slug
- */
 export function getThumbnailCandidates(
   categoryName?: string,
   subcategory?: {
@@ -38,28 +31,23 @@ export function getThumbnailCandidates(
 ): string[] {
   const candidates: string[] = [];
 
-  // 1. Explicit thumbnail on the subcategory (if it exists)
   if (subcategory?.thumbnail) {
     candidates.push(toKebabCase(subcategory.thumbnail));
   }
 
-  // 2. First available item in the subcategory
   if (subcategory?.items && subcategory.items.length > 0) {
     const firstItem = subcategory.items[0];
     if (firstItem.slug) candidates.push(toKebabCase(firstItem.slug));
     if (firstItem.itemName) candidates.push(toKebabCase(firstItem.itemName));
   }
 
-  // 3. Subcategory slug or name
   if (subcategory?.slug) candidates.push(toKebabCase(subcategory.slug));
   if (subcategory?.name) candidates.push(toKebabCase(subcategory.name));
 
-  // 4. Category name (fallback)
   if (categoryName) {
     candidates.push(toKebabCase(categoryName));
   }
 
-  // Dedupe and drop any empty values, then prefix with /thumbnails/ and .webp
   const unique = Array.from(new Set(candidates.filter(Boolean)));
   return unique.map((c) => `/thumbnails/${c}.webp`);
 }
@@ -86,24 +74,24 @@ export function getLucideIcon(iconName: string) {
 }
 
 // ── COMPONENTS ────────────────────────────────────────────
-export function isSubcategoryPath(path: string): boolean {
-  return path.split("/").filter(Boolean).length === 2;
+export function isSubcategoryPath(pathStr: string): boolean {
+  return pathStr.split("/").filter(Boolean).length === 2;
 }
 
 export function getCategorySubcategoryFromPath(
-  path: string,
+  pathStr: string,
 ): { category: string; subcategory: string } | null {
-  const parts = path.split("/").filter(Boolean);
+  const parts = pathStr.split("/").filter(Boolean);
   if (parts.length !== 2) return null;
   return { category: parts[0], subcategory: parts[1] };
 }
 
-export function getComponentByPath(path: string): ComponentItem | null {
-  const parts = path.split("/").filter(Boolean);
+export function getComponentByPath(pathStr: string): ComponentItem | null {
+  const parts = pathStr.split("/").filter(Boolean);
   for (const category of COMPONENTS) {
     for (const subcategory of category.subcategories) {
       for (const item of subcategory.items) {
-        if (item.folderPath && toKebabCase(item.folderPath) === path)
+        if (item.folderPath && toKebabCase(item.folderPath) === pathStr)
           return item;
       }
     }
@@ -251,8 +239,6 @@ export function resolvePrimitiveBySlug(slugPath: string): {
   return { category, subcategory, item };
 }
 
-// ... (rest of the existing resolvePreviewBySlug, primitives, and GitHub utils remain untouched)
-
 export function resolvePreviewBySlug(slugPath: string): ResolvedPreview | null {
   const parts = slugPath.split("/").filter(Boolean);
   if (parts.length < 2) return null;
@@ -269,7 +255,11 @@ export function resolvePreviewBySlug(slugPath: string): ResolvedPreview | null {
         (s) => toKebabCase(s.slug) === middleKebab,
       );
       if (sub) {
-        // 1. Registered item
+        const fallbackDesc =
+          sub.description ||
+          cat.description ||
+          `Live preview of ${sub.name} from the ${cat.name} collection.`;
+
         const item = sub.items.find((i) => toKebabCase(i.slug) === lastKebab);
         if (item) {
           return {
@@ -286,7 +276,6 @@ export function resolvePreviewBySlug(slugPath: string): ResolvedPreview | null {
           };
         }
 
-        // 2. More Examples (declared in subcategory.moreExamples)
         const moreExamples = sub.moreExamples ?? [];
         if (moreExamples.some((f) => toKebabCase(f) === lastKebab)) {
           const fileName =
@@ -309,14 +298,11 @@ export function resolvePreviewBySlug(slugPath: string): ResolvedPreview | null {
           };
         }
 
-        // 3. Special case: "demo"
         if (lastKebab === "demo" && sub.items.length > 0) {
           const firstItem = sub.items[0];
           return {
             itemName: firstItem.itemName,
-            description:
-              sub.description ||
-              `Live preview of the ${sub.name} demo from the ${cat.name} collection.`,
+            description: fallbackDesc,
             category: cat.slug,
             subcategory: sub.slug,
             categoryName: cat.name,
@@ -336,7 +322,6 @@ export function resolvePreviewBySlug(slugPath: string): ResolvedPreview | null {
       (s) => toKebabCase(s.name) === middleKebab,
     );
     if (cat && sub) {
-      // 1. Registered item
       const item = sub.items.find((i) => toKebabCase(i.itemName) === lastKebab);
       if (item) {
         return {
@@ -351,7 +336,6 @@ export function resolvePreviewBySlug(slugPath: string): ResolvedPreview | null {
         };
       }
 
-      // 2. More Examples
       const moreExamples = sub.moreExamples ?? [];
       if (moreExamples.some((f) => toKebabCase(f) === lastKebab)) {
         const fileName =
@@ -374,7 +358,6 @@ export function resolvePreviewBySlug(slugPath: string): ResolvedPreview | null {
         };
       }
 
-      // 3. Special case: "demo"
       if (lastKebab === "demo" && sub.items.length > 0) {
         const firstItem = sub.items[0];
         return {

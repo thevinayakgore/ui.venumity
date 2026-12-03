@@ -7,27 +7,13 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
   {
     category: "AI Features",
     icon: "sparkles",
-    tags: ["ai", "ml", "assistant", "intelligent"],
     subcategories: [
       //       {
       //         name: "AI Analytics",
-      //         description:
-      //           "Boost data-driven decisions with smart AI analytics dashboards.",
-      //         tags: ["ai", "analytics", "insights", "metrics", "dashboard"],
-      //         props: [
-      //           {
-      //             name: "className",
-      //             type: "string",
-      //             description: "Additional classes.",
-      //           },
-      //         ],
       //         items: [{ itemName: "Analytics" }],
       //       },
       {
         name: "AI Chat Panels",
-        description:
-          "Intelligent chat interfaces featuring NLP, real-time messaging, and smart assistant capabilities.",
-        tags: ["ai", "chat", "assistant", "conversation", "messaging"],
         items: [
           { itemName: "Gemini Style Chat Shell" },
           { itemName: "Cursor Style AI Prompt Panel" },
@@ -35,111 +21,26 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
       },
       //       {
       //         name: "AI Commands",
-      //         description:
-      //           "Smart command palettes and AI-powered navigation systems.",
-      //         tags: ["ai", "commands", "command-palette", "actions", "productivity"]
       //         items: [{ itemName: "Command Bar" }],
       //       },
       //       {
       //         name: "AI Forms",
-      //         description:
-      //           "Intelligent forms featuring AI validation and automated workflows.",
-      //         tags: ["ai", "forms", "input", "autofill", "validation"]
       //         items: [{ itemName: "Forms" }],
       //       },
       //       {
       //         name: "AI Generators",
-      //         description: "AI generation tools for text, code, and media.",
-      //         tags: ["ai", "generator", "content", "automation", "creative"]
       //         items: [{ itemName: "Content Generators" }],
       //       },
       //       {
       //         name: "AI Searches",
-      //         description:
-      //           "Intelligent search interfaces featuring semantic understanding.",
-      //         tags: ["ai", "search", "semantic", "command", "discovery"]
       //         items: [{ itemName: "Searches" }],
       //       },
       {
         name: "AI Chat Suggestion",
-        description:
-          "AI chat suggestion interface with floating cards, boxed lists, skeleton loading, typewriter text reveals, click-outside closing, and automatic chat scrolling.",
-        tags: [
-          "ai",
-          "chat",
-          "prompts",
-          "skeleton",
-          "auto-reply",
-          "typewriter",
-          "suggestions",
-        ],
-        props: [
-          {
-            name: "variant",
-            type: '"floating" | "box"',
-            default: '"floating"',
-            description:
-              "Controls the suggestion layout. Use floating for a 2-column card grid or box for a vertical list.",
-            example: 'variant="box"',
-          },
-          {
-            name: "messages",
-            type: "ChatMessage[]",
-            default: "[]",
-            description: "Initial chat messages rendered inside the chat area.",
-            example: '[{ id: "1", sender: "user", text: "Hello" }]',
-          },
-          {
-            name: "suggestions",
-            type: "SuggestionChip[]",
-            default: "[]",
-            description:
-              "AI prompt suggestions displayed above the input with skeleton loading and typewriter reveal.",
-            example: '[{ text: "Summarize this chat" }]',
-          },
-          {
-            name: "autoReply",
-            type: "string",
-            default: '"Got it — I\'ll get back to you shortly!"',
-            description:
-              "Assistant reply automatically added after a user sends a message or selects a suggestion.",
-          },
-          {
-            name: "placeholder",
-            type: "string",
-            default: '"Type a message or ask anything"',
-            description: "Placeholder text for the chat input field.",
-          },
-          {
-            name: "inputAvatar",
-            type: "string",
-            default: '"/vinu.jpeg"',
-            description:
-              "Avatar image URL used for user and assistant message bubbles.",
-          },
-          {
-            name: "className",
-            type: "string",
-            description:
-              "Additional classes applied to the outer component wrapper.",
-            example: 'className="max-w-3xl"',
-          },
-        ],
         items: [{ itemName: "Floating Cards" }, { itemName: "Suggestion Box" }],
       },
       {
         name: "AI Summary",
-        description:
-          "AI-powered summary interfaces that transform long documents into clear insights, key topics, and actionable takeaways.",
-        tags: [
-          "ai",
-          "summary",
-          "insights",
-          "dashboard",
-          "analytics",
-          "content",
-          "productivity",
-        ],
         items: [{ itemName: "AI Summary Page" }],
       },
     ],
@@ -149,25 +50,10 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
   {
     category: "Sections",
     icon: "layout-grid",
-    tags: ["section", "block", "page", "layout"],
     subcategories: [
       {
         name: "Auth Forms",
         newItem: true,
-        description:
-          "Conversion-optimized authentication forms for modern SaaS products — sign-in, sign-up, OTP verification, password reset, and multi-step onboarding.",
-        tags: [
-          "auth",
-          "authentication",
-          "signin",
-          "signup",
-          "login",
-          "otp",
-          "password",
-          "onboarding",
-          "saas",
-          "form",
-        ],
         items: [
           {
             itemName: "Standard Sign In Form",
@@ -177,9 +63,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
       {
         name: "Bento Grids",
         thumbnail: "analytics-stats-bento",
-        description:
-          "Explore modern, responsive bento grid layouts for dashboards, product overviews, feature showcases, and analytics interfaces.",
-        tags: ["grid", "bento", "layout", "overview", "features", "analytics"],
         items: [
           { itemName: "Product Overview Bento" },
           { itemName: "Analytics Stats Bento" },
@@ -188,17 +71,11 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
       },
       {
         name: "Profiles",
-        description:
-          "Profile card components designed to present user identities, roles, and key metadata in a clean, engaging layout.",
-        tags: ["profile", "user", "identity", "section", "avatar", "member"],
         items: [{ itemName: "User Profile" }],
       },
       {
         name: "Testimonials",
         thumbnail: "carousel-testimonial-2",
-        description:
-          "Build trust and accelerate conversions with compelling testimonial displays that showcase social proof.",
-        tags: ["testimonial", "social", "reviews", "trust", "carousel"],
         items: [
           { itemName: "Minimal Testimonial" },
           { itemName: "Social Testimonial" },
@@ -214,11 +91,9 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
   {
     category: "Commerce",
     icon: "indian-rupee",
-    tags: ["commerce", "ecommerce", "shop", "payment"],
     subcategories: [
       //       {
       //         name: "Checkout Forms",
-      //         description: "Conversion-focused checkout form layouts.",
       //         items: [
       //           { itemName: "Basic Checkout Form" },
       //           {
@@ -237,7 +112,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
       //       },
       //       {
       //         name: "Discount Badges",
-      //         description: "Discount and offer badge components.",
       //         items: [
       //           {
       //             itemName: "Simple Discount Badge",
@@ -258,8 +132,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
       //       },
       //       {
       //         name: "Offer Banners",
-      //         description: "Promotional banner components.",
-      //         tags: ["banner", "promotion", "offer", "marketing", "cta"],
       //         items: [
       //           { itemName: "Simple Offer Banner" },
       //           {
@@ -276,8 +148,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
       //       },
       //       {
       //         name: "Payment Options",
-      //         description: "Flexible payment selection components.",
-      //         tags: ["payment", "checkout", "billing", "methods", "finance"],
       //         items: [
       //           {
       //             itemName: "Minimal Payment Options",
@@ -298,8 +168,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
       //       },
       //       {
       //         name: "Pricing Cards",
-      //         description: "Structured pricing card components.",
-      //         tags: ["pricing", "plans", "subscription", "saas", "cards"],
       //         items: [
       //           { itemName: "Simple Pricing Card" },
       //           {
@@ -315,9 +183,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
       {
         name: "Pricing Tables",
         newItem: true,
-        description:
-          "Accelerate revenue growth with conversion-optimized pricing tables that maximize subscription sign-ups.",
-        tags: ["pricing", "comparison", "subscription", "features"],
         items: [
           {
             itemName: "Simple Pricing Table",
@@ -332,9 +197,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
       },
       {
         name: "Product Cards",
-        description:
-          "Commerce-ready card components designed to showcase products with clarity and impact.",
-        tags: ["product", "ecommerce", "card", "catalog"],
         items: [
           {
             itemName: "Interactive Product Card",
@@ -346,8 +208,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
       },
       //       {
       //         name: "Product Display",
-      //         description: "High-impact product display sections.",
-      //         tags: ["product", "showcase", "details", "ecommerce", "display"],
       //         items: [
       //           {
       //             itemName: "Compact Product Display",
@@ -368,8 +228,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
       //       },
       //       {
       //         name: "Product Grids",
-      //         description: "Responsive product grid layouts.",
-      //         tags: ["product-grid", "catalog", "listing", "ecommerce", "responsive"],
       //         items: [
       //           {
       //             itemName: "Minimal Product Grid",
@@ -390,8 +248,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
       //       },
       //       {
       //         name: "Shopping Carts",
-      //         description: "Shopping cart components.",
-      //         tags: ["cart", "shopping", "checkout", "ecommerce", "order"],
       //         items: [
       //           {
       //             itemName: "Compact Shopping Cart",
@@ -412,8 +268,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
       //       },
       //       {
       //         name: "Wishlist Buttons",
-      //         description: "Interactive wishlist button components.",
-      //         tags: ["wishlist", "favorites", "like", "ecommerce", "interaction"],
       //         items: [
       //           {
       //             itemName: "Animated Wishlist Button",
@@ -439,23 +293,9 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
   {
     category: "Background Effects",
     icon: "square-terminal",
-    tags: ["background", "effects", "visual", "gradient"],
     subcategories: [
       {
         name: "Gradient Spotlight",
-        description:
-          "Modern background effects featuring dynamic gradient spotlight animations for depth, focus, and visual hierarchy.",
-        tags: [
-          "background",
-          "gradient",
-          "spotlight",
-          "animation",
-          "effects",
-          "ui",
-          "visual",
-          "hero",
-          "landing",
-        ],
         items: [
           {
             itemName: "Background Gradient Spotlight",
@@ -469,12 +309,9 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
   {
     category: "Navigations",
     icon: "send",
-    tags: ["navigation", "menu", "navbar", "footer"],
     subcategories: [
       //       {
       //         name: "Floating Menus",
-      //         description: "Dynamic floating menus for instant access.",
-      //         tags: ["menu", "dock", "speed", "radial", "navigation"],
       //         items: [
       //           { itemName: "Dock Menu" },
       //           { itemName: "Speed Dial Menu" },
@@ -483,15 +320,10 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
       //       },
       {
         name: "Footers",
-        description:
-          "Maximize site engagement with comprehensive footer systems that improve navigation and conversion.",
-        tags: ["footer", "sitemap", "bottom", "legal", "branding"],
         items: [{ itemName: "Simple Footer" }, { itemName: "Standard Footer" }],
       },
       //       {
       //         name: "Menu",
-      //         description: "Intuitive menu systems.",
-      //         tags: ["menu", "dropdown", "mega", "nav", "command"],
       //         items: [
       //           { itemName: "Dropdown Menu" },
       //           { itemName: "Mega Menu" },
@@ -502,9 +334,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
       {
         name: "Navbars",
         thumbnail: "sticky-glass-navbar",
-        description:
-          "Establish strong navigation foundations with professional navbar systems that guide users effectively.",
-        tags: ["navbar", "header", "navigation", "top", "branding"],
         items: [
           { itemName: "Standard Navbar" },
           { itemName: "Sticky Glass Navbar" },
@@ -517,14 +346,10 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
   {
     category: "Dashboards",
     icon: "chart-no-axes-combined",
-    tags: ["dashboard", "analytics", "admin", "finance"],
     subcategories: [
       {
         name: "Financial",
         kind: "multi",
-        description:
-          "Professional financial dashboard layouts for tracking income and expenses.",
-        tags: ["finance", "personal-finance", "analytics", "metrics", "charts"],
         items: [
           { itemName: "Analytics Dashboard" },
           { itemName: "Personal Finance Dashboard" },
@@ -537,12 +362,9 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
   //   {
   //     category: "Page Sections",
   //     icon: "layout-panel-top",
-  //     tags: ["page", "section", "landing", "marketing"],
   //     subcategories: [
   //       {
   //         name: "About Section",
-  //         description: "Versatile about sections for your story.",
-  //         tags: ["about", "story", "team", "company", "section"],
   //         items: [
   //           { itemName: "Basic About Section" },
   //           {
@@ -584,8 +406,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
   //       },
   //       {
   //         name: "Contact Section",
-  //         description: "Contact sections with forms, maps, and layout variants.",
-  //         tags: ["contact", "form", "map", "section", "support"],
   //         items: [
   //           { itemName: "Basic Contact Form" },
   //           { itemName: "Card Grid Contact" },
@@ -616,8 +436,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
   //       },
   //       {
   //         name: "CTA Section",
-  //         description: "Conversion-focused call-to-action sections.",
-  //         tags: ["cta", "call-to-action", "conversion", "section", "marketing"],
   //         items: [
   //           { itemName: "Basic Cta" },
   //           { itemName: "Comparison Cta" },
@@ -638,8 +456,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
   //       },
   //       {
   //         name: "Features Section",
-  //         description: "Feature showcase sections.",
-  //         tags: ["features", "showcase", "grid", "section", "marketing"],
   //         items: [
   //           {
   //             itemName: "Alternating Features",
@@ -676,8 +492,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
   //       },
   //       {
   //         name: "Footer Section",
-  //         description: "Comprehensive footer sections.",
-  //         tags: ["footer", "section", "sitemap", "newsletter", "social"],
   //         items: [
   //           {
   //             itemName: "Compact Sitemap Footer",
@@ -703,8 +517,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
   //       },
   //       {
   //         name: "Hero Section",
-  //         description: "High-impact hero sections.",
-  //         tags: ["hero", "section", "landing", "headline", "cta"],
   //         items: [
   //           { itemName: "Animated Hero" },
   //           {
@@ -733,8 +545,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
   //       },
   //       {
   //         name: "Navbar Section",
-  //         description: "Navbar sections for pages.",
-  //         tags: ["navbar", "section", "header", "navigation", "responsive"],
   //         items: [
   //           { itemName: "Centered Navbar" },
   //           {
@@ -756,8 +566,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
   //       },
   //       {
   //         name: "Pricing Section",
-  //         description: "Pricing sections with toggles.",
-  //         tags: ["pricing", "section", "plans", "comparison", "subscription"],
   //         items: [
   //           { itemName: "Comparison Pricing" },
   //           {
@@ -779,8 +587,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
   //       },
   //       {
   //         name: "Team Section",
-  //         description: "Team showcase sections.",
-  //         tags: ["team", "section", "people", "company", "showcase"],
   //         items: [
   //           { itemName: "Cards Team" },
   //           { itemName: "Grid Team" },
@@ -791,8 +597,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
   //       },
   //       {
   //         name: "Testimonial Section",
-  //         description: "Testimonial sections with carousels.",
-  //         tags: ["testimonial", "section", "reviews", "social-proof", "carousel"],
   //         items: [
   //           {
   //             itemName: "Carousel Testimonials",
@@ -829,12 +633,9 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
   {
     category: "Support",
     icon: "life-buoy",
-    tags: ["support", "help", "contact", "faq"],
     subcategories: [
       //       {
       //         name: "Contacts",
-      //         description: "Contact information components.",
-      //         tags: ["contact", "info", "card", "grid", "support"],
       //         items: [
       //           {
       //             itemName: "3D Tilt Card Staggered Items",
@@ -879,9 +680,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
       {
         name: "FAQ",
         thumbnail: "icon-style-faq",
-        description:
-          "Reduce support overhead with intelligent FAQ sections that answer questions before they're asked.",
-        tags: ["faq", "accordion", "collapsible", "support", "help"],
         items: [
           { itemName: "Single Open FAQ" },
           { itemName: "Multiple Open FAQ" },
@@ -891,8 +689,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
       },
       //       {
       //         name: "Help Widget",
-      //         description: "Floating help widgets, chat assistants.",
-      //         tags: ["help", "widget", "chat", "assistant", "support"],
       //         items: [
       //           { itemName: "AI Assistant" },
       //           { itemName: "Basic Help Widgets" },
@@ -924,8 +720,6 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
       //       },
       //       {
       //         name: "Support Card",
-      //         description: "Support card components.",
-      //         tags: ["support", "card", "team", "ticket", "sla"],
       //         items: [
       //           { itemName: "Basic Information" },
       //           { itemName: "Basic Support Card" },

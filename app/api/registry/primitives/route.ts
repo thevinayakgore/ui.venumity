@@ -2,8 +2,8 @@
 import { NextResponse } from "next/server";
 import { toKebabCase } from "@/utils/slug-kebab";
 import { PRIMITIVES } from "@/registry/primitives";
+import { getMdxDescriptionsMap } from "@/registry/mdx-descriptions.server";
 
-export const dynamic = "force-static";
 export const revalidate = 60;
 
 const CORS_HEADERS = {
@@ -14,15 +14,28 @@ const CORS_HEADERS = {
 
 export async function GET() {
   try {
+    const primitiveMdx = getMdxDescriptionsMap("primitives");
+
     const primitives = PRIMITIVES.flatMap((category) =>
       category.subcategories.flatMap((subcategory) => {
+        const override = primitiveMdx[`${category.slug}/${subcategory.slug}`];
+        const subTitle = override?.title?.trim() || subcategory.name;
+        const subDescription =
+          override?.description?.trim() ||
+          subcategory.description?.trim() ||
+          `${subcategory.items.length} primitive${subcategory.items.length !== 1 ? "s" : ""} for ${subTitle.toLowerCase()}`;
+        const subTags =
+          override?.tags && override.tags.length > 0
+            ? override.tags
+            : subcategory.tags || [];
+
         const thumbCandidates = [
           subcategory.thumbnail,
           subcategory.items[0]?.itemName
             ? toKebabCase(subcategory.items[0].itemName)
             : null,
           toKebabCase(subcategory.name),
-        ].filter(Boolean);
+        ].filter(Boolean) as string[];
 
         const thumbnailName = thumbCandidates[0] || null;
 
@@ -33,10 +46,10 @@ export async function GET() {
           categorySlug: category.slug || "",
           categoryIcon: category.icon || "",
           categoryTags: category.tags || [],
-          subcategory: subcategory.name,
+          subcategory: subTitle,
           subcategorySlug: subcategory.slug || "",
-          subcategoryDescription: subcategory.description || "",
-          subcategoryTags: subcategory.tags || [],
+          subcategoryDescription: subDescription,
+          subcategoryTags: subTags,
           subcategoryUsage: subcategory.usage || null,
           subcategoryProps: subcategory.props || [],
           subcategoryMoreExamples: subcategory.moreExamples || [],

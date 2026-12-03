@@ -3,26 +3,41 @@ import { NextResponse } from "next/server";
 import { toKebabCase } from "@/utils/slug-kebab";
 import { COMPONENTS } from "@/registry/components";
 import { PRIMITIVES } from "@/registry/primitives";
+import { getMdxDescriptionsMap } from "@/registry/mdx-descriptions.server";
 
-export const dynamic = "force-static";
 export const revalidate = 60;
 
 const CORS_HEADERS = {
   "Access-Control-Allow-Origin": "*",
-  "Cache-Control": "public, max-age=60, s-maxage=60, must-revalidate",
+  "Access-Control-Allow-Methods": "GET, OPTIONS",
+  "Access-Control-Allow-Headers": "Content-Type, Accept",
 };
 
 export async function GET() {
   try {
+    const componentMdx = getMdxDescriptionsMap("components");
+    const primitiveMdx = getMdxDescriptionsMap("primitives");
+
     const componentData = COMPONENTS.flatMap((category) =>
       category.subcategories.flatMap((subcategory) => {
+        const override = componentMdx[`${category.slug}/${subcategory.slug}`];
+        const subTitle = override?.title?.trim() || subcategory.name;
+        const subDescription =
+          override?.description?.trim() ||
+          subcategory.description?.trim() ||
+          `${subcategory.items.length} component${subcategory.items.length !== 1 ? "s" : ""} for ${subTitle.toLowerCase()}`;
+        const subTags =
+          override?.tags && override.tags.length > 0
+            ? override.tags
+            : subcategory.tags || [];
+
         const thumbCandidates = [
           subcategory.thumbnail,
           subcategory.items[0]?.itemName
             ? toKebabCase(subcategory.items[0].itemName)
             : null,
           toKebabCase(subcategory.name),
-        ].filter(Boolean);
+        ].filter(Boolean) as string[];
 
         const thumbnailName = thumbCandidates[0] || null;
 
@@ -33,10 +48,10 @@ export async function GET() {
           categorySlug: category.slug,
           categoryIcon: category.icon || "",
           categoryTags: category.tags || [],
-          subcategory: subcategory.name,
+          subcategory: subTitle,
           subcategorySlug: subcategory.slug,
-          subcategoryDescription: subcategory.description || "",
-          subcategoryTags: subcategory.tags || [],
+          subcategoryDescription: subDescription,
+          subcategoryTags: subTags,
           subcategoryKind: subcategory.kind || "variant",
           thumbnail: thumbnailName
             ? `/api/thumbnails?name=${thumbnailName}`
@@ -53,13 +68,24 @@ export async function GET() {
 
     const primitiveData = PRIMITIVES.flatMap((category) =>
       category.subcategories.flatMap((subcategory) => {
+        const override = primitiveMdx[`${category.slug}/${subcategory.slug}`];
+        const subTitle = override?.title?.trim() || subcategory.name;
+        const subDescription =
+          override?.description?.trim() ||
+          subcategory.description?.trim() ||
+          `${subcategory.items.length} primitive${subcategory.items.length !== 1 ? "s" : ""} for ${subTitle.toLowerCase()}`;
+        const subTags =
+          override?.tags && override.tags.length > 0
+            ? override.tags
+            : subcategory.tags || [];
+
         const thumbCandidates = [
           subcategory.thumbnail,
           subcategory.items[0]?.itemName
             ? toKebabCase(subcategory.items[0].itemName)
             : null,
           toKebabCase(subcategory.name),
-        ].filter(Boolean);
+        ].filter(Boolean) as string[];
 
         const thumbnailName = thumbCandidates[0] || null;
 
@@ -70,10 +96,10 @@ export async function GET() {
           categorySlug: category.slug,
           categoryIcon: category.icon || "",
           categoryTags: category.tags || [],
-          subcategory: subcategory.name,
+          subcategory: subTitle,
           subcategorySlug: subcategory.slug,
-          subcategoryDescription: subcategory.description || "",
-          subcategoryTags: subcategory.tags || [],
+          subcategoryDescription: subDescription,
+          subcategoryTags: subTags,
           subcategoryUsage: subcategory.usage || null,
           subcategoryProps: subcategory.props || [],
           subcategoryMoreExamples: subcategory.moreExamples || [],
@@ -91,14 +117,24 @@ export async function GET() {
     );
 
     return NextResponse.json([...componentData, ...primitiveData], {
-      headers: CORS_HEADERS,
+      headers: {
+        ...CORS_HEADERS,
+        "Cache-Control": "public, max-age=60, s-maxage=60, must-revalidate",
+      },
     });
   } catch (error) {
     const errorMessage =
       error instanceof Error ? error.message : "Unknown error";
     return NextResponse.json(
       { error: `Failed to fetch registry: ${errorMessage}` },
-      { status: 500, headers: { "Access-Control-Allow-Origin": "*" } },
+      { status: 500, headers: CORS_HEADERS },
     );
   }
+}
+
+export async function OPTIONS() {
+  return new NextResponse(null, {
+    status: 200,
+    headers: CORS_HEADERS,
+  });
 }

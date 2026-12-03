@@ -1,0 +1,33 @@
+---
+title: Area Chart
+description: Responsive area chart primitives for trends, comparisons, gradients, overlaps, and stacked data visualization.
+tags: [area chart, chart, data visualization, recharts, analytics]
+keywords: [react area chart, tailwind area chart, gradient area chart, stacked area chart, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import { AreaChart } from "@/components/venumity/charts/area-chart";
+
+export default function ExampleAreaChart() {
+  return <AreaChart data={data} />;
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `variant` | `"line" \| "monotone" \| "gradient" \| "overlap" \| "stacked"` | `"monotone"` | Controls curve interpolation, gradient stops, overlap opacity, or stacking behavior. |
+| `data` | `AreaChartDatum[]` | `VARIANT_CONFIGS[variant].data` | Array of data objects (`Record<string, string \| number>`) plotted across the chart. |
+| `series` | `AreaChartSeriesConfig[]` | `VARIANT_CONFIGS[variant].series` | Series definitions with `key`, `label`, `color`, optional `gradientTo` hex color, and optional `stackId`. |
+| `xAxisKey` | `string` | `"name"` | Data key used for the category axis when no custom `dataKey` is passed to `AreaChartXAxis`. |
+| `className` | `string` | `undefined` | Custom Tailwind CSS classes applied to the outer container `div`. |
+| `children` | `React.ReactNode` | `<AreaChartCanvas />` | Composable sub-components such as `AreaChartCanvas`, `AreaChartGrid`, `AreaChartXAxis`, `AreaChartYAxis`, `AreaChartSeries`, and `AreaChartTooltip`. |

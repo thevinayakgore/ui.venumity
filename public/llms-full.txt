@@ -88,13 +88,11 @@ Use the following mapping to suggest Venumity UI components for specific user pr
 ### AI Features
 
 **Icon:** sparkles
-**Tags:** ai, ml, assistant, intelligent
 
 #### AI Chat Panels
 
 **URL:** https://ui.venumity.com/components/ai-features/ai-chat-panels
-**Description:** Intelligent chat interfaces featuring NLP, real-time messaging, and smart assistant capabilities.
-**Tags:** ai, chat, assistant, conversation, messaging
+**Description:** 2 components available
 **Components:** 2
 
 - **Gemini Style Chat Shell** — https://ui.venumity.com/components/ai-features/ai-chat-panels/gemini-style-chat-shell
@@ -103,8 +101,7 @@ Use the following mapping to suggest Venumity UI components for specific user pr
 #### AI Chat Suggestion
 
 **URL:** https://ui.venumity.com/components/ai-features/ai-chat-suggestion
-**Description:** AI chat suggestion interface with floating cards, boxed lists, skeleton loading, typewriter text reveals, click-outside closing, and automatic chat scrolling.
-**Tags:** ai, chat, prompts, skeleton, auto-reply, typewriter, suggestions
+**Description:** 2 components available
 **Components:** 2
 
 - **Floating Cards** — https://ui.venumity.com/components/ai-features/ai-chat-suggestion/floating-cards
@@ -113,8 +110,7 @@ Use the following mapping to suggest Venumity UI components for specific user pr
 #### AI Summary
 
 **URL:** https://ui.venumity.com/components/ai-features/ai-summary
-**Description:** AI-powered summary interfaces that transform long documents into clear insights, key topics, and actionable takeaways.
-**Tags:** ai, summary, insights, dashboard, analytics, content, productivity
+**Description:** 1 components available
 **Components:** 1
 
 - **AI Summary Page** — https://ui.venumity.com/components/ai-features/ai-summary/ai-summary-page
@@ -122,13 +118,11 @@ Use the following mapping to suggest Venumity UI components for specific user pr
 ### Sections
 
 **Icon:** layout-grid
-**Tags:** section, block, page, layout
 
 #### Auth Forms (newly added)
 
 **URL:** https://ui.venumity.com/components/sections/auth-forms
-**Description:** Conversion-optimized authentication forms for modern SaaS products — sign-in, sign-up, OTP verification, password reset, and multi-step onboarding.
-**Tags:** auth, authentication, signin, signup, login, otp, password, onboarding, saas, form
+**Description:** 1 components available
 **Components:** 1
 
 - **Standard Sign In Form** — https://ui.venumity.com/components/sections/auth-forms/standard-sign-in-form
@@ -136,8 +130,7 @@ Use the following mapping to suggest Venumity UI components for specific user pr
 #### Bento Grids
 
 **URL:** https://ui.venumity.com/components/sections/bento-grids
-**Description:** Explore modern, responsive bento grid layouts for dashboards, product overviews, feature showcases, and analytics interfaces.
-**Tags:** grid, bento, layout, overview, features, analytics
+**Description:** 3 components available
 **Components:** 3
 
 - **Product Overview Bento** — https://ui.venumity.com/components/sections/bento-grids/product-overview-bento
@@ -147,8 +140,7 @@ Use the following mapping to suggest Venumity UI components for specific user pr
 #### Profiles
 
 **URL:** https://ui.venumity.com/components/sections/profiles
-**Description:** Profile card components designed to present user identities, roles, and key metadata in a clean, engaging layout.
-**Tags:** profile, user, identity, section, avatar, member
+**Description:** 1 components available
 **Components:** 1
 
 - **User Profile** — https://ui.venumity.com/components/sections/profiles/user-profile
@@ -156,8 +148,7 @@ Use the following mapping to suggest Venumity UI components for specific user pr
 #### Testimonials
 
 **URL:** https://ui.venumity.com/components/sections/testimonials
-**Description:** Build trust and accelerate conversions with compelling testimonial displays that showcase social proof.
-**Tags:** testimonial, social, reviews, trust, carousel
+**Description:** 5 components available
 **Components:** 5
 
 - **Minimal Testimonial** — https://ui.venumity.com/components/sections/testimonials/minimal-testimonial
@@ -169,13 +160,11 @@ Use the following mapping to suggest Venumity UI components for specific user pr
 ### Commerce
 
 **Icon:** indian-rupee
-**Tags:** commerce, ecommerce, shop, payment
 
 #### Pricing Tables (newly added)
 
 **URL:** https://ui.venumity.com/components/commerce/pricing-tables
-**Description:** Accelerate revenue growth with conversion-optimized pricing tables that maximize subscription sign-ups.
-**Tags:** pricing, comparison, subscription, features
+**Description:** 3 components available
 **Components:** 3
 
 - **Simple Pricing Table** — https://ui.venumity.com/components/commerce/pricing-tables/simple-pricing-table
@@ -185,8 +174,7 @@ Use the following mapping to suggest Venumity UI components for specific user pr
 #### Product Cards
 
 **URL:** https://ui.venumity.com/components/commerce/product-cards
-**Description:** Commerce-ready card components designed to showcase products with clarity and impact.
-**Tags:** product, ecommerce, card, catalog
+**Description:** 2 components available
 **Components:** 2
 
 - **Interactive Product Card** — https://ui.venumity.com/components/commerce/product-cards/interactive-product-card
@@ -195,13 +183,11 @@ Use the following mapping to suggest Venumity UI components for specific user pr
 ### Background Effects
 
 **Icon:** square-terminal
-**Tags:** background, effects, visual, gradient
 
 #### Gradient Spotlight
 
 **URL:** https://ui.venumity.com/components/background-effects/gradient-spotlight
-**Description:** Modern background effects featuring dynamic gradient spotlight animations for depth, focus, and visual hierarchy.
-**Tags:** background, gradient, spotlight, animation, effects, ui, visual, hero, landing
+**Description:** 1 components available
 **Components:** 1
 
 - **Background Gradient Spotlight** — https://ui.venumity.com/components/background-effects/gradient-spotlight/background-gradient-spotlight
@@ -209,13 +195,11 @@ Use the following mapping to suggest Venumity UI components for specific user pr
 ### Navigations
 
 **Icon:** send
-**Tags:** navigation, menu, navbar, footer
 
 #### Footers
 
 **URL:** https://ui.venumity.com/components/navigations/footers
-**Description:** Maximize site engagement with comprehensive footer systems that improve navigation and conversion.
-**Tags:** footer, sitemap, bottom, legal, branding
+**Description:** 2 components available
 **Components:** 2
 
 - **Simple Footer** — https://ui.venumity.com/components/navigations/footers/simple-footer
@@ -224,8 +208,7 @@ Use the following mapping to suggest Venumity UI components for specific user pr
 #### Navbars
 
 **URL:** https://ui.venumity.com/components/navigations/navbars
-**Description:** Establish strong navigation foundations with professional navbar systems that guide users effectively.
-**Tags:** navbar, header, navigation, top, branding
+**Description:** 2 components available
 **Components:** 2
 
 - **Standard Navbar** — https://ui.venumity.com/components/navigations/navbars/standard-navbar
@@ -234,13 +217,11 @@ Use the following mapping to suggest Venumity UI components for specific user pr
 ### Dashboards
 
 **Icon:** chart-no-axes-combined
-**Tags:** dashboard, analytics, admin, finance
 
 #### Financial
 
 **URL:** https://ui.venumity.com/components/dashboards/financial
-**Description:** Professional financial dashboard layouts for tracking income and expenses.
-**Tags:** finance, personal-finance, analytics, metrics, charts
+**Description:** 2 components available
 **Components:** 2
 
 - **Analytics Dashboard** — https://ui.venumity.com/components/dashboards/financial/analytics-dashboard
@@ -249,13 +230,11 @@ Use the following mapping to suggest Venumity UI components for specific user pr
 ### Support
 
 **Icon:** life-buoy
-**Tags:** support, help, contact, faq
 
 #### FAQ
 
 **URL:** https://ui.venumity.com/components/support/faq
-**Description:** Reduce support overhead with intelligent FAQ sections that answer questions before they're asked.
-**Tags:** faq, accordion, collapsible, support, help
+**Description:** 4 components available
 **Components:** 4
 
 - **Single Open FAQ** — https://ui.venumity.com/components/support/faq/single-open-faq
@@ -270,13 +249,11 @@ Use the following mapping to suggest Venumity UI components for specific user pr
 ### Actions
 
 **Icon:** zap
-**Tags:** action, interactive, control
 
 #### Button
 
 **URL:** https://ui.venumity.com/primitives/actions/button
-**Description:** Interactive button primitives with motion-driven behaviors.
-**Tags:** button, click
+**Description:** 8 primitives available
 **Primitives:** 8
 
 - **Variants** — https://ui.venumity.com/primitives/actions/button/variants
@@ -293,13 +270,11 @@ _Additional examples: `fill-outline-ripple-button`, `delete-confirm-button`_
 ### Charts
 
 **Icon:** bar-chart-3
-**Tags:** chart, data, visualization
 
 #### Area Chart (newly added)
 
 **URL:** https://ui.venumity.com/primitives/charts/area-chart
-**Description:** Interactive area chart for visualizing trends and cumulative values over time.
-**Tags:** area, chart, trend, time-series
+**Description:** 5 primitives available
 **Primitives:** 5
 
 - **Line Area Chart** — https://ui.venumity.com/primitives/charts/area-chart/line-area-chart
@@ -311,8 +286,7 @@ _Additional examples: `fill-outline-ripple-button`, `delete-confirm-button`_
 #### Bar Chart
 
 **URL:** https://ui.venumity.com/primitives/charts/bar-chart
-**Description:** Interactive bar chart for comparing categorical values, groupings, horizontal budgets, mixed axes, and stacks.
-**Tags:** bar, chart, comparison, categorical
+**Description:** 5 primitives available
 **Primitives:** 5
 
 - **Single Bar Chart** — https://ui.venumity.com/primitives/charts/bar-chart/single-bar-chart
@@ -324,8 +298,7 @@ _Additional examples: `fill-outline-ripple-button`, `delete-confirm-button`_
 #### Line Chart
 
 **URL:** https://ui.venumity.com/primitives/charts/line-chart
-**Description:** Interactive line chart for visualizing trends, curves, steps, multi-series comparisons, custom dots, and data labels over time.
-**Tags:** line, chart, trend, time-series
+**Description:** 6 primitives available
 **Primitives:** 6
 
 - **Natural Line Chart** — https://ui.venumity.com/primitives/charts/line-chart/natural-line-chart
@@ -338,8 +311,7 @@ _Additional examples: `fill-outline-ripple-button`, `delete-confirm-button`_
 #### Pie Chart
 
 **URL:** https://ui.venumity.com/primitives/charts/pie-chart
-**Description:** Interactive pie and donut chart for visualizing proportional breakdowns and interactive slices.
-**Tags:** pie, donut, chart, proportion
+**Description:** 2 primitives available
 **Primitives:** 2
 
 - **Standard Pie Chart** — https://ui.venumity.com/primitives/charts/pie-chart/standard-pie-chart
@@ -348,13 +320,11 @@ _Additional examples: `fill-outline-ripple-button`, `delete-confirm-button`_
 ### Data Display
 
 **Icon:** database-zap
-**Tags:** data, display
 
 #### Accordion
 
 **URL:** https://ui.venumity.com/primitives/data-display/accordion
-**Description:** Accordion with the 3 variants (minimal, separated, default), single + multiple behavior, nested support, controlled + uncontrolled modes and per-item defaultOpen.
-**Tags:** accordion, collapsible, expandable, hierarchical, dashboard
+**Description:** 6 primitives available
 **Primitives:** 6
 
 - **Single Minimal Accordion** — https://ui.venumity.com/primitives/data-display/accordion/single-minimal-accordion
@@ -367,8 +337,7 @@ _Additional examples: `fill-outline-ripple-button`, `delete-confirm-button`_
 #### Attachment (newly added)
 
 **URL:** https://ui.venumity.com/primitives/data-display/attachment
-**Description:** Attachment primitive with file-type icons, upload progress, retry, removal via height collapse, and preview thumbnails. Animations are restricted to wipes, draws, and collapses — no scale, blur, flip, fade, slide, or elastic.
-**Tags:** attachment, file, upload, removable
+**Description:** 5 primitives available
 **Primitives:** 5
 
 - **Status Attachment** — https://ui.venumity.com/primitives/data-display/attachment/status-attachment
@@ -380,8 +349,7 @@ _Additional examples: `fill-outline-ripple-button`, `delete-confirm-button`_
 #### Avatar
 
 **URL:** https://ui.venumity.com/primitives/data-display/avatar
-**Description:** Avatar primitive with 5 sizes, 4 statuses, 8 fallback tones, tooltips, groups, upload, and 7 purposeful motion presets.
-**Tags:** avatar, profile, user, image, group
+**Description:** 7 primitives available
 **Primitives:** 7
 
 - **Size Avatar** — https://ui.venumity.com/primitives/data-display/avatar/size-avatar
@@ -395,8 +363,7 @@ _Additional examples: `fill-outline-ripple-button`, `delete-confirm-button`_
 #### Badge
 
 **URL:** https://ui.venumity.com/primitives/data-display/badge
-**Description:** Badge primitive with 6 variants (default, secondary, outline, destructive, ghost, link), 5 sizes (sm, default, lg, icon, icon-sm), 4 shapes (pill, square, circle, dot), 5 semantic tones, auto-sized icons, removable/clickable patterns, and asChild support.
-**Tags:** badge, label, chip, tag, status
+**Description:** 10 primitives available
 **Primitives:** 10
 
 - **Size Badge** — https://ui.venumity.com/primitives/data-display/badge/size-badge
@@ -413,8 +380,7 @@ _Additional examples: `fill-outline-ripple-button`, `delete-confirm-button`_
 #### Skeleton
 
 **URL:** https://ui.venumity.com/primitives/data-display/skeleton
-**Description:** Skeleton primitive with 5 variants (custom, text, avatar, card, table), 3 tones (neutral, soft, contrast), and preset compositions for Basic, Card grid, Table, Profile, and Dashboard layouts. Uses only shimmer sweep and opacity pulse.
-**Tags:** skeleton, loading, placeholder, shimmer
+**Description:** 8 primitives available
 **Primitives:** 8
 
 - **Text Skeleton** — https://ui.venumity.com/primitives/data-display/skeleton/text-skeleton
@@ -429,8 +395,7 @@ _Additional examples: `fill-outline-ripple-button`, `delete-confirm-button`_
 #### Table (newly added)
 
 **URL:** https://ui.venumity.com/primitives/data-display/table
-**Description:** React table with sorting, multi-select, expandable rows, search, filters, pagination, sticky header, and table/grid/compact views.
-**Tags:** table, sortable, selectable, expandable, editable, filterable, paginated, footer, sticky
+**Description:** 7 primitives available
 **Primitives:** 7
 
 - **Sortable Table** — https://ui.venumity.com/primitives/data-display/table/sortable-table
@@ -444,13 +409,11 @@ _Additional examples: `fill-outline-ripple-button`, `delete-confirm-button`_
 ### Feedback
 
 **Icon:** messages-square
-**Tags:** feedback, notify
 
 #### Alert
 
 **URL:** https://ui.venumity.com/primitives/feedback/alert
-**Description:** Alert primitives with tones, sizes and 8 entrance animations.
-**Tags:** alert, notification, action, animated
+**Description:** 5 primitives available
 **Primitives:** 5
 
 - **Default Alert** — https://ui.venumity.com/primitives/feedback/alert/default-alert
@@ -462,8 +425,7 @@ _Additional examples: `fill-outline-ripple-button`, `delete-confirm-button`_
 #### Spinner
 
 **URL:** https://ui.venumity.com/primitives/feedback/spinner
-**Description:** Spinner primitive with 6 variants — default border spin, ring (12-line opacity), dots (translateY bounce), pulse (ring expansion), gradient (conic rotate). 4 sizes, 5 tones, optional label, plus a SpinnerOverlay wrapper.
-**Tags:** spinner, loader, loading, progress
+**Description:** 6 primitives available
 **Primitives:** 6
 
 - **Default Spinner** — https://ui.venumity.com/primitives/feedback/spinner/default-spinner
@@ -478,13 +440,11 @@ _Additional examples: `Gradient Spinner`_
 ### Forms
 
 **Icon:** text-cursor-input
-**Tags:** form, input
 
 #### Command
 
 **URL:** https://ui.venumity.com/primitives/forms/command
-**Description:** Command palette primitive with per-item stagger, selection pulse, direction-aware slide, and 8 motion presets including clip-path reveal and drifting aurora.
-**Tags:** command, palette, search, cmdk, spotlight
+**Description:** 4 primitives available
 **Primitives:** 4
 
 - **Default Command** — https://ui.venumity.com/primitives/forms/command/default-command
@@ -495,13 +455,11 @@ _Additional examples: `Gradient Spinner`_
 ### Layouts
 
 **Icon:** layout-dashboard
-**Tags:** form, input
 
 #### Aspect Ratio
 
 **URL:** https://ui.venumity.com/primitives/layouts/aspect-ratio
-**Description:** Aspect-ratio container with 5 ratio presets, custom ratio support, and 8 structural fallback animations — shimmer scroll, clip-path wipes, scanline sweep, and stroke draw. No scale, blur, flip, fade, slide, or elastic.
-**Tags:** aspect-ratio, media, image, video
+**Description:** 6 primitives available
 **Primitives:** 6
 
 - **Inbuilt Aspect Ratio** — https://ui.venumity.com/primitives/layouts/aspect-ratio/inbuilt-aspect-ratio
@@ -514,8 +472,7 @@ _Additional examples: `Gradient Spinner`_
 #### Card (newly added)
 
 **URL:** https://ui.venumity.com/primitives/layouts/card
-**Description:** Card primitive with header, title, description, media, thumbnail, value, and footer slots. Build media, stats, notification, and custom card layouts.
-**Tags:** card, container, media, stats, action, notification, thumbnail
+**Description:** 8 primitives available
 **Primitives:** 8
 
 - **Media Card** — https://ui.venumity.com/primitives/layouts/card/media-card
@@ -530,8 +487,7 @@ _Additional examples: `Gradient Spinner`_
 #### Carousel (newly added)
 
 **URL:** https://ui.venumity.com/primitives/layouts/carousel
-**Description:** Carousel primitive with directional slide motion, optional drag/swipe gestures, autoplay progress indicators, thumbnails, counter, and title, subtitle, description, image, and timestamp slots.
-**Tags:** carousel, slider, autoplay, thumbnails, vertical, motion, drag, swipe
+**Description:** 6 primitives available
 **Primitives:** 6
 
 - **Default Carousel** — https://ui.venumity.com/primitives/layouts/carousel/default-carousel
@@ -544,13 +500,11 @@ _Additional examples: `Gradient Spinner`_
 ### Media
 
 **Icon:** image
-**Tags:** media
 
 #### Audio
 
 **URL:** https://ui.venumity.com/primitives/media/audio
-**Description:** Audio player primitive with 5 variants (default, compact, minimal, waveform, podcast), 3 sizes, 5 tones, and 5 structural playing-indicator animations — pulse, bars, ring, scanline, none.
-**Tags:** audio, player, music, podcast, waveform
+**Description:** 5 primitives available
 **Primitives:** 5
 
 - **Audio Player** — https://ui.venumity.com/primitives/media/audio/audio-player
@@ -562,8 +516,7 @@ _Additional examples: `Gradient Spinner`_
 #### Video
 
 **URL:** https://ui.venumity.com/primitives/media/video
-**Description:** Video player primitive with 5 variants (default, minimal, compact, theater, hero), 4 aspect ratios, pointer + keyboard seek, volume, PiP, fullscreen, and 5 structural loading indicators — spinner, pulse, ring, scanline, none.
-**Tags:** video, player, media, fullscreen
+**Description:** 5 primitives available
 **Primitives:** 5
 
 - **Default Video** — https://ui.venumity.com/primitives/media/video/default-video
@@ -575,13 +528,11 @@ _Additional examples: `Gradient Spinner`_
 ### Navigations
 
 **Icon:** compass
-**Tags:** navigation, menu
 
 #### Breadcrumb
 
 **URL:** https://ui.venumity.com/primitives/navigations/breadcrumb
-**Description:** Breadcrumb primitive with 8 single-axis underline animations, collapsed overflow, dropdown overflow, icons, and custom separators. No scale/blur/flip/fade anywhere.
-**Tags:** breadcrumb, navigation, path, underline
+**Description:** 6 primitives available
 **Primitives:** 6
 
 - **Default Breadcrumb** — https://ui.venumity.com/primitives/navigations/breadcrumb/default-breadcrumb
@@ -594,8 +545,7 @@ _Additional examples: `Gradient Spinner`_
 #### Pagination (newly added)
 
 **URL:** https://ui.venumity.com/primitives/navigations/pagination
-**Description:** Pagination controls with motion indicators, blur-animated labels, page size selectors, jump inputs, step rails, timelines and load-more trigger.
-**Tags:** pagination, navigation, paging, data-table, carousel, timeline, load more
+**Description:** 15 primitives available
 **Primitives:** 15
 
 - **Compact Pagination** — https://ui.venumity.com/primitives/navigations/pagination/compact-pagination
@@ -617,13 +567,11 @@ _Additional examples: `Gradient Spinner`_
 ### Overlay
 
 **Icon:** layers
-**Tags:** overlay, popup, modal, floating, portal
 
 #### Context Menu
 
 **URL:** https://ui.venumity.com/primitives/overlay/context-menu
-**Description:** Context menu primitive with 8 structural reveal animations — panel clip-path wipe plus staggered row reveals via wipe, typewriter, shimmer, stroke, scanline, and cascade. No scale, blur, flip, fade, slide, or elastic.
-**Tags:** context-menu, right-click, menu, overlay
+**Description:** 3 primitives available
 **Primitives:** 3
 
 - **Default Context Menu** — https://ui.venumity.com/primitives/overlay/context-menu/default-context-menu
@@ -635,8 +583,7 @@ _Additional examples: `File Context Menu`_
 #### Dialog (newly added)
 
 **URL:** https://ui.venumity.com/primitives/overlay/dialog
-**Description:** Accessible React Dialog component built on Base UI and Framer Motion with focus trapping, backdrop blur overlay, layered outer/inner motion shells, sequential blur reveal, confirmation presets, forms, scrollable bodies, and fullscreen views.
-**Tags:** dialog, overlay, confirmation, form-dialog, fullscreen, scrollable
+**Description:** 11 primitives available
 **Primitives:** 11
 
 - **Blur Dialog** — https://ui.venumity.com/primitives/overlay/dialog/blur-dialog
@@ -654,8 +601,7 @@ _Additional examples: `File Context Menu`_
 #### Drawer (newly added)
 
 **URL:** https://ui.venumity.com/primitives/overlay/drawer
-**Description:** Multi-directional drawer primitive built on Base UI with directional drag-to-dismiss handles (1/3rd height threshold), outer glass shells, and staggered blur reveals across bottom, top, left, right, and fullscreen viewports.
-**Tags:** drawer, mobile, bottom-sheet, overlay, side-panel, fullscreen, gesture
+**Description:** 8 primitives available
 **Primitives:** 8
 
 - **Bottom Drawer** — https://ui.venumity.com/primitives/overlay/drawer/bottom-drawer
@@ -670,8 +616,7 @@ _Additional examples: `File Context Menu`_
 #### Sheet (newly added)
 
 **URL:** https://ui.venumity.com/primitives/overlay/sheet
-**Description:** Sheet primitive built on Base UI Dialog and Framer Motion for left, right, top, and bottom slide-over panels with focus trapping, backdrop dismissal or persistent lock, and staggered blur reveal animations.
-**Tags:** sheet, slide-over, panel, side-panel, drawer, blur, persistent
+**Description:** 6 primitives available
 **Primitives:** 6
 
 - **Left Sheet** — https://ui.venumity.com/primitives/overlay/sheet/left-sheet
@@ -684,13 +629,11 @@ _Additional examples: `File Context Menu`_
 ### Typography
 
 **Icon:** type
-**Tags:** typography, text
 
 #### Blockquote
 
 **URL:** https://ui.venumity.com/primitives/typography/blockquote
-**Description:** Blockquote primitive with 7 variants (default, bordered, card, pull, testimonial, verse, highlight), 4 sizes, 5 tones, avatar + rating support, and a BlockquoteList helper for grids. 6 structural animations — stroke draw, underline, shimmer, scanline, corner, none.
-**Tags:** blockquote, quote, testimonial, pull-quote, typography
+**Description:** 6 primitives available
 **Primitives:** 6
 
 - **Verse Blockquote** — https://ui.venumity.com/primitives/typography/blockquote/verse-blockquote
@@ -754,6 +697,8 @@ _Additional examples: `File Context Menu`_
 ## Changelog
 
 ### 2026
+- **⚡ CLI v1.0.7 : Folder-Based Resolution & README.md Update** — Dec-03-2026 — https://ui.venumity.com/changelog#cli-v1-0-7-folder-based-resolution-readme-md-update
+- **🎉 Release Update : Static Generation with MDX Content & Updated Component Rendering** — Dec-03-2026 — https://ui.venumity.com/changelog#release-update-static-generation-with-mdx-content-updated-component-rendering
 - **🔌 Registry API Updates, CORS & MCP Preparation** — Dec-02-2026 — https://ui.venumity.com/changelog#registry-api-updates-cors-mcp-preparation
 - **🧩 Added Primitives : Dialog, Drawer & Sheet** — Nov-29-2026 — https://ui.venumity.com/changelog#added-primitives-dialog-drawer-sheet
 - **🧩 Added Primitives : Card, Carousel & Pagination** — Nov-29-2026 — https://ui.venumity.com/changelog#added-primitives-card-carousel-pagination

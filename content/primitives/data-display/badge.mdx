@@ -1,0 +1,36 @@
+---
+title: Badge
+description: Compact badge primitives for statuses, priorities, categories, icons, shapes, pulse indicators, and interactive states.
+tags: [badge, status, label, tag, indicator]
+keywords: [react badge, tailwind badge, status badge, priority badge, shiny badge, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import { Badge } from "@/components/venumity/badge";
+
+export default function ExampleBadge() {
+  return <Badge variant="success">Active</Badge>;
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `variant` | `"default" \| "secondary" \| "outline" \| "destructive" \| "ghost" \| "link" \| "soft" \| "gradient" \| "ring" \| "solid" \| "shiny"` | `"default"` | Sets the `Badge` visual style. |
+| `size` | `"sm" \| "default" \| "lg" \| "xl" \| "icon" \| "icon-sm" \| "status"` | `"default"` | Sets the `Badge` height, padding, text size, and icon size. |
+| `shape` | `"pill" \| "square" \| "circle" \| "dot"` | `"pill"` | Sets the `Badge` shape. |
+| `tone` | `"neutral" \| "success" \| "warning" \| "info" \| "danger" \| "brand" \| "green" \| "red" \| "blue" \| "yellow" \| "orange" \| "rose" \| "indigo" \| "pink"` | `"neutral"` | Sets the semantic or color tone. |
+| `asChild` | `boolean` | `false` | Renders `Badge` as a child element, such as a link or button. |
+| `color` | `string` | `"bg-green-500"` | `BadgePulse` dot and ping color. |
+| `dotSize` | `string` | `"size-2.5"` | `BadgePulse` dot size. |
+| `className` | `string` | — | Adds CSS classes to the component. |
+| `children` | `React.ReactNode` | — | `Badge` text, icons, or `BadgePulse`. |

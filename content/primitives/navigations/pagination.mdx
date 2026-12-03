@@ -1,0 +1,50 @@
+---
+title: Pagination
+description: Pagination primitives for compact navigation, boundary jumps, progress, load-more actions, tables, timelines, and grouped controls.
+tags: [pagination, navigation, table, pages, ui]
+keywords: [react pagination, tailwind pagination, table pagination, load more pagination, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import {
+  Pagination,
+  PaginationContent,
+  PaginationItem,
+  PaginationPrevious,
+  PaginationNext,
+} from "@/components/venumity/pagination";
+
+export default function ExamplePagination() {
+  return (
+    <Pagination>
+      <PaginationContent>
+        <PaginationItem>
+          <PaginationPrevious href="#" />
+        </PaginationItem>
+        <PaginationItem>
+          <PaginationNext href="#" />
+        </PaginationItem>
+      </PaginationContent>
+    </Pagination>
+  );
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `page` | `number` | — | Current active page index (1-based). |
+| `totalPages` | `number` | — | Total number of pages or steps available. |
+| `onPageChange` | `(page: number) => void` | — | Callback fired when the active page changes. |
+| `maxNum` | `number` | `4` | Maximum number of page buttons or rail/timeline items displayed on a bar. |
+| `disabled` | `boolean` | `false` | Disables interactive controls across the pagination group. |
+| `className` | `string` | — | Additional Tailwind CSS classes applied to the root `nav` container. |

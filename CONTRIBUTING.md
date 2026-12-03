@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./vui-badge.png" width="250" alt="Venumity UI Logo" />
+<img src="./vui.webp" width="250" alt="Venumity UI Logo" />
 
 # Contributing to Venumity UI ⚡
 
-**Thanks for wanting to contribute ! You're helping build something real.**
+**Thanks for wanting to contribute! You're helping build something real.**
 
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/thevinayakgore/ui.venumity/blob/main/CONTRIBUTING.md)
 [![Good First Issues](https://img.shields.io/github/issues/thevinayakgore/ui.venumity/good%20first%20issue?color=green&label=Good%20First%20Issues)](https://github.com/thevinayakgore/ui.venumity/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)
@@ -14,12 +14,12 @@
 
 ---
 
-## 📌 Before You Start - Read This
+## 📌 Before You Start — Read This
 
-1. **Check open issues first** - someone might already be working on what you want to build. Comment on the issue to claim it.
-2. **For new components** - open an issue or discussion before coding so we can align on scope.
-3. **For bug fixes and doc improvements** - just go ahead and submit a PR directly.
-4. **First time contributing to open source ?** Look for issues labeled [`good first issue`](https://github.com/thevinayakgore/ui.venumity/issues?q=label%3A%22good+first+issue%22) - they are small, well-scoped, and we will guide you through.
+1. **Check open issues first** — someone might already be working on what you want to build. Comment on the issue to claim it.
+2. **For new components or primitives** — open an issue or discussion before coding so we can align on scope and category.
+3. **For bug fixes and doc improvements** — feel free to open a PR directly.
+4. **First time contributing to open source?** Look for issues labeled [`good first issue`](https://github.com/thevinayakgore/ui.venumity/issues?q=label%3A%22good+first+issue%22) — they are small, well-scoped, and beginner-friendly.
 
 ---
 
@@ -27,334 +27,270 @@
 
 | Type | What it means | Difficulty |
 |------|--------------|------------|
-| ✨ New component | Build a new UI component from the wishlist | Easy – Hard |
-| 🐛 Bug fix | Fix a broken component or styling issue | Easy |
-| 📚 Documentation | Improve component descriptions, examples, typos | Easy |
-| ♿ Accessibility | Add ARIA labels, keyboard nav, reduced motion | Medium |
-| 🎨 Design improvement | Better animation, hover states, responsive fixes | Medium |
-| 🧩 New Block | A full ready-to-paste page section (Hero, Pricing, etc.) | Medium – Hard |
+| ✨ New component / primitive | Add a new UI component or primitive variant | Easy – Hard |
+| 🐛 Bug fix | Fix a broken component, primitive, or styling issue | Easy |
+| 📚 Documentation | Add or improve MDX docs, usage snippets, and props tables | Easy |
+| ♿ Accessibility | Improve ARIA attributes, keyboard navigation, and reduced motion | Medium |
+| 🎨 Design improvement | Refine layout, spacing, dark mode, or responsive behavior | Medium |
+| 🧩 New Block | Build a full ready-to-use section or interactive panel | Medium – Hard |
 
 ---
 
 ## 🚀 Full Setup Guide (First Time)
 
-### Step 1 - Fork and clone
+### Step 1 — Fork and clone
 
-Click **Fork** on the top right of the GitHub repo page, then :
+Click **Fork** on the top right of the GitHub repo page, then:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ui.venumity.git
+git clone [https://github.com/YOUR_USERNAME/ui.venumity.git](https://github.com/YOUR_USERNAME/ui.venumity.git)
 cd ui.venumity
+
 ```
 
-### Step 2 - Install dependencies
+### Step 2 — Install dependencies
 
 ```bash
 npm install
 # or
 pnpm install
+
 ```
 
-### Step 3 - Add the upstream remote
+### Step 3 — Add the upstream remote
 
-This keeps your fork in sync with the main repo :
+Keep your fork in sync with the main repository:
 
 ```bash
-git remote add upstream https://github.com/thevinayakgore/ui.venumity.git
-git remote -v  # verify both origin and upstream appear
+git remote add upstream [https://github.com/thevinayakgore/ui.venumity.git](https://github.com/thevinayakgore/ui.venumity.git)
+git remote -v
+
 ```
 
-### Step 4 - Sync before starting work
+### Step 4 — Sync before starting work
 
-Always pull the latest changes before creating a new branch :
+Always pull the latest changes before creating a new branch:
 
 ```bash
 git pull upstream main
+
 ```
 
-### Step 5 - Create your branch
+### Step 5 — Create your branch
 
 ```bash
 git checkout -b feat/spotlight-card
 # or for a bug fix:
 git checkout -b fix/button-hover-state
+
 ```
 
-### Step 6 - Start the dev server
+### Step 6 — Start the dev server
 
 ```bash
 npm run dev
 # Open http://localhost:3000
+
 ```
 
 ---
 
-## ✨ Adding a New Component (Step by Step)
+## ✨ Adding a New Component or Primitive (Step by Step)
 
-This is the most detailed section - read all of it before you start coding.
+### Step 1 — Create the source file(s)
 
-### Step 1 - Find the right category folder
+Component and primitive files live under `components/venumity/`:
 
-Components live here :
-
-```
+```text
 components/
 └── venumity/
     └── [category]/
         └── [subcategory]/
-            └── component.tsx
-```
-
-**Available categories :**
+            ├── [item-slug].tsx
+            └── demo.tsx
 
 ```
-ai-features/
-badges/
-cards/
-charts/
-commerce/
-dashboards/
-data-display/
-feedbacks/
-layouts/
-loaders/
-navigations/
-sections/
+
+Example:
+
+```text
+components/venumity/ai-features/ai-chat-panels/gemini-style-chat-shell.tsx
+
 ```
 
-If your component doesn't fit any category, open a Discussion before creating a new one.
-
-**Example - adding a Spotlight Card :**
-```
-components/venumity/cards/spotlight-cards/component.tsx
-```
-
-### Step 2 - Use this component template
-
-Copy this starter and fill it in :
+### Step 2 — Write clean, typed React code
 
 ```tsx
-"use client"
+"use client";
 
-import { cn } from "@/lib/utils"
-// Add your imports here
+import { cn } from "@/lib/utils";
 
-// ─── Types ──────────────────────────────────────────────────────────────────
-
-interface SpotlightCardProps {
-  children?: React.ReactNode
-  className?: string
-  // add your props here
+export interface SpotlightCardProps {
+  children?: React.ReactNode;
+  className?: string;
 }
 
-// ─── Component ──────────────────────────────────────────────────────────────
-
-const SpotlightCard = ({ children, className }: SpotlightCardProps) => {
+export default function SpotlightCard({
+  children,
+  className,
+}: SpotlightCardProps) {
   return (
     <div className={cn("relative overflow-hidden rounded-xl border", className)}>
       {children}
     </div>
-  )
+  );
 }
 
-export default SpotlightCard
 ```
 
-**Component rules :**
+**Component rules:**
 
-- ✅ TypeScript only - no `any` types, define proper interfaces
-- ✅ Use Tailwind CSS for all styling - no inline style objects unless unavoidable
-- ✅ Support dark mode - every color must have a dark variant (`dark:`)
-- ✅ Mobile first - design for 375px width, then scale up
-- ✅ Wrap Framer Motion animations in `prefers-reduced-motion` check
-- ✅ Add `"use client"` directive if using hooks or browser APIs
-- ✅ Export as default - named exports are fine for sub-components
-- ❌ No hardcoded colors like `#ffffff` - use Tailwind color classes only
-- ❌ No layout shifts during animation - only animate `transform` and `opacity`
-- ❌ No external dependencies beyond what is already in the project
+* ✅ Use TypeScript with clear interfaces/types
+* ✅ Use Tailwind CSS utility classes for styling
+* ✅ Support both light and dark themes
+* ✅ Design mobile-first and verify across desktop breakpoints
+* ✅ Include `"use client"` when using hooks or browser/DOM APIs
+* ✅ Export clearly so both previews and CLI installs work seamlessly
 
-### Step 3 - Register your component
+### Step 3 — Register in the registry
 
-Open `registry/components.ts` and add your entry following the existing pattern :
+Add your subcategory/item entry to `registry/components.ts` or `registry/primitives.ts` following the existing pattern.
 
-```ts
-{
-  id: "spotlight-card",
-  name: "Spotlight Card",
-  category: "cards",
-  subcategory: "spotlight-cards",
-  description: "A card with a mouse-tracking spotlight glow on hover.",
-  tags: ["card", "hover", "animation", "interactive"],
-  path: "components/venumity/cards/spotlight-cards/component.tsx",
+### Step 4 — Create or update the MDX documentation
+
+Create or update the matching `.mdx` file under `content/components/[category]/[subcategory].mdx` or `content/primitives/[category]/[subcategory].mdx`:
+
+```mdx
+---
+title: Your Subcategory Name
+description: Clear summary of what this collection provides.
+tags: [tag-one, tag-two]
+keywords: [keyword one, keyword two]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import SpotlightCard from "@/components/venumity/cards/spotlight-cards/spotlight-card";
+
+export default function Example() {
+  return <SpotlightCard />;
 }
+
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `className` | `string` | — | Additional Tailwind CSS classes. |
+
+#MoreComponents
 ```
 
-### Step 4 - Add a thumbnail screenshot
+### Step 5 — Add a thumbnail preview
 
-Take a **full-screen browser screenshot** of your component previewing correctly. Save it as :
+Save a preview image as `.webp`:
 
+```text
+public/thumbnails/[slug].webp
 ```
-public/thumbnails/spotlight-card.png
-```
 
-**Screenshot requirements :**
-- Resolution : **1280 × 800px** (full browser window)
-- Format : PNG
-- File name : matches your component's `id` in the registry (kebab-case)
-- Show the component in its default state — not mid-animation
-- Dark mode screenshot is a bonus but not required
+### Step 6 — Quality checklist before submitting
 
-> The first screenshot you submit is used as the default thumbnail on component cards. The maintainer (@thevinayakgore) may later replace it with a better showcase image.
-
-### Step 5 - Quality checklist before submitting
-
-Go through this before opening your PR :
-
-```
-□ Component renders correctly in light mode
-□ Component renders correctly in dark mode
-□ Component is fully responsive — tested at 375px, 768px, 1280px
-□ No TypeScript errors (run: npx tsc --noEmit)
-□ No console errors or warnings
-□ Animations respect prefers-reduced-motion
-□ Keyboard accessible (tab order works, focus rings visible)
-□ Component is registered in registry/components.ts
-□ Thumbnail screenshot added to public/thumbnails/
-□ File naming follows kebab-case convention
-```
+- [ ] Component or primitive renders cleanly in light and dark mode
+- [ ] Responsive across mobile and desktop viewports
+- [ ] No TypeScript errors (`npx tsc --noEmit`)
+- [ ] No console errors or warnings
+- [ ] Registered in `registry/` and documented in `content/`
+- [ ] Thumbnail added under `public/thumbnails/` in `.webp` format
 
 ---
 
 ## 📬 Submitting Your Pull Request
 
-### Commit your changes
+### Commit and push your changes
 
 ```bash
 git add .
 git commit -m "feat: add spotlight card component"
 git push origin feat/spotlight-card
+
 ```
 
 ### Commit message format
 
-```
+```text
 feat: add spotlight card component
 fix: resolve button hover state on mobile
-docs: improve bar chart component description
-style: fix spacing in navbar component
-refactor: simplify spinner animation logic
-a11y: add keyboard navigation to modal component
+docs: add MDX usage and props for ai chat panels
+style: refine spacing and responsive layout
+refactor: simplify animation logic
+a11y: improve keyboard navigation and focus states
+
 ```
 
 ### Open the PR on GitHub
 
 1. Go to your fork on GitHub
 2. Click **"Compare & pull request"**
-3. Fill in the PR template (title, description, screenshots)
-4. Reference the issue you are solving : `Closes #42`
-5. Click **"Create Pull Request"**
-
-### PR title format
-
-```
-feat: add [ComponentName] component
-fix: [describe the fix]
-docs: [describe the doc change]
-```
-
-### What to include in your PR description
-
-```markdown
-## What does this PR do ?
-Added a Spotlight Card component with mouse-tracking glow effect.
-
-## Screenshots
-[Before / After or just the component preview]
-
-## Checklist
-- [x] TypeScript - no errors
-- [x] Dark mode works
-- [x] Responsive - tested mobile + desktop
-- [x] Registered in registry/components.ts
-- [x] Thumbnail added
-- [x] No console errors
-
-## Related issue
-Closes #12
-```
+3. Describe what changed, include screenshots/previews, and link any related issue
+4. Click **"Create Pull Request"**
 
 ---
 
 ## 🐛 Reporting a Bug
 
 1. Search existing issues first to avoid duplicates
-2. [Open a new issue](https://github.com/thevinayakgore/ui.venumity/issues/new) with :
-   - A clear title: `Bug: Spinner flickers on Safari`
-   - Steps to reproduce
-   - Expected vs actual behaviour
-   - Screenshot or screen recording if possible
-   - Your browser and OS
+2. [Open a new issue](https://github.com/thevinayakgore/ui.venumity/issues/new) with:
+* A clear title (e.g., `Bug: Dialog preview clips on mobile`)
+* Steps to reproduce
+* Expected vs. actual behavior
+* Screenshots or screen recordings if helpful
+* Browser, OS, and Node/Next.js versions
+
+
 
 ---
 
 ## 💡 Requesting a New Component or Feature
 
 1. [Open a Discussion](https://github.com/thevinayakgore/ui.venumity/discussions)
-2. Describe the component - what it looks like, what problem it solves
-3. Link any reference (Dribbble, another library, a screenshot)
-4. Wait for a maintainer to confirm before you start building
+2. Describe the component or primitive, its use case, and any visual references
+3. Wait for feedback before starting large additions
 
 ---
 
 ## 🎨 Code Style Reference
 
-### Naming conventions
-
-| Thing | Convention | Example |
-|-------|-----------|---------|
+| Item | Convention | Example |
+| --- | --- | --- |
 | Component | `PascalCase` | `SpotlightCard` |
-| File | `kebab-case` | `spotlight-card.tsx` |
+| File / slug | `kebab-case` | `spotlight-card.tsx` |
 | Variable / function | `camelCase` | `handleMouseMove` |
 | Constant | `UPPER_SNAKE_CASE` | `DEFAULT_DURATION` |
-| CSS class | Tailwind only | `bg-zinc-900 dark:bg-white` |
-
-### File structure inside a component
-
-```tsx
-// 1. "use client" directive (if needed)
-// 2. Imports (React, then external libs, then internal)
-// 3. Types / interfaces
-// 4. Constants (if any)
-// 5. Main component function
-// 6. Sub-components (if any)
-// 7. Default export
-```
+| Styling | Tailwind CSS classes | `bg-background text-foreground` |
 
 ---
 
 ## 🆘 Need Help ?
 
-Stuck on something ? Here is where to ask :
-
 | Channel | Use it for |
-|---------|-----------|
+| --- | --- |
 | [GitHub Discussions](https://github.com/thevinayakgore/ui.venumity/discussions) | Questions, ideas, general chat |
-| [GitHub Issues](https://github.com/thevinayakgore/ui.venumity/issues) | Bug reports, specific problems |
-| PR comments | Questions about your specific contribution |
-| Email : thevinayakgore@gmail.com | Anything else |
-
-We review all PRs and respond to issues. You will not be ignored. 🙌
+| [GitHub Issues](https://github.com/thevinayakgore/ui.venumity/issues) | Bug reports and tracked tasks |
+| PR comments | Questions about a specific pull request |
+| Email: `thevinayakgore@gmail.com` | Direct inquiries |
 
 ---
 
-<br/>
-
-<div align="center">
-
 **Thanks for contributing to Venumity UI ⚡**
 
-Every PR, issue, and suggestion - no matter how small - makes this library better for everyone.
+Every PR, issue, and suggestion makes this library better for everyone.
 
-**[Back to README →](./README.md)**
-
-</div>
+**[Back to README →](https://www.google.com/search?q=./README.md)**

@@ -1,0 +1,53 @@
+---
+title: Context Menu
+description: Context menu primitives for right-click actions, grouped commands, nested menus, and file-management workflows.
+tags: [context menu, right click, menu, actions, overlay]
+keywords: [react context menu, tailwind context menu, nested context menu, file context menu, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import {
+  ContextMenu,
+  ContextMenuTrigger,
+  ContextMenuContent,
+  ContextMenuItem,
+} from "@/components/venumity/context-menu";
+
+export default function ExampleContextMenu() {
+  return (
+    <ContextMenu>
+      <ContextMenuTrigger>Right click here</ContextMenuTrigger>
+      <ContextMenuContent>
+        <ContextMenuItem>Copy</ContextMenuItem>
+        <ContextMenuItem>Delete</ContextMenuItem>
+      </ContextMenuContent>
+    </ContextMenu>
+  );
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `onOpenChange` | `(open: boolean) => void` | — | Called when the root menu opens or closes. |
+| `asChild` | `boolean` | `false` | Uses the trigger’s child element as its root. |
+| `align` | `"start" \| "center" \| "end"` | Content: inherited; SubContent: `"start"` | Sets popup alignment. |
+| `side` | `"top" \| "right" \| "bottom" \| "left"` | Content: inherited; SubContent: `"right"` | Sets the preferred popup side. |
+| `sideOffset` | `number` | Content: `4`; SubContent: `2` | Sets the popup offset in pixels. |
+| `collisionPadding` | `number` | `12` | Sets popup collision padding in pixels. |
+| `container` | `React.ComponentProps<typeof BaseContextMenu.Portal>["container"]` | — | Sets the portal container for popup content. |
+| `inset` | `boolean` | — | Adds left padding to items, labels, and submenu triggers. |
+| `destructive` | `boolean` | — | Applies destructive styling to `ContextMenuItem`. |
+| `className` | `string` | — | Adds CSS classes to supported components. |
+| `children` | `React.ReactNode` | — | Content rendered inside supported components. |
+
+#MoreComponents

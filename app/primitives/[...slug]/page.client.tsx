@@ -1,13 +1,15 @@
 // app/primitives/[...slug]/page.client.tsx
 "use client";
 import { Badge } from "@/components/ui/badge";
+import type { PrimitiveMdxMeta } from "./page";
 import { toKebabCase } from "@/utils/slug-kebab";
-import NoComponent from "@/app/no-component/page";
 import Usage from "@/components/site/content/usage";
 import { useMemo, useEffect, useState } from "react";
+import type { PropDefinition } from "@/types";
 import Overview from "@/components/site/content/overview";
 import PropsTable from "@/components/site/content/props-table";
 import Installation from "@/components/site/content/installation";
+import { MarkdownRenderer } from "@/components/site/common/markdown";
 import type {
   PrimitiveItem,
   PrimitiveCategory,
@@ -22,6 +24,12 @@ import {
 interface Props {
   category: PrimitiveCategory;
   subcategory: PrimitiveSubcategory;
+  mdxMeta?: PrimitiveMdxMeta;
+  mdxBody?: string | null;
+  usageCode?: string | null;
+  propsData?: PropDefinition[];
+  initialDemoCode?: string;
+  initialSources?: Record<string, string>;
 }
 
 interface SourceResponse {
@@ -29,6 +37,15 @@ interface SourceResponse {
   name?: string;
   path?: string;
 }
+
+type MdxSegment =
+  | { type: "markdown"; content: string }
+  | { type: "overview" }
+  | { type: "installations" }
+  | { type: "usage" }
+  | { type: "examples" }
+  | { type: "props" }
+  | { type: "more-components" };
 
 /* -------------------------------------------------------------------------- */
 /*                                  Hooks                                      */
@@ -45,15 +62,21 @@ function readETagFromSession(key: string): string | null {
   }
 }
 
-function useVariantSource(item: PrimitiveItem | null) {
-  const [code, setCode] = useState("");
-  const [loaded, setLoaded] = useState(false);
+function useVariantSource(item: PrimitiveItem | null, initialCode = "") {
+  const [code, setCode] = useState(initialCode);
 
   useEffect(() => {
-    if (!item) {
-      const id = setTimeout(() => setLoaded(true), 0);
-      return () => clearTimeout(id);
-    }
+    if (!initialCode) return;
+    const timer = setTimeout(() => {
+      setCode(initialCode);
+    }, 0);
+    return () => {
+      clearTimeout(timer);
+    };
+  }, [initialCode]);
+
+  useEffect(() => {
+    if (!item) return;
 
     let cancelled = false;
     const timer = window.setTimeout(async () => {
@@ -74,12 +97,11 @@ function useVariantSource(item: PrimitiveItem | null) {
 
       if (cancelled) return;
 
-      if (fresh) setCode(fresh.code || "");
+      if (fresh?.code) setCode(fresh.code);
       else {
         const hit = getCached<SourceResponse>(key, etag || "");
-        if (hit) setCode(hit.code || "");
+        if (hit?.code) setCode(hit.code);
       }
-      setLoaded(true);
     }, 0);
 
     return () => {
@@ -88,21 +110,28 @@ function useVariantSource(item: PrimitiveItem | null) {
     };
   }, [item]);
 
-  return { code, loaded };
+  return { code };
 }
 
 function useDemoSource(
   categorySlug: string | null,
   subcategorySlug: string | null,
+  initialCode = "",
 ) {
-  const [code, setCode] = useState("");
-  const [loaded, setLoaded] = useState(false);
+  const [code, setCode] = useState(initialCode);
 
   useEffect(() => {
-    if (!categorySlug || !subcategorySlug) {
-      const id = setTimeout(() => setLoaded(true), 0);
-      return () => clearTimeout(id);
-    }
+    if (!initialCode) return;
+    const timer = setTimeout(() => {
+      setCode(initialCode);
+    }, 0);
+    return () => {
+      clearTimeout(timer);
+    };
+  }, [initialCode]);
+
+  useEffect(() => {
+    if (!categorySlug || !subcategorySlug) return;
 
     let cancelled = false;
     const timer = window.setTimeout(async () => {
@@ -130,12 +159,11 @@ function useDemoSource(
 
       if (cancelled) return;
 
-      if (fresh) setCode(fresh.code || "");
+      if (fresh?.code) setCode(fresh.code);
       else {
         const hit = getCached<SourceResponse>(key, etag || "");
-        if (hit) setCode(hit.code || "");
+        if (hit?.code) setCode(hit.code);
       }
-      setLoaded(true);
     }, 0);
 
     return () => {
@@ -144,7 +172,59 @@ function useDemoSource(
     };
   }, [categorySlug, subcategorySlug]);
 
-  return { code, loaded };
+  return { code };
+}
+
+/* -------------------------------------------------------------------------- */
+/*                                MDX Parser                                  */
+/* -------------------------------------------------------------------------- */
+
+function parseMdxSegments(
+  body: string,
+  hasUsageCode: boolean,
+  hasPropsData: boolean,
+): MdxSegment[] {
+  const markerRegex =
+    /^\s*#(Overview|Installations?|Usage|Examples|Props|MoreComponents|MoreExamples)\s*$/gim;
+
+  const segments: MdxSegment[] = [];
+  let lastIndex = 0;
+  let match: RegExpExecArray | null;
+
+  while ((match = markerRegex.exec(body)) !== null) {
+    const before = body.slice(lastIndex, match.index).trim();
+    if (before) {
+      segments.push({ type: "markdown", content: before });
+    }
+
+    const token = match[1].toLowerCase();
+    if (token === "overview") {
+      segments.push({ type: "overview" });
+    } else if (token === "installation" || token === "installations") {
+      segments.push({ type: "installations" });
+    } else if (token === "usage") {
+      if (hasUsageCode) {
+        segments.push({ type: "usage" });
+      }
+    } else if (token === "examples") {
+      segments.push({ type: "examples" });
+    } else if (token === "props") {
+      if (hasPropsData) {
+        segments.push({ type: "props" });
+      }
+    } else if (token === "morecomponents" || token === "moreexamples") {
+      segments.push({ type: "more-components" });
+    }
+
+    lastIndex = match.index + match[0].length;
+  }
+
+  const tail = body.slice(lastIndex).trim();
+  if (tail) {
+    segments.push({ type: "markdown", content: tail });
+  }
+
+  return segments;
 }
 
 /* -------------------------------------------------------------------------- */
@@ -155,12 +235,14 @@ function ExampleBlock({
   item,
   category,
   subcategory,
+  initialCode = "",
 }: {
   item: PrimitiveItem;
   category: PrimitiveCategory;
   subcategory: PrimitiveSubcategory;
+  initialCode?: string;
 }) {
-  const { code } = useVariantSource(item);
+  const { code } = useVariantSource(item, initialCode);
 
   return (
     <div id={item.slug} className="scroll-mt-24 flex flex-col gap-4 w-full">
@@ -188,10 +270,12 @@ function MoreExampleBlock({
   fileName,
   category,
   subcategory,
+  initialCode = "",
 }: {
   fileName: string;
   category: PrimitiveCategory;
   subcategory: PrimitiveSubcategory;
+  initialCode?: string;
 }) {
   const slug = toKebabCase(fileName);
   const fakeItem: PrimitiveItem = useMemo(
@@ -209,7 +293,7 @@ function MoreExampleBlock({
     [fileName, slug, category.slug, subcategory.slug],
   );
 
-  const { code } = useVariantSource(fakeItem);
+  const { code } = useVariantSource(fakeItem, initialCode);
 
   return (
     <div id={slug} className="scroll-mt-24 flex flex-col gap-4 w-full">
@@ -236,47 +320,67 @@ function MoreExampleBlock({
 /*                                  Page                                       */
 /* -------------------------------------------------------------------------- */
 
-export default function PageClient({ category, subcategory }: Props) {
+export default function PageClient({
+  category,
+  subcategory,
+  mdxMeta,
+  mdxBody,
+  usageCode,
+  propsData = [],
+  initialDemoCode = "",
+  initialSources = {},
+}: Props) {
   const primaryItem = subcategory.items[0];
-  const demo = useDemoSource(category.slug, subcategory.slug);
-  const firstItemSource = useVariantSource(primaryItem ?? null);
+  const demo = useDemoSource(category.slug, subcategory.slug, initialDemoCode);
+
+  const primaryItemFiles = useMemo(() => {
+    if (!primaryItem) return undefined;
+    const content = initialSources[primaryItem.slug];
+    if (!content) return undefined;
+    return [{ path: `${primaryItem.slug}.tsx`, content }];
+  }, [primaryItem, initialSources]);
 
   const examples = useMemo(() => subcategory.items, [subcategory.items]);
-  const showProps = !!subcategory.props && subcategory.props.length > 0;
   const moreExamples = subcategory.moreExamples ?? [];
 
-  const ready = demo.loaded && firstItemSource.loaded;
+  const pageTitle = mdxMeta?.title || subcategory.name;
+  const pageDescription = mdxMeta?.description || subcategory.description;
+  const pageTags = mdxMeta?.tags || subcategory.tags || [];
 
-  if (!ready) {
-    return (
-      <section className="flex min-h-80 items-center justify-center w-full">
-        <div className="flex flex-col items-center gap-3">
-          <div className="size-10 animate-spin rounded-full border-3 border-primary border-t-transparent" />
-          <span className="text-sm text-muted-foreground">Loading…</span>
-        </div>
-      </section>
-    );
-  }
-
-  const hasCode = Boolean(demo.code || firstItemSource.code);
-  if (!hasCode) return <NoComponent />;
+  const segments = useMemo<MdxSegment[]>(() => {
+    if (mdxBody && mdxBody.trim().length > 0) {
+      return parseMdxSegments(
+        mdxBody,
+        Boolean(usageCode),
+        propsData.length > 0,
+      );
+    }
+    return [
+      { type: "overview" },
+      { type: "installations" },
+      ...(usageCode ? [{ type: "usage" as const }] : []),
+      { type: "examples" },
+      ...(propsData.length > 0 ? [{ type: "props" as const }] : []),
+      { type: "more-components" },
+    ];
+  }, [mdxBody, usageCode, propsData.length]);
 
   return (
     <section className="tracking-wide pb-3 sm:pb-5 md:pb-10 w-full">
       <header className="mb-5 md:px-3 w-full">
         <h1 className="text-3xl md:text-4xl font-semibold tracking-tight leading-none">
-          {subcategory.name}
+          {pageTitle}
         </h1>
 
-        {subcategory.description && (
+        {pageDescription && (
           <p className="text-sm md:text-base text-muted-foreground mt-3 max-w-3xl">
-            {subcategory.description}
+            {pageDescription}
           </p>
         )}
 
-        {subcategory.tags && subcategory.tags.length > 0 && (
+        {pageTags.length > 0 && (
           <div className="flex flex-wrap gap-2 mt-4">
-            {subcategory.tags.map((tag) => (
+            {pageTags.map((tag) => (
               <Badge
                 key={tag}
                 variant="outline"
@@ -289,99 +393,157 @@ export default function PageClient({ category, subcategory }: Props) {
         )}
       </header>
 
-      {primaryItem && demo.code && (
-        <section className="mb-5 md:mb-10 w-full">
-          <Overview
-            code={demo.code}
-            source="primitives"
-            previewComponentName="demo"
-            componentName={category.slug}
-            subcategory={subcategory.slug}
-            itemName={primaryItem.itemName}
-            component={primaryItem.itemName}
-            githubUsername={primaryItem.githubUsername}
-            slugPath={`${category.slug}/${subcategory.slug}/${primaryItem.slug}`}
-          />
-        </section>
-      )}
+      {segments.map((segment, index) => {
+        if (segment.type === "markdown") {
+          return (
+            <section
+              key={`md-${index}`}
+              className="mb-5 md:mb-10 md:px-3 w-full"
+            >
+              <MarkdownRenderer content={segment.content} showHeader={false} />
+            </section>
+          );
+        }
 
-      {primaryItem && demo.code && (
-        <section className="mb-5 md:mb-10 w-full">
-          <Installation
-            subcategorySlug={subcategory.slug}
-            filePath={primaryItem.filePath}
-            registry="primitives"
-          />
-        </section>
-      )}
-
-      {subcategory.usage && (
-        <section className="mb-5 md:mb-10 w-full">
-          <Usage code={subcategory.usage} subcategorySlug={subcategory.slug} />
-        </section>
-      )}
-
-      {examples.length > 0 && firstItemSource.code && (
-        <section className="mb-5 md:mb-10 flex flex-col gap-5 w-full">
-          <header className="md:px-3">
-            <h2 className="text-2xl md:text-3xl font-semibold tracking-tight">
-              Examples
-            </h2>
-            <p className="text-sm md:text-base text-muted-foreground mt-1">
-              All {subcategory.name.toLowerCase()} variants from this
-              collection.
-            </p>
-          </header>
-          <div className="flex flex-col gap-5 md:gap-10 w-full">
-            {examples.map((ex) => (
-              <ExampleBlock
-                key={ex.slug}
-                item={ex}
-                category={category}
-                subcategory={subcategory}
+        if (segment.type === "overview" && primaryItem) {
+          return (
+            <section key={`overview-${index}`} className="mb-5 md:mb-10 w-full">
+              <Overview
+                code={demo.code}
+                source="primitives"
+                previewComponentName="demo"
+                componentName={category.slug}
+                subcategory={subcategory.slug}
+                itemName={primaryItem.itemName}
+                component={primaryItem.itemName}
+                githubUsername={primaryItem.githubUsername}
+                slugPath={`${category.slug}/${subcategory.slug}/${primaryItem.slug}`}
               />
-            ))}
-          </div>
-        </section>
-      )}
+            </section>
+          );
+        }
 
-      {showProps && hasCode && (
-        <section className="flex flex-col gap-5 w-full">
-          <header className="md:px-3">
-            <h2 className="text-2xl md:text-3xl font-semibold tracking-tight">
-              Props
-            </h2>
-            <p className="text-sm md:text-base text-muted-foreground mt-1">
-              All available props across every {subcategory.name.toLowerCase()}{" "}
-              variant.
-            </p>
-          </header>
-          <PropsTable props={subcategory.props || []} />
-        </section>
-      )}
-
-      {moreExamples.length > 0 && hasCode && (
-        <section className="my-5 md:my-10 flex flex-col gap-5 w-full">
-          <header className="md:px-3">
-            <h2 className="text-2xl md:text-3xl font-semibold tracking-tight">
-              More Examples
-            </h2>
-            <p className="text-sm md:text-base text-muted-foreground mt-1">
-              Additional more useful examples.
-            </p>
-          </header>
-          <div className="flex flex-col gap-5 md:gap-10 w-full">
-            {moreExamples.map((f) => (
-              <MoreExampleBlock
-                key={f}
-                fileName={f}
-                category={category}
-                subcategory={subcategory}
+        if (segment.type === "installations" && primaryItem) {
+          return (
+            <section key={`install-${index}`} className="mb-5 md:mb-10 w-full">
+              <Installation
+                subcategorySlug={subcategory.slug}
+                filePath={primaryItem.filePath}
+                registry="primitives"
+                itemFiles={primaryItemFiles}
               />
-            ))}
-          </div>
-        </section>
-      )}
+            </section>
+          );
+        }
+
+        if (segment.type === "usage" && usageCode) {
+          return (
+            <section key={`usage-${index}`} className="mb-5 md:mb-10 w-full">
+              <Usage
+                code={usageCode}
+                categorySlug={category.slug}
+                subcategorySlug={subcategory.slug}
+              />
+            </section>
+          );
+        }
+
+        if (segment.type === "examples" && examples.length > 0) {
+          return (
+            <section
+              key={`examples-${index}`}
+              className="mb-5 md:mb-10 flex flex-col gap-5 w-full"
+            >
+              <header className="md:px-3">
+                <h2 className="text-2xl md:text-3xl font-semibold tracking-tight">
+                  Examples
+                </h2>
+                <p className="text-sm md:text-base text-muted-foreground mt-1">
+                  All {pageTitle.toLowerCase()} variants from this collection.
+                </p>
+              </header>
+              <div className="flex flex-col gap-5 md:gap-10 w-full">
+                {examples.map((ex) => (
+                  <ExampleBlock
+                    key={ex.slug}
+                    item={ex}
+                    category={category}
+                    subcategory={subcategory}
+                    initialCode={initialSources[ex.slug] || ""}
+                  />
+                ))}
+              </div>
+            </section>
+          );
+        }
+
+        if (segment.type === "props" && propsData.length > 0) {
+          return (
+            <section
+              key={`props-${index}`}
+              className="mb-5 md:mb-10 flex flex-col gap-5 w-full"
+            >
+              <header className="md:px-3">
+                <h2 className="text-2xl md:text-3xl font-semibold tracking-tight">
+                  Props
+                </h2>
+                <p className="flex items-center gap-1.5 mt-1 text-sm text-foreground/50 md:text-base">
+                  All available props across every{" "}
+                  <span className="px-1.5 pb-0.5 bg-foreground/10 text-foreground font-medium rounded-sm">
+                    {pageTitle}
+                  </span>{" "}
+                  variant.
+                </p>
+              </header>
+              <PropsTable props={propsData} />
+            </section>
+          );
+        }
+
+        if (segment.type === "more-components") {
+          return (
+            <section
+              key={`more-${index}`}
+              className="my-5 md:my-10 flex flex-col gap-5 w-full"
+            >
+              <header className="md:px-3">
+                <h2 className="text-2xl md:text-3xl font-semibold tracking-tight">
+                  More Components
+                </h2>
+                <p className="flex items-center gap-1.5 mt-1 text-sm text-foreground/50 md:text-base">
+                  Additional useful{" "}
+                  <span className="px-1.5 pb-0.5 bg-foreground/10 text-foreground font-medium rounded-sm">
+                    {pageTitle}
+                  </span>{" "}
+                  examples.
+                </p>
+              </header>
+              {moreExamples.length > 0 ? (
+                <div className="flex flex-col gap-5 md:gap-10 w-full">
+                  {moreExamples.map((f) => {
+                    const slug = toKebabCase(f);
+                    return (
+                      <MoreExampleBlock
+                        key={f}
+                        fileName={f}
+                        category={category}
+                        subcategory={subcategory}
+                        initialCode={initialSources[slug] || ""}
+                      />
+                    );
+                  })}
+                </div>
+              ) : (
+                <p className="md:px-3 text-sm text-muted-foreground">
+                  No additional examples yet.
+                </p>
+              )}
+            </section>
+          );
+        }
+
+        return null;
+      })}
     </section>
   );
 }

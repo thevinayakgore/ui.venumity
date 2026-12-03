@@ -1,0 +1,49 @@
+---
+title: Command
+description: Command palette primitives for search, grouped actions, slide interactions, and animated dialog-based command menus.
+tags: [command, command palette, search, actions, dialog]
+keywords: [react command palette, cmdk, command menu, animated command, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import {
+  CommandDialog,
+  CommandInput,
+  CommandList,
+  CommandItem,
+} from "@/components/venumity/command";
+
+export default function ExampleCommand() {
+  return (
+    <CommandDialog open={open} onOpenChange={setOpen}>
+      <CommandInput placeholder="Search components..." />
+      <CommandList>
+        <CommandItem>Button</CommandItem>
+        <CommandItem>Card</CommandItem>
+      </CommandList>
+    </CommandDialog>
+  );
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `size` | `"sm" \| "default" \| "lg" \| null` | `"default"` | Sets command size, input height, and list height. |
+| `variant` | `"default" \| "ghost" \| null` | `"default"` | Sets the command appearance. |
+| `animation` | `"none" \| "scale" \| "slide" \| "elastic"` | `"scale"` | Sets the root animation preset. |
+| `side` | `"top" \| "bottom" \| "left" \| "right"` | `"top"` | Sets slide direction, not positioning. |
+| `animateItems` | `boolean` | `true` | Enables staggered item animations. |
+| `animate` | `boolean` | `true` | Enables one `CommandItem` animation when `animateItems` is `true`. |
+| `motionOverrides` | `CommandProps["motionOverrides"]` | — | Overrides root motion settings. `Command` only. |
+| `className` | `string` | — | Adds CSS classes to the component. |
+| `children` | `React.ReactNode` | — | Component content. Required for `CommandDialog`. |

@@ -1,0 +1,51 @@
+---
+title: Button
+description: Interactive button primitives with motion-driven behaviors, icon motion presets, shimmer sweep, and multi-layer pointer ripples.
+tags: [button, action, click, motion, ripple, shimmer]
+keywords: [react button, tailwind button, motion button, ripple button, shimmer button, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import { ArrowRight } from "lucide-react";
+import { Button } from "@/components/venumity/button";
+
+export default function ExampleButton() {
+  return (
+    <Button
+      size="lg"
+      shimmer
+      animation="scale"
+      rightIcon={<ArrowRight/>}
+      iconMotion="right"
+    >
+      Get Started
+    </Button>
+  );
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `animation` | `"default" \| "shiny" \| "pulse" \| "gradient" \| "magnetic" \| "ripple"` | `"default"` | Visual and interaction preset applied to the button. The `magnetic` preset enables hover-follow and drag behavior. |
+| `size` | `"xs" \| "sm" \| "default" \| "lg" \| "icon" \| "icon-sm" \| "icon-lg"` | `"default"` | Controls the button height, padding, icon sizing, and text size. |
+| `asChild` | `boolean` | `false` | Merges button props and styles into its direct child through Radix Slot. Use this when rendering the button as a link. |
+| `strength` | `number` | `0.8` | Magnetic pull multiplier. Higher values move the button farther toward the cursor. Used only when `animation` is `magnetic`. |
+| `maxDistance` | `number` | `100` | Maximum magnetic movement in pixels from its original position. Used only when `animation` is `magnetic`. |
+| `children` | `React.ReactNode` | — | Button content, such as text, icons, or a combination of both. |
+| `className` | `string` | — | Additional Tailwind CSS classes. For gradient buttons, use `from-*`, `via-*`, and `to-*` classes to override the default gradient colors. |
+| `onClick` | `(event: React.MouseEvent<HTMLButtonElement>) => void` | — | Runs when the button is clicked. Ripple waves are also created automatically when `animation` is `ripple`. |
+| `disabled` | `boolean` | `false` | Disables interaction and applies the disabled button styles. |
+| `type` | `"button" \| "submit" \| "reset"` | `"button"` | Native HTML button type. Use `submit` when this button submits a form. |
+| `style` | `React.CSSProperties` | — | Inline styles passed to the underlying button element. |
+
+#MoreComponents

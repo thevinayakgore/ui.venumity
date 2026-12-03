@@ -8,8 +8,9 @@ import { COMPONENTS } from "@/registry/components";
 import { formatCount } from "@/utils/format-count";
 import { Flame, Loader2, Terminal } from "lucide-react";
 import type { ComponentSubcategory } from "@/types/components";
-import { useEffect, useState, useRef, useCallback } from "react";
+import { useEffect, useState, useRef, useCallback, useMemo } from "react";
 import BadgeTextAnimate from "@/components/ui/badge-text-animate";
+import type { MdxCardOverride } from "@/registry/mdx-descriptions.server";
 
 const LEFT_WORDS = [
   "Tech",
@@ -52,7 +53,9 @@ export interface CategoryCardProps {
   onClick: (path: string) => void;
 }
 
-export function getCategoryCards(): CategoryCard[] {
+export function getCategoryCards(
+  mdxOverrides: Record<string, MdxCardOverride> = {},
+): CategoryCard[] {
   const cards: CategoryCard[] = [];
 
   COMPONENTS.forEach((category) => {
@@ -61,11 +64,13 @@ export function getCategoryCards(): CategoryCard[] {
       if (itemCount === 0) return;
 
       const path = `/${category.slug}/${subcategory.slug}`;
+      const override = mdxOverrides[`${category.slug}/${subcategory.slug}`];
+      const title = override?.title?.trim() || subcategory.name;
       const description =
-        subcategory.description ||
-        `${itemCount} component${itemCount !== 1 ? "s" : ""} for ${subcategory.name.toLowerCase()}`;
+        override?.description?.trim() ||
+        subcategory.description?.trim() ||
+        `${itemCount} component${itemCount !== 1 ? "s" : ""} for ${title.toLowerCase()}`;
 
-      // Build candidates based on exact names
       const candidates = [
         subcategory.thumbnail
           ? `/thumbnails/${subcategory.thumbnail}.webp`
@@ -82,13 +87,13 @@ export function getCategoryCards(): CategoryCard[] {
 
       cards.push({
         id: `${category.slug}-${subcategory.slug}`,
-        title: subcategory.name,
+        title,
         path,
         itemCount,
         description,
         thumbnailCandidates: candidates,
         type: "subcategory",
-        tags: subcategory.tags || [],
+        tags: override?.tags || subcategory.tags || [],
         parentCategory: category.name,
       });
     });
@@ -100,63 +105,54 @@ export function getCategoryCards(): CategoryCard[] {
 }
 
 export function CategoryCard({ card, onClick }: CategoryCardProps) {
-  // 1. Fetch the list of existing thumbnails ONLY ONCE on mount
   const [availableThumbs, setAvailableThumbs] = useState<Set<string> | null>(
     null,
   );
-  const [finalThumbnail, setFinalThumbnail] = useState<string | null>(null);
   const [imgError, setImgError] = useState(false);
 
   useEffect(() => {
-    async function load() {
-      try {
-        // This endpoint is heavily cached (revalidate = 3600)
-        const res = await fetch("/api/thumbnails");
-        if (res.ok) {
-          const data = await res.json();
-          // data.names is an array of just the filenames (e.g., "button", "accordion")
+    let active = true;
+    fetch("/api/thumbnails")
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (active && Array.isArray(data?.names)) {
           setAvailableThumbs(new Set(data.names));
         }
-      } catch (e) {
-        console.error(e);
-      }
-    }
-    load();
+      })
+      .catch((e) => console.error(e));
+    return () => {
+      active = false;
+    };
   }, []);
 
-  // 2. Determine the correct thumbnail instantly without making extra network requests
-  useEffect(() => {
-    if (!availableThumbs) return;
-    const timeoutId = setTimeout(() => {
-      const found = card.thumbnailCandidates.find((candidate) => {
+  const finalThumbnail = useMemo(() => {
+    if (!availableThumbs) return null;
+    return (
+      card.thumbnailCandidates.find((candidate) => {
         const name = candidate.replace("/thumbnails/", "").replace(".webp", "");
         return availableThumbs.has(name);
-      });
-      setFinalThumbnail(found || null);
-    }, 500);
-    return () => clearTimeout(timeoutId);
+      }) || null
+    );
   }, [availableThumbs, card.thumbnailCandidates]);
 
   const showFallback = !finalThumbnail || imgError;
 
   return (
     <button
+      type="button"
       onClick={() => onClick(card.path)}
       className="relative w-full h-fit cursor-pointer overflow-hidden rounded-4xl border-2 text-start transition-all group p-0.5 hover:border-primary"
     >
       <div className="relative flex h-full w-full flex-col overflow-hidden rounded-3xl bg-accent p-1 transition-all duration-500 dark:bg-card">
         <div className="relative aspect-square border max-h-70 w-full overflow-hidden rounded-[1.3rem] transition-all duration-500">
-          {/* Show Image only if we found a match AND the list is loaded */}
-          {!showFallback && availableThumbs ? (
+          {!showFallback && finalThumbnail ? (
             <Image
-              key={finalThumbnail!}
-              src={finalThumbnail!}
+              key={finalThumbnail}
+              src={finalThumbnail}
               alt={card.title}
-              width={5000}
-              height={5000}
-              priority
+              width={600}
+              height={600}
               unoptimized
-              loading="eager"
               onError={() => setImgError(true)}
               className="h-full w-full object-cover transition-all duration-500 group-hover:scale-110"
             />
@@ -164,7 +160,6 @@ export function CategoryCard({ card, onClick }: CategoryCardProps) {
             <div className="h-full w-full bg-background" />
           )}
 
-          {/* Letter-avatar fallback overlay */}
           <div
             className={`absolute inset-0 flex items-center justify-center transition-all duration-500 group-hover:scale-120 ${
               showFallback ? "opacity-100" : "pointer-events-none opacity-0"
@@ -180,9 +175,9 @@ export function CategoryCard({ card, onClick }: CategoryCardProps) {
         </div>
 
         <div className="p-4 pt-5">
-          <div className="flex items-start justify-between font-medium">
+          <div className="flex items-start justify-between gap-2 font-medium">
             <h2 className="truncate whitespace-nowrap text-xl">{card.title}</h2>
-            <span className="rounded bg-primary/10 px-2 py-1 text-xs text-primary/80">
+            <span className="shrink-0 rounded bg-primary/10 px-2 py-1 text-xs text-primary/80">
               {card.itemCount > 0 && card.itemCount <= 9 && "0"}
               {card.itemCount}
             </span>
@@ -224,22 +219,35 @@ export function CategoryCard({ card, onClick }: CategoryCardProps) {
   );
 }
 
-// ========================================================
-// ==================== MAIN COMPONENT ====================
-// ========================================================
-export default function Components() {
+export default function Components({
+  mdxOverrides = {},
+}: {
+  mdxOverrides?: Record<string, MdxCardOverride>;
+}) {
   const router = useRouter();
-  const [allCards, setAllCards] = useState<CategoryCard[]>([]);
-  const [displayedCards, setDisplayedCards] = useState<CategoryCard[]>([]);
-  const [page, setPage] = useState(0);
-  const [hasMore, setHasMore] = useState(true);
-  const [initialLoading, setInitialLoading] = useState(true);
+  const initialCards = useMemo(
+    () => getCategoryCards(mdxOverrides),
+    [mdxOverrides],
+  );
+  const [displayedCards, setDisplayedCards] = useState<CategoryCard[]>(() =>
+    initialCards.slice(0, PAGE_SIZE),
+  );
+  const [page, setPage] = useState(1);
+  const [hasMore, setHasMore] = useState(() => initialCards.length > PAGE_SIZE);
   const [loadingMore, setLoadingMore] = useState(false);
   const [downloads, setDownloads] = useState<number | null>(null);
   const [downloadsLoading, setDownloadsLoading] = useState(true);
   const loaderRef = useRef<HTMLDivElement>(null);
 
-  // Fetch npm downloads
+  useEffect(() => {
+    const timeout = setTimeout(() => {
+      setDisplayedCards(initialCards.slice(0, PAGE_SIZE));
+      setPage(1);
+      setHasMore(initialCards.length > PAGE_SIZE);
+    }, 0);
+    return () => clearTimeout(timeout);
+  }, [initialCards]);
+
   useEffect(() => {
     async function fetchDownloads() {
       try {
@@ -259,46 +267,25 @@ export default function Components() {
     fetchDownloads();
   }, []);
 
-  // Build the full list once on mount
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      try {
-        const cards = getCategoryCards();
-        setAllCards(cards);
-        setDisplayedCards(cards.slice(0, PAGE_SIZE));
-        setPage(1);
-        setHasMore(cards.length > PAGE_SIZE);
-      } catch (error) {
-        console.error("Error loading components:", error);
-      } finally {
-        setInitialLoading(false);
-      }
-    }, 1200);
-
-    return () => clearTimeout(timer);
-  }, []);
-
   const loadMore = useCallback(() => {
     if (loadingMore || !hasMore) return;
     setLoadingMore(true);
 
-    setTimeout(() => {
-      const nextPage = page + 1;
-      const start = page * PAGE_SIZE;
-      const end = nextPage * PAGE_SIZE;
-      const nextBatch = allCards.slice(start, end);
+    const nextPage = page + 1;
+    const start = page * PAGE_SIZE;
+    const end = nextPage * PAGE_SIZE;
+    const nextBatch = initialCards.slice(start, end);
 
-      if (nextBatch.length > 0) {
-        setDisplayedCards((prev) => [...prev, ...nextBatch]);
-        setPage(nextPage);
-        setHasMore(end < allCards.length);
-      } else {
-        setHasMore(false);
-      }
+    if (nextBatch.length > 0) {
+      setDisplayedCards((prev) => [...prev, ...nextBatch]);
+      setPage(nextPage);
+      setHasMore(end < initialCards.length);
+    } else {
+      setHasMore(false);
+    }
 
-      setLoadingMore(false);
-    }, 600);
-  }, [page, hasMore, loadingMore, allCards]);
+    setLoadingMore(false);
+  }, [page, hasMore, loadingMore, initialCards]);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -374,30 +361,7 @@ export default function Components() {
         </p>
       </header>
 
-      {initialLoading && (
-        <section className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-3 w-full">
-          {Array.from({ length: 6 }).map((_, index) => (
-            <div
-              key={index}
-              className="p-3 bg-foreground/3 border border-foreground/5 rounded-[1.2rem] overflow-hidden w-full h-fit animate-pulse"
-            >
-              <div className="space-y-2 rounded-[1.2rem] w-full h-full">
-                <div className="aspect-video w-full bg-foreground/5 rounded-xl"></div>
-                <div className="px-3 py-4 space-y-3">
-                  <div className="flex justify-between items-start">
-                    <div className="h-5 w-1/2 bg-foreground/5 rounded"></div>
-                    <div className="h-6 w-8 bg-foreground/5 rounded"></div>
-                  </div>
-                  <div className="h-4 w-full bg-foreground/5 rounded"></div>
-                  <div className="h-4 w-3/4 bg-foreground/5 rounded"></div>
-                </div>
-              </div>
-            </div>
-          ))}
-        </section>
-      )}
-
-      {!initialLoading && displayedCards.length > 0 && (
+      {displayedCards.length > 0 && (
         <>
           <section className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-3 w-full">
             {displayedCards.map((card) => (
@@ -430,7 +394,7 @@ export default function Components() {
         </>
       )}
 
-      {!initialLoading && displayedCards.length === 0 && (
+      {displayedCards.length === 0 && (
         <div className="flex flex-col items-center justify-center py-16 text-center">
           <div className="size-20 rounded-full bg-foreground/5 flex items-center justify-center mb-4">
             <Flame className="size-10 text-muted-foreground" />

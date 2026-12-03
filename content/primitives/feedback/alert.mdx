@@ -1,0 +1,40 @@
+---
+title: Alert
+description: Alert primitives for informational, destructive, tonal, actionable, and animated user feedback.
+tags: [alert, feedback, notification, warning, message]
+keywords: [react alert, tailwind alert, destructive alert, action alert, animated alert, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import { Alert, AlertTitle, AlertDescription } from "@/components/venumity/alert";
+
+export default function ExampleAlert() {
+  return (
+    <Alert variant="destructive">
+      <AlertTitle>Payment failed</AlertTitle>
+      <AlertDescription>
+        Please check your payment method and try again.
+      </AlertDescription>
+    </Alert>
+  );
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `variant` | `"default" \| "destructive" \| "success" \| "warning" \| "info" \| null` | `"default"` | Sets the alert color tone. |
+| `animation` | `"none" \| "fade" \| "scale" \| "slide" \| "bounce" \| "flip" \| "blur" \| "elastic"` | `"fade"` | Sets the animation preset. |
+| `side` | `"top" \| "bottom" \| "left" \| "right"` | `"top"` | Sets slide animation direction. |
+| `open` | `boolean` | — | Controls visibility. Omit to always render. |
+| `className` | `string` | — | Adds CSS classes to the component. |
+| `children` | `React.ReactNode` | — | Alert content, including icons, text, and `AlertAction`. |

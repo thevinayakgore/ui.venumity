@@ -1,0 +1,33 @@
+---
+title: Line Chart
+description: Line chart primitives for trends, comparisons, stepped values, multi-series data, and labeled data points.
+tags: [line chart, chart, analytics, trends, data visualization]
+keywords: [react line chart, multiple line chart, step line chart, dots line chart, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import { LineChart } from "@/components/venumity/charts/line-chart";
+
+export default function ExampleLineChart() {
+  return <LineChart data={data} />;
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `variant` | `"natural" \| "linear" \| "step" \| "multiple" \| "dots" \| "label"` | `"natural"` | Controls default curve interpolation, multi-series mode, point dots, or point labels. |
+| `data` | `LineChartDatum[]` | Required | Array of data objects (`Record<string, string \| number>`) supplied by the caller. |
+| `series` | `LineChartSeriesConfig[]` | Required | Series definitions supporting `key`, `label`, `color`, `gradientTo`, `curveType`, `strokeWidth`, `strokeDasharray`, `dot`/`activeDot` options, `colorByDataKey`, `renderDot`, and label options. |
+| `xAxisKey` | `string` | `"month"` | Key from each datum used for the category X-axis when not overridden on `LineChartXAxis`. |
+| `className` | `string` | `undefined` | Additional Tailwind CSS classes applied to the outer container `div`. |
+| `children` | `React.ReactNode` | `<LineChartCanvas />` | Composable sub-components including `LineChartCanvas`, `LineChartGrid`, `LineChartXAxis`, `LineChartYAxis`, `LineChartSeries`, and `LineChartTooltip`. |

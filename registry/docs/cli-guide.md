@@ -2,30 +2,28 @@
 
 # Venumity UI CLI ⚡
 
-  <h3>⚡ The fastest way to add beautiful components to your Next.js project</h3>
+  <h3>⚡ The fastest way to add production-ready components to your Next.js project</h3>
   
   [![npm version](https://img.shields.io/npm/v/venumityui.svg)](https://www.npmjs.com/package/venumityui)
   [![npm downloads](https://img.shields.io/npm/dm/venumityui.svg)](https://www.npmjs.com/package/venumityui)
   [![MIT License](https://img.shields.io/npm/l/venumityui.svg)](LICENSE)
   
-  <p>Copy, paste, customize, and launch your idea faster than ever! ✨</p>
+  <p>Copy, install, customize, and ship UI components faster than ever! ✨</p>
 </div>
 
 ---
 
 ## 📖 What is Venumity UI CLI?
 
-The **Venumity UI CLI** is a powerful command-line tool that lets you install production-ready React components directly into your Next.js project with a single command.
+The **Venumity UI CLI** is a command-line tool that lets you scaffold and install React, Next.js, and Tailwind CSS components directly into your project from the Venumity registry.
 
-Instead of manually copying files, managing dependencies, and configuring shadcn/ui components, the CLI handles everything for you:
+Instead of manually copying files and tracking dependencies, the CLI helps you:
 
-- ✅ Downloads the component source code
-- ✅ Detects and installs required npm dependencies
-- ✅ Installs required shadcn/ui components
-- ✅ Creates the proper folder structure
-- ✅ Sets up your project if needed (Next.js + TypeScript + Tailwind)
-
-**No more copy-paste errors. No more missing dependencies. Just one command and you're ready to ship.**
+- ✅ Fetch component source files from the registry
+- ✅ Detect and install required npm dependencies
+- ✅ Install required shadcn/ui primitives when referenced
+- ✅ Place single-file and folder-based components into clean target paths
+- ✅ Bootstrap a Next.js + TypeScript + Tailwind CSS project if needed
 
 ---
 
@@ -34,558 +32,389 @@ Instead of manually copying files, managing dependencies, and configuring shadcn
 ### Install a Component
 
 ```bash
-npx venumityui@latest add profile-card-1
+npx venumityui@latest add <component-slug>
+
 ```
 
-That's it! The CLI will:
+The CLI will:
 
-1. Check if you have a Next.js project
-2. Create one if needed (with TypeScript + Tailwind + shadcn/ui)
-3. Download the component
-4. Install all dependencies
-5. Ready to use!
+1. Check for an existing Next.js project (`package.json`)
+2. Offer project setup (Next.js + TypeScript + Tailwind CSS + shadcn/ui) if none is present
+3. Fetch the component source or multi-file bundle from the registry
+4. Install detected npm and shadcn/ui dependencies
+5. Write the component files ready for import
 
 ---
 
 ## 📦 Installation
 
-### Use with npx (Recommended)
+### Run with `npx` (Recommended)
 
 ```bash
 npx venumityui@latest <command>
+
 ```
 
 ### Global Installation
 
 ```bash
 npm install -g venumityui
+
 ```
 
-Then use:
+Then run:
 
 ```bash
 venumityui <command>
+
 ```
 
 ---
 
 ## 🎯 Commands
 
-### Install Components - `add`
+### Install Components — `add`
 
 ```bash
-npx venumityui@latest add <component-name>
+npx venumityui@latest add <component> [more-components...]
+
 ```
 
-**Options -**
-- Overwrite existing files - `--overwrite, -o`
-- Install all available components - `--all`
+**Options:**
 
-**Examples -**
+- `--overwrite, -o` — Overwrite existing files
+- `--all` — Install all available components from the registry
+- `--no-analytics` — Disable anonymous CLI usage telemetry
+
+**Examples:**
 
 ```bash
 # Install a single component
-npx venumityui@latest add profile-card-1
+npx venumityui@latest add analytics-dashboard
 
-# Install a folder-based component (with all files)
-npx venumityui@latest add personal-panel-1
+# Install a multi-file / folder-based component
+npx venumityui@latest add personal-finance-dashboard
 
 # Install multiple components at once
-npx venumityui@latest add profile-card-1 basic-accordion ai-chat-bot-1
+npx venumityui@latest add analytics-dashboard personal-finance-dashboard
 
 # Install all components
 npx venumityui@latest add --all
 
-# Overwrite existing file
-npx venumityui@latest add profile-card-1 --overwrite
+# Overwrite existing files
+npx venumityui@latest add analytics-dashboard --overwrite
+
 ```
 
 ---
 
-### Browse Components - `list`
+### Browse Components — `list`
 
 ```bash
 npx venumityui@latest list
+
 ```
 
-**Options -**
-- Filter by category - `--category, -c <category>`
+**Options:**
 
-**Examples -**
+* `--category, -c <category>` — Filter by category slug (e.g., `dashboards`, `ai-features`)
+
+**Examples:**
 
 ```bash
 # List all components
 npx venumityui@latest list
 
-# List only card components
-npx venumityui@latest list --category cards
+# Filter by category
+npx venumityui@latest list --category dashboards
+
 ```
 
 ---
 
-### Find Components - `search`
+### Search Components — `search`
 
 ```bash
 npx venumityui@latest search <query>
+
 ```
 
-**Examples -**
+**Examples:**
 
 ```bash
-# Search by name
-npx venumityui@latest search accordion
+npx venumityui@latest search dashboard
+npx venumityui@latest search chat
+npx venumityui@latest search finance
 
-# Search by category
-npx venumityui@latest search card
-
-# Search by description
-npx venumityui@latest search gradient
 ```
 
 ---
 
-### Component Details - `info`
+### Component Details — `info`
 
 ```bash
-npx venumityui@latest info <component-name>
+npx venumityui@latest info <component-slug>
+
 ```
 
-**Examples -**
+**Example:**
 
 ```bash
-npx venumityui@latest info profile-card-1
-npx venumityui@latest info basic-accordion
-npx venumityui@latest info ai-chat-bot-1
-```
+npx venumityui@latest info personal-finance-dashboard
 
-**Output -**
-```
-📋 Component Information
-
-Name: Profile Card 1
-Category: Cards
-Subcategory: Profile Cards
-Description: A professional profile card with avatar and stats
-Dependencies: none
-💡 Install: venumityui add profile-card-1
 ```
 
 ---
 
-### List All Categories - `categories`
+### List Categories — `categories`
 
 ```bash
 npx venumityui@latest categories
-```
 
-**Output -**
-```
-📂 Available Categories (13 total):
-
-  AI Features: 3 components
-  Background Effects: 1 components
-  Badges: 5 components
-  Cards: 1 components
-  Charts: 38 components
-  Commerce: 7 components
-  Dashboards: 2 components
-  Data Display: 11 components
-  Feedbacks: 8 components
-  Layouts: 6 components
-  Loaders: 29 components
-  Navigations: 3 components
-  Sections: 8 components
 ```
 
 ---
 
-### List Subcategories - `subcategory`
+### List Subcategories — `subcategory`
 
 ```bash
-npx venumityui@latest subcategory <category>
+npx venumityui@latest subcategory <category-slug>
+
 ```
 
-**Example -**
+**Example:**
 
 ```bash
-npx venumityui@latest subcategory cards
-```
+npx venumityui@latest subcategory dashboards
 
-**Output -**
-```
-📂 Subcategories for "cards" (1 components):
-
-  Profile Cards: 1 components
-    • Profile Card 1
 ```
 
 ---
 
-## 🧩 Component Types
+## 🧩 Component & Folder Structure
 
-### Single-File Components
+Components live under `components/venumity/<category>/<subcategory>/` and follow three main patterns:
 
-Most components are single files:
+### 1. Single-File Components
 
-```
-components/ui/
-  └── profile-card-1.tsx
-```
+Stored directly inside the subcategory folder as `<item-slug>.tsx` (or `<item-slug>-*.tsx` variants):
 
-**Import -**
-```tsx
-import ProfileCard1 from '@/components/ui/profile-card-1';
-```
-
-### Folder-Based Components
-
-Some complex components have multiple files:
+```text
+components/venumity/
+  └── <category>/
+      └── <subcategory>/
+          ├── <item-slug>.tsx
+          └── <variant-slug>.tsx
 
 ```
-components/ui/
-  └── personal-panel-1/
-      ├── index.tsx
-      ├── ui/
-      │   ├── header.tsx
-      │   ├── sidebar.tsx
-      │   └── footer.tsx
-      └── utils/
-          └── helpers.ts
+
+### 2. Multi-File / Folder-Based Components
+
+Stored inside a dedicated `<item-slug>/` folder with an entry file (`index.tsx` or `<item-slug>.tsx`) plus supporting modules:
+
+```text
+components/venumity/
+  └── <category>/
+      └── <subcategory>/
+          └── <item-slug>/
+              ├── index.tsx
+              ├── ...subcomponents.tsx
+              └── ...helpers.ts
+
 ```
 
-**Import -**
-```tsx
-import PersonalPanel1 from '@/components/ui/personal-panel-1';
-```
+### 3. Subcategory Demos & Docs
+
+Subcategories may include optional `demo.tsx` preview files and corresponding documentation in `content/components/<category>/<subcategory>.mdx`.
 
 ---
 
 ## 🔧 Auto-Dependency Installation
 
-One of the most powerful features of the Venumity CLI is **automatic dependency detection**:
+### npm Packages
 
-### npm Dependencies
-
-The CLI scans your component code and automatically installs any npm packages it finds:
+The CLI scans component files for third-party imports and installs missing packages automatically:
 
 ```tsx
-// If your component uses recharts
 import { BarChart, Bar } from "recharts";
-// → CLI runs: npm install recharts
-
-// If your component uses date-fns
 import { format } from "date-fns";
-// → CLI runs: npm install date-fns
+
 ```
 
-### shadcn/ui Dependencies
+### shadcn/ui Components
 
-The CLI automatically installs required shadcn/ui components:
+When components import from `@/components/ui/*`, matching shadcn/ui components can be installed automatically:
 
 ```tsx
-// If your component imports these
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Avatar } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
-// → CLI runs: npx shadcn@latest add button card avatar badge
+
 ```
-
-**Example -** When you install `personal-panel-1`, the CLI will:
-1. Detect `recharts` usage → Install via npm
-2. Detect `chart` from shadcn/ui → Install via `npx shadcn@latest add chart`
-3. Detect `card`, `button`, `avatar` → Install all of them
-
-**No manual dependency management needed!**
 
 ---
 
 ## 🏗️ How It Works
 
-### Under the Hood
-
-**1. Project Detection**
-   - CLI checks if you're in a Next.js project (looks for `package.json`)
-   - If no project found, it prompts you to create one
-   
-**2. Project Setup (if needed)**
-   - Creates Next.js app with TypeScript + Tailwind
-   - Installs required dependencies
-   - Initializes shadcn/ui
-
-**3. Component Fetching**
-   - Fetches component data from the Venumity API
-   - Downloads the component source code
-
-**4. Dependency Detection**
-   - Scans all files (including folder-based components)
-   - Detects npm packages and shadcn/ui components
-
-**5. Installation**
-   - Creates the folder structure
-   - Writes component files
-   - Installs all detected dependencies
-
-**6. Ready to Use !**
-   - Component is ready to import and use
+1. **Project Detection:** Checks for `package.json` and Next.js project structure.
+2. **Project Setup (Optional):** Initializes Next.js, TypeScript, Tailwind CSS, and shadcn/ui if starting in an empty directory.
+3. **Registry Fetch:** Retrieves component metadata, file list, and source code from the Venumity API/registry.
+4. **Dependency Resolution:** Scans files for npm packages and shadcn/ui primitives.
+5. **File Generation:** Creates directories and writes single or multi-file component sources.
+6. **Ready to Ship:** Import and render the component in your app.
 
 ---
 
 ## 💻 Example Workflow
 
-### Complete Setup from Scratch
-
 ```bash
-# 1. Create a new folder
-mkdir my-project
-cd my-project
+# 1. Create a directory and run add
+mkdir my-app && cd my-app
+npx venumityui@latest add personal-finance-dashboard
 
-# 2. Install a component (CLI will create the project)
-npx venumityui@latest add profile-card-1
-
-# CLI prompts:
-# ? What is your project named? my-app
-# ? Install motion (Framer Motion) for animations? yes
-
-# 3. Wait for installation...
-# ✓ Project created
-# ✓ Profile Card 1 installed
-# ✓ Dependencies installed
-
-# 4. Start your project
-cd my-app
+# 2. Start the dev server
 npm run dev
 
-# 5. Use the component
 ```
-
-### Use in Your App
 
 ```tsx
 // app/page.tsx
-import ProfileCard1 from '@/components/ui/profile-card-1';
+import PersonalFinanceDashboard from "@/components/venumity/dashboards/financial/personal-finance-dashboard";
 
-export default function Home() {
+export default function HomePage() {
   return (
     <main>
-      <ProfileCard1 />
+      <PersonalFinanceDashboard/>
     </main>
   );
 }
+
 ```
 
 ---
 
-## 📊 Component Categories
+## 🛠️ Tech Stack
 
-| Category | Description | Count |
-|----------|-------------|-------|
-| AI Features | AI-powered components | 3 |
-| Background Effects | Stunning backgrounds | 1 |
-| Badges | Status and notification badges | 5 |
-| Cards | Various card designs | 1 |
-| Charts | Data visualization | 38 |
-| Commerce | E-commerce components | 7 |
-| Dashboards | Dashboard layouts | 2 |
-| Data Display | Tables, grids, lists | 11 |
-| Feedbacks | Alerts, toasts, popups | 8 |
-| Layouts | Container, grid, masonry | 6 |
-| Loaders | Loading animations | 29 |
-| Navigations | Navbars, menus, footers | 3 |
-| Sections | Hero, features, pricing | 8 |
-
-**Total: 122+ components and growing!**
+- **Node.js** — Runtime environment
+- **Commander** — CLI command & flag parsing
+- **Chalk & Gradient-string** — Terminal styling
+- **Inquirer** — Interactive prompts
+- **Ora & Boxen** — Spinners and CLI output boxes
+- **Execa** — Package manager & subprocess execution
+- **Fetch API** — Registry communication
 
 ---
 
-## 🛠️ Tech Stack Behind the CLI
+## 🤝 Contributing
 
-The CLI is built with modern tools:
-
-- **Node.js** - Runtime environment
-- **Commander** - CLI argument parsing
-- **Chalk** - Terminal colors
-- **Gradient-string** - Gradient logos
-- **Inquirer** - Interactive prompts
-- **Ora** - Spinner animations
-- **Boxen** - Boxed messages
-- **Execa** - Child process management
-- **Fetch API** - Component registry communication
-
----
-
-## 🤝 Contributing to the CLI
-
-We welcome contributions to make the CLI better!
-
-### How to Contribute
-
-#### 1. Fork and Clone
+### 1. Clone & Install
 
 ```bash
-# Fork the repository on GitHub
-git clone https://github.com/YOUR_USERNAME/ui.venumity.git
+git clone [https://github.com/thevinayakgore/ui.venumity.git](https://github.com/thevinayakgore/ui.venumity.git)
 cd ui.venumity
 npm install
+
 ```
 
-#### 2. Navigate to CLI Folder
+### 2. Set Up CLI Package
 
 ```bash
 cd cli
 npm install
-```
-
-#### 3. Link Locally
-
-```bash
-# Link the CLI for local testing
 npm link
 
-# Now you can test commands locally
+```
+
+### 3. Test Commands Locally
+
+```bash
 venumityui list
-venumityui add profile-card-1
-```
-
-#### 4. Make Your Changes
-
-Common improvements you can make:
-
-- **Add new commands** - Create new functionality
-- **Improve error messages** - Better user experience
-- **Add new component detection** - Support more dependencies
-- **Fix bugs** - Squash issues
-- **Performance improvements** - Faster installation
-
-#### 5. Test Your Changes
-
-```bash
-# Test with local link
-venumityui add <component-name>
-
-# Test in different scenarios
-# - Empty folder (project creation)
-# - Existing project (component installation)
-# - Multiple components
-# - Folder-based components
-```
-
-#### 6. Submit a Pull Request
-
-```bash
-git checkout -b feat/improve-cli
-git add .
-git commit -m "feat: improve CLI with better error messages"
-git push origin feat/improve-cli
-# Open a Pull Request on GitHub
-```
-
-### CLI Code Structure
+venumityui add <component-slug>
 
 ```
+
+### CLI Package Structure
+
+```text
 cli/
 ├── bin/
-│   └── venumity.js          # CLI entry point
+│   └── venumity.js
 ├── src/
-│   ├── index.js             # Main CLI logic
+│   ├── index.js
 │   ├── commands/
-│   │   ├── add.js           # Add command
-│   │   ├── list.js          # List command
-│   │   ├── search.js        # Search command
-│   │   ├── info.js          # Info command
-│   │   ├── categories.js    # Categories command
-│   │   └── subcategory.js   # Subcategory command
+│   │   ├── add.js
+│   │   ├── list.js
+│   │   ├── search.js
+│   │   ├── info.js
+│   │   ├── categories.js
+│   │   └── subcategory.js
 │   ├── utils/
-│   │   ├── api.js           # API client
-│   │   ├── file-system.js   # File operations
-│   │   └── project-manager.js # Project detection & creation
-│   └── constants.js         # Registry metadata
+│   │   ├── api.js
+│   │   ├── file-system.js
+│   │   └── project-manager.js
+│   └── constants.js
 ├── package.json
 └── README.md
+
 ```
-
-### Areas We Need Help
-
-| Area | Description | Difficulty |
-|------|-------------|------------|
-| **New Commands** | Add `update`, `remove`, or `doctor` | Medium |
-| **Better Error Messages** | Improve user feedback | Easy |
-| **Performance** | Faster component installation | Hard |
-| **Dependency Detection** | Support more npm packages | Medium |
-| **Tests** | Add unit and integration tests | Medium |
-| **Documentation** | Improve CLI docs | Easy |
 
 ---
 
 ## 🔐 Privacy & Analytics
 
-The CLI collects **anonymous usage data** to help us improve:
+Anonymous usage telemetry (such as command/install counts) helps improve the CLI. No personal data, file contents, or project paths are collected.
 
-- Total downloads (via npm)
-- Component installation counts
+Opt out anytime with `--no-analytics`:
 
-**We do NOT collect:**
-- Personal information
-- Project names or content
-- File paths or code
-
-**Opt-out option:**
 ```bash
-# Use --no-analytics flag
-npx venumityui@latest add profile-card-1 --no-analytics
+npx venumityui@latest add <component-slug> --no-analytics
+
 ```
 
 ---
 
 ## ❓ Troubleshooting
 
-### CLI not found
+### CLI not found via `venumityui`
+
+Use `npx` or install globally:
 
 ```bash
-# Make sure you're using npx
 npx venumityui@latest list
-
-# Or install globally
+# or
 npm install -g venumityui
-venumityui list
+
 ```
 
 ### Component not found
 
+Verify the slug via `list` or `search`:
+
 ```bash
-# Check the component name
 npx venumityui@latest list
+npx venumityui@latest search <keyword>
 
-# Search for it
-npx venumityui@latest search <partial-name>
 ```
 
-### shadcn/ui components not installing
+### Manual project / shadcn setup
 
 ```bash
-# Try manually
-npx shadcn@latest add button card avatar badge
-```
-
-### Project creation fails
-
-```bash
-# Create manually
 npx create-next-app@latest my-app --typescript --tailwind
 cd my-app
 npx shadcn@latest init
 npm install class-variance-authority clsx tailwind-merge lucide-react
+
 ```
 
 ---
 
 ## 📚 Resources
 
-- **Website**: [ui.venumity.com](https://ui.venumity.com)
-- **Components**: [ui.venumity.com/components](https://ui.venumity.com/components)
-- **GitHub**: [github.com/thevinayakgore/ui.venumity](https://github.com/thevinayakgore/ui.venumity)
-- **NPM**: [npmjs.com/package/venumityui](https://npmjs.com/package/venumityui)
-- **Issues**: [github.com/thevinayakgore/ui.venumity/issues](https://github.com/thevinayakgore/ui.venumity/issues)
+- **Website:** [ui.venumity.com](https://ui.venumity.com)
+- **Components:** [ui.venumity.com/components](https://ui.venumity.com/components)
+- **GitHub:** [github.com/thevinayakgore/ui.venumity](https://github.com/thevinayakgore/ui.venumity)
+- **NPM:** [npmjs.com/package/venumityui](https://www.npmjs.com/package/venumityui)
+- **Issues:** [github.com/thevinayakgore/ui.venumity/issues](https://github.com/thevinayakgore/ui.venumity/issues)
 
 ---
 

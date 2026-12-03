@@ -25,15 +25,8 @@ export function createPrimitives(
     techs?: string[];
     subcategories: {
       name: string;
-      description?: string;
-      thumbnail?: string;
-      tags?: string[];
-      techs?: string[];
       newItem?: boolean;
-      usage?: string;
-      props?: PropDefinition[];
-      /** NEW — kebab-case file names present in the folder but not
-       *  declared in `items`. Rendered under "More Examples". */
+      thumbnail?: string;
       moreExamples?: string[];
       items: {
         itemName: string;
@@ -61,13 +54,8 @@ export function createPrimitives(
         return {
           name: sub.name,
           slug: subSlug,
-          description: sub.description,
           thumbnail: sub.thumbnail,
-          tags: sub.tags || [],
-          techs: sub.techs || [],
           newItem: sub.newItem,
-          usage: sub.usage,
-          props: sub.props || [],
           moreExamples: sub.moreExamples,
           items: sub.items.map((item): PrimitiveItem => {
             const itemSlug = toKebabCase(item.itemName);
@@ -108,8 +96,6 @@ export function createComponents(
       /** default "variant" */
       kind?: "variant" | "multi";
       props?: PropDefinition[];
-      /** NEW — kebab-case file names present in the folder but not
-       *  declared in `items`. Rendered under "More Examples". */
       moreExamples?: string[];
       items: { itemName: string; githubUsername?: string }[];
     }[];

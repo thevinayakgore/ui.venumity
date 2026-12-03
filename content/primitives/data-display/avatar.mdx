@@ -1,0 +1,53 @@
+---
+title: Avatar
+description: Avatar primitives with sizes, status indicators, tones, groups, tooltips, uploads, and subtle motion.
+tags: [avatar, profile, user, status, group]
+keywords: [react avatar, tailwind avatar, avatar group, status avatar, upload avatar, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import { Avatar } from "@/components/venumity/avatar";
+
+export default function ExampleAvatar() {
+  return (
+    <Avatar
+      src="/avatar.png"
+      alt="Vinayak Gore"
+      size="md"
+      status="online"
+    />
+  );
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `size` | `"xs" \| "sm" \| "md" \| "lg" \| "xl"` | `Avatar` / `AvatarGroup`: `"md"`; `AvatarUpload`: `"lg"` | Sets avatar dimensions and text size. |
+| `status` | `"online" \| "offline" \| "away" \| "busy" \| null` | `null` | Sets the `Avatar` status dot. |
+| `showStatus` | `boolean` | `false` | Shows an online dot when no `status` is set. |
+| `tooltip` | `React.ReactNode` | — | Tooltip content shown above `Avatar`. |
+| `interactive` | `boolean` | `Avatar`: `Boolean(tooltip)`; `AvatarGroup`: `true` | Controls hover emphasis and tooltip visibility. |
+| `animation` | `"none" \| "fade" \| "scale" \| "pop" \| "slide" \| "reveal" \| "ring"` | `"scale"` | Sets the `Avatar` or `AvatarGroup` animation. |
+| `motionOverrides` | `AvatarProps["motionOverrides"]` | — | Overrides `Avatar` motion settings. |
+| `src` | `string \| null` | — | Image URL. `null` is supported by `AvatarUpload` only. |
+| `alt` | `string` | `AvatarImage`: `""`; `AvatarUpload`: `"Profile photo"` | Alternative text for the image. |
+| `tone` | `"neutral" \| "blue" \| "emerald" \| "amber" \| "rose" \| "violet" \| "red" \| "sky"` | Derived from text, otherwise `"neutral"` | Sets the `AvatarFallback` background tone. |
+| `delayMs` | `number` | `0` | `AvatarFallback` display delay in milliseconds. |
+| `max` | `number` | `4` | Visible `AvatarGroup` limit before the overflow count. |
+| `initials` | `string` | — | Fallback text for `AvatarUpload`. |
+| `accept` | `string` | `"image/*"` | Accepted `AvatarUpload` file types. |
+| `disabled` | `boolean` | `false` | Disables `AvatarUpload` file selection. |
+| `onChange` | `(file: File \| null) => void` | — | Called when `AvatarUpload` selects a file. |
+| `uploadLabel` | `string` | `"Upload profile photo"` | Accessible label for `AvatarUpload`. |
+| `className` | `string` | — | Adds CSS classes to the component. |
+| `children` | `React.ReactNode` | — | Component content. Required for `AvatarGroup`. |

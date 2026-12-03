@@ -20,53 +20,67 @@ const pkg = JSON.parse(
 const API_BASE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://ui.venumity.com";
 
+// Test
+// const API_BASE_URL = "http://localhost:3000";
+
 // ============================================================
 // API — SOURCE FETCH
 // ============================================================
 async function fetchSource(entry, variantSlug) {
-  // 1. If a specific variant is requested, fetch just that variant
   if (variantSlug) {
     const params = new URLSearchParams({
       action: "cli-source",
       category: entry.categorySlug,
       subcategory: entry.subcategorySlug,
       item: variantSlug,
+      registry: entry.registryType || "components",
     });
     const res = await fetch(`${API_BASE_URL}/api/components?${params}`);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
-    return { mainCode: data.code, files: [] };
+    const mainCode = data.code || data.entryCode || "";
+    if (!mainCode) {
+      throw new Error(`Empty source returned for variant "${variantSlug}"`);
+    }
+    return {
+      mainCode,
+      files: Array.isArray(data.files) ? data.files : [],
+    };
   }
 
-  // 2. Fetch the whole subcategory list to find the main primitive/component
   const params = new URLSearchParams({
     action: "cli-list",
     category: entry.categorySlug,
     subcategory: entry.subcategorySlug,
+    registry: entry.registryType || "components",
   });
 
   const res = await fetch(`${API_BASE_URL}/api/components?${params}`);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const data = await res.json();
 
-  if (!data.components || data.components.length === 0) {
+  if (!Array.isArray(data.components) || data.components.length === 0) {
     throw new Error("No components found in this subcategory");
   }
 
-  // 3. ONLY pick the main component (index.tsx, main.tsx, or matching subcategory name)
-  // This prevents installing all the variant files alongside the primitive.
   const mainComp =
     data.components.find(
       (c) =>
+        c.slug === entry.subcategorySlug ||
         c.name === entry.subcategorySlug ||
         c.name === "index" ||
         c.name === "main",
     ) || data.components[0];
 
+  const mainCode = mainComp.code || mainComp.entryCode || "";
+  if (!mainCode) {
+    throw new Error("Main component code is empty");
+  }
+
   return {
-    mainCode: mainComp.code,
-    // Only return extra files if the main component is a folder (multi-file component)
-    files: mainComp.isFolder ? mainComp.files || [] : [],
+    mainCode,
+    files:
+      mainComp.isFolder && Array.isArray(mainComp.files) ? mainComp.files : [],
   };
 }
 
@@ -223,10 +237,40 @@ function printHeader() {
 // UTILS
 // ============================================================
 function toKebabCase(str) {
-  return str
+  return String(str || "")
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
+}
+
+function toKebabSymbolName(name) {
+  return String(name || "")
+    .replace(/([a-z0-9])([A-Z])/g, "$1-$2")
+    .replace(/([A-Z])([A-Z][a-z])/g, "$1-$2")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
+function extractImportedSymbol(importClause) {
+  const cleaned = String(importClause || "")
+    .replace(/^type\s+/, "")
+    .trim();
+  const namedMatch = cleaned.match(/\{([^}]+)\}/);
+  if (namedMatch) {
+    const first = namedMatch[1]
+      .split(",")[0]
+      .replace(/^type\s+/, "")
+      .trim();
+    return first ? first.split(/\s+as\s+/i)[0].trim() : null;
+  }
+  const firstDefault = cleaned.split(",")[0].trim();
+  if (!firstDefault) return null;
+  if (firstDefault.startsWith("*")) {
+    const ns = firstDefault.match(/\*\s+as\s+(\w+)/i);
+    return ns ? ns[1] : null;
+  }
+  return firstDefault;
 }
 
 // ============================================================
@@ -633,7 +677,7 @@ function detectNpmDependencies(code) {
         "typescript",
         "tailwindcss",
         "postcss",
-        "cn", // ← internal utility
+        "cn",
         "clsx",
         "tailwind-merge",
       ];
@@ -775,36 +819,6 @@ function resolveInput(input, registry) {
   return { entry: null, matchedBy: null, variantSlug: null };
 }
 
-function toKebabSymbolName(name) {
-  return String(name || "")
-    .replace(/([a-z0-9])([A-Z])/g, "$1-$2")
-    .replace(/([A-Z])([A-Z][a-z])/g, "$1-$2")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-|-$/g, "");
-}
-
-function extractImportedSymbol(importClause) {
-  const cleaned = String(importClause || "")
-    .replace(/^type\s+/, "")
-    .trim();
-  const namedMatch = cleaned.match(/\{([^}]+)\}/);
-  if (namedMatch) {
-    const first = namedMatch[1]
-      .split(",")[0]
-      .replace(/^type\s+/, "")
-      .trim();
-    return first ? first.split(/\s+as\s+/i)[0].trim() : null;
-  }
-  const firstDefault = cleaned.split(",")[0].trim();
-  if (!firstDefault) return null;
-  if (firstDefault.startsWith("*")) {
-    const ns = firstDefault.match(/\*\s+as\s+(\w+)/i);
-    return ns ? ns[1] : null;
-  }
-  return firstDefault;
-}
-
 function rewriteAndExtractDeps(code, currentSlug, registry = []) {
   const internalDeps = new Set();
   const knownSlugs = new Set(
@@ -879,7 +893,7 @@ function rewriteAndExtractDeps(code, currentSlug, registry = []) {
 }
 
 // ============================================================
-// COMMAND: ADD (updated with import rewrite & auto-resolve)
+// COMMAND: ADD
 // ============================================================
 async function addComponentAction(inputs, options) {
   console.clear();
@@ -951,16 +965,14 @@ async function addComponentAction(inputs, options) {
     return;
   }
 
-  // Deduplicate
   const unique = new Map();
   for (const r of resolved) {
     const targetSlug = r.variantSlug || r.entry.subcategorySlug;
     const key = `${r.entry.registryType}:${r.entry.categorySlug}:${targetSlug}`;
     if (!unique.has(key)) unique.set(key, r);
   }
-  let toInstall = Array.from(unique.values());
+  const toInstall = Array.from(unique.values());
 
-  // ── PROJECT DETECTION & SETUP ──
   const cwd = process.cwd();
   let projectInfo = await detectProject(cwd);
   let projectPath = cwd;
@@ -1037,7 +1049,6 @@ async function addComponentAction(inputs, options) {
   const allShadcnDeps = new Set();
   const allNpmDeps = new Set();
 
-  // ── ITERATIVE INSTALLATION (Handles auto-discovered primitives) ──
   const installedSlugs = new Set();
   const installQueue = [...toInstall];
 
@@ -1061,7 +1072,7 @@ async function addComponentAction(inputs, options) {
     }
 
     try {
-      let { mainCode, files } = await fetchSource(entry, variantSlug);
+      const { mainCode, files } = await fetchSource(entry, variantSlug);
 
       const { code: rewrittenCode, internalDeps } = rewriteAndExtractDeps(
         mainCode,
@@ -1071,21 +1082,26 @@ async function addComponentAction(inputs, options) {
 
       fs.writeFileSync(targetFile, rewrittenCode, "utf8");
 
+      const combinedSourceTexts = [rewrittenCode];
+
       for (const file of files) {
-        const filePath = path.join(venumityDir, file.path);
+        const safeRel = String(file.path || "")
+          .replace(/^\/+/, "")
+          .replace(/\.\./g, "");
+        if (!safeRel) continue;
+        const filePath = path.join(venumityDir, safeRel);
         fs.mkdirSync(path.dirname(filePath), { recursive: true });
 
         const { code: rewrittenFileCode } = rewriteAndExtractDeps(
-          file.content,
+          file.content || "",
           targetSlug,
           registry,
         );
         fs.writeFileSync(filePath, rewrittenFileCode, "utf8");
+        combinedSourceTexts.push(rewrittenFileCode);
       }
 
-      // ✅ Auto-resolve internal primitives imported by this component
       for (const dep of internalDeps) {
-        // If we haven't already installed it, find it in the registry
         if (!installedSlugs.has(dep)) {
           const depEntry = registry.find(
             (c) =>
@@ -1109,11 +1125,12 @@ async function addComponentAction(inputs, options) {
         }
       }
 
-      // Extract shadcn and npm dependencies from the *rewritten* code
-      const shadcnDeps = detectShadcnDependencies(rewrittenCode, targetSlug);
-      const npmDeps = detectNpmDependencies(rewrittenCode);
-      shadcnDeps.forEach((d) => allShadcnDeps.add(d));
-      npmDeps.forEach((d) => allNpmDeps.add(d));
+      for (const srcText of combinedSourceTexts) {
+        const shadcnDeps = detectShadcnDependencies(srcText, targetSlug);
+        const npmDeps = detectNpmDependencies(srcText);
+        shadcnDeps.forEach((d) => allShadcnDeps.add(d));
+        npmDeps.forEach((d) => allNpmDeps.add(d));
+      }
 
       spinner.succeed(chalk.green(`${targetSlug}.tsx installed`));
       installedSummaries.push({
@@ -1126,7 +1143,6 @@ async function addComponentAction(inputs, options) {
     }
   }
 
-  // ── Install npm and shadcn dependencies
   if (allNpmDeps.size > 0) {
     await installNpmDependencies(Array.from(allNpmDeps), projectPath, pm);
   }

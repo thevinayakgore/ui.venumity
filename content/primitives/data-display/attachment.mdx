@@ -1,0 +1,47 @@
+---
+title: Attachment
+description: Attachment primitives for file status, upload progress, previews, removal actions, and file-type identification.
+tags: [attachment, file upload, file preview, upload, files]
+keywords: [react attachment, file upload component, file preview, removable attachment, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+# Usage
+
+```tsx
+import { Attachment } from "@/components/venumity/attachment";
+
+export default function ExampleAttachment() {
+  return (
+    <Attachment
+      name="design-system.pdf"
+      fileType="pdf"
+      status="uploaded"
+      removable
+    />
+  );
+}
+```
+
+#Examples
+
+# Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `variant` | `"compact" \| "preview" \| "upload" \| "removable" \| "download"` | `"compact"` | Sets the attachment layout and default actions. |
+| `fileName` | `string` | — | File name used for the label and file-type icon. |
+| `fileSize` | `number \| string` | — | File size in bytes or preformatted text. |
+| `thumbnailSrc` | `string` | — | Thumbnail URL for `preview` variant in `idle` status. |
+| `progress` | `number` | `0` | Upload percentage, from `0` to `100`. |
+| `status` | `"idle" \| "pending" \| "uploading" \| "processing" \| "success" \| "error"` | `"idle"` | Sets the status icon, styling, and text. |
+| `errorMessage` | `string` | `"Upload failed. Try again."` | Custom text shown in `error` status. |
+| `onRetry` | `() => void` | — | Shows a retry button in `error` status. |
+| `removable` | `boolean` | `variant === "removable"` | Controls whether the remove button appears. |
+| `onRemove` | `() => void` | — | Called after the removal animation finishes. |
+| `downloadHref` | `string` | — | URL opened by the row download action. |
+| `onDownload` | `() => void` | — | Callback for the row download action. |
+| `className` | `string` | — | Adds CSS classes to the outer container. |

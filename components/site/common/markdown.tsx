@@ -39,7 +39,7 @@ export function MarkdownRenderer({
   const tags = Array.isArray(rawTags) ? rawTags : [];
 
   const pathname = usePathname();
-  const isResourcePage = pathname?.startsWith("/resources/") || pathname?.startsWith("/docs/");
+  const isResourcePage = pathname?.startsWith("/resources/");
 
   useEffect(() => {
     const convertMarkdown = (md: string) => {
