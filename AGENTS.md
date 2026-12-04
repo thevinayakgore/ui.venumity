@@ -30,8 +30,8 @@ Venumity UI is an **MIT-licensed, open-source React component library** built wi
 ## How to install components
 
 ```bash
+npx shadcn@latest add @venumityui/<component-slug>
 npx venumityui@latest add <component-slug>
-npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=<component-slug>
 ```
 
 ---
@@ -72,8 +72,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** AI Chat Panels
 - **Description:** Gemini Style Chat Shell — a production-ready ai chat panels component from Venumity UI.
-- **Install:** `npx venumityui@latest add gemini-style-chat-shell`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=gemini-style-chat-shell`
+- **Install:** `npx shadcn@latest add @venumityui/gemini-style-chat-shell`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/gemini-style-chat-shell`
 - **Docs:** https://ui.venumity.com/components/ai-features/ai-chat-panels
 - **Preview:** https://ui.venumity.com/preview/ai-features/ai-chat-panels/gemini-style-chat-shell
 - **Thumbnail:** https://ui.venumity.com/thumbnails/gemini-style-chat-shell.webp
@@ -83,8 +83,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** AI Chat Panels
 - **Description:** Cursor Style AI Prompt Panel — a production-ready ai chat panels component from Venumity UI.
-- **Install:** `npx venumityui@latest add cursor-style-ai-prompt-panel`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=cursor-style-ai-prompt-panel`
+- **Install:** `npx shadcn@latest add @venumityui/cursor-style-ai-prompt-panel`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/cursor-style-ai-prompt-panel`
 - **Docs:** https://ui.venumity.com/components/ai-features/ai-chat-panels
 - **Preview:** https://ui.venumity.com/preview/ai-features/ai-chat-panels/cursor-style-ai-prompt-panel
 - **Thumbnail:** https://ui.venumity.com/bg.webp
@@ -94,8 +94,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** AI Chat Suggestion
 - **Description:** Floating Cards — a production-ready ai chat suggestion component from Venumity UI.
-- **Install:** `npx venumityui@latest add floating-cards`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=floating-cards`
+- **Install:** `npx shadcn@latest add @venumityui/floating-cards`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/floating-cards`
 - **Docs:** https://ui.venumity.com/components/ai-features/ai-chat-suggestion
 - **Preview:** https://ui.venumity.com/preview/ai-features/ai-chat-suggestion/floating-cards
 - **Thumbnail:** https://ui.venumity.com/thumbnails/ai-chat-suggestion.webp
@@ -105,8 +105,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** AI Chat Suggestion
 - **Description:** Suggestion Box — a production-ready ai chat suggestion component from Venumity UI.
-- **Install:** `npx venumityui@latest add suggestion-box`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=suggestion-box`
+- **Install:** `npx shadcn@latest add @venumityui/suggestion-box`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/suggestion-box`
 - **Docs:** https://ui.venumity.com/components/ai-features/ai-chat-suggestion
 - **Preview:** https://ui.venumity.com/preview/ai-features/ai-chat-suggestion/suggestion-box
 - **Thumbnail:** https://ui.venumity.com/thumbnails/ai-chat-suggestion.webp
@@ -116,8 +116,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** AI Summary
 - **Description:** AI Summary Page — a production-ready ai summary component from Venumity UI.
-- **Install:** `npx venumityui@latest add ai-summary-page`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=ai-summary-page`
+- **Install:** `npx shadcn@latest add @venumityui/ai-summary-page`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/ai-summary-page`
 - **Docs:** https://ui.venumity.com/components/ai-features/ai-summary
 - **Preview:** https://ui.venumity.com/preview/ai-features/ai-summary/ai-summary-page
 - **Thumbnail:** https://ui.venumity.com/thumbnails/ai-summary-page.webp
@@ -129,8 +129,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** Gradient Spotlight
 - **Description:** Background Gradient Spotlight — a production-ready gradient spotlight component from Venumity UI.
-- **Install:** `npx venumityui@latest add background-gradient-spotlight`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=background-gradient-spotlight`
+- **Install:** `npx shadcn@latest add @venumityui/background-gradient-spotlight`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/background-gradient-spotlight`
 - **Docs:** https://ui.venumity.com/components/background-effects/gradient-spotlight
 - **Preview:** https://ui.venumity.com/preview/background-effects/gradient-spotlight/background-gradient-spotlight
 - **Thumbnail:** https://ui.venumity.com/thumbnails/background-gradient-spotlight.webp
@@ -142,8 +142,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** Pricing Tables
 - **Description:** Simple Pricing Table — a production-ready pricing tables component from Venumity UI.
-- **Install:** `npx venumityui@latest add simple-pricing-table`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=simple-pricing-table`
+- **Install:** `npx shadcn@latest add @venumityui/simple-pricing-table`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/simple-pricing-table`
 - **Docs:** https://ui.venumity.com/components/commerce/pricing-tables
 - **Preview:** https://ui.venumity.com/preview/commerce/pricing-tables/simple-pricing-table
 - **Thumbnail:** https://ui.venumity.com/thumbnails/simple-pricing-table.webp
@@ -153,8 +153,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** Pricing Tables
 - **Description:** Standard Pricing Table — a production-ready pricing tables component from Venumity UI.
-- **Install:** `npx venumityui@latest add standard-pricing-table`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=standard-pricing-table`
+- **Install:** `npx shadcn@latest add @venumityui/standard-pricing-table`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/standard-pricing-table`
 - **Docs:** https://ui.venumity.com/components/commerce/pricing-tables
 - **Preview:** https://ui.venumity.com/preview/commerce/pricing-tables/standard-pricing-table
 - **Thumbnail:** https://ui.venumity.com/thumbnails/standard-pricing-table.webp
@@ -164,8 +164,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** Pricing Tables
 - **Description:** Tiered Pricing Table — a production-ready pricing tables component from Venumity UI.
-- **Install:** `npx venumityui@latest add tiered-pricing-table`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=tiered-pricing-table`
+- **Install:** `npx shadcn@latest add @venumityui/tiered-pricing-table`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/tiered-pricing-table`
 - **Docs:** https://ui.venumity.com/components/commerce/pricing-tables
 - **Preview:** https://ui.venumity.com/preview/commerce/pricing-tables/tiered-pricing-table
 - **Thumbnail:** https://ui.venumity.com/bg.webp
@@ -175,8 +175,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** Product Cards
 - **Description:** Interactive Product Card — a production-ready product cards component from Venumity UI.
-- **Install:** `npx venumityui@latest add interactive-product-card`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=interactive-product-card`
+- **Install:** `npx shadcn@latest add @venumityui/interactive-product-card`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/interactive-product-card`
 - **Docs:** https://ui.venumity.com/components/commerce/product-cards
 - **Preview:** https://ui.venumity.com/preview/commerce/product-cards/interactive-product-card
 - **Thumbnail:** https://ui.venumity.com/thumbnails/interactive-product-card.webp
@@ -186,8 +186,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** Product Cards
 - **Description:** Detailed Product Card — a production-ready product cards component from Venumity UI.
-- **Install:** `npx venumityui@latest add detailed-product-card`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=detailed-product-card`
+- **Install:** `npx shadcn@latest add @venumityui/detailed-product-card`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/detailed-product-card`
 - **Docs:** https://ui.venumity.com/components/commerce/product-cards
 - **Preview:** https://ui.venumity.com/preview/commerce/product-cards/detailed-product-card
 - **Thumbnail:** https://ui.venumity.com/thumbnails/detailed-product-card.webp
@@ -199,8 +199,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** multi
 - **Subcategory:** Financial
 - **Description:** Analytics Dashboard — a production-ready financial component from Venumity UI.
-- **Install:** `npx venumityui@latest add analytics-dashboard`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=analytics-dashboard`
+- **Install:** `npx shadcn@latest add @venumityui/analytics-dashboard`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/analytics-dashboard`
 - **Docs:** https://ui.venumity.com/components/dashboards/financial
 - **Preview:** https://ui.venumity.com/preview/dashboards/financial/analytics-dashboard
 - **Thumbnail:** https://ui.venumity.com/thumbnails/analytics-dashboard.webp
@@ -210,8 +210,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** multi
 - **Subcategory:** Financial
 - **Description:** Personal Finance Dashboard — a production-ready financial component from Venumity UI.
-- **Install:** `npx venumityui@latest add personal-finance-dashboard`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=personal-finance-dashboard`
+- **Install:** `npx shadcn@latest add @venumityui/personal-finance-dashboard`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/personal-finance-dashboard`
 - **Docs:** https://ui.venumity.com/components/dashboards/financial
 - **Preview:** https://ui.venumity.com/preview/dashboards/financial/personal-finance-dashboard
 - **Thumbnail:** https://ui.venumity.com/thumbnails/personal-finance-dashboard.webp
@@ -223,8 +223,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** Footers
 - **Description:** Simple Footer — a production-ready footers component from Venumity UI.
-- **Install:** `npx venumityui@latest add simple-footer`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=simple-footer`
+- **Install:** `npx shadcn@latest add @venumityui/simple-footer`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/simple-footer`
 - **Docs:** https://ui.venumity.com/components/navigations/footers
 - **Preview:** https://ui.venumity.com/preview/navigations/footers/simple-footer
 - **Thumbnail:** https://ui.venumity.com/thumbnails/simple-footer.webp
@@ -234,8 +234,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** Footers
 - **Description:** Standard Footer — a production-ready footers component from Venumity UI.
-- **Install:** `npx venumityui@latest add standard-footer`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=standard-footer`
+- **Install:** `npx shadcn@latest add @venumityui/standard-footer`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/standard-footer`
 - **Docs:** https://ui.venumity.com/components/navigations/footers
 - **Preview:** https://ui.venumity.com/preview/navigations/footers/standard-footer
 - **Thumbnail:** https://ui.venumity.com/thumbnails/standard-footer.webp
@@ -245,8 +245,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** Navbars
 - **Description:** Standard Navbar — a production-ready navbars component from Venumity UI.
-- **Install:** `npx venumityui@latest add standard-navbar`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=standard-navbar`
+- **Install:** `npx shadcn@latest add @venumityui/standard-navbar`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/standard-navbar`
 - **Docs:** https://ui.venumity.com/components/navigations/navbars
 - **Preview:** https://ui.venumity.com/preview/navigations/navbars/standard-navbar
 - **Thumbnail:** https://ui.venumity.com/thumbnails/sticky-glass-navbar.webp
@@ -256,8 +256,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** Navbars
 - **Description:** Sticky Glass Navbar — a production-ready navbars component from Venumity UI.
-- **Install:** `npx venumityui@latest add sticky-glass-navbar`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=sticky-glass-navbar`
+- **Install:** `npx shadcn@latest add @venumityui/sticky-glass-navbar`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/sticky-glass-navbar`
 - **Docs:** https://ui.venumity.com/components/navigations/navbars
 - **Preview:** https://ui.venumity.com/preview/navigations/navbars/sticky-glass-navbar
 - **Thumbnail:** https://ui.venumity.com/thumbnails/sticky-glass-navbar.webp
@@ -269,8 +269,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** Auth Forms
 - **Description:** Standard Sign In Form — a production-ready auth forms component from Venumity UI.
-- **Install:** `npx venumityui@latest add standard-sign-in-form`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=standard-sign-in-form`
+- **Install:** `npx shadcn@latest add @venumityui/standard-sign-in-form`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/standard-sign-in-form`
 - **Docs:** https://ui.venumity.com/components/sections/auth-forms
 - **Preview:** https://ui.venumity.com/preview/sections/auth-forms/standard-sign-in-form
 - **Thumbnail:** https://ui.venumity.com/thumbnails/standard-sign-in-form.webp
@@ -280,8 +280,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** Bento Grids
 - **Description:** Product Overview Bento — a production-ready bento grids component from Venumity UI.
-- **Install:** `npx venumityui@latest add product-overview-bento`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=product-overview-bento`
+- **Install:** `npx shadcn@latest add @venumityui/product-overview-bento`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/product-overview-bento`
 - **Docs:** https://ui.venumity.com/components/sections/bento-grids
 - **Preview:** https://ui.venumity.com/preview/sections/bento-grids/product-overview-bento
 - **Thumbnail:** https://ui.venumity.com/thumbnails/analytics-stats-bento.webp
@@ -291,8 +291,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** Bento Grids
 - **Description:** Analytics Stats Bento — a production-ready bento grids component from Venumity UI.
-- **Install:** `npx venumityui@latest add analytics-stats-bento`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=analytics-stats-bento`
+- **Install:** `npx shadcn@latest add @venumityui/analytics-stats-bento`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/analytics-stats-bento`
 - **Docs:** https://ui.venumity.com/components/sections/bento-grids
 - **Preview:** https://ui.venumity.com/preview/sections/bento-grids/analytics-stats-bento
 - **Thumbnail:** https://ui.venumity.com/thumbnails/analytics-stats-bento.webp
@@ -302,8 +302,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** Bento Grids
 - **Description:** Aurora Feature Bento — a production-ready bento grids component from Venumity UI.
-- **Install:** `npx venumityui@latest add aurora-feature-bento`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=aurora-feature-bento`
+- **Install:** `npx shadcn@latest add @venumityui/aurora-feature-bento`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/aurora-feature-bento`
 - **Docs:** https://ui.venumity.com/components/sections/bento-grids
 - **Preview:** https://ui.venumity.com/preview/sections/bento-grids/aurora-feature-bento
 - **Thumbnail:** https://ui.venumity.com/thumbnails/analytics-stats-bento.webp
@@ -313,8 +313,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** Profiles
 - **Description:** User Profile — a production-ready profiles component from Venumity UI.
-- **Install:** `npx venumityui@latest add user-profile`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=user-profile`
+- **Install:** `npx shadcn@latest add @venumityui/user-profile`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/user-profile`
 - **Docs:** https://ui.venumity.com/components/sections/profiles
 - **Preview:** https://ui.venumity.com/preview/sections/profiles/user-profile
 - **Thumbnail:** https://ui.venumity.com/thumbnails/user-profile.webp
@@ -324,8 +324,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** Testimonials
 - **Description:** Minimal Testimonial — a production-ready testimonials component from Venumity UI.
-- **Install:** `npx venumityui@latest add minimal-testimonial`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=minimal-testimonial`
+- **Install:** `npx shadcn@latest add @venumityui/minimal-testimonial`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/minimal-testimonial`
 - **Docs:** https://ui.venumity.com/components/sections/testimonials
 - **Preview:** https://ui.venumity.com/preview/sections/testimonials/minimal-testimonial
 - **Thumbnail:** https://ui.venumity.com/thumbnails/carousel-testimonial-2.webp
@@ -335,8 +335,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** Testimonials
 - **Description:** Social Testimonial — a production-ready testimonials component from Venumity UI.
-- **Install:** `npx venumityui@latest add social-testimonial`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=social-testimonial`
+- **Install:** `npx shadcn@latest add @venumityui/social-testimonial`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/social-testimonial`
 - **Docs:** https://ui.venumity.com/components/sections/testimonials
 - **Preview:** https://ui.venumity.com/preview/sections/testimonials/social-testimonial
 - **Thumbnail:** https://ui.venumity.com/thumbnails/carousel-testimonial-2.webp
@@ -346,8 +346,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** Testimonials
 - **Description:** Company Testimonial — a production-ready testimonials component from Venumity UI.
-- **Install:** `npx venumityui@latest add company-testimonial`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=company-testimonial`
+- **Install:** `npx shadcn@latest add @venumityui/company-testimonial`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/company-testimonial`
 - **Docs:** https://ui.venumity.com/components/sections/testimonials
 - **Preview:** https://ui.venumity.com/preview/sections/testimonials/company-testimonial
 - **Thumbnail:** https://ui.venumity.com/thumbnails/carousel-testimonial-2.webp
@@ -357,8 +357,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** Testimonials
 - **Description:** Carousel Testimonial 1 — a production-ready testimonials component from Venumity UI.
-- **Install:** `npx venumityui@latest add carousel-testimonial-1`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=carousel-testimonial-1`
+- **Install:** `npx shadcn@latest add @venumityui/carousel-testimonial-1`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/carousel-testimonial-1`
 - **Docs:** https://ui.venumity.com/components/sections/testimonials
 - **Preview:** https://ui.venumity.com/preview/sections/testimonials/carousel-testimonial-1
 - **Thumbnail:** https://ui.venumity.com/thumbnails/carousel-testimonial-2.webp
@@ -368,8 +368,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** Testimonials
 - **Description:** Carousel Testimonial 2 — a production-ready testimonials component from Venumity UI.
-- **Install:** `npx venumityui@latest add carousel-testimonial-2`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=carousel-testimonial-2`
+- **Install:** `npx shadcn@latest add @venumityui/carousel-testimonial-2`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/carousel-testimonial-2`
 - **Docs:** https://ui.venumity.com/components/sections/testimonials
 - **Preview:** https://ui.venumity.com/preview/sections/testimonials/carousel-testimonial-2
 - **Thumbnail:** https://ui.venumity.com/thumbnails/carousel-testimonial-2.webp
@@ -381,8 +381,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** FAQ
 - **Description:** Single Open FAQ — a production-ready faq component from Venumity UI.
-- **Install:** `npx venumityui@latest add single-open-faq`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=single-open-faq`
+- **Install:** `npx shadcn@latest add @venumityui/single-open-faq`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/single-open-faq`
 - **Docs:** https://ui.venumity.com/components/support/faq
 - **Preview:** https://ui.venumity.com/preview/support/faq/single-open-faq
 - **Thumbnail:** https://ui.venumity.com/thumbnails/icon-style-faq.webp
@@ -392,8 +392,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** FAQ
 - **Description:** Multiple Open FAQ — a production-ready faq component from Venumity UI.
-- **Install:** `npx venumityui@latest add multiple-open-faq`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=multiple-open-faq`
+- **Install:** `npx shadcn@latest add @venumityui/multiple-open-faq`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/multiple-open-faq`
 - **Docs:** https://ui.venumity.com/components/support/faq
 - **Preview:** https://ui.venumity.com/preview/support/faq/multiple-open-faq
 - **Thumbnail:** https://ui.venumity.com/thumbnails/icon-style-faq.webp
@@ -403,8 +403,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** FAQ
 - **Description:** Masonry grid FAQ — a production-ready faq component from Venumity UI.
-- **Install:** `npx venumityui@latest add masonry-grid-faq`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=masonry-grid-faq`
+- **Install:** `npx shadcn@latest add @venumityui/masonry-grid-faq`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/masonry-grid-faq`
 - **Docs:** https://ui.venumity.com/components/support/faq
 - **Preview:** https://ui.venumity.com/preview/support/faq/masonry-grid-faq
 - **Thumbnail:** https://ui.venumity.com/thumbnails/icon-style-faq.webp
@@ -414,8 +414,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Kind:** variant
 - **Subcategory:** FAQ
 - **Description:** Icon Style FAQ — a production-ready faq component from Venumity UI.
-- **Install:** `npx venumityui@latest add icon-style-faq`
-- **shadcn CLI:** `npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=icon-style-faq`
+- **Install:** `npx shadcn@latest add @venumityui/icon-style-faq`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/icon-style-faq`
 - **Docs:** https://ui.venumity.com/components/support/faq
 - **Preview:** https://ui.venumity.com/preview/support/faq/icon-style-faq
 - **Thumbnail:** https://ui.venumity.com/thumbnails/icon-style-faq.webp
@@ -430,7 +430,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `variants`
 - **Subcategory:** Button
 - **Description:** Variants — a foundational button primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add variants`
+- **Install:** `npx shadcn@latest add @venumityui/variants`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/variants`
 - **Docs:** https://ui.venumity.com/primitives/actions/button
 - **Preview:** https://ui.venumity.com/preview/actions/button/variants
 - **Thumbnail:** https://ui.venumity.com/thumbnails/button.webp
@@ -439,7 +440,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `sizes`
 - **Subcategory:** Button
 - **Description:** Sizes — a foundational button primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add sizes`
+- **Install:** `npx shadcn@latest add @venumityui/sizes`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/sizes`
 - **Docs:** https://ui.venumity.com/primitives/actions/button
 - **Preview:** https://ui.venumity.com/preview/actions/button/sizes
 - **Thumbnail:** https://ui.venumity.com/thumbnails/button.webp
@@ -448,7 +450,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `custom-icon`
 - **Subcategory:** Button
 - **Description:** Custom Icon — a foundational button primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add custom-icon`
+- **Install:** `npx shadcn@latest add @venumityui/custom-icon`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/custom-icon`
 - **Docs:** https://ui.venumity.com/primitives/actions/button
 - **Preview:** https://ui.venumity.com/preview/actions/button/custom-icon
 - **Thumbnail:** https://ui.venumity.com/thumbnails/button.webp
@@ -457,7 +460,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `icon-motion`
 - **Subcategory:** Button
 - **Description:** Icon Motion — a foundational button primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add icon-motion`
+- **Install:** `npx shadcn@latest add @venumityui/icon-motion`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/icon-motion`
 - **Docs:** https://ui.venumity.com/primitives/actions/button
 - **Preview:** https://ui.venumity.com/preview/actions/button/icon-motion
 - **Thumbnail:** https://ui.venumity.com/thumbnails/button.webp
@@ -466,7 +470,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `scale-effect`
 - **Subcategory:** Button
 - **Description:** Scale Effect — a foundational button primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add scale-effect`
+- **Install:** `npx shadcn@latest add @venumityui/scale-effect`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/scale-effect`
 - **Docs:** https://ui.venumity.com/primitives/actions/button
 - **Preview:** https://ui.venumity.com/preview/actions/button/scale-effect
 - **Thumbnail:** https://ui.venumity.com/thumbnails/button.webp
@@ -475,7 +480,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `bounce-effect`
 - **Subcategory:** Button
 - **Description:** Bounce Effect — a foundational button primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add bounce-effect`
+- **Install:** `npx shadcn@latest add @venumityui/bounce-effect`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/bounce-effect`
 - **Docs:** https://ui.venumity.com/primitives/actions/button
 - **Preview:** https://ui.venumity.com/preview/actions/button/bounce-effect
 - **Thumbnail:** https://ui.venumity.com/thumbnails/button.webp
@@ -484,7 +490,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `shimmer-effect`
 - **Subcategory:** Button
 - **Description:** Shimmer Effect — a foundational button primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add shimmer-effect`
+- **Install:** `npx shadcn@latest add @venumityui/shimmer-effect`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/shimmer-effect`
 - **Docs:** https://ui.venumity.com/primitives/actions/button
 - **Preview:** https://ui.venumity.com/preview/actions/button/shimmer-effect
 - **Thumbnail:** https://ui.venumity.com/thumbnails/button.webp
@@ -493,7 +500,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `ripple-effect`
 - **Subcategory:** Button
 - **Description:** Ripple Effect — a foundational button primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add ripple-effect`
+- **Install:** `npx shadcn@latest add @venumityui/ripple-effect`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/ripple-effect`
 - **Docs:** https://ui.venumity.com/primitives/actions/button
 - **Preview:** https://ui.venumity.com/preview/actions/button/ripple-effect
 - **Thumbnail:** https://ui.venumity.com/thumbnails/button.webp
@@ -504,7 +512,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `line-area-chart`
 - **Subcategory:** Area Chart
 - **Description:** Line Area Chart — a foundational area chart primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add line-area-chart`
+- **Install:** `npx shadcn@latest add @venumityui/line-area-chart`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/line-area-chart`
 - **Docs:** https://ui.venumity.com/primitives/charts/area-chart
 - **Preview:** https://ui.venumity.com/preview/charts/area-chart/line-area-chart
 - **Thumbnail:** https://ui.venumity.com/thumbnails/area-chart.webp
@@ -513,7 +522,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `monotone-area-chart`
 - **Subcategory:** Area Chart
 - **Description:** Monotone Area Chart — a foundational area chart primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add monotone-area-chart`
+- **Install:** `npx shadcn@latest add @venumityui/monotone-area-chart`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/monotone-area-chart`
 - **Docs:** https://ui.venumity.com/primitives/charts/area-chart
 - **Preview:** https://ui.venumity.com/preview/charts/area-chart/monotone-area-chart
 - **Thumbnail:** https://ui.venumity.com/thumbnails/area-chart.webp
@@ -522,7 +532,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `gradient-area-chart`
 - **Subcategory:** Area Chart
 - **Description:** Gradient Area Chart — a foundational area chart primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add gradient-area-chart`
+- **Install:** `npx shadcn@latest add @venumityui/gradient-area-chart`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/gradient-area-chart`
 - **Docs:** https://ui.venumity.com/primitives/charts/area-chart
 - **Preview:** https://ui.venumity.com/preview/charts/area-chart/gradient-area-chart
 - **Thumbnail:** https://ui.venumity.com/thumbnails/area-chart.webp
@@ -531,7 +542,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `overlap-area-chart`
 - **Subcategory:** Area Chart
 - **Description:** Overlap Area Chart — a foundational area chart primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add overlap-area-chart`
+- **Install:** `npx shadcn@latest add @venumityui/overlap-area-chart`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/overlap-area-chart`
 - **Docs:** https://ui.venumity.com/primitives/charts/area-chart
 - **Preview:** https://ui.venumity.com/preview/charts/area-chart/overlap-area-chart
 - **Thumbnail:** https://ui.venumity.com/thumbnails/area-chart.webp
@@ -540,7 +552,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `stacked-area-chart`
 - **Subcategory:** Area Chart
 - **Description:** Stacked Area Chart — a foundational area chart primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add stacked-area-chart`
+- **Install:** `npx shadcn@latest add @venumityui/stacked-area-chart`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/stacked-area-chart`
 - **Docs:** https://ui.venumity.com/primitives/charts/area-chart
 - **Preview:** https://ui.venumity.com/preview/charts/area-chart/stacked-area-chart
 - **Thumbnail:** https://ui.venumity.com/thumbnails/area-chart.webp
@@ -549,7 +562,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `single-bar-chart`
 - **Subcategory:** Bar Chart
 - **Description:** Single Bar Chart — a foundational bar chart primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add single-bar-chart`
+- **Install:** `npx shadcn@latest add @venumityui/single-bar-chart`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/single-bar-chart`
 - **Docs:** https://ui.venumity.com/primitives/charts/bar-chart
 - **Preview:** https://ui.venumity.com/preview/charts/bar-chart/single-bar-chart
 - **Thumbnail:** https://ui.venumity.com/thumbnails/mixed-bar-chart.webp
@@ -558,7 +572,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `grouped-bar-chart`
 - **Subcategory:** Bar Chart
 - **Description:** Grouped Bar Chart — a foundational bar chart primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add grouped-bar-chart`
+- **Install:** `npx shadcn@latest add @venumityui/grouped-bar-chart`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/grouped-bar-chart`
 - **Docs:** https://ui.venumity.com/primitives/charts/bar-chart
 - **Preview:** https://ui.venumity.com/preview/charts/bar-chart/grouped-bar-chart
 - **Thumbnail:** https://ui.venumity.com/thumbnails/mixed-bar-chart.webp
@@ -567,7 +582,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `horizontal-bar-chart`
 - **Subcategory:** Bar Chart
 - **Description:** Horizontal Bar Chart — a foundational bar chart primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add horizontal-bar-chart`
+- **Install:** `npx shadcn@latest add @venumityui/horizontal-bar-chart`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/horizontal-bar-chart`
 - **Docs:** https://ui.venumity.com/primitives/charts/bar-chart
 - **Preview:** https://ui.venumity.com/preview/charts/bar-chart/horizontal-bar-chart
 - **Thumbnail:** https://ui.venumity.com/thumbnails/mixed-bar-chart.webp
@@ -576,7 +592,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `mixed-bar-chart`
 - **Subcategory:** Bar Chart
 - **Description:** Mixed Bar Chart — a foundational bar chart primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add mixed-bar-chart`
+- **Install:** `npx shadcn@latest add @venumityui/mixed-bar-chart`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/mixed-bar-chart`
 - **Docs:** https://ui.venumity.com/primitives/charts/bar-chart
 - **Preview:** https://ui.venumity.com/preview/charts/bar-chart/mixed-bar-chart
 - **Thumbnail:** https://ui.venumity.com/thumbnails/mixed-bar-chart.webp
@@ -585,7 +602,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `stacked-bar-chart`
 - **Subcategory:** Bar Chart
 - **Description:** Stacked Bar Chart — a foundational bar chart primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add stacked-bar-chart`
+- **Install:** `npx shadcn@latest add @venumityui/stacked-bar-chart`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/stacked-bar-chart`
 - **Docs:** https://ui.venumity.com/primitives/charts/bar-chart
 - **Preview:** https://ui.venumity.com/preview/charts/bar-chart/stacked-bar-chart
 - **Thumbnail:** https://ui.venumity.com/thumbnails/mixed-bar-chart.webp
@@ -594,7 +612,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `natural-line-chart`
 - **Subcategory:** Line Chart
 - **Description:** Natural Line Chart — a foundational line chart primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add natural-line-chart`
+- **Install:** `npx shadcn@latest add @venumityui/natural-line-chart`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/natural-line-chart`
 - **Docs:** https://ui.venumity.com/primitives/charts/line-chart
 - **Preview:** https://ui.venumity.com/preview/charts/line-chart/natural-line-chart
 - **Thumbnail:** https://ui.venumity.com/thumbnails/line-chart.webp
@@ -603,7 +622,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `linear-line-chart`
 - **Subcategory:** Line Chart
 - **Description:** Linear Line Chart — a foundational line chart primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add linear-line-chart`
+- **Install:** `npx shadcn@latest add @venumityui/linear-line-chart`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/linear-line-chart`
 - **Docs:** https://ui.venumity.com/primitives/charts/line-chart
 - **Preview:** https://ui.venumity.com/preview/charts/line-chart/linear-line-chart
 - **Thumbnail:** https://ui.venumity.com/thumbnails/line-chart.webp
@@ -612,7 +632,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `step-line-chart`
 - **Subcategory:** Line Chart
 - **Description:** Step Line Chart — a foundational line chart primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add step-line-chart`
+- **Install:** `npx shadcn@latest add @venumityui/step-line-chart`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/step-line-chart`
 - **Docs:** https://ui.venumity.com/primitives/charts/line-chart
 - **Preview:** https://ui.venumity.com/preview/charts/line-chart/step-line-chart
 - **Thumbnail:** https://ui.venumity.com/thumbnails/line-chart.webp
@@ -621,7 +642,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `multiple-line-chart`
 - **Subcategory:** Line Chart
 - **Description:** Multiple Line Chart — a foundational line chart primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add multiple-line-chart`
+- **Install:** `npx shadcn@latest add @venumityui/multiple-line-chart`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/multiple-line-chart`
 - **Docs:** https://ui.venumity.com/primitives/charts/line-chart
 - **Preview:** https://ui.venumity.com/preview/charts/line-chart/multiple-line-chart
 - **Thumbnail:** https://ui.venumity.com/thumbnails/line-chart.webp
@@ -630,7 +652,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `dots-line-chart`
 - **Subcategory:** Line Chart
 - **Description:** Dots Line Chart — a foundational line chart primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add dots-line-chart`
+- **Install:** `npx shadcn@latest add @venumityui/dots-line-chart`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/dots-line-chart`
 - **Docs:** https://ui.venumity.com/primitives/charts/line-chart
 - **Preview:** https://ui.venumity.com/preview/charts/line-chart/dots-line-chart
 - **Thumbnail:** https://ui.venumity.com/thumbnails/line-chart.webp
@@ -639,7 +662,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `label-line-chart`
 - **Subcategory:** Line Chart
 - **Description:** Label Line Chart — a foundational line chart primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add label-line-chart`
+- **Install:** `npx shadcn@latest add @venumityui/label-line-chart`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/label-line-chart`
 - **Docs:** https://ui.venumity.com/primitives/charts/line-chart
 - **Preview:** https://ui.venumity.com/preview/charts/line-chart/label-line-chart
 - **Thumbnail:** https://ui.venumity.com/thumbnails/line-chart.webp
@@ -648,7 +672,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `standard-pie-chart`
 - **Subcategory:** Pie Chart
 - **Description:** Standard Pie Chart — a foundational pie chart primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add standard-pie-chart`
+- **Install:** `npx shadcn@latest add @venumityui/standard-pie-chart`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/standard-pie-chart`
 - **Docs:** https://ui.venumity.com/primitives/charts/pie-chart
 - **Preview:** https://ui.venumity.com/preview/charts/pie-chart/standard-pie-chart
 - **Thumbnail:** https://ui.venumity.com/thumbnails/donut-pie-chart.webp
@@ -657,7 +682,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `donut-pie-chart`
 - **Subcategory:** Pie Chart
 - **Description:** Donut Pie Chart — a foundational pie chart primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add donut-pie-chart`
+- **Install:** `npx shadcn@latest add @venumityui/donut-pie-chart`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/donut-pie-chart`
 - **Docs:** https://ui.venumity.com/primitives/charts/pie-chart
 - **Preview:** https://ui.venumity.com/preview/charts/pie-chart/donut-pie-chart
 - **Thumbnail:** https://ui.venumity.com/thumbnails/donut-pie-chart.webp
@@ -668,7 +694,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `single-minimal-accordion`
 - **Subcategory:** Accordion
 - **Description:** Single Minimal Accordion — a foundational accordion primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add single-minimal-accordion`
+- **Install:** `npx shadcn@latest add @venumityui/single-minimal-accordion`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/single-minimal-accordion`
 - **Docs:** https://ui.venumity.com/primitives/data-display/accordion
 - **Preview:** https://ui.venumity.com/preview/data-display/accordion/single-minimal-accordion
 - **Thumbnail:** https://ui.venumity.com/thumbnails/accordion.webp
@@ -677,7 +704,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `minimal-separated-accordion`
 - **Subcategory:** Accordion
 - **Description:** Minimal Separated Accordion — a foundational accordion primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add minimal-separated-accordion`
+- **Install:** `npx shadcn@latest add @venumityui/minimal-separated-accordion`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/minimal-separated-accordion`
 - **Docs:** https://ui.venumity.com/primitives/data-display/accordion
 - **Preview:** https://ui.venumity.com/preview/data-display/accordion/minimal-separated-accordion
 - **Thumbnail:** https://ui.venumity.com/thumbnails/accordion.webp
@@ -686,7 +714,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `multiple-minimal-accordion`
 - **Subcategory:** Accordion
 - **Description:** Multiple Minimal Accordion — a foundational accordion primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add multiple-minimal-accordion`
+- **Install:** `npx shadcn@latest add @venumityui/multiple-minimal-accordion`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/multiple-minimal-accordion`
 - **Docs:** https://ui.venumity.com/primitives/data-display/accordion
 - **Preview:** https://ui.venumity.com/preview/data-display/accordion/multiple-minimal-accordion
 - **Thumbnail:** https://ui.venumity.com/thumbnails/accordion.webp
@@ -695,7 +724,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `multiple-separated-accordion`
 - **Subcategory:** Accordion
 - **Description:** Multiple Separated Accordion — a foundational accordion primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add multiple-separated-accordion`
+- **Install:** `npx shadcn@latest add @venumityui/multiple-separated-accordion`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/multiple-separated-accordion`
 - **Docs:** https://ui.venumity.com/primitives/data-display/accordion
 - **Preview:** https://ui.venumity.com/preview/data-display/accordion/multiple-separated-accordion
 - **Thumbnail:** https://ui.venumity.com/thumbnails/accordion.webp
@@ -704,7 +734,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `nested-minimal-accordion`
 - **Subcategory:** Accordion
 - **Description:** Nested Minimal Accordion — a foundational accordion primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add nested-minimal-accordion`
+- **Install:** `npx shadcn@latest add @venumityui/nested-minimal-accordion`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/nested-minimal-accordion`
 - **Docs:** https://ui.venumity.com/primitives/data-display/accordion
 - **Preview:** https://ui.venumity.com/preview/data-display/accordion/nested-minimal-accordion
 - **Thumbnail:** https://ui.venumity.com/thumbnails/accordion.webp
@@ -713,7 +744,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `nested-separated-accordion`
 - **Subcategory:** Accordion
 - **Description:** Nested Separated Accordion — a foundational accordion primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add nested-separated-accordion`
+- **Install:** `npx shadcn@latest add @venumityui/nested-separated-accordion`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/nested-separated-accordion`
 - **Docs:** https://ui.venumity.com/primitives/data-display/accordion
 - **Preview:** https://ui.venumity.com/preview/data-display/accordion/nested-separated-accordion
 - **Thumbnail:** https://ui.venumity.com/thumbnails/accordion.webp
@@ -722,7 +754,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `status-attachment`
 - **Subcategory:** Attachment
 - **Description:** Status Attachment — a foundational attachment primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add status-attachment`
+- **Install:** `npx shadcn@latest add @venumityui/status-attachment`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/status-attachment`
 - **Docs:** https://ui.venumity.com/primitives/data-display/attachment
 - **Preview:** https://ui.venumity.com/preview/data-display/attachment/status-attachment
 - **Thumbnail:** https://ui.venumity.com/thumbnails/attachment.webp
@@ -731,7 +764,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `file-type-attachment`
 - **Subcategory:** Attachment
 - **Description:** File Type Attachment — a foundational attachment primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add file-type-attachment`
+- **Install:** `npx shadcn@latest add @venumityui/file-type-attachment`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/file-type-attachment`
 - **Docs:** https://ui.venumity.com/primitives/data-display/attachment
 - **Preview:** https://ui.venumity.com/preview/data-display/attachment/file-type-attachment
 - **Thumbnail:** https://ui.venumity.com/thumbnails/attachment.webp
@@ -740,7 +774,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `upload-attachment`
 - **Subcategory:** Attachment
 - **Description:** Upload Attachment — a foundational attachment primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add upload-attachment`
+- **Install:** `npx shadcn@latest add @venumityui/upload-attachment`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/upload-attachment`
 - **Docs:** https://ui.venumity.com/primitives/data-display/attachment
 - **Preview:** https://ui.venumity.com/preview/data-display/attachment/upload-attachment
 - **Thumbnail:** https://ui.venumity.com/thumbnails/attachment.webp
@@ -749,7 +784,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `removable-attachment`
 - **Subcategory:** Attachment
 - **Description:** Removable Attachment — a foundational attachment primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add removable-attachment`
+- **Install:** `npx shadcn@latest add @venumityui/removable-attachment`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/removable-attachment`
 - **Docs:** https://ui.venumity.com/primitives/data-display/attachment
 - **Preview:** https://ui.venumity.com/preview/data-display/attachment/removable-attachment
 - **Thumbnail:** https://ui.venumity.com/thumbnails/attachment.webp
@@ -758,7 +794,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `preview-attachment`
 - **Subcategory:** Attachment
 - **Description:** Preview Attachment — a foundational attachment primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add preview-attachment`
+- **Install:** `npx shadcn@latest add @venumityui/preview-attachment`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/preview-attachment`
 - **Docs:** https://ui.venumity.com/primitives/data-display/attachment
 - **Preview:** https://ui.venumity.com/preview/data-display/attachment/preview-attachment
 - **Thumbnail:** https://ui.venumity.com/thumbnails/attachment.webp
@@ -767,7 +804,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `size-avatar`
 - **Subcategory:** Avatar
 - **Description:** Size Avatar — a foundational avatar primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add size-avatar`
+- **Install:** `npx shadcn@latest add @venumityui/size-avatar`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/size-avatar`
 - **Docs:** https://ui.venumity.com/primitives/data-display/avatar
 - **Preview:** https://ui.venumity.com/preview/data-display/avatar/size-avatar
 - **Thumbnail:** https://ui.venumity.com/thumbnails/avatar.webp
@@ -776,7 +814,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `status-avatar`
 - **Subcategory:** Avatar
 - **Description:** Status Avatar — a foundational avatar primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add status-avatar`
+- **Install:** `npx shadcn@latest add @venumityui/status-avatar`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/status-avatar`
 - **Docs:** https://ui.venumity.com/primitives/data-display/avatar
 - **Preview:** https://ui.venumity.com/preview/data-display/avatar/status-avatar
 - **Thumbnail:** https://ui.venumity.com/thumbnails/avatar.webp
@@ -785,7 +824,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `tone-avatar`
 - **Subcategory:** Avatar
 - **Description:** Tone Avatar — a foundational avatar primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add tone-avatar`
+- **Install:** `npx shadcn@latest add @venumityui/tone-avatar`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/tone-avatar`
 - **Docs:** https://ui.venumity.com/primitives/data-display/avatar
 - **Preview:** https://ui.venumity.com/preview/data-display/avatar/tone-avatar
 - **Thumbnail:** https://ui.venumity.com/thumbnails/avatar.webp
@@ -794,7 +834,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `group-avatar`
 - **Subcategory:** Avatar
 - **Description:** Group Avatar — a foundational avatar primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add group-avatar`
+- **Install:** `npx shadcn@latest add @venumityui/group-avatar`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/group-avatar`
 - **Docs:** https://ui.venumity.com/primitives/data-display/avatar
 - **Preview:** https://ui.venumity.com/preview/data-display/avatar/group-avatar
 - **Thumbnail:** https://ui.venumity.com/thumbnails/avatar.webp
@@ -803,7 +844,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `tooltip-avatar`
 - **Subcategory:** Avatar
 - **Description:** Tooltip Avatar — a foundational avatar primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add tooltip-avatar`
+- **Install:** `npx shadcn@latest add @venumityui/tooltip-avatar`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/tooltip-avatar`
 - **Docs:** https://ui.venumity.com/primitives/data-display/avatar
 - **Preview:** https://ui.venumity.com/preview/data-display/avatar/tooltip-avatar
 - **Thumbnail:** https://ui.venumity.com/thumbnails/avatar.webp
@@ -812,7 +854,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `upload-avatar`
 - **Subcategory:** Avatar
 - **Description:** Upload Avatar — a foundational avatar primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add upload-avatar`
+- **Install:** `npx shadcn@latest add @venumityui/upload-avatar`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/upload-avatar`
 - **Docs:** https://ui.venumity.com/primitives/data-display/avatar
 - **Preview:** https://ui.venumity.com/preview/data-display/avatar/upload-avatar
 - **Thumbnail:** https://ui.venumity.com/thumbnails/avatar.webp
@@ -821,7 +864,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `animated-avatar`
 - **Subcategory:** Avatar
 - **Description:** Animated Avatar — a foundational avatar primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add animated-avatar`
+- **Install:** `npx shadcn@latest add @venumityui/animated-avatar`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/animated-avatar`
 - **Docs:** https://ui.venumity.com/primitives/data-display/avatar
 - **Preview:** https://ui.venumity.com/preview/data-display/avatar/animated-avatar
 - **Thumbnail:** https://ui.venumity.com/thumbnails/avatar.webp
@@ -830,7 +874,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `size-badge`
 - **Subcategory:** Badge
 - **Description:** Size Badge — a foundational badge primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add size-badge`
+- **Install:** `npx shadcn@latest add @venumityui/size-badge`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/size-badge`
 - **Docs:** https://ui.venumity.com/primitives/data-display/badge
 - **Preview:** https://ui.venumity.com/preview/data-display/badge/size-badge
 - **Thumbnail:** https://ui.venumity.com/thumbnails/badge.webp
@@ -839,7 +884,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `variant-badge`
 - **Subcategory:** Badge
 - **Description:** Variant Badge — a foundational badge primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add variant-badge`
+- **Install:** `npx shadcn@latest add @venumityui/variant-badge`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/variant-badge`
 - **Docs:** https://ui.venumity.com/primitives/data-display/badge
 - **Preview:** https://ui.venumity.com/preview/data-display/badge/variant-badge
 - **Thumbnail:** https://ui.venumity.com/thumbnails/badge.webp
@@ -848,7 +894,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `tone-badge`
 - **Subcategory:** Badge
 - **Description:** Tone Badge — a foundational badge primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add tone-badge`
+- **Install:** `npx shadcn@latest add @venumityui/tone-badge`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/tone-badge`
 - **Docs:** https://ui.venumity.com/primitives/data-display/badge
 - **Preview:** https://ui.venumity.com/preview/data-display/badge/tone-badge
 - **Thumbnail:** https://ui.venumity.com/thumbnails/badge.webp
@@ -857,7 +904,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `icon-badge`
 - **Subcategory:** Badge
 - **Description:** Icon Badge — a foundational badge primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add icon-badge`
+- **Install:** `npx shadcn@latest add @venumityui/icon-badge`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/icon-badge`
 - **Docs:** https://ui.venumity.com/primitives/data-display/badge
 - **Preview:** https://ui.venumity.com/preview/data-display/badge/icon-badge
 - **Thumbnail:** https://ui.venumity.com/thumbnails/badge.webp
@@ -866,7 +914,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `shape-badge`
 - **Subcategory:** Badge
 - **Description:** Shape Badge — a foundational badge primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add shape-badge`
+- **Install:** `npx shadcn@latest add @venumityui/shape-badge`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/shape-badge`
 - **Docs:** https://ui.venumity.com/primitives/data-display/badge
 - **Preview:** https://ui.venumity.com/preview/data-display/badge/shape-badge
 - **Thumbnail:** https://ui.venumity.com/thumbnails/badge.webp
@@ -875,7 +924,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `pulse-status-badge`
 - **Subcategory:** Badge
 - **Description:** Pulse Status Badge — a foundational badge primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add pulse-status-badge`
+- **Install:** `npx shadcn@latest add @venumityui/pulse-status-badge`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/pulse-status-badge`
 - **Docs:** https://ui.venumity.com/primitives/data-display/badge
 - **Preview:** https://ui.venumity.com/preview/data-display/badge/pulse-status-badge
 - **Thumbnail:** https://ui.venumity.com/thumbnails/badge.webp
@@ -884,7 +934,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `system-status-badge`
 - **Subcategory:** Badge
 - **Description:** System Status Badge — a foundational badge primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add system-status-badge`
+- **Install:** `npx shadcn@latest add @venumityui/system-status-badge`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/system-status-badge`
 - **Docs:** https://ui.venumity.com/primitives/data-display/badge
 - **Preview:** https://ui.venumity.com/preview/data-display/badge/system-status-badge
 - **Thumbnail:** https://ui.venumity.com/thumbnails/system-status-badge.webp
@@ -893,7 +944,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `priority-badge`
 - **Subcategory:** Badge
 - **Description:** Priority Badge — a foundational badge primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add priority-badge`
+- **Install:** `npx shadcn@latest add @venumityui/priority-badge`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/priority-badge`
 - **Docs:** https://ui.venumity.com/primitives/data-display/badge
 - **Preview:** https://ui.venumity.com/preview/data-display/badge/priority-badge
 - **Thumbnail:** https://ui.venumity.com/thumbnails/badge.webp
@@ -902,7 +954,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `shiny-badge`
 - **Subcategory:** Badge
 - **Description:** Shiny Badge — a foundational badge primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add shiny-badge`
+- **Install:** `npx shadcn@latest add @venumityui/shiny-badge`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/shiny-badge`
 - **Docs:** https://ui.venumity.com/primitives/data-display/badge
 - **Preview:** https://ui.venumity.com/preview/data-display/badge/shiny-badge
 - **Thumbnail:** https://ui.venumity.com/thumbnails/badge.webp
@@ -911,7 +964,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `interactive-badge`
 - **Subcategory:** Badge
 - **Description:** Interactive Badge — a foundational badge primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add interactive-badge`
+- **Install:** `npx shadcn@latest add @venumityui/interactive-badge`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/interactive-badge`
 - **Docs:** https://ui.venumity.com/primitives/data-display/badge
 - **Preview:** https://ui.venumity.com/preview/data-display/badge/interactive-badge
 - **Thumbnail:** https://ui.venumity.com/thumbnails/badge.webp
@@ -920,7 +974,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `text-skeleton`
 - **Subcategory:** Skeleton
 - **Description:** Text Skeleton — a foundational skeleton primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add text-skeleton`
+- **Install:** `npx shadcn@latest add @venumityui/text-skeleton`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/text-skeleton`
 - **Docs:** https://ui.venumity.com/primitives/data-display/skeleton
 - **Preview:** https://ui.venumity.com/preview/data-display/skeleton/text-skeleton
 - **Thumbnail:** https://ui.venumity.com/thumbnails/skeleton.webp
@@ -929,7 +984,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `avatar-skeleton`
 - **Subcategory:** Skeleton
 - **Description:** Avatar Skeleton — a foundational skeleton primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add avatar-skeleton`
+- **Install:** `npx shadcn@latest add @venumityui/avatar-skeleton`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/avatar-skeleton`
 - **Docs:** https://ui.venumity.com/primitives/data-display/skeleton
 - **Preview:** https://ui.venumity.com/preview/data-display/skeleton/avatar-skeleton
 - **Thumbnail:** https://ui.venumity.com/thumbnails/skeleton.webp
@@ -938,7 +994,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `button-skeleton`
 - **Subcategory:** Skeleton
 - **Description:** Button Skeleton — a foundational skeleton primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add button-skeleton`
+- **Install:** `npx shadcn@latest add @venumityui/button-skeleton`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/button-skeleton`
 - **Docs:** https://ui.venumity.com/primitives/data-display/skeleton
 - **Preview:** https://ui.venumity.com/preview/data-display/skeleton/button-skeleton
 - **Thumbnail:** https://ui.venumity.com/thumbnails/skeleton.webp
@@ -947,7 +1004,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `badge-skeleton`
 - **Subcategory:** Skeleton
 - **Description:** Badge Skeleton — a foundational skeleton primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add badge-skeleton`
+- **Install:** `npx shadcn@latest add @venumityui/badge-skeleton`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/badge-skeleton`
 - **Docs:** https://ui.venumity.com/primitives/data-display/skeleton
 - **Preview:** https://ui.venumity.com/preview/data-display/skeleton/badge-skeleton
 - **Thumbnail:** https://ui.venumity.com/thumbnails/skeleton.webp
@@ -956,7 +1014,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `card-skeleton`
 - **Subcategory:** Skeleton
 - **Description:** Card Skeleton — a foundational skeleton primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add card-skeleton`
+- **Install:** `npx shadcn@latest add @venumityui/card-skeleton`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/card-skeleton`
 - **Docs:** https://ui.venumity.com/primitives/data-display/skeleton
 - **Preview:** https://ui.venumity.com/preview/data-display/skeleton/card-skeleton
 - **Thumbnail:** https://ui.venumity.com/thumbnails/skeleton.webp
@@ -965,7 +1024,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `profile-skeleton`
 - **Subcategory:** Skeleton
 - **Description:** Profile Skeleton — a foundational skeleton primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add profile-skeleton`
+- **Install:** `npx shadcn@latest add @venumityui/profile-skeleton`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/profile-skeleton`
 - **Docs:** https://ui.venumity.com/primitives/data-display/skeleton
 - **Preview:** https://ui.venumity.com/preview/data-display/skeleton/profile-skeleton
 - **Thumbnail:** https://ui.venumity.com/thumbnails/skeleton.webp
@@ -974,7 +1034,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `table-skeleton`
 - **Subcategory:** Skeleton
 - **Description:** Table Skeleton — a foundational skeleton primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add table-skeleton`
+- **Install:** `npx shadcn@latest add @venumityui/table-skeleton`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/table-skeleton`
 - **Docs:** https://ui.venumity.com/primitives/data-display/skeleton
 - **Preview:** https://ui.venumity.com/preview/data-display/skeleton/table-skeleton
 - **Thumbnail:** https://ui.venumity.com/thumbnails/skeleton.webp
@@ -983,7 +1044,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `dashboard-skeleton`
 - **Subcategory:** Skeleton
 - **Description:** Dashboard Skeleton — a foundational skeleton primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add dashboard-skeleton`
+- **Install:** `npx shadcn@latest add @venumityui/dashboard-skeleton`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/dashboard-skeleton`
 - **Docs:** https://ui.venumity.com/primitives/data-display/skeleton
 - **Preview:** https://ui.venumity.com/preview/data-display/skeleton/dashboard-skeleton
 - **Thumbnail:** https://ui.venumity.com/thumbnails/skeleton.webp
@@ -992,7 +1054,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `sortable-table`
 - **Subcategory:** Table
 - **Description:** Sortable Table — a foundational table primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add sortable-table`
+- **Install:** `npx shadcn@latest add @venumityui/sortable-table`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/sortable-table`
 - **Docs:** https://ui.venumity.com/primitives/data-display/table
 - **Preview:** https://ui.venumity.com/preview/data-display/table/sortable-table
 - **Thumbnail:** https://ui.venumity.com/thumbnails/filterable-table.webp
@@ -1001,7 +1064,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `selectable-table`
 - **Subcategory:** Table
 - **Description:** Selectable Table — a foundational table primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add selectable-table`
+- **Install:** `npx shadcn@latest add @venumityui/selectable-table`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/selectable-table`
 - **Docs:** https://ui.venumity.com/primitives/data-display/table
 - **Preview:** https://ui.venumity.com/preview/data-display/table/selectable-table
 - **Thumbnail:** https://ui.venumity.com/thumbnails/filterable-table.webp
@@ -1010,7 +1074,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `expandable-table`
 - **Subcategory:** Table
 - **Description:** Expandable Table — a foundational table primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add expandable-table`
+- **Install:** `npx shadcn@latest add @venumityui/expandable-table`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/expandable-table`
 - **Docs:** https://ui.venumity.com/primitives/data-display/table
 - **Preview:** https://ui.venumity.com/preview/data-display/table/expandable-table
 - **Thumbnail:** https://ui.venumity.com/thumbnails/filterable-table.webp
@@ -1019,7 +1084,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `editable-table`
 - **Subcategory:** Table
 - **Description:** Editable Table — a foundational table primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add editable-table`
+- **Install:** `npx shadcn@latest add @venumityui/editable-table`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/editable-table`
 - **Docs:** https://ui.venumity.com/primitives/data-display/table
 - **Preview:** https://ui.venumity.com/preview/data-display/table/editable-table
 - **Thumbnail:** https://ui.venumity.com/thumbnails/filterable-table.webp
@@ -1028,7 +1094,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `filterable-table`
 - **Subcategory:** Table
 - **Description:** Filterable Table — a foundational table primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add filterable-table`
+- **Install:** `npx shadcn@latest add @venumityui/filterable-table`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/filterable-table`
 - **Docs:** https://ui.venumity.com/primitives/data-display/table
 - **Preview:** https://ui.venumity.com/preview/data-display/table/filterable-table
 - **Thumbnail:** https://ui.venumity.com/thumbnails/filterable-table.webp
@@ -1037,7 +1104,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `paginated-table`
 - **Subcategory:** Table
 - **Description:** Paginated Table — a foundational table primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add paginated-table`
+- **Install:** `npx shadcn@latest add @venumityui/paginated-table`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/paginated-table`
 - **Docs:** https://ui.venumity.com/primitives/data-display/table
 - **Preview:** https://ui.venumity.com/preview/data-display/table/paginated-table
 - **Thumbnail:** https://ui.venumity.com/thumbnails/filterable-table.webp
@@ -1046,7 +1114,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `footer-table`
 - **Subcategory:** Table
 - **Description:** Footer Table — a foundational table primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add footer-table`
+- **Install:** `npx shadcn@latest add @venumityui/footer-table`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/footer-table`
 - **Docs:** https://ui.venumity.com/primitives/data-display/table
 - **Preview:** https://ui.venumity.com/preview/data-display/table/footer-table
 - **Thumbnail:** https://ui.venumity.com/thumbnails/filterable-table.webp
@@ -1057,7 +1126,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `default-alert`
 - **Subcategory:** Alert
 - **Description:** Default Alert — a foundational alert primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add default-alert`
+- **Install:** `npx shadcn@latest add @venumityui/default-alert`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/default-alert`
 - **Docs:** https://ui.venumity.com/primitives/feedback/alert
 - **Preview:** https://ui.venumity.com/preview/feedback/alert/default-alert
 - **Thumbnail:** https://ui.venumity.com/thumbnails/alert.webp
@@ -1066,7 +1136,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `destructive-alert`
 - **Subcategory:** Alert
 - **Description:** Destructive Alert — a foundational alert primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add destructive-alert`
+- **Install:** `npx shadcn@latest add @venumityui/destructive-alert`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/destructive-alert`
 - **Docs:** https://ui.venumity.com/primitives/feedback/alert
 - **Preview:** https://ui.venumity.com/preview/feedback/alert/destructive-alert
 - **Thumbnail:** https://ui.venumity.com/thumbnails/alert.webp
@@ -1075,7 +1146,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `tone-alert`
 - **Subcategory:** Alert
 - **Description:** Tone Alert — a foundational alert primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add tone-alert`
+- **Install:** `npx shadcn@latest add @venumityui/tone-alert`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/tone-alert`
 - **Docs:** https://ui.venumity.com/primitives/feedback/alert
 - **Preview:** https://ui.venumity.com/preview/feedback/alert/tone-alert
 - **Thumbnail:** https://ui.venumity.com/thumbnails/alert.webp
@@ -1084,7 +1156,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `action-alert`
 - **Subcategory:** Alert
 - **Description:** Action Alert — a foundational alert primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add action-alert`
+- **Install:** `npx shadcn@latest add @venumityui/action-alert`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/action-alert`
 - **Docs:** https://ui.venumity.com/primitives/feedback/alert
 - **Preview:** https://ui.venumity.com/preview/feedback/alert/action-alert
 - **Thumbnail:** https://ui.venumity.com/thumbnails/alert.webp
@@ -1093,7 +1166,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `animated-alert`
 - **Subcategory:** Alert
 - **Description:** Animated Alert — a foundational alert primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add animated-alert`
+- **Install:** `npx shadcn@latest add @venumityui/animated-alert`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/animated-alert`
 - **Docs:** https://ui.venumity.com/primitives/feedback/alert
 - **Preview:** https://ui.venumity.com/preview/feedback/alert/animated-alert
 - **Thumbnail:** https://ui.venumity.com/thumbnails/alert.webp
@@ -1102,7 +1176,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `default-spinner`
 - **Subcategory:** Spinner
 - **Description:** Default Spinner — a foundational spinner primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add default-spinner`
+- **Install:** `npx shadcn@latest add @venumityui/default-spinner`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/default-spinner`
 - **Docs:** https://ui.venumity.com/primitives/feedback/spinner
 - **Preview:** https://ui.venumity.com/preview/feedback/spinner/default-spinner
 - **Thumbnail:** https://ui.venumity.com/thumbnails/spinner.webp
@@ -1111,7 +1186,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `label-spinner`
 - **Subcategory:** Spinner
 - **Description:** Label Spinner — a foundational spinner primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add label-spinner`
+- **Install:** `npx shadcn@latest add @venumityui/label-spinner`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/label-spinner`
 - **Docs:** https://ui.venumity.com/primitives/feedback/spinner
 - **Preview:** https://ui.venumity.com/preview/feedback/spinner/label-spinner
 - **Thumbnail:** https://ui.venumity.com/thumbnails/spinner.webp
@@ -1120,7 +1196,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `ring-spinner`
 - **Subcategory:** Spinner
 - **Description:** Ring Spinner — a foundational spinner primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add ring-spinner`
+- **Install:** `npx shadcn@latest add @venumityui/ring-spinner`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/ring-spinner`
 - **Docs:** https://ui.venumity.com/primitives/feedback/spinner
 - **Preview:** https://ui.venumity.com/preview/feedback/spinner/ring-spinner
 - **Thumbnail:** https://ui.venumity.com/thumbnails/ring-spinner.webp
@@ -1129,7 +1206,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `dots-spinner`
 - **Subcategory:** Spinner
 - **Description:** Dots Spinner — a foundational spinner primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add dots-spinner`
+- **Install:** `npx shadcn@latest add @venumityui/dots-spinner`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/dots-spinner`
 - **Docs:** https://ui.venumity.com/primitives/feedback/spinner
 - **Preview:** https://ui.venumity.com/preview/feedback/spinner/dots-spinner
 - **Thumbnail:** https://ui.venumity.com/thumbnails/spinner.webp
@@ -1138,7 +1216,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `pulse-spinner`
 - **Subcategory:** Spinner
 - **Description:** Pulse Spinner — a foundational spinner primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add pulse-spinner`
+- **Install:** `npx shadcn@latest add @venumityui/pulse-spinner`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/pulse-spinner`
 - **Docs:** https://ui.venumity.com/primitives/feedback/spinner
 - **Preview:** https://ui.venumity.com/preview/feedback/spinner/pulse-spinner
 - **Thumbnail:** https://ui.venumity.com/thumbnails/spinner.webp
@@ -1147,7 +1226,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `overlay-spinner`
 - **Subcategory:** Spinner
 - **Description:** Overlay Spinner — a foundational spinner primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add overlay-spinner`
+- **Install:** `npx shadcn@latest add @venumityui/overlay-spinner`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/overlay-spinner`
 - **Docs:** https://ui.venumity.com/primitives/feedback/spinner
 - **Preview:** https://ui.venumity.com/preview/feedback/spinner/overlay-spinner
 - **Thumbnail:** https://ui.venumity.com/thumbnails/spinner.webp
@@ -1158,7 +1238,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `default-command`
 - **Subcategory:** Command
 - **Description:** Default Command — a foundational command primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add default-command`
+- **Install:** `npx shadcn@latest add @venumityui/default-command`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/default-command`
 - **Docs:** https://ui.venumity.com/primitives/forms/command
 - **Preview:** https://ui.venumity.com/preview/forms/command/default-command
 - **Thumbnail:** https://ui.venumity.com/thumbnails/command.webp
@@ -1167,7 +1248,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `grouped-command`
 - **Subcategory:** Command
 - **Description:** Grouped Command — a foundational command primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add grouped-command`
+- **Install:** `npx shadcn@latest add @venumityui/grouped-command`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/grouped-command`
 - **Docs:** https://ui.venumity.com/primitives/forms/command
 - **Preview:** https://ui.venumity.com/preview/forms/command/grouped-command
 - **Thumbnail:** https://ui.venumity.com/thumbnails/command.webp
@@ -1176,7 +1258,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `slide-command`
 - **Subcategory:** Command
 - **Description:** Slide Command — a foundational command primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add slide-command`
+- **Install:** `npx shadcn@latest add @venumityui/slide-command`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/slide-command`
 - **Docs:** https://ui.venumity.com/primitives/forms/command
 - **Preview:** https://ui.venumity.com/preview/forms/command/slide-command
 - **Thumbnail:** https://ui.venumity.com/thumbnails/command.webp
@@ -1185,7 +1268,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `animated-dialog-command`
 - **Subcategory:** Command
 - **Description:** Animated Dialog Command — a foundational command primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add animated-dialog-command`
+- **Install:** `npx shadcn@latest add @venumityui/animated-dialog-command`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/animated-dialog-command`
 - **Docs:** https://ui.venumity.com/primitives/forms/command
 - **Preview:** https://ui.venumity.com/preview/forms/command/animated-dialog-command
 - **Thumbnail:** https://ui.venumity.com/thumbnails/command.webp
@@ -1196,7 +1280,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `inbuilt-aspect-ratio`
 - **Subcategory:** Aspect Ratio
 - **Description:** Inbuilt Aspect Ratio — a foundational aspect ratio primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add inbuilt-aspect-ratio`
+- **Install:** `npx shadcn@latest add @venumityui/inbuilt-aspect-ratio`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/inbuilt-aspect-ratio`
 - **Docs:** https://ui.venumity.com/primitives/layouts/aspect-ratio
 - **Preview:** https://ui.venumity.com/preview/layouts/aspect-ratio/inbuilt-aspect-ratio
 - **Thumbnail:** https://ui.venumity.com/thumbnails/aspect-ratio.webp
@@ -1205,7 +1290,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `custom-ratio`
 - **Subcategory:** Aspect Ratio
 - **Description:** Custom Ratio — a foundational aspect ratio primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add custom-ratio`
+- **Install:** `npx shadcn@latest add @venumityui/custom-ratio`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/custom-ratio`
 - **Docs:** https://ui.venumity.com/primitives/layouts/aspect-ratio
 - **Preview:** https://ui.venumity.com/preview/layouts/aspect-ratio/custom-ratio
 - **Thumbnail:** https://ui.venumity.com/thumbnails/aspect-ratio.webp
@@ -1214,7 +1300,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `video-aspect-ratio`
 - **Subcategory:** Aspect Ratio
 - **Description:** Video Aspect Ratio — a foundational aspect ratio primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add video-aspect-ratio`
+- **Install:** `npx shadcn@latest add @venumityui/video-aspect-ratio`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/video-aspect-ratio`
 - **Docs:** https://ui.venumity.com/primitives/layouts/aspect-ratio
 - **Preview:** https://ui.venumity.com/preview/layouts/aspect-ratio/video-aspect-ratio
 - **Thumbnail:** https://ui.venumity.com/thumbnails/aspect-ratio.webp
@@ -1223,7 +1310,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `captioned-aspect-ratio`
 - **Subcategory:** Aspect Ratio
 - **Description:** Captioned Aspect Ratio — a foundational aspect ratio primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add captioned-aspect-ratio`
+- **Install:** `npx shadcn@latest add @venumityui/captioned-aspect-ratio`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/captioned-aspect-ratio`
 - **Docs:** https://ui.venumity.com/primitives/layouts/aspect-ratio
 - **Preview:** https://ui.venumity.com/preview/layouts/aspect-ratio/captioned-aspect-ratio
 - **Thumbnail:** https://ui.venumity.com/thumbnails/aspect-ratio.webp
@@ -1232,7 +1320,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `wipe-aspect-ratio`
 - **Subcategory:** Aspect Ratio
 - **Description:** Wipe Aspect Ratio — a foundational aspect ratio primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add wipe-aspect-ratio`
+- **Install:** `npx shadcn@latest add @venumityui/wipe-aspect-ratio`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/wipe-aspect-ratio`
 - **Docs:** https://ui.venumity.com/primitives/layouts/aspect-ratio
 - **Preview:** https://ui.venumity.com/preview/layouts/aspect-ratio/wipe-aspect-ratio
 - **Thumbnail:** https://ui.venumity.com/thumbnails/aspect-ratio.webp
@@ -1241,7 +1330,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `animated-aspect-ratio`
 - **Subcategory:** Aspect Ratio
 - **Description:** Animated Aspect Ratio — a foundational aspect ratio primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add animated-aspect-ratio`
+- **Install:** `npx shadcn@latest add @venumityui/animated-aspect-ratio`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/animated-aspect-ratio`
 - **Docs:** https://ui.venumity.com/primitives/layouts/aspect-ratio
 - **Preview:** https://ui.venumity.com/preview/layouts/aspect-ratio/animated-aspect-ratio
 - **Thumbnail:** https://ui.venumity.com/thumbnails/aspect-ratio.webp
@@ -1250,7 +1340,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `media-card`
 - **Subcategory:** Card
 - **Description:** Media Card — a foundational card primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add media-card`
+- **Install:** `npx shadcn@latest add @venumityui/media-card`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/media-card`
 - **Docs:** https://ui.venumity.com/primitives/layouts/card
 - **Preview:** https://ui.venumity.com/preview/layouts/card/media-card
 - **Thumbnail:** https://ui.venumity.com/thumbnails/card.webp
@@ -1259,7 +1350,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `action-card`
 - **Subcategory:** Card
 - **Description:** Action Card — a foundational card primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add action-card`
+- **Install:** `npx shadcn@latest add @venumityui/action-card`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/action-card`
 - **Docs:** https://ui.venumity.com/primitives/layouts/card
 - **Preview:** https://ui.venumity.com/preview/layouts/card/action-card
 - **Thumbnail:** https://ui.venumity.com/thumbnails/card.webp
@@ -1268,7 +1360,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `stats-card`
 - **Subcategory:** Card
 - **Description:** Stats Card — a foundational card primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add stats-card`
+- **Install:** `npx shadcn@latest add @venumityui/stats-card`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/stats-card`
 - **Docs:** https://ui.venumity.com/primitives/layouts/card
 - **Preview:** https://ui.venumity.com/preview/layouts/card/stats-card
 - **Thumbnail:** https://ui.venumity.com/thumbnails/card.webp
@@ -1277,7 +1370,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `notification-card`
 - **Subcategory:** Card
 - **Description:** Notification Card — a foundational card primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add notification-card`
+- **Install:** `npx shadcn@latest add @venumityui/notification-card`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/notification-card`
 - **Docs:** https://ui.venumity.com/primitives/layouts/card
 - **Preview:** https://ui.venumity.com/preview/layouts/card/notification-card
 - **Thumbnail:** https://ui.venumity.com/thumbnails/card.webp
@@ -1286,7 +1380,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `settings-card`
 - **Subcategory:** Card
 - **Description:** Settings Card — a foundational card primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add settings-card`
+- **Install:** `npx shadcn@latest add @venumityui/settings-card`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/settings-card`
 - **Docs:** https://ui.venumity.com/primitives/layouts/card
 - **Preview:** https://ui.venumity.com/preview/layouts/card/settings-card
 - **Thumbnail:** https://ui.venumity.com/thumbnails/card.webp
@@ -1295,7 +1390,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `product-card`
 - **Subcategory:** Card
 - **Description:** Product Card — a foundational card primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add product-card`
+- **Install:** `npx shadcn@latest add @venumityui/product-card`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/product-card`
 - **Docs:** https://ui.venumity.com/primitives/layouts/card
 - **Preview:** https://ui.venumity.com/preview/layouts/card/product-card
 - **Thumbnail:** https://ui.venumity.com/thumbnails/card.webp
@@ -1304,7 +1400,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `update-card`
 - **Subcategory:** Card
 - **Description:** Update Card — a foundational card primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add update-card`
+- **Install:** `npx shadcn@latest add @venumityui/update-card`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/update-card`
 - **Docs:** https://ui.venumity.com/primitives/layouts/card
 - **Preview:** https://ui.venumity.com/preview/layouts/card/update-card
 - **Thumbnail:** https://ui.venumity.com/thumbnails/card.webp
@@ -1313,7 +1410,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `overview-card`
 - **Subcategory:** Card
 - **Description:** Overview Card — a foundational card primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add overview-card`
+- **Install:** `npx shadcn@latest add @venumityui/overview-card`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/overview-card`
 - **Docs:** https://ui.venumity.com/primitives/layouts/card
 - **Preview:** https://ui.venumity.com/preview/layouts/card/overview-card
 - **Thumbnail:** https://ui.venumity.com/thumbnails/card.webp
@@ -1322,7 +1420,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `default-carousel`
 - **Subcategory:** Carousel
 - **Description:** Default Carousel — a foundational carousel primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add default-carousel`
+- **Install:** `npx shadcn@latest add @venumityui/default-carousel`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/default-carousel`
 - **Docs:** https://ui.venumity.com/primitives/layouts/carousel
 - **Preview:** https://ui.venumity.com/preview/layouts/carousel/default-carousel
 - **Thumbnail:** https://ui.venumity.com/thumbnails/carousel.webp
@@ -1331,7 +1430,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `autoplay-carousel`
 - **Subcategory:** Carousel
 - **Description:** Autoplay Carousel — a foundational carousel primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add autoplay-carousel`
+- **Install:** `npx shadcn@latest add @venumityui/autoplay-carousel`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/autoplay-carousel`
 - **Docs:** https://ui.venumity.com/primitives/layouts/carousel
 - **Preview:** https://ui.venumity.com/preview/layouts/carousel/autoplay-carousel
 - **Thumbnail:** https://ui.venumity.com/thumbnails/carousel.webp
@@ -1340,7 +1440,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `thumbnails-carousel`
 - **Subcategory:** Carousel
 - **Description:** Thumbnails Carousel — a foundational carousel primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add thumbnails-carousel`
+- **Install:** `npx shadcn@latest add @venumityui/thumbnails-carousel`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/thumbnails-carousel`
 - **Docs:** https://ui.venumity.com/primitives/layouts/carousel
 - **Preview:** https://ui.venumity.com/preview/layouts/carousel/thumbnails-carousel
 - **Thumbnail:** https://ui.venumity.com/thumbnails/carousel.webp
@@ -1349,7 +1450,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `vertical-carousel`
 - **Subcategory:** Carousel
 - **Description:** Vertical Carousel — a foundational carousel primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add vertical-carousel`
+- **Install:** `npx shadcn@latest add @venumityui/vertical-carousel`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/vertical-carousel`
 - **Docs:** https://ui.venumity.com/primitives/layouts/carousel
 - **Preview:** https://ui.venumity.com/preview/layouts/carousel/vertical-carousel
 - **Thumbnail:** https://ui.venumity.com/thumbnails/carousel.webp
@@ -1358,7 +1460,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `split-showcase-carousel`
 - **Subcategory:** Carousel
 - **Description:** Split Showcase Carousel — a foundational carousel primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add split-showcase-carousel`
+- **Install:** `npx shadcn@latest add @venumityui/split-showcase-carousel`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/split-showcase-carousel`
 - **Docs:** https://ui.venumity.com/primitives/layouts/carousel
 - **Preview:** https://ui.venumity.com/preview/layouts/carousel/split-showcase-carousel
 - **Thumbnail:** https://ui.venumity.com/thumbnails/carousel.webp
@@ -1367,7 +1470,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `compact-counter-carousel`
 - **Subcategory:** Carousel
 - **Description:** Compact Counter Carousel — a foundational carousel primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add compact-counter-carousel`
+- **Install:** `npx shadcn@latest add @venumityui/compact-counter-carousel`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/compact-counter-carousel`
 - **Docs:** https://ui.venumity.com/primitives/layouts/carousel
 - **Preview:** https://ui.venumity.com/preview/layouts/carousel/compact-counter-carousel
 - **Thumbnail:** https://ui.venumity.com/thumbnails/carousel.webp
@@ -1378,7 +1482,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `audio-player`
 - **Subcategory:** Audio
 - **Description:** Audio Player — a foundational audio primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add audio-player`
+- **Install:** `npx shadcn@latest add @venumityui/audio-player`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/audio-player`
 - **Docs:** https://ui.venumity.com/primitives/media/audio
 - **Preview:** https://ui.venumity.com/preview/media/audio/audio-player
 - **Thumbnail:** https://ui.venumity.com/thumbnails/audio.webp
@@ -1387,7 +1492,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `compact-audio`
 - **Subcategory:** Audio
 - **Description:** Compact Audio — a foundational audio primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add compact-audio`
+- **Install:** `npx shadcn@latest add @venumityui/compact-audio`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/compact-audio`
 - **Docs:** https://ui.venumity.com/primitives/media/audio
 - **Preview:** https://ui.venumity.com/preview/media/audio/compact-audio
 - **Thumbnail:** https://ui.venumity.com/thumbnails/audio.webp
@@ -1396,7 +1502,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `minimal-audio`
 - **Subcategory:** Audio
 - **Description:** Minimal Audio — a foundational audio primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add minimal-audio`
+- **Install:** `npx shadcn@latest add @venumityui/minimal-audio`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/minimal-audio`
 - **Docs:** https://ui.venumity.com/primitives/media/audio
 - **Preview:** https://ui.venumity.com/preview/media/audio/minimal-audio
 - **Thumbnail:** https://ui.venumity.com/thumbnails/audio.webp
@@ -1405,7 +1512,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `waveform-audio`
 - **Subcategory:** Audio
 - **Description:** Waveform Audio — a foundational audio primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add waveform-audio`
+- **Install:** `npx shadcn@latest add @venumityui/waveform-audio`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/waveform-audio`
 - **Docs:** https://ui.venumity.com/primitives/media/audio
 - **Preview:** https://ui.venumity.com/preview/media/audio/waveform-audio
 - **Thumbnail:** https://ui.venumity.com/thumbnails/audio.webp
@@ -1414,7 +1522,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `podcast-audio`
 - **Subcategory:** Audio
 - **Description:** Podcast Audio — a foundational audio primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add podcast-audio`
+- **Install:** `npx shadcn@latest add @venumityui/podcast-audio`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/podcast-audio`
 - **Docs:** https://ui.venumity.com/primitives/media/audio
 - **Preview:** https://ui.venumity.com/preview/media/audio/podcast-audio
 - **Thumbnail:** https://ui.venumity.com/thumbnails/audio.webp
@@ -1423,7 +1532,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `default-video`
 - **Subcategory:** Video
 - **Description:** Default Video — a foundational video primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add default-video`
+- **Install:** `npx shadcn@latest add @venumityui/default-video`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/default-video`
 - **Docs:** https://ui.venumity.com/primitives/media/video
 - **Preview:** https://ui.venumity.com/preview/media/video/default-video
 - **Thumbnail:** https://ui.venumity.com/thumbnails/video.webp
@@ -1432,7 +1542,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `minimal-video`
 - **Subcategory:** Video
 - **Description:** Minimal Video — a foundational video primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add minimal-video`
+- **Install:** `npx shadcn@latest add @venumityui/minimal-video`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/minimal-video`
 - **Docs:** https://ui.venumity.com/primitives/media/video
 - **Preview:** https://ui.venumity.com/preview/media/video/minimal-video
 - **Thumbnail:** https://ui.venumity.com/thumbnails/video.webp
@@ -1441,7 +1552,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `compact-video`
 - **Subcategory:** Video
 - **Description:** Compact Video — a foundational video primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add compact-video`
+- **Install:** `npx shadcn@latest add @venumityui/compact-video`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/compact-video`
 - **Docs:** https://ui.venumity.com/primitives/media/video
 - **Preview:** https://ui.venumity.com/preview/media/video/compact-video
 - **Thumbnail:** https://ui.venumity.com/thumbnails/video.webp
@@ -1450,7 +1562,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `theater-video`
 - **Subcategory:** Video
 - **Description:** Theater Video — a foundational video primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add theater-video`
+- **Install:** `npx shadcn@latest add @venumityui/theater-video`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/theater-video`
 - **Docs:** https://ui.venumity.com/primitives/media/video
 - **Preview:** https://ui.venumity.com/preview/media/video/theater-video
 - **Thumbnail:** https://ui.venumity.com/thumbnails/video.webp
@@ -1459,7 +1572,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `hero-video`
 - **Subcategory:** Video
 - **Description:** Hero Video — a foundational video primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add hero-video`
+- **Install:** `npx shadcn@latest add @venumityui/hero-video`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/hero-video`
 - **Docs:** https://ui.venumity.com/primitives/media/video
 - **Preview:** https://ui.venumity.com/preview/media/video/hero-video
 - **Thumbnail:** https://ui.venumity.com/thumbnails/video.webp
@@ -1470,7 +1584,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `default-breadcrumb`
 - **Subcategory:** Breadcrumb
 - **Description:** Default Breadcrumb — a foundational breadcrumb primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add default-breadcrumb`
+- **Install:** `npx shadcn@latest add @venumityui/default-breadcrumb`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/default-breadcrumb`
 - **Docs:** https://ui.venumity.com/primitives/navigations/breadcrumb
 - **Preview:** https://ui.venumity.com/preview/navigations/breadcrumb/default-breadcrumb
 - **Thumbnail:** https://ui.venumity.com/thumbnails/breadcrumb.webp
@@ -1479,7 +1594,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `icon-breadcrumb`
 - **Subcategory:** Breadcrumb
 - **Description:** Icon Breadcrumb — a foundational breadcrumb primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add icon-breadcrumb`
+- **Install:** `npx shadcn@latest add @venumityui/icon-breadcrumb`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/icon-breadcrumb`
 - **Docs:** https://ui.venumity.com/primitives/navigations/breadcrumb
 - **Preview:** https://ui.venumity.com/preview/navigations/breadcrumb/icon-breadcrumb
 - **Thumbnail:** https://ui.venumity.com/thumbnails/breadcrumb.webp
@@ -1488,7 +1604,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `expandable-breadcrumb`
 - **Subcategory:** Breadcrumb
 - **Description:** Expandable Breadcrumb — a foundational breadcrumb primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add expandable-breadcrumb`
+- **Install:** `npx shadcn@latest add @venumityui/expandable-breadcrumb`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/expandable-breadcrumb`
 - **Docs:** https://ui.venumity.com/primitives/navigations/breadcrumb
 - **Preview:** https://ui.venumity.com/preview/navigations/breadcrumb/expandable-breadcrumb
 - **Thumbnail:** https://ui.venumity.com/thumbnails/breadcrumb.webp
@@ -1497,7 +1614,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `dropdown-breadcrumb`
 - **Subcategory:** Breadcrumb
 - **Description:** Dropdown Breadcrumb — a foundational breadcrumb primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add dropdown-breadcrumb`
+- **Install:** `npx shadcn@latest add @venumityui/dropdown-breadcrumb`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/dropdown-breadcrumb`
 - **Docs:** https://ui.venumity.com/primitives/navigations/breadcrumb
 - **Preview:** https://ui.venumity.com/preview/navigations/breadcrumb/dropdown-breadcrumb
 - **Thumbnail:** https://ui.venumity.com/thumbnails/breadcrumb.webp
@@ -1506,7 +1624,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `custom-separator-breadcrumb`
 - **Subcategory:** Breadcrumb
 - **Description:** Custom Separator Breadcrumb — a foundational breadcrumb primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add custom-separator-breadcrumb`
+- **Install:** `npx shadcn@latest add @venumityui/custom-separator-breadcrumb`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/custom-separator-breadcrumb`
 - **Docs:** https://ui.venumity.com/primitives/navigations/breadcrumb
 - **Preview:** https://ui.venumity.com/preview/navigations/breadcrumb/custom-separator-breadcrumb
 - **Thumbnail:** https://ui.venumity.com/thumbnails/breadcrumb.webp
@@ -1515,7 +1634,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `animated-breadcrumb`
 - **Subcategory:** Breadcrumb
 - **Description:** Animated Breadcrumb — a foundational breadcrumb primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add animated-breadcrumb`
+- **Install:** `npx shadcn@latest add @venumityui/animated-breadcrumb`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/animated-breadcrumb`
 - **Docs:** https://ui.venumity.com/primitives/navigations/breadcrumb
 - **Preview:** https://ui.venumity.com/preview/navigations/breadcrumb/animated-breadcrumb
 - **Thumbnail:** https://ui.venumity.com/thumbnails/breadcrumb.webp
@@ -1524,7 +1644,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `compact-pagination`
 - **Subcategory:** Pagination
 - **Description:** Compact Pagination — a foundational pagination primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add compact-pagination`
+- **Install:** `npx shadcn@latest add @venumityui/compact-pagination`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/compact-pagination`
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/compact-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1533,7 +1654,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `boundary-jump-pagination`
 - **Subcategory:** Pagination
 - **Description:** Boundary Jump Pagination — a foundational pagination primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add boundary-jump-pagination`
+- **Install:** `npx shadcn@latest add @venumityui/boundary-jump-pagination`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/boundary-jump-pagination`
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/boundary-jump-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1542,7 +1664,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `max-num-pagination`
 - **Subcategory:** Pagination
 - **Description:** Max Num Pagination — a foundational pagination primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add max-num-pagination`
+- **Install:** `npx shadcn@latest add @venumityui/max-num-pagination`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/max-num-pagination`
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/max-num-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1551,7 +1674,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `named-pagination`
 - **Subcategory:** Pagination
 - **Description:** Named Pagination — a foundational pagination primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add named-pagination`
+- **Install:** `npx shadcn@latest add @venumityui/named-pagination`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/named-pagination`
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/named-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1560,7 +1684,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `progress-pagination`
 - **Subcategory:** Pagination
 - **Description:** Progress Pagination — a foundational pagination primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add progress-pagination`
+- **Install:** `npx shadcn@latest add @venumityui/progress-pagination`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/progress-pagination`
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/progress-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1569,7 +1694,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `load-more-pagination`
 - **Subcategory:** Pagination
 - **Description:** Load More Pagination — a foundational pagination primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add load-more-pagination`
+- **Install:** `npx shadcn@latest add @venumityui/load-more-pagination`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/load-more-pagination`
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/load-more-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1578,7 +1704,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `jump-pagination`
 - **Subcategory:** Pagination
 - **Description:** Jump Pagination — a foundational pagination primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add jump-pagination`
+- **Install:** `npx shadcn@latest add @venumityui/jump-pagination`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/jump-pagination`
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/jump-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1587,7 +1714,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `ellipsis-pagination`
 - **Subcategory:** Pagination
 - **Description:** Ellipsis Pagination — a foundational pagination primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add ellipsis-pagination`
+- **Install:** `npx shadcn@latest add @venumityui/ellipsis-pagination`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/ellipsis-pagination`
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/ellipsis-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1596,7 +1724,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `grouped-pagination`
 - **Subcategory:** Pagination
 - **Description:** Grouped Pagination — a foundational pagination primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add grouped-pagination`
+- **Install:** `npx shadcn@latest add @venumityui/grouped-pagination`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/grouped-pagination`
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/grouped-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1605,7 +1734,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `disabled-pagination`
 - **Subcategory:** Pagination
 - **Description:** Disabled Pagination — a foundational pagination primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add disabled-pagination`
+- **Install:** `npx shadcn@latest add @venumityui/disabled-pagination`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/disabled-pagination`
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/disabled-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1614,7 +1744,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `carousel-pagination`
 - **Subcategory:** Pagination
 - **Description:** Carousel Pagination — a foundational pagination primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add carousel-pagination`
+- **Install:** `npx shadcn@latest add @venumityui/carousel-pagination`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/carousel-pagination`
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/carousel-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1623,7 +1754,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `timeline-pagination`
 - **Subcategory:** Pagination
 - **Description:** Timeline Pagination — a foundational pagination primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add timeline-pagination`
+- **Install:** `npx shadcn@latest add @venumityui/timeline-pagination`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/timeline-pagination`
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/timeline-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1632,7 +1764,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `setup-pagination`
 - **Subcategory:** Pagination
 - **Description:** Setup Pagination — a foundational pagination primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add setup-pagination`
+- **Install:** `npx shadcn@latest add @venumityui/setup-pagination`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/setup-pagination`
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/setup-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1641,7 +1774,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `dual-pagination`
 - **Subcategory:** Pagination
 - **Description:** Dual Pagination — a foundational pagination primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add dual-pagination`
+- **Install:** `npx shadcn@latest add @venumityui/dual-pagination`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/dual-pagination`
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/dual-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1650,7 +1784,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `table-pagination`
 - **Subcategory:** Pagination
 - **Description:** Table Pagination — a foundational pagination primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add table-pagination`
+- **Install:** `npx shadcn@latest add @venumityui/table-pagination`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/table-pagination`
 - **Docs:** https://ui.venumity.com/primitives/navigations/pagination
 - **Preview:** https://ui.venumity.com/preview/navigations/pagination/table-pagination
 - **Thumbnail:** https://ui.venumity.com/thumbnails/grouped-pagination.webp
@@ -1661,7 +1796,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `default-context-menu`
 - **Subcategory:** Context Menu
 - **Description:** Default Context Menu — a foundational context menu primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add default-context-menu`
+- **Install:** `npx shadcn@latest add @venumityui/default-context-menu`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/default-context-menu`
 - **Docs:** https://ui.venumity.com/primitives/overlay/context-menu
 - **Preview:** https://ui.venumity.com/preview/overlay/context-menu/default-context-menu
 - **Thumbnail:** https://ui.venumity.com/thumbnails/context-menu.webp
@@ -1670,7 +1806,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `grouped-context-menu`
 - **Subcategory:** Context Menu
 - **Description:** Grouped Context Menu — a foundational context menu primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add grouped-context-menu`
+- **Install:** `npx shadcn@latest add @venumityui/grouped-context-menu`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/grouped-context-menu`
 - **Docs:** https://ui.venumity.com/primitives/overlay/context-menu
 - **Preview:** https://ui.venumity.com/preview/overlay/context-menu/grouped-context-menu
 - **Thumbnail:** https://ui.venumity.com/thumbnails/context-menu.webp
@@ -1679,7 +1816,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `nested-context-menu`
 - **Subcategory:** Context Menu
 - **Description:** Nested Context Menu — a foundational context menu primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add nested-context-menu`
+- **Install:** `npx shadcn@latest add @venumityui/nested-context-menu`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/nested-context-menu`
 - **Docs:** https://ui.venumity.com/primitives/overlay/context-menu
 - **Preview:** https://ui.venumity.com/preview/overlay/context-menu/nested-context-menu
 - **Thumbnail:** https://ui.venumity.com/thumbnails/context-menu.webp
@@ -1688,7 +1826,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `blur-dialog`
 - **Subcategory:** Dialog
 - **Description:** Blur Dialog — a foundational dialog primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add blur-dialog`
+- **Install:** `npx shadcn@latest add @venumityui/blur-dialog`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/blur-dialog`
 - **Docs:** https://ui.venumity.com/primitives/overlay/dialog
 - **Preview:** https://ui.venumity.com/preview/overlay/dialog/blur-dialog
 - **Thumbnail:** https://ui.venumity.com/thumbnails/dialog.webp
@@ -1697,7 +1836,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `no-blur-dialog`
 - **Subcategory:** Dialog
 - **Description:** No Blur Dialog — a foundational dialog primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add no-blur-dialog`
+- **Install:** `npx shadcn@latest add @venumityui/no-blur-dialog`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/no-blur-dialog`
 - **Docs:** https://ui.venumity.com/primitives/overlay/dialog
 - **Preview:** https://ui.venumity.com/preview/overlay/dialog/no-blur-dialog
 - **Thumbnail:** https://ui.venumity.com/thumbnails/dialog.webp
@@ -1706,7 +1846,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `motion-disabled-dialog`
 - **Subcategory:** Dialog
 - **Description:** Motion Disabled Dialog — a foundational dialog primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add motion-disabled-dialog`
+- **Install:** `npx shadcn@latest add @venumityui/motion-disabled-dialog`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/motion-disabled-dialog`
 - **Docs:** https://ui.venumity.com/primitives/overlay/dialog
 - **Preview:** https://ui.venumity.com/preview/overlay/dialog/motion-disabled-dialog
 - **Thumbnail:** https://ui.venumity.com/thumbnails/dialog.webp
@@ -1715,7 +1856,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `confirmation-dialog`
 - **Subcategory:** Dialog
 - **Description:** Confirmation Dialog — a foundational dialog primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add confirmation-dialog`
+- **Install:** `npx shadcn@latest add @venumityui/confirmation-dialog`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/confirmation-dialog`
 - **Docs:** https://ui.venumity.com/primitives/overlay/dialog
 - **Preview:** https://ui.venumity.com/preview/overlay/dialog/confirmation-dialog
 - **Thumbnail:** https://ui.venumity.com/thumbnails/dialog.webp
@@ -1724,7 +1866,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `destructive-dialog`
 - **Subcategory:** Dialog
 - **Description:** Destructive Dialog — a foundational dialog primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add destructive-dialog`
+- **Install:** `npx shadcn@latest add @venumityui/destructive-dialog`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/destructive-dialog`
 - **Docs:** https://ui.venumity.com/primitives/overlay/dialog
 - **Preview:** https://ui.venumity.com/preview/overlay/dialog/destructive-dialog
 - **Thumbnail:** https://ui.venumity.com/thumbnails/dialog.webp
@@ -1733,7 +1876,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `edit-form-dialog`
 - **Subcategory:** Dialog
 - **Description:** Edit Form Dialog — a foundational dialog primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add edit-form-dialog`
+- **Install:** `npx shadcn@latest add @venumityui/edit-form-dialog`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/edit-form-dialog`
 - **Docs:** https://ui.venumity.com/primitives/overlay/dialog
 - **Preview:** https://ui.venumity.com/preview/overlay/dialog/edit-form-dialog
 - **Thumbnail:** https://ui.venumity.com/thumbnails/dialog.webp
@@ -1742,7 +1886,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `scrollable-dialog`
 - **Subcategory:** Dialog
 - **Description:** Scrollable Dialog — a foundational dialog primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add scrollable-dialog`
+- **Install:** `npx shadcn@latest add @venumityui/scrollable-dialog`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/scrollable-dialog`
 - **Docs:** https://ui.venumity.com/primitives/overlay/dialog
 - **Preview:** https://ui.venumity.com/preview/overlay/dialog/scrollable-dialog
 - **Thumbnail:** https://ui.venumity.com/thumbnails/dialog.webp
@@ -1751,7 +1896,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `fullscreen-dialog`
 - **Subcategory:** Dialog
 - **Description:** Fullscreen Dialog — a foundational dialog primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add fullscreen-dialog`
+- **Install:** `npx shadcn@latest add @venumityui/fullscreen-dialog`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/fullscreen-dialog`
 - **Docs:** https://ui.venumity.com/primitives/overlay/dialog
 - **Preview:** https://ui.venumity.com/preview/overlay/dialog/fullscreen-dialog
 - **Thumbnail:** https://ui.venumity.com/thumbnails/dialog.webp
@@ -1760,7 +1906,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `controlled-dialog`
 - **Subcategory:** Dialog
 - **Description:** Controlled Dialog — a foundational dialog primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add controlled-dialog`
+- **Install:** `npx shadcn@latest add @venumityui/controlled-dialog`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/controlled-dialog`
 - **Docs:** https://ui.venumity.com/primitives/overlay/dialog
 - **Preview:** https://ui.venumity.com/preview/overlay/dialog/controlled-dialog
 - **Thumbnail:** https://ui.venumity.com/thumbnails/dialog.webp
@@ -1769,7 +1916,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `consent-dialog`
 - **Subcategory:** Dialog
 - **Description:** Consent Dialog — a foundational dialog primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add consent-dialog`
+- **Install:** `npx shadcn@latest add @venumityui/consent-dialog`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/consent-dialog`
 - **Docs:** https://ui.venumity.com/primitives/overlay/dialog
 - **Preview:** https://ui.venumity.com/preview/overlay/dialog/consent-dialog
 - **Thumbnail:** https://ui.venumity.com/thumbnails/dialog.webp
@@ -1778,7 +1926,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `nested-dialog`
 - **Subcategory:** Dialog
 - **Description:** Nested Dialog — a foundational dialog primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add nested-dialog`
+- **Install:** `npx shadcn@latest add @venumityui/nested-dialog`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/nested-dialog`
 - **Docs:** https://ui.venumity.com/primitives/overlay/dialog
 - **Preview:** https://ui.venumity.com/preview/overlay/dialog/nested-dialog
 - **Thumbnail:** https://ui.venumity.com/thumbnails/dialog.webp
@@ -1787,7 +1936,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `bottom-drawer`
 - **Subcategory:** Drawer
 - **Description:** Bottom Drawer — a foundational drawer primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add bottom-drawer`
+- **Install:** `npx shadcn@latest add @venumityui/bottom-drawer`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/bottom-drawer`
 - **Docs:** https://ui.venumity.com/primitives/overlay/drawer
 - **Preview:** https://ui.venumity.com/preview/overlay/drawer/bottom-drawer
 - **Thumbnail:** https://ui.venumity.com/thumbnails/bottom-drawer.webp
@@ -1796,7 +1946,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `top-drawer`
 - **Subcategory:** Drawer
 - **Description:** Top Drawer — a foundational drawer primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add top-drawer`
+- **Install:** `npx shadcn@latest add @venumityui/top-drawer`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/top-drawer`
 - **Docs:** https://ui.venumity.com/primitives/overlay/drawer
 - **Preview:** https://ui.venumity.com/preview/overlay/drawer/top-drawer
 - **Thumbnail:** https://ui.venumity.com/thumbnails/top-drawer.webp
@@ -1805,7 +1956,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `left-drawer`
 - **Subcategory:** Drawer
 - **Description:** Left Drawer — a foundational drawer primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add left-drawer`
+- **Install:** `npx shadcn@latest add @venumityui/left-drawer`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/left-drawer`
 - **Docs:** https://ui.venumity.com/primitives/overlay/drawer
 - **Preview:** https://ui.venumity.com/preview/overlay/drawer/left-drawer
 - **Thumbnail:** https://ui.venumity.com/thumbnails/left-drawer.webp
@@ -1814,7 +1966,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `right-drawer`
 - **Subcategory:** Drawer
 - **Description:** Right Drawer — a foundational drawer primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add right-drawer`
+- **Install:** `npx shadcn@latest add @venumityui/right-drawer`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/right-drawer`
 - **Docs:** https://ui.venumity.com/primitives/overlay/drawer
 - **Preview:** https://ui.venumity.com/preview/overlay/drawer/right-drawer
 - **Thumbnail:** https://ui.venumity.com/thumbnails/right-drawer.webp
@@ -1823,7 +1976,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `scrollable-drawer`
 - **Subcategory:** Drawer
 - **Description:** Scrollable Drawer — a foundational drawer primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add scrollable-drawer`
+- **Install:** `npx shadcn@latest add @venumityui/scrollable-drawer`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/scrollable-drawer`
 - **Docs:** https://ui.venumity.com/primitives/overlay/drawer
 - **Preview:** https://ui.venumity.com/preview/overlay/drawer/scrollable-drawer
 - **Thumbnail:** https://ui.venumity.com/thumbnails/scrollable-drawer.webp
@@ -1832,7 +1986,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `action-drawer`
 - **Subcategory:** Drawer
 - **Description:** Action Drawer — a foundational drawer primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add action-drawer`
+- **Install:** `npx shadcn@latest add @venumityui/action-drawer`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/action-drawer`
 - **Docs:** https://ui.venumity.com/primitives/overlay/drawer
 - **Preview:** https://ui.venumity.com/preview/overlay/drawer/action-drawer
 - **Thumbnail:** https://ui.venumity.com/thumbnails/action-drawer.webp
@@ -1841,7 +1996,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `instant-drawer`
 - **Subcategory:** Drawer
 - **Description:** Instant Drawer — a foundational drawer primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add instant-drawer`
+- **Install:** `npx shadcn@latest add @venumityui/instant-drawer`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/instant-drawer`
 - **Docs:** https://ui.venumity.com/primitives/overlay/drawer
 - **Preview:** https://ui.venumity.com/preview/overlay/drawer/instant-drawer
 - **Thumbnail:** https://ui.venumity.com/thumbnails/instant-drawer.webp
@@ -1850,7 +2006,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `fullscreen-drawer`
 - **Subcategory:** Drawer
 - **Description:** Fullscreen Drawer — a foundational drawer primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add fullscreen-drawer`
+- **Install:** `npx shadcn@latest add @venumityui/fullscreen-drawer`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/fullscreen-drawer`
 - **Docs:** https://ui.venumity.com/primitives/overlay/drawer
 - **Preview:** https://ui.venumity.com/preview/overlay/drawer/fullscreen-drawer
 - **Thumbnail:** https://ui.venumity.com/thumbnails/fullscreen-drawer.webp
@@ -1859,7 +2016,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `left-sheet`
 - **Subcategory:** Sheet
 - **Description:** Left Sheet — a foundational sheet primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add left-sheet`
+- **Install:** `npx shadcn@latest add @venumityui/left-sheet`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/left-sheet`
 - **Docs:** https://ui.venumity.com/primitives/overlay/sheet
 - **Preview:** https://ui.venumity.com/preview/overlay/sheet/left-sheet
 - **Thumbnail:** https://ui.venumity.com/thumbnails/top-sheet.webp
@@ -1868,7 +2026,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `right-sheet`
 - **Subcategory:** Sheet
 - **Description:** Right Sheet — a foundational sheet primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add right-sheet`
+- **Install:** `npx shadcn@latest add @venumityui/right-sheet`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/right-sheet`
 - **Docs:** https://ui.venumity.com/primitives/overlay/sheet
 - **Preview:** https://ui.venumity.com/preview/overlay/sheet/right-sheet
 - **Thumbnail:** https://ui.venumity.com/thumbnails/top-sheet.webp
@@ -1877,7 +2036,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `top-sheet`
 - **Subcategory:** Sheet
 - **Description:** Top Sheet — a foundational sheet primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add top-sheet`
+- **Install:** `npx shadcn@latest add @venumityui/top-sheet`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/top-sheet`
 - **Docs:** https://ui.venumity.com/primitives/overlay/sheet
 - **Preview:** https://ui.venumity.com/preview/overlay/sheet/top-sheet
 - **Thumbnail:** https://ui.venumity.com/thumbnails/top-sheet.webp
@@ -1886,7 +2046,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `bottom-sheet`
 - **Subcategory:** Sheet
 - **Description:** Bottom Sheet — a foundational sheet primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add bottom-sheet`
+- **Install:** `npx shadcn@latest add @venumityui/bottom-sheet`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/bottom-sheet`
 - **Docs:** https://ui.venumity.com/primitives/overlay/sheet
 - **Preview:** https://ui.venumity.com/preview/overlay/sheet/bottom-sheet
 - **Thumbnail:** https://ui.venumity.com/thumbnails/top-sheet.webp
@@ -1895,7 +2056,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `persistent-sheet`
 - **Subcategory:** Sheet
 - **Description:** Persistent Sheet — a foundational sheet primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add persistent-sheet`
+- **Install:** `npx shadcn@latest add @venumityui/persistent-sheet`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/persistent-sheet`
 - **Docs:** https://ui.venumity.com/primitives/overlay/sheet
 - **Preview:** https://ui.venumity.com/preview/overlay/sheet/persistent-sheet
 - **Thumbnail:** https://ui.venumity.com/thumbnails/top-sheet.webp
@@ -1904,7 +2066,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `controlled-sheet`
 - **Subcategory:** Sheet
 - **Description:** Controlled Sheet — a foundational sheet primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add controlled-sheet`
+- **Install:** `npx shadcn@latest add @venumityui/controlled-sheet`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/controlled-sheet`
 - **Docs:** https://ui.venumity.com/primitives/overlay/sheet
 - **Preview:** https://ui.venumity.com/preview/overlay/sheet/controlled-sheet
 - **Thumbnail:** https://ui.venumity.com/thumbnails/top-sheet.webp
@@ -1915,7 +2078,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `verse-blockquote`
 - **Subcategory:** Blockquote
 - **Description:** Verse Blockquote — a foundational blockquote primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add verse-blockquote`
+- **Install:** `npx shadcn@latest add @venumityui/verse-blockquote`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/verse-blockquote`
 - **Docs:** https://ui.venumity.com/primitives/typography/blockquote
 - **Preview:** https://ui.venumity.com/preview/typography/blockquote/verse-blockquote
 - **Thumbnail:** https://ui.venumity.com/thumbnails/blockquote.webp
@@ -1924,7 +2088,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `pull-quote`
 - **Subcategory:** Blockquote
 - **Description:** Pull Quote — a foundational blockquote primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add pull-quote`
+- **Install:** `npx shadcn@latest add @venumityui/pull-quote`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/pull-quote`
 - **Docs:** https://ui.venumity.com/primitives/typography/blockquote
 - **Preview:** https://ui.venumity.com/preview/typography/blockquote/pull-quote
 - **Thumbnail:** https://ui.venumity.com/thumbnails/blockquote.webp
@@ -1933,7 +2098,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `tone-quote`
 - **Subcategory:** Blockquote
 - **Description:** Tone Quote — a foundational blockquote primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add tone-quote`
+- **Install:** `npx shadcn@latest add @venumityui/tone-quote`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/tone-quote`
 - **Docs:** https://ui.venumity.com/primitives/typography/blockquote
 - **Preview:** https://ui.venumity.com/preview/typography/blockquote/tone-quote
 - **Thumbnail:** https://ui.venumity.com/thumbnails/blockquote.webp
@@ -1942,7 +2108,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `card-blockquote`
 - **Subcategory:** Blockquote
 - **Description:** Card Blockquote — a foundational blockquote primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add card-blockquote`
+- **Install:** `npx shadcn@latest add @venumityui/card-blockquote`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/card-blockquote`
 - **Docs:** https://ui.venumity.com/primitives/typography/blockquote
 - **Preview:** https://ui.venumity.com/preview/typography/blockquote/card-blockquote
 - **Thumbnail:** https://ui.venumity.com/thumbnails/blockquote.webp
@@ -1951,7 +2118,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `shiny-quote`
 - **Subcategory:** Blockquote
 - **Description:** Shiny Quote — a foundational blockquote primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add shiny-quote`
+- **Install:** `npx shadcn@latest add @venumityui/shiny-quote`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/shiny-quote`
 - **Docs:** https://ui.venumity.com/primitives/typography/blockquote
 - **Preview:** https://ui.venumity.com/preview/typography/blockquote/shiny-quote
 - **Thumbnail:** https://ui.venumity.com/thumbnails/blockquote.webp
@@ -1960,7 +2128,8 @@ npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&
 - **Slug:** `testimonial-blockquote`
 - **Subcategory:** Blockquote
 - **Description:** Testimonial Blockquote — a foundational blockquote primitive from Venumity UI.
-- **Install:** `npx venumityui@latest add testimonial-blockquote`
+- **Install:** `npx shadcn@latest add @venumityui/testimonial-blockquote`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/testimonial-blockquote`
 - **Docs:** https://ui.venumity.com/primitives/typography/blockquote
 - **Preview:** https://ui.venumity.com/preview/typography/blockquote/testimonial-blockquote
 - **Thumbnail:** https://ui.venumity.com/thumbnails/blockquote.webp

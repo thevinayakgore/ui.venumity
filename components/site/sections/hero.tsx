@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import Image from "next/image";
+import { toast } from "sonner";
 import { cn } from "@/lib/utils";
 import Icons from "../common/icons";
 import { useTheme } from "next-themes";
@@ -13,15 +14,17 @@ import { GRADIENT_ANIMATION } from "@/components/utility/gradient";
 import { insetButtonVariants } from "@/components/ui/inset-button";
 import { HeroMovingCards } from "@/components/site/common/label-moving-cards";
 import {
+  Copy,
+  Layers,
   ArrowRight,
+  CheckCheck,
   ChevronsRight,
   GitPullRequestArrow,
-  Layers,
 } from "lucide-react";
 import {
   Tooltip,
-  TooltipContent,
   TooltipTrigger,
+  TooltipContent,
 } from "@/components/ui/tooltip";
 
 const rotatingWords = [
@@ -36,10 +39,23 @@ const rotatingWords = [
   "open-source",
 ];
 
+const INSTALL_COMMAND = "npx shadcn@latest add @venumityui/pagination";
+
 export default function Hero() {
   const { resolvedTheme } = useTheme();
   const [mounted, setMounted] = useState(false);
   const [wordIndex, setWordIndex] = useState(0);
+  const [copied, setCopied] = useState(false);
+
+  useEffect(() => {
+    if (!copied) return;
+
+    const timeout = setTimeout(() => {
+      setCopied(false);
+    }, 2000);
+
+    return () => clearTimeout(timeout);
+  }, [copied]);
 
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -57,6 +73,20 @@ export default function Hero() {
 
     return () => clearInterval(interval);
   }, []);
+
+  const handleCopy = async () => {
+    try {
+      await navigator.clipboard.writeText(INSTALL_COMMAND);
+      setCopied(true);
+      toast.success("Copied to clipboard", {
+        description: INSTALL_COMMAND,
+      });
+    } catch {
+      toast.error("Copy failed", {
+        description: "Please copy the command manually.",
+      });
+    }
+  };
 
   return (
     <section className="relative overflow-hidden w-full h-full">
@@ -197,6 +227,35 @@ export default function Hero() {
                   <p>Use & share to community</p>
                 </TooltipContent>
               </Tooltip>
+            </div>
+            {/* Copy Command line div */}
+            <div
+              role="button"
+              tabIndex={0}
+              onClick={handleCopy}
+              onKeyDown={(event) => {
+                if (event.key === "Enter" || event.key === " ") {
+                  event.preventDefault();
+                  handleCopy();
+                }
+              }}
+              aria-label="Copy Venumity UI Button installation command"
+              className="flex cursor-pointer items-center p-0.5 bg-sidebar border border-foreground/20 shadow-lg/7 text-xs overflow-hidden rounded-full max-w-max"
+            >
+              <span className="px-3 py-1 truncate font-mono">
+                {INSTALL_COMMAND}
+              </span>
+              <div
+                className={insetButtonVariants(
+                  "shrink-0 size-8 bg-primary text-primary-foreground rounded-full",
+                )}
+              >
+                {copied ? (
+                  <CheckCheck className="w-full h-full" />
+                ) : (
+                  <Copy className="w-full h-full" />
+                )}
+              </div>
             </div>
           </div>
 

@@ -11,6 +11,7 @@ import { RESOURCES as RESOURCE_CATEGORIES } from "../registry/resources";
 
 const SITE_URL = "https://ui.venumity.com";
 const CLI_COMMAND = "npx venumityui@latest";
+const SHADCN_ADD_PREFIX = "npx shadcn@latest add @venumityui";
 const AUTHOR = "Vinayak Gore";
 const AUTHOR_GITHUB = "https://github.com/thevinayakgore";
 const REPO_URL = "https://github.com/thevinayakgore/ui.venumity";
@@ -144,8 +145,8 @@ function collectComponents(availableThumbnails: string[]): ComponentRecord[] {
           tags: item.tags || subcategory.tags || [],
           techs: item.techs ||
             subcategory.techs || ["Next.js", "TypeScript", "Tailwind CSS"],
-          installCommand: `${CLI_COMMAND} add ${slug}`,
-          shadcnInstallCommand: `npx shadcn@latest add ${SITE_URL}/api/components?action=shadcn-item&slug=${slug}`,
+          installCommand: `${SHADCN_ADD_PREFIX}/${slug}`,
+          shadcnInstallCommand: `${SHADCN_ADD_PREFIX}/${slug}`,
           pageUrl: `${SITE_URL}/components/${categorySlug}/${subcategorySlug}`,
           previewUrl: `${SITE_URL}/preview/${categorySlug}/${subcategorySlug}/${slug}`,
           thumbnailUrl: `${SITE_URL}${thumbnailPath}`,
@@ -197,8 +198,8 @@ function collectPrimitives(availableThumbnails: string[]): PrimitiveRecord[] {
           tags: item.tags || subcategory.tags || [],
           techs: item.techs ||
             subcategory.techs || ["Next.js", "TypeScript", "Tailwind CSS"],
-          installCommand: `${CLI_COMMAND} add ${slug}`,
-          shadcnInstallCommand: `npx shadcn@latest add ${SITE_URL}/api/components?action=shadcn-item&slug=${slug}`,
+          installCommand: `${SHADCN_ADD_PREFIX}/${slug}`,
+          shadcnInstallCommand: `${SHADCN_ADD_PREFIX}/${slug}`,
           pageUrl: `${SITE_URL}/primitives/${categorySlug}/${subcategorySlug}`,
           previewUrl: `${SITE_URL}/preview/${categorySlug}/${subcategorySlug}/${slug}`,
           thumbnailUrl: `${SITE_URL}${thumbnailPath}`,
@@ -235,7 +236,7 @@ function buildShadcnRegistryJson(
         {
           path: `components/venumity/${c.categorySlug}/${c.subcategorySlug}/${c.slug}.tsx`,
           type: "registry:ui" as const,
-          target: `components/ui/${c.slug}.tsx`,
+          target: `components/venumity/${c.slug}.tsx`,
         },
       ],
     })),
@@ -251,7 +252,7 @@ function buildShadcnRegistryJson(
         {
           path: `components/venumity/${p.categorySlug}/${p.subcategorySlug}/${p.slug}.tsx`,
           type: "registry:ui" as const,
-          target: `components/ui/${p.slug}.tsx`,
+          target: `components/venumity/${p.slug}.tsx`,
         },
       ],
     })),
@@ -459,8 +460,8 @@ function buildAgentsMd(
     "## How to install components",
     "",
     "```bash",
+    `${SHADCN_ADD_PREFIX}/<component-slug>`,
     `${CLI_COMMAND} add <component-slug>`,
-    `npx shadcn@latest add ${SITE_URL}/api/components?action=shadcn-item&slug=<component-slug>`,
     "```",
     "",
     "---",
@@ -512,6 +513,7 @@ function buildAgentsMd(
         lines.push(`- **Subcategory:** ${p.subcategory}`);
         lines.push(`- **Description:** ${p.description}`);
         lines.push(`- **Install:** \`${p.installCommand}\``);
+        lines.push(`- **shadcn CLI:** \`${p.shadcnInstallCommand}\``);
         lines.push(`- **Docs:** ${p.pageUrl}`);
         lines.push(`- **Preview:** ${p.previewUrl}`);
         lines.push(`- **Thumbnail:** ${p.thumbnailUrl}`);
@@ -638,8 +640,8 @@ function buildAgentIndex(
     generatedAt: new Date().toISOString(),
     cli: {
       command: CLI_COMMAND,
-      install: `${CLI_COMMAND} add <slug>`,
-      shadcnInstall: `npx shadcn@latest add ${SITE_URL}/api/components?action=shadcn-item&slug=<slug>`,
+      install: `${SHADCN_ADD_PREFIX}/<slug>`,
+      shadcnInstall: `${SHADCN_ADD_PREFIX}/<slug>`,
     },
     counts: {
       components: components.length,

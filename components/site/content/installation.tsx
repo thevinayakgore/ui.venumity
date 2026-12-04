@@ -21,6 +21,20 @@ interface InstallationProps {
   itemFiles?: { path: string; content: string }[];
 }
 
+function getShadcnAddCommand(pm: PackageManagerName, slug: string): string {
+  const cleanSlug = toKebabCase(slug);
+  switch (pm) {
+    case "pnpm":
+      return `pnpm dlx shadcn@latest add @venumityui/${cleanSlug}`;
+    case "yarn":
+      return `yarn dlx shadcn@latest add @venumityui/${cleanSlug}`;
+    case "bun":
+      return `bunx shadcn@latest add @venumityui/${cleanSlug}`;
+    default:
+      return `npx shadcn@latest add @venumityui/${cleanSlug}`;
+  }
+}
+
 // Self PANEL
 function SelfPanel({
   filePath,
@@ -122,12 +136,12 @@ function SelfPanel({
 
   const installCmd =
     packageManager === "npm"
-      ? `npm install lucide-react framer-motion clsx tailwind-merge`
+      ? `npm install lucide-react motion clsx tailwind-merge`
       : packageManager === "pnpm"
-        ? `pnpm add lucide-react framer-motion clsx tailwind-merge`
+        ? `pnpm add lucide-react motion clsx tailwind-merge`
         : packageManager === "yarn"
-          ? `yarn add lucide-react framer-motion clsx tailwind-merge`
-          : `bun add lucide-react framer-motion clsx tailwind-merge`;
+          ? `yarn add lucide-react motion clsx tailwind-merge`
+          : `bun add lucide-react motion clsx tailwind-merge`;
 
   const utilsCode = `import { ClassValue, clsx } from "clsx";
 import { twMerge } from "tailwind-merge";
@@ -217,13 +231,7 @@ export default function Installation({
   const [activeTab, setActiveTab] = useState<TabValue>("CLI");
   const [selectedPM, setSelectedPM] = useGlobalPackageManager();
 
-  const currentCommand = useMemo(() => {
-    const pm = packageManagers.find((p) => p.name === selectedPM);
-    return (
-      pm?.command(subcategorySlug) ??
-      `npx venumityui@latest add ${subcategorySlug}`
-    );
-  }, [selectedPM, subcategorySlug]);
+  const currentCommand = getShadcnAddCommand(selectedPM, subcategorySlug);
 
   const activeIndex = TABS.indexOf(activeTab);
 

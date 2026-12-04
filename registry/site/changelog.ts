@@ -22,6 +22,39 @@ export const CHANGELOGS: ChangelogCategory[] = [
     year: "2026",
     items: [
       {
+        title: "⚡ CLI v1.1.2 : Production Registry Base URL Fix",
+        date: "Dec-04-2026",
+        covers: ["cli-v1.1.2"],
+        links: [
+          {
+            name: "CLI v1.1.2",
+            href: "https://www.npmjs.com/package/venumityui?activeTab=readme",
+          },
+        ],
+      },
+      {
+        title: "⚡ CLI v1.1.1 : Scoped `/r/[name]` Resolution & Safe `components.json` Config",
+        date: "Dec-04-2026",
+        covers: ["cli-v1.1.1"],
+        links: [
+          {
+            name: "CLI v1.1.1",
+            href: "https://www.npmjs.com/package/venumityui?activeTab=readme",
+          },
+        ],
+      },
+      {
+        title: "⚡ CLI v1.1.0 : shadcn @venumityui Registry & Other small updates",
+        date: "Dec-04-2026",
+        covers: ["cli-v1.1.0"],
+        links: [
+          {
+            name: "CLI v1.1.0",
+            href: "https://www.npmjs.com/package/venumityui?activeTab=readme",
+          },
+        ],
+      },
+      {
         title: "🔍 SEO, SSR, YouTube Lazy-Loading & README Contributors Update",
         date: "Dec-04-2026",
         links: [

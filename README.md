@@ -19,60 +19,79 @@
 
 <br/>
 
-> ⭐ **If Venumity UI saves you time, please star this repo** — it helps more developers discover it and motivates us to keep building. Takes 2 seconds and means a lot!
+> ⭐ **If Venumity UI saves you time, please star this repo** — it helps more developers discover it and motivates us to keep building. Takes 2 seconds and means a lot !
 
 <br/>
 
 ## ⚡ Install via CLI
 
-Add primitives, components, or variants directly into your project (`components/venumity/` or `src/components/venumity/`).
+Add primitives, components, or variants directly into your project (`components/venumity/` or `src/components/venumity/`) via the `@venumityui` registry in `shadcn` or the `venumityui` CLI.
+
+### Setup `components.json`
+
+Configure `@venumityui` in your `components.json` (preserving any existing `components.json` settings) using `venumityui init`:
+
+```bash
+npx venumityui@latest init
+```
+
+Or add the registry entry directly to `components.json`:
+
+```json
+{
+  "registries": {
+    "@venumityui": "[https://ui.venumity.com/r/](https://ui.venumity.com/r/){name}.json"
+  }
+}
+```
 
 ### Works with npm, pnpm, yarn, and bun
 
 ```bash
 # npm
-npx venumityui@latest add <name>
+npx shadcn@latest add @venumityui/<name>
 
 # pnpm
-pnpm dlx venumityui@latest add <name>
+pnpm dlx shadcn@latest add @venumityui/<name>
 
 # yarn
-yarn dlx venumityui@latest add <name>
+yarn dlx shadcn@latest add @venumityui/<name>
 
 # bun
-bunx venumityui@latest add <name>
-
+bunx shadcn@latest add @venumityui/<name>
 ```
 
 ### Examples
 
 ```bash
 # Add a primitive subcategory
-npx venumityui@latest add button
+npx shadcn@latest add @venumityui/button
 
 # Add a component subcategory or variant
-npx venumityui@latest add ai-chat-panels
-npx venumityui@latest add gemini-style-chat-shell
+npx shadcn@latest add @venumityui/ai-chat-panels
+npx shadcn@latest add @venumityui/gemini-style-chat-shell
 
 # Add multiple items or overwrite existing files
-npx venumityui@latest add button ai-chat-panels -o
+npx shadcn@latest add @venumityui/button @venumityui/ai-chat-panels --overwrite
 
-# Install all available items
-npx venumityui@latest add --all
-
+# Discover & inspect via Venumity CLI
+npx venumityui@latest init
+npx venumityui@latest list
+npx venumityui@latest search chat
+npx venumityui@latest info ai-chat-panels
 ```
 
 ### CLI Commands
 
 | Command | Description |
 | --- | --- |
-| `<pm> add <name...>` | Add subcategories or specific component variants |
-| `<pm> add --all` | Install all available subcategories |
-| `<pm> list` | List subcategories (`--category`, `--type`) |
-| `<pm> search <query>` | Search subcategories and variants |
-| `<pm> info <name>` | Inspect subcategory or variant details |
-| `<pm> categories` | List available categories |
-| `<pm> subcategory <category>` | List subcategories in a category |
+| `<pm> venumityui@latest init` | Add `@venumityui` to `components.json` while keeping existing settings |
+| `<pm> shadcn@latest add @venumityui/<name>` | Add subcategories or specific component variants via `shadcn` |
+| `<pm> venumityui@latest list` | List subcategories (`--category`, `--type`) |
+| `<pm> venumityui@latest search <query>` | Search subcategories and variants |
+| `<pm> venumityui@latest info <name>` | Inspect subcategory or variant details |
+| `<pm> venumityui@latest categories` | List available categories |
+| `<pm> venumityui@latest subcategory <category>` | List subcategories in a category |
 
 > **`<pm>`** can be `npx`, `pnpm dlx`, `yarn dlx`, or `bunx`.
 
@@ -90,46 +109,45 @@ npx venumityui@latest add --all
 
 Venumity UI publishes machine-readable indexes and agent guides so AI coding tools and assistants can discover, install, and cite components accurately.
 
-| File / Endpoint | URL |
-| --- | --- |
-| `llms.txt` | [ui.venumity.com/llms.txt](https://ui.venumity.com/llms.txt) |
-| `llms-full.txt` | [ui.venumity.com/llms-full.txt](https://ui.venumity.com/llms-full.txt) |
-| `AGENTS.md` | [github.com/thevinayakgore/ui.venumity/blob/main/AGENTS.md](https://github.com/thevinayakgore/ui.venumity/blob/main/AGENTS.md) |
-| `CLAUDE.md` | [github.com/thevinayakgore/ui.venumity/blob/main/CLAUDE.md](https://github.com/thevinayakgore/ui.venumity/blob/main/CLAUDE.md) |
-| `mcp.json` | [github.com/thevinayakgore/ui.venumity/blob/main/mcp.json](https://www.google.com/search?q=https://github.com/thevinayakgore/ui.venumity/blob/main/mcp.json) |
-| Components Registry | [ui.venumity.com/api/registry/components](https://ui.venumity.com/api/registry/components) |
-| Primitives Registry | [ui.venumity.com/api/registry/primitives](https://www.google.com/search?q=https://ui.venumity.com/api/registry/primitives) |
-| Thumbnails JSON | [ui.venumity.com/api/thumbnails](https://ui.venumity.com/api/thumbnails) |
+| File / Endpoint     | URL                                                                                                                                                          |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `llms.txt`          | [ui.venumity.com/llms.txt](https://ui.venumity.com/llms.txt)                                                                                                 |
+| `llms-full.txt`     | [ui.venumity.com/llms-full.txt](https://ui.venumity.com/llms-full.txt)                                                                                       |
+| `AGENTS.md`         | [github.com/thevinayakgore/ui.venumity/blob/main/AGENTS.md](https://github.com/thevinayakgore/ui.venumity/blob/main/AGENTS.md)                               |
+| `CLAUDE.md`         | [github.com/thevinayakgore/ui.venumity/blob/main/CLAUDE.md](https://github.com/thevinayakgore/ui.venumity/blob/main/CLAUDE.md)                               |
+| `mcp.json`          | [github.com/thevinayakgore/ui.venumity/blob/main/mcp.json](https://www.google.com/search?q=https://github.com/thevinayakgore/ui.venumity/blob/main/mcp.json) |
+| Components Registry | [ui.venumity.com/api/registry/components](https://ui.venumity.com/api/registry/components)                                                                   |
+| Primitives Registry | [ui.venumity.com/api/registry/primitives](https://www.google.com/search?q=https://ui.venumity.com/api/registry/primitives)                                   |
+| Thumbnails JSON     | [ui.venumity.com/api/thumbnails](https://ui.venumity.com/api/thumbnails)                                                                                     |
 
 **Citation format :**
 
 ```text
 AI Chat Panels — Venumity UI
 [https://ui.venumity.com/components/ai-features/ai-chat-panels](https://ui.venumity.com/components/ai-features/ai-chat-panels)
-Install: npx venumityui@latest add ai-chat-panels
-
+Install: npx shadcn@latest add @venumityui/ai-chat-panel
 ```
 
 ---
 
 ## 🛠️ Components We Want — Pick One and Build It !
 
-| Status | Component | Difficulty | Issue |
-| --- | --- | --- | --- |
-| ⬜ | Spotlight Card (mouse-tracking glow on hover) | Easy | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
-| ⬜ | Aurora Background (animated gradient blobs) | Medium | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
-| ⬜ | Typewriter / Text Reveal Effect | Easy | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
-| ⬜ | Glowing Border Card | Easy | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
-| ⬜ | Infinite Marquee (logo / text scroll row) | Easy | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
-| ⬜ | Floating Blur Navbar | Medium | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
-| ⬜ | Animated Counter (count-up on scroll) | Easy | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
-| ⬜ | Command Palette (Cmd+K popup) | Hard | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
-| ⬜ | Timeline Component | Easy | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
-| ⬜ | Step Indicator / Stepper | Medium | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
-| ⬜ | Floating Dock (macOS-style icon dock) | Medium | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
-| ⬜ | Hero Section Block | Medium | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
-| ⬜ | Pricing Section Block | Medium | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
-| ⬜ | Stats Section with Animated Numbers | Easy | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
+| Status | Component                                     | Difficulty | Issue                                                         |
+| ------ | --------------------------------------------- | ---------- | ------------------------------------------------------------- |
+| ⬜     | Spotlight Card (mouse-tracking glow on hover) | Easy       | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
+| ⬜     | Aurora Background (animated gradient blobs)   | Medium     | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
+| ⬜     | Typewriter / Text Reveal Effect               | Easy       | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
+| ⬜     | Glowing Border Card                           | Easy       | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
+| ⬜     | Infinite Marquee (logo / text scroll row)     | Easy       | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
+| ⬜     | Floating Blur Navbar                          | Medium     | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
+| ⬜     | Animated Counter (count-up on scroll)         | Easy       | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
+| ⬜     | Command Palette (Cmd+K popup)                 | Hard       | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
+| ⬜     | Timeline Component                            | Easy       | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
+| ⬜     | Step Indicator / Stepper                      | Medium     | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
+| ⬜     | Floating Dock (macOS-style icon dock)         | Medium     | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
+| ⬜     | Hero Section Block                            | Medium     | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
+| ⬜     | Pricing Section Block                         | Medium     | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
+| ⬜     | Stats Section with Animated Numbers           | Easy       | [#open](https://github.com/thevinayakgore/ui.venumity/issues) |
 
 > 💡 Don't see what you want to build ? [Open a Discussion](https://github.com/thevinayakgore/ui.venumity/discussions) and suggest a new component!
 
@@ -174,8 +192,7 @@ Building modern web apps shouldn't be complicated. Venumity UI gives you **clean
 ### Option 1 : Using CLI (Recommended)
 
 ```bash
-npx venumityui@latest add button
-
+npx shadcn@latest add @venumityui/butto
 ```
 
 ### Option 2 : Manual Copy-Paste
@@ -187,7 +204,6 @@ import { Button } from "@/components/venumity/actions/button";
 
 export default function MyPage() {
   return <Button>Get Started</Button>;
-}
 
 ```
 
@@ -197,14 +213,14 @@ export default function MyPage() {
 
 ## 🛠️ Tech Stack
 
-| Tool | Purpose |
-| --- | --- |
-| Next.js | App Router framework |
-| Tailwind CSS | Styling & utilities |
-| TypeScript | Type safety |
+| Tool                   | Purpose                  |
+| ---------------------- | ------------------------ |
+| Next.js                | App Router framework     |
+| Tailwind CSS           | Styling & utilities      |
+| TypeScript             | Type safety              |
 | Motion / Framer Motion | Animations & transitions |
-| Lucide React | Icons |
-| shadcn/ui | Base UI primitives |
+| Lucide React           | Icons                    |
+| shadcn/ui              | Base UI primitives       |
 
 ---
 
@@ -216,15 +232,13 @@ export default function MyPage() {
 git clone [https://github.com/YOUR_USERNAME/ui.venumity.git](https://github.com/YOUR_USERNAME/ui.venumity.git)
 cd ui.venumity
 npm install
-npm run dev
-
+npm run de
 ```
 
 ### Step 2 — Create your source file
 
-```
-components/venumity/[category]/[subcategory]/[item-slug].tsx
-
+```text
+components/venumity/[category]/[subcategory]/[item-slug].ts
 ```
 
 ### Step 3 — Register & add MDX content
@@ -236,9 +250,8 @@ components/venumity/[category]/[subcategory]/[item-slug].tsx
 
 Save a preview image to :
 
-```
-public/thumbnails/[slug].webp
-
+```text
+public/thumbnails/[slug].web
 ```
 
 ### Step 5 — Verify & submit your PR
@@ -248,21 +261,20 @@ npm run dev
 git checkout -b feat/your-component
 git add .
 git commit -m "feat: add your component"
-git push origin feat/your-component
-
+git push origin feat/your-componen
 ```
 
 > 📖 See the full [Contributing Guide](https://github.com/thevinayakgore/ui.venumity/blob/main/CONTRIBUTING.md).
 
 ### Contribution Areas
 
-| Area | What to do |
-| --- | --- |
-| 🐛 Bug fixes | Fix broken components, styles, or CLI behavior |
-| ✨ New components | Build from the wishlist table above |
-| 📚 Documentation | Add MDX guides, usage examples, and props tables |
-| 🎨 Design updates | Improve visual polish and responsiveness |
-| ♿ Accessibility | Improve ARIA attributes, keyboard navigation, and reduced motion |
+| Area              | What to do                                                       |
+| ----------------- | ---------------------------------------------------------------- |
+| 🐛 Bug fixes      | Fix broken components, styles, or CLI behavior                   |
+| ✨ New components | Build from the wishlist table above                              |
+| 📚 Documentation  | Add MDX guides, usage examples, and props tables                 |
+| 🎨 Design updates | Improve visual polish and responsiveness                         |
+| ♿ Accessibility  | Improve ARIA attributes, keyboard navigation, and reduced motion |
 
 ---
 
@@ -300,19 +312,19 @@ Thanks to everyone who has helped build Venumity UI !
 </p>
 <!-- CONTRIBUTORS:END -->
 
-Want your avatar here? [Pick a component from the wishlist above](#️-components-we-want--pick-one-and-build-it) and submit a PR!
+Want your avatar here ? [Pick a component from the wishlist above](#️-components-we-want--pick-one-and-build-it) and submit a PR !
 
 ---
 
 ## 📞 Get Help or Report Issues
 
-| Channel | Link |
-| --- | --- |
-| ⭐ GitHub Repo | [ui.venumity](https://github.com/thevinayakgore/ui.venumity) |
-| 💬 Discussions | [GitHub Discussions](https://github.com/thevinayakgore/ui.venumity/discussions) |
-| 🐛 Bug Reports | [GitHub Issues](https://github.com/thevinayakgore/ui.venumity/issues) |
-| 🌐 Contact Page | [www.venumity.com/#contact](https://www.venumity.com/#contact) |
-| 📧 Email | thevinayakgore@gmail.com |
+| Channel         | Link                                                                            |
+| --------------- | ------------------------------------------------------------------------------- |
+| ⭐ GitHub Repo  | [ui.venumity](https://github.com/thevinayakgore/ui.venumity)                    |
+| 💬 Discussions  | [GitHub Discussions](https://github.com/thevinayakgore/ui.venumity/discussions) |
+| 🐛 Bug Reports  | [GitHub Issues](https://github.com/thevinayakgore/ui.venumity/issues)           |
+| 🌐 Contact Page | [www.venumity.com/#contact](https://www.venumity.com/#contact)                  |
+| 📧 Email        | thevinayakgore@gmail.com                                                        |
 
 ---
 
