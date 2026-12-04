@@ -15,6 +15,7 @@ import type {
   ComponentCategory,
   ComponentSubcategory,
 } from "@/types/components";
+import { RESOURCES } from "./resources";
 
 /* -------------------------------------------------------------------------- */
 /*                              Thumbnails                                    */
@@ -464,4 +465,40 @@ export function getGitHubIssueUrl(
   }
 
   return `${baseUrl}?${params.toString()}`;
+}
+
+// ==================== CONTRIBUTORS ====================
+export function getContributorUsernames(): string[] {
+  const usernames = new Set<string>();
+
+  const addHandle = (value?: string) => {
+    const cleaned = value?.trim().replace(/^@+/, "");
+    if (cleaned) usernames.add(cleaned);
+  };
+
+  for (const category of PRIMITIVES) {
+    for (const subcategory of category.subcategories) {
+      for (const item of subcategory.items) {
+        addHandle(item.githubUsername);
+      }
+    }
+  }
+
+  for (const category of COMPONENTS) {
+    for (const subcategory of category.subcategories) {
+      for (const item of subcategory.items) {
+        addHandle(item.githubUsername);
+      }
+    }
+  }
+
+  for (const category of RESOURCES) {
+    for (const page of category.pages) {
+      for (const author of page.authorNames ?? []) {
+        addHandle(author);
+      }
+    }
+  }
+
+  return Array.from(usernames);
 }

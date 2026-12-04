@@ -265,7 +265,8 @@
         "shadcnInstall": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=gemini-style-chat-shell",
         "source": "https://ui.venumity.com/components/ai-features/ai-chat-panels",
         "preview": "https://ui.venumity.com/preview/ai-features/ai-chat-panels/gemini-style-chat-shell",
-        "thumbnail": "https://ui.venumity.com/thumbnails/gemini-style-chat-shell.webp"
+        "thumbnail": "https://ui.venumity.com/thumbnails/gemini-style-chat-shell.webp",
+        "author": "thevinayakgore"
       },
       {
         "name": "Cursor Style AI Prompt Panel",
@@ -4171,5 +4172,5 @@
     "resources": 15,
     "changelog": 20
   },
-  "generatedAt": "2026-12-04T05:44:35.775Z"
+  "generatedAt": "2026-12-04T06:08:51.290Z"
 }

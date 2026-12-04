@@ -15,7 +15,7 @@ export const COMPONENTS: ComponentCategory[] = createComponents([
       {
         name: "AI Chat Panels",
         items: [
-          { itemName: "Gemini Style Chat Shell" },
+          { itemName: "Gemini Style Chat Shell", githubUsername: "thevinayakgore" },
           { itemName: "Cursor Style AI Prompt Panel" },
         ],
       },

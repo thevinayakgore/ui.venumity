@@ -7,8 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "prebuild": "npm run generate-llms && npm run generate-agents",
+    "prebuild": "npm run generate-llms && npm run generate-agents && npm run contributors",
     "webp": "tsx scripts/webp.ts",
+    "contributors": "tsx scripts/contributors.ts",
     "generate-llms": "tsx scripts/generate-llms.ts",
     "generate-agents": "tsx scripts/generate-agent-files.ts"
   },

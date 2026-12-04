@@ -4,7 +4,7 @@
   "author": "Vinayak Gore",
   "authorUrl": "https://github.com/thevinayakgore",
   "license": "MIT",
-  "generatedAt": "2026-12-04T05:44:35.773Z",
+  "generatedAt": "2026-12-04T06:08:51.289Z",
   "cli": {
     "command": "npx venumityui@latest",
     "install": "npx venumityui@latest add <slug>",
@@ -482,7 +482,8 @@
       "pageUrl": "https://ui.venumity.com/components/ai-features/ai-chat-panels",
       "previewUrl": "https://ui.venumity.com/preview/ai-features/ai-chat-panels/gemini-style-chat-shell",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/gemini-style-chat-shell.webp",
-      "folderPath": "ai-features/ai-chat-panels"
+      "folderPath": "ai-features/ai-chat-panels",
+      "githubUsername": "thevinayakgore"
     },
     {
       "itemName": "Cursor Style AI Prompt Panel",

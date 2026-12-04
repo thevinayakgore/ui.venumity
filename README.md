@@ -294,7 +294,13 @@ See [LICENSE](https://ui.venumity.com/legal/license) for full details.
 
 Thanks to everyone who has helped build Venumity UI !
 
-Want your avatar here? [Pick a component from the wishlist above](https://www.google.com/search?q=%23%EF%B8%8F-components-we-want--pick-one-and-build-it) and submit a PR!
+<!-- CONTRIBUTORS:START -->
+<p align="left">
+  <a href="https://github.com/thevinayakgore" title="@thevinayakgore"><img src="https://github.com/thevinayakgore.png?size=64" width="48" height="48" alt="@thevinayakgore" /></a>
+</p>
+<!-- CONTRIBUTORS:END -->
+
+Want your avatar here? [Pick a component from the wishlist above](#️-components-we-want--pick-one-and-build-it) and submit a PR!
 
 ---
 
