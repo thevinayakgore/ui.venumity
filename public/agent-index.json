@@ -4,11 +4,11 @@
   "author": "Vinayak Gore",
   "authorUrl": "https://github.com/thevinayakgore",
   "license": "MIT",
-  "generatedAt": "2026-12-04T07:26:36.980Z",
+  "generatedAt": "2026-12-04T14:46:41.355Z",
   "cli": {
     "command": "npx venumityui@latest",
-    "install": "npx venumityui@latest add <slug>",
-    "shadcnInstall": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=<slug>"
+    "install": "npx shadcn@latest add @venumityui/<slug>",
+    "shadcnInstall": "npx shadcn@latest add @venumityui/<slug>"
   },
   "counts": {
     "components": 31,
@@ -20,7 +20,7 @@
     "faqs": 9,
     "docs": 5,
     "resources": 15,
-    "changelog": 21
+    "changelog": 24
   },
   "endpoints": {
     "llms": "https://ui.venumity.com/llms.txt",
@@ -327,6 +327,21 @@
   ],
   "changelog": [
     {
+      "title": "⚡ CLI v1.1.2 : Production Registry Base URL Fix",
+      "date": "Dec-04-2026",
+      "url": "https://ui.venumity.com/changelog"
+    },
+    {
+      "title": "⚡ CLI v1.1.1 : Scoped `/r/[name]` Resolution & Safe `components.json` Config",
+      "date": "Dec-04-2026",
+      "url": "https://ui.venumity.com/changelog"
+    },
+    {
+      "title": "⚡ CLI v1.1.0 : shadcn @venumityui Registry & Other small updates",
+      "date": "Dec-04-2026",
+      "url": "https://ui.venumity.com/changelog"
+    },
+    {
       "title": "🔍 SEO, SSR, YouTube Lazy-Loading & README Contributors Update",
       "date": "Dec-04-2026",
       "url": "https://ui.venumity.com/changelog"
@@ -482,8 +497,8 @@
       "description": "Gemini Style Chat Shell — a production-ready ai chat panels component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add gemini-style-chat-shell",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=gemini-style-chat-shell",
+      "installCommand": "npx shadcn@latest add @venumityui/gemini-style-chat-shell",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/gemini-style-chat-shell",
       "pageUrl": "https://ui.venumity.com/components/ai-features/ai-chat-panels",
       "previewUrl": "https://ui.venumity.com/preview/ai-features/ai-chat-panels/gemini-style-chat-shell",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/gemini-style-chat-shell.webp",
@@ -501,8 +516,8 @@
       "description": "Cursor Style AI Prompt Panel — a production-ready ai chat panels component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add cursor-style-ai-prompt-panel",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=cursor-style-ai-prompt-panel",
+      "installCommand": "npx shadcn@latest add @venumityui/cursor-style-ai-prompt-panel",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/cursor-style-ai-prompt-panel",
       "pageUrl": "https://ui.venumity.com/components/ai-features/ai-chat-panels",
       "previewUrl": "https://ui.venumity.com/preview/ai-features/ai-chat-panels/cursor-style-ai-prompt-panel",
       "thumbnailUrl": "https://ui.venumity.com/bg.webp",
@@ -519,8 +534,8 @@
       "description": "Floating Cards — a production-ready ai chat suggestion component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add floating-cards",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=floating-cards",
+      "installCommand": "npx shadcn@latest add @venumityui/floating-cards",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/floating-cards",
       "pageUrl": "https://ui.venumity.com/components/ai-features/ai-chat-suggestion",
       "previewUrl": "https://ui.venumity.com/preview/ai-features/ai-chat-suggestion/floating-cards",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/ai-chat-suggestion.webp",
@@ -537,8 +552,8 @@
       "description": "Suggestion Box — a production-ready ai chat suggestion component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add suggestion-box",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=suggestion-box",
+      "installCommand": "npx shadcn@latest add @venumityui/suggestion-box",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/suggestion-box",
       "pageUrl": "https://ui.venumity.com/components/ai-features/ai-chat-suggestion",
       "previewUrl": "https://ui.venumity.com/preview/ai-features/ai-chat-suggestion/suggestion-box",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/ai-chat-suggestion.webp",
@@ -555,8 +570,8 @@
       "description": "AI Summary Page — a production-ready ai summary component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add ai-summary-page",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=ai-summary-page",
+      "installCommand": "npx shadcn@latest add @venumityui/ai-summary-page",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/ai-summary-page",
       "pageUrl": "https://ui.venumity.com/components/ai-features/ai-summary",
       "previewUrl": "https://ui.venumity.com/preview/ai-features/ai-summary/ai-summary-page",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/ai-summary-page.webp",
@@ -573,8 +588,8 @@
       "description": "Standard Sign In Form — a production-ready auth forms component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add standard-sign-in-form",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=standard-sign-in-form",
+      "installCommand": "npx shadcn@latest add @venumityui/standard-sign-in-form",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/standard-sign-in-form",
       "pageUrl": "https://ui.venumity.com/components/sections/auth-forms",
       "previewUrl": "https://ui.venumity.com/preview/sections/auth-forms/standard-sign-in-form",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/standard-sign-in-form.webp",
@@ -591,8 +606,8 @@
       "description": "Product Overview Bento — a production-ready bento grids component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add product-overview-bento",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=product-overview-bento",
+      "installCommand": "npx shadcn@latest add @venumityui/product-overview-bento",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/product-overview-bento",
       "pageUrl": "https://ui.venumity.com/components/sections/bento-grids",
       "previewUrl": "https://ui.venumity.com/preview/sections/bento-grids/product-overview-bento",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/analytics-stats-bento.webp",
@@ -609,8 +624,8 @@
       "description": "Analytics Stats Bento — a production-ready bento grids component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add analytics-stats-bento",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=analytics-stats-bento",
+      "installCommand": "npx shadcn@latest add @venumityui/analytics-stats-bento",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/analytics-stats-bento",
       "pageUrl": "https://ui.venumity.com/components/sections/bento-grids",
       "previewUrl": "https://ui.venumity.com/preview/sections/bento-grids/analytics-stats-bento",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/analytics-stats-bento.webp",
@@ -627,8 +642,8 @@
       "description": "Aurora Feature Bento — a production-ready bento grids component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add aurora-feature-bento",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=aurora-feature-bento",
+      "installCommand": "npx shadcn@latest add @venumityui/aurora-feature-bento",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/aurora-feature-bento",
       "pageUrl": "https://ui.venumity.com/components/sections/bento-grids",
       "previewUrl": "https://ui.venumity.com/preview/sections/bento-grids/aurora-feature-bento",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/analytics-stats-bento.webp",
@@ -645,8 +660,8 @@
       "description": "User Profile — a production-ready profiles component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add user-profile",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=user-profile",
+      "installCommand": "npx shadcn@latest add @venumityui/user-profile",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/user-profile",
       "pageUrl": "https://ui.venumity.com/components/sections/profiles",
       "previewUrl": "https://ui.venumity.com/preview/sections/profiles/user-profile",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/user-profile.webp",
@@ -663,8 +678,8 @@
       "description": "Minimal Testimonial — a production-ready testimonials component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add minimal-testimonial",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=minimal-testimonial",
+      "installCommand": "npx shadcn@latest add @venumityui/minimal-testimonial",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/minimal-testimonial",
       "pageUrl": "https://ui.venumity.com/components/sections/testimonials",
       "previewUrl": "https://ui.venumity.com/preview/sections/testimonials/minimal-testimonial",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/carousel-testimonial-2.webp",
@@ -681,8 +696,8 @@
       "description": "Social Testimonial — a production-ready testimonials component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add social-testimonial",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=social-testimonial",
+      "installCommand": "npx shadcn@latest add @venumityui/social-testimonial",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/social-testimonial",
       "pageUrl": "https://ui.venumity.com/components/sections/testimonials",
       "previewUrl": "https://ui.venumity.com/preview/sections/testimonials/social-testimonial",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/carousel-testimonial-2.webp",
@@ -699,8 +714,8 @@
       "description": "Company Testimonial — a production-ready testimonials component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add company-testimonial",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=company-testimonial",
+      "installCommand": "npx shadcn@latest add @venumityui/company-testimonial",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/company-testimonial",
       "pageUrl": "https://ui.venumity.com/components/sections/testimonials",
       "previewUrl": "https://ui.venumity.com/preview/sections/testimonials/company-testimonial",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/carousel-testimonial-2.webp",
@@ -717,8 +732,8 @@
       "description": "Carousel Testimonial 1 — a production-ready testimonials component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add carousel-testimonial-1",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=carousel-testimonial-1",
+      "installCommand": "npx shadcn@latest add @venumityui/carousel-testimonial-1",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/carousel-testimonial-1",
       "pageUrl": "https://ui.venumity.com/components/sections/testimonials",
       "previewUrl": "https://ui.venumity.com/preview/sections/testimonials/carousel-testimonial-1",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/carousel-testimonial-2.webp",
@@ -735,8 +750,8 @@
       "description": "Carousel Testimonial 2 — a production-ready testimonials component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add carousel-testimonial-2",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=carousel-testimonial-2",
+      "installCommand": "npx shadcn@latest add @venumityui/carousel-testimonial-2",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/carousel-testimonial-2",
       "pageUrl": "https://ui.venumity.com/components/sections/testimonials",
       "previewUrl": "https://ui.venumity.com/preview/sections/testimonials/carousel-testimonial-2",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/carousel-testimonial-2.webp",
@@ -753,8 +768,8 @@
       "description": "Simple Pricing Table — a production-ready pricing tables component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add simple-pricing-table",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=simple-pricing-table",
+      "installCommand": "npx shadcn@latest add @venumityui/simple-pricing-table",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/simple-pricing-table",
       "pageUrl": "https://ui.venumity.com/components/commerce/pricing-tables",
       "previewUrl": "https://ui.venumity.com/preview/commerce/pricing-tables/simple-pricing-table",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/simple-pricing-table.webp",
@@ -771,8 +786,8 @@
       "description": "Standard Pricing Table — a production-ready pricing tables component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add standard-pricing-table",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=standard-pricing-table",
+      "installCommand": "npx shadcn@latest add @venumityui/standard-pricing-table",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/standard-pricing-table",
       "pageUrl": "https://ui.venumity.com/components/commerce/pricing-tables",
       "previewUrl": "https://ui.venumity.com/preview/commerce/pricing-tables/standard-pricing-table",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/standard-pricing-table.webp",
@@ -789,8 +804,8 @@
       "description": "Tiered Pricing Table — a production-ready pricing tables component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add tiered-pricing-table",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=tiered-pricing-table",
+      "installCommand": "npx shadcn@latest add @venumityui/tiered-pricing-table",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/tiered-pricing-table",
       "pageUrl": "https://ui.venumity.com/components/commerce/pricing-tables",
       "previewUrl": "https://ui.venumity.com/preview/commerce/pricing-tables/tiered-pricing-table",
       "thumbnailUrl": "https://ui.venumity.com/bg.webp",
@@ -807,8 +822,8 @@
       "description": "Interactive Product Card — a production-ready product cards component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add interactive-product-card",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=interactive-product-card",
+      "installCommand": "npx shadcn@latest add @venumityui/interactive-product-card",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/interactive-product-card",
       "pageUrl": "https://ui.venumity.com/components/commerce/product-cards",
       "previewUrl": "https://ui.venumity.com/preview/commerce/product-cards/interactive-product-card",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/interactive-product-card.webp",
@@ -825,8 +840,8 @@
       "description": "Detailed Product Card — a production-ready product cards component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add detailed-product-card",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=detailed-product-card",
+      "installCommand": "npx shadcn@latest add @venumityui/detailed-product-card",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/detailed-product-card",
       "pageUrl": "https://ui.venumity.com/components/commerce/product-cards",
       "previewUrl": "https://ui.venumity.com/preview/commerce/product-cards/detailed-product-card",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/detailed-product-card.webp",
@@ -843,8 +858,8 @@
       "description": "Background Gradient Spotlight — a production-ready gradient spotlight component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add background-gradient-spotlight",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=background-gradient-spotlight",
+      "installCommand": "npx shadcn@latest add @venumityui/background-gradient-spotlight",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/background-gradient-spotlight",
       "pageUrl": "https://ui.venumity.com/components/background-effects/gradient-spotlight",
       "previewUrl": "https://ui.venumity.com/preview/background-effects/gradient-spotlight/background-gradient-spotlight",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/background-gradient-spotlight.webp",
@@ -861,8 +876,8 @@
       "description": "Simple Footer — a production-ready footers component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add simple-footer",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=simple-footer",
+      "installCommand": "npx shadcn@latest add @venumityui/simple-footer",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/simple-footer",
       "pageUrl": "https://ui.venumity.com/components/navigations/footers",
       "previewUrl": "https://ui.venumity.com/preview/navigations/footers/simple-footer",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/simple-footer.webp",
@@ -879,8 +894,8 @@
       "description": "Standard Footer — a production-ready footers component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add standard-footer",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=standard-footer",
+      "installCommand": "npx shadcn@latest add @venumityui/standard-footer",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/standard-footer",
       "pageUrl": "https://ui.venumity.com/components/navigations/footers",
       "previewUrl": "https://ui.venumity.com/preview/navigations/footers/standard-footer",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/standard-footer.webp",
@@ -897,8 +912,8 @@
       "description": "Standard Navbar — a production-ready navbars component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add standard-navbar",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=standard-navbar",
+      "installCommand": "npx shadcn@latest add @venumityui/standard-navbar",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/standard-navbar",
       "pageUrl": "https://ui.venumity.com/components/navigations/navbars",
       "previewUrl": "https://ui.venumity.com/preview/navigations/navbars/standard-navbar",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/sticky-glass-navbar.webp",
@@ -915,8 +930,8 @@
       "description": "Sticky Glass Navbar — a production-ready navbars component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add sticky-glass-navbar",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=sticky-glass-navbar",
+      "installCommand": "npx shadcn@latest add @venumityui/sticky-glass-navbar",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/sticky-glass-navbar",
       "pageUrl": "https://ui.venumity.com/components/navigations/navbars",
       "previewUrl": "https://ui.venumity.com/preview/navigations/navbars/sticky-glass-navbar",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/sticky-glass-navbar.webp",
@@ -933,8 +948,8 @@
       "description": "Analytics Dashboard — a production-ready financial component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add analytics-dashboard",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=analytics-dashboard",
+      "installCommand": "npx shadcn@latest add @venumityui/analytics-dashboard",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/analytics-dashboard",
       "pageUrl": "https://ui.venumity.com/components/dashboards/financial",
       "previewUrl": "https://ui.venumity.com/preview/dashboards/financial/analytics-dashboard",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/analytics-dashboard.webp",
@@ -951,8 +966,8 @@
       "description": "Personal Finance Dashboard — a production-ready financial component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add personal-finance-dashboard",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=personal-finance-dashboard",
+      "installCommand": "npx shadcn@latest add @venumityui/personal-finance-dashboard",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/personal-finance-dashboard",
       "pageUrl": "https://ui.venumity.com/components/dashboards/financial",
       "previewUrl": "https://ui.venumity.com/preview/dashboards/financial/personal-finance-dashboard",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/personal-finance-dashboard.webp",
@@ -969,8 +984,8 @@
       "description": "Single Open FAQ — a production-ready faq component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add single-open-faq",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=single-open-faq",
+      "installCommand": "npx shadcn@latest add @venumityui/single-open-faq",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/single-open-faq",
       "pageUrl": "https://ui.venumity.com/components/support/faq",
       "previewUrl": "https://ui.venumity.com/preview/support/faq/single-open-faq",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/icon-style-faq.webp",
@@ -987,8 +1002,8 @@
       "description": "Multiple Open FAQ — a production-ready faq component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add multiple-open-faq",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=multiple-open-faq",
+      "installCommand": "npx shadcn@latest add @venumityui/multiple-open-faq",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/multiple-open-faq",
       "pageUrl": "https://ui.venumity.com/components/support/faq",
       "previewUrl": "https://ui.venumity.com/preview/support/faq/multiple-open-faq",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/icon-style-faq.webp",
@@ -1005,8 +1020,8 @@
       "description": "Masonry grid FAQ — a production-ready faq component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add masonry-grid-faq",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=masonry-grid-faq",
+      "installCommand": "npx shadcn@latest add @venumityui/masonry-grid-faq",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/masonry-grid-faq",
       "pageUrl": "https://ui.venumity.com/components/support/faq",
       "previewUrl": "https://ui.venumity.com/preview/support/faq/masonry-grid-faq",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/icon-style-faq.webp",
@@ -1023,8 +1038,8 @@
       "description": "Icon Style FAQ — a production-ready faq component from Venumity UI.",
       "tags": [],
       "techs": [],
-      "installCommand": "npx venumityui@latest add icon-style-faq",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=icon-style-faq",
+      "installCommand": "npx shadcn@latest add @venumityui/icon-style-faq",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/icon-style-faq",
       "pageUrl": "https://ui.venumity.com/components/support/faq",
       "previewUrl": "https://ui.venumity.com/preview/support/faq/icon-style-faq",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/icon-style-faq.webp",
@@ -1046,8 +1061,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add variants",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=variants",
+      "installCommand": "npx shadcn@latest add @venumityui/variants",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/variants",
       "pageUrl": "https://ui.venumity.com/primitives/actions/button",
       "previewUrl": "https://ui.venumity.com/preview/actions/button/variants",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/button.webp"
@@ -1066,8 +1081,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add sizes",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=sizes",
+      "installCommand": "npx shadcn@latest add @venumityui/sizes",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/sizes",
       "pageUrl": "https://ui.venumity.com/primitives/actions/button",
       "previewUrl": "https://ui.venumity.com/preview/actions/button/sizes",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/button.webp"
@@ -1086,8 +1101,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add custom-icon",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=custom-icon",
+      "installCommand": "npx shadcn@latest add @venumityui/custom-icon",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/custom-icon",
       "pageUrl": "https://ui.venumity.com/primitives/actions/button",
       "previewUrl": "https://ui.venumity.com/preview/actions/button/custom-icon",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/button.webp"
@@ -1106,8 +1121,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add icon-motion",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=icon-motion",
+      "installCommand": "npx shadcn@latest add @venumityui/icon-motion",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/icon-motion",
       "pageUrl": "https://ui.venumity.com/primitives/actions/button",
       "previewUrl": "https://ui.venumity.com/preview/actions/button/icon-motion",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/button.webp"
@@ -1126,8 +1141,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add scale-effect",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=scale-effect",
+      "installCommand": "npx shadcn@latest add @venumityui/scale-effect",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/scale-effect",
       "pageUrl": "https://ui.venumity.com/primitives/actions/button",
       "previewUrl": "https://ui.venumity.com/preview/actions/button/scale-effect",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/button.webp"
@@ -1146,8 +1161,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add bounce-effect",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=bounce-effect",
+      "installCommand": "npx shadcn@latest add @venumityui/bounce-effect",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/bounce-effect",
       "pageUrl": "https://ui.venumity.com/primitives/actions/button",
       "previewUrl": "https://ui.venumity.com/preview/actions/button/bounce-effect",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/button.webp"
@@ -1166,8 +1181,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add shimmer-effect",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=shimmer-effect",
+      "installCommand": "npx shadcn@latest add @venumityui/shimmer-effect",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/shimmer-effect",
       "pageUrl": "https://ui.venumity.com/primitives/actions/button",
       "previewUrl": "https://ui.venumity.com/preview/actions/button/shimmer-effect",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/button.webp"
@@ -1186,8 +1201,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add ripple-effect",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=ripple-effect",
+      "installCommand": "npx shadcn@latest add @venumityui/ripple-effect",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/ripple-effect",
       "pageUrl": "https://ui.venumity.com/primitives/actions/button",
       "previewUrl": "https://ui.venumity.com/preview/actions/button/ripple-effect",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/button.webp"
@@ -1206,8 +1221,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add line-area-chart",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=line-area-chart",
+      "installCommand": "npx shadcn@latest add @venumityui/line-area-chart",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/line-area-chart",
       "pageUrl": "https://ui.venumity.com/primitives/charts/area-chart",
       "previewUrl": "https://ui.venumity.com/preview/charts/area-chart/line-area-chart",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/area-chart.webp"
@@ -1226,8 +1241,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add monotone-area-chart",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=monotone-area-chart",
+      "installCommand": "npx shadcn@latest add @venumityui/monotone-area-chart",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/monotone-area-chart",
       "pageUrl": "https://ui.venumity.com/primitives/charts/area-chart",
       "previewUrl": "https://ui.venumity.com/preview/charts/area-chart/monotone-area-chart",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/area-chart.webp"
@@ -1246,8 +1261,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add gradient-area-chart",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=gradient-area-chart",
+      "installCommand": "npx shadcn@latest add @venumityui/gradient-area-chart",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/gradient-area-chart",
       "pageUrl": "https://ui.venumity.com/primitives/charts/area-chart",
       "previewUrl": "https://ui.venumity.com/preview/charts/area-chart/gradient-area-chart",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/area-chart.webp"
@@ -1266,8 +1281,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add overlap-area-chart",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=overlap-area-chart",
+      "installCommand": "npx shadcn@latest add @venumityui/overlap-area-chart",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/overlap-area-chart",
       "pageUrl": "https://ui.venumity.com/primitives/charts/area-chart",
       "previewUrl": "https://ui.venumity.com/preview/charts/area-chart/overlap-area-chart",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/area-chart.webp"
@@ -1286,8 +1301,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add stacked-area-chart",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=stacked-area-chart",
+      "installCommand": "npx shadcn@latest add @venumityui/stacked-area-chart",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/stacked-area-chart",
       "pageUrl": "https://ui.venumity.com/primitives/charts/area-chart",
       "previewUrl": "https://ui.venumity.com/preview/charts/area-chart/stacked-area-chart",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/area-chart.webp"
@@ -1306,8 +1321,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add single-bar-chart",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=single-bar-chart",
+      "installCommand": "npx shadcn@latest add @venumityui/single-bar-chart",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/single-bar-chart",
       "pageUrl": "https://ui.venumity.com/primitives/charts/bar-chart",
       "previewUrl": "https://ui.venumity.com/preview/charts/bar-chart/single-bar-chart",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/mixed-bar-chart.webp"
@@ -1326,8 +1341,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add grouped-bar-chart",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=grouped-bar-chart",
+      "installCommand": "npx shadcn@latest add @venumityui/grouped-bar-chart",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/grouped-bar-chart",
       "pageUrl": "https://ui.venumity.com/primitives/charts/bar-chart",
       "previewUrl": "https://ui.venumity.com/preview/charts/bar-chart/grouped-bar-chart",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/mixed-bar-chart.webp"
@@ -1346,8 +1361,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add horizontal-bar-chart",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=horizontal-bar-chart",
+      "installCommand": "npx shadcn@latest add @venumityui/horizontal-bar-chart",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/horizontal-bar-chart",
       "pageUrl": "https://ui.venumity.com/primitives/charts/bar-chart",
       "previewUrl": "https://ui.venumity.com/preview/charts/bar-chart/horizontal-bar-chart",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/mixed-bar-chart.webp"
@@ -1366,8 +1381,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add mixed-bar-chart",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=mixed-bar-chart",
+      "installCommand": "npx shadcn@latest add @venumityui/mixed-bar-chart",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/mixed-bar-chart",
       "pageUrl": "https://ui.venumity.com/primitives/charts/bar-chart",
       "previewUrl": "https://ui.venumity.com/preview/charts/bar-chart/mixed-bar-chart",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/mixed-bar-chart.webp"
@@ -1386,8 +1401,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add stacked-bar-chart",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=stacked-bar-chart",
+      "installCommand": "npx shadcn@latest add @venumityui/stacked-bar-chart",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/stacked-bar-chart",
       "pageUrl": "https://ui.venumity.com/primitives/charts/bar-chart",
       "previewUrl": "https://ui.venumity.com/preview/charts/bar-chart/stacked-bar-chart",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/mixed-bar-chart.webp"
@@ -1406,8 +1421,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add natural-line-chart",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=natural-line-chart",
+      "installCommand": "npx shadcn@latest add @venumityui/natural-line-chart",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/natural-line-chart",
       "pageUrl": "https://ui.venumity.com/primitives/charts/line-chart",
       "previewUrl": "https://ui.venumity.com/preview/charts/line-chart/natural-line-chart",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/line-chart.webp"
@@ -1426,8 +1441,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add linear-line-chart",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=linear-line-chart",
+      "installCommand": "npx shadcn@latest add @venumityui/linear-line-chart",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/linear-line-chart",
       "pageUrl": "https://ui.venumity.com/primitives/charts/line-chart",
       "previewUrl": "https://ui.venumity.com/preview/charts/line-chart/linear-line-chart",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/line-chart.webp"
@@ -1446,8 +1461,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add step-line-chart",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=step-line-chart",
+      "installCommand": "npx shadcn@latest add @venumityui/step-line-chart",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/step-line-chart",
       "pageUrl": "https://ui.venumity.com/primitives/charts/line-chart",
       "previewUrl": "https://ui.venumity.com/preview/charts/line-chart/step-line-chart",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/line-chart.webp"
@@ -1466,8 +1481,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add multiple-line-chart",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=multiple-line-chart",
+      "installCommand": "npx shadcn@latest add @venumityui/multiple-line-chart",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/multiple-line-chart",
       "pageUrl": "https://ui.venumity.com/primitives/charts/line-chart",
       "previewUrl": "https://ui.venumity.com/preview/charts/line-chart/multiple-line-chart",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/line-chart.webp"
@@ -1486,8 +1501,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add dots-line-chart",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=dots-line-chart",
+      "installCommand": "npx shadcn@latest add @venumityui/dots-line-chart",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/dots-line-chart",
       "pageUrl": "https://ui.venumity.com/primitives/charts/line-chart",
       "previewUrl": "https://ui.venumity.com/preview/charts/line-chart/dots-line-chart",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/line-chart.webp"
@@ -1506,8 +1521,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add label-line-chart",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=label-line-chart",
+      "installCommand": "npx shadcn@latest add @venumityui/label-line-chart",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/label-line-chart",
       "pageUrl": "https://ui.venumity.com/primitives/charts/line-chart",
       "previewUrl": "https://ui.venumity.com/preview/charts/line-chart/label-line-chart",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/line-chart.webp"
@@ -1526,8 +1541,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add standard-pie-chart",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=standard-pie-chart",
+      "installCommand": "npx shadcn@latest add @venumityui/standard-pie-chart",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/standard-pie-chart",
       "pageUrl": "https://ui.venumity.com/primitives/charts/pie-chart",
       "previewUrl": "https://ui.venumity.com/preview/charts/pie-chart/standard-pie-chart",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/donut-pie-chart.webp"
@@ -1546,8 +1561,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add donut-pie-chart",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=donut-pie-chart",
+      "installCommand": "npx shadcn@latest add @venumityui/donut-pie-chart",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/donut-pie-chart",
       "pageUrl": "https://ui.venumity.com/primitives/charts/pie-chart",
       "previewUrl": "https://ui.venumity.com/preview/charts/pie-chart/donut-pie-chart",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/donut-pie-chart.webp"
@@ -1566,8 +1581,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add single-minimal-accordion",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=single-minimal-accordion",
+      "installCommand": "npx shadcn@latest add @venumityui/single-minimal-accordion",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/single-minimal-accordion",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/accordion",
       "previewUrl": "https://ui.venumity.com/preview/data-display/accordion/single-minimal-accordion",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/accordion.webp"
@@ -1586,8 +1601,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add minimal-separated-accordion",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=minimal-separated-accordion",
+      "installCommand": "npx shadcn@latest add @venumityui/minimal-separated-accordion",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/minimal-separated-accordion",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/accordion",
       "previewUrl": "https://ui.venumity.com/preview/data-display/accordion/minimal-separated-accordion",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/accordion.webp"
@@ -1606,8 +1621,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add multiple-minimal-accordion",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=multiple-minimal-accordion",
+      "installCommand": "npx shadcn@latest add @venumityui/multiple-minimal-accordion",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/multiple-minimal-accordion",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/accordion",
       "previewUrl": "https://ui.venumity.com/preview/data-display/accordion/multiple-minimal-accordion",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/accordion.webp"
@@ -1626,8 +1641,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add multiple-separated-accordion",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=multiple-separated-accordion",
+      "installCommand": "npx shadcn@latest add @venumityui/multiple-separated-accordion",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/multiple-separated-accordion",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/accordion",
       "previewUrl": "https://ui.venumity.com/preview/data-display/accordion/multiple-separated-accordion",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/accordion.webp"
@@ -1646,8 +1661,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add nested-minimal-accordion",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=nested-minimal-accordion",
+      "installCommand": "npx shadcn@latest add @venumityui/nested-minimal-accordion",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/nested-minimal-accordion",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/accordion",
       "previewUrl": "https://ui.venumity.com/preview/data-display/accordion/nested-minimal-accordion",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/accordion.webp"
@@ -1666,8 +1681,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add nested-separated-accordion",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=nested-separated-accordion",
+      "installCommand": "npx shadcn@latest add @venumityui/nested-separated-accordion",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/nested-separated-accordion",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/accordion",
       "previewUrl": "https://ui.venumity.com/preview/data-display/accordion/nested-separated-accordion",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/accordion.webp"
@@ -1686,8 +1701,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add status-attachment",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=status-attachment",
+      "installCommand": "npx shadcn@latest add @venumityui/status-attachment",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/status-attachment",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/attachment",
       "previewUrl": "https://ui.venumity.com/preview/data-display/attachment/status-attachment",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/attachment.webp"
@@ -1706,8 +1721,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add file-type-attachment",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=file-type-attachment",
+      "installCommand": "npx shadcn@latest add @venumityui/file-type-attachment",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/file-type-attachment",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/attachment",
       "previewUrl": "https://ui.venumity.com/preview/data-display/attachment/file-type-attachment",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/attachment.webp"
@@ -1726,8 +1741,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add upload-attachment",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=upload-attachment",
+      "installCommand": "npx shadcn@latest add @venumityui/upload-attachment",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/upload-attachment",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/attachment",
       "previewUrl": "https://ui.venumity.com/preview/data-display/attachment/upload-attachment",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/attachment.webp"
@@ -1746,8 +1761,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add removable-attachment",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=removable-attachment",
+      "installCommand": "npx shadcn@latest add @venumityui/removable-attachment",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/removable-attachment",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/attachment",
       "previewUrl": "https://ui.venumity.com/preview/data-display/attachment/removable-attachment",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/attachment.webp"
@@ -1766,8 +1781,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add preview-attachment",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=preview-attachment",
+      "installCommand": "npx shadcn@latest add @venumityui/preview-attachment",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/preview-attachment",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/attachment",
       "previewUrl": "https://ui.venumity.com/preview/data-display/attachment/preview-attachment",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/attachment.webp"
@@ -1786,8 +1801,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add size-avatar",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=size-avatar",
+      "installCommand": "npx shadcn@latest add @venumityui/size-avatar",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/size-avatar",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/avatar",
       "previewUrl": "https://ui.venumity.com/preview/data-display/avatar/size-avatar",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/avatar.webp"
@@ -1806,8 +1821,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add status-avatar",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=status-avatar",
+      "installCommand": "npx shadcn@latest add @venumityui/status-avatar",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/status-avatar",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/avatar",
       "previewUrl": "https://ui.venumity.com/preview/data-display/avatar/status-avatar",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/avatar.webp"
@@ -1826,8 +1841,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add tone-avatar",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=tone-avatar",
+      "installCommand": "npx shadcn@latest add @venumityui/tone-avatar",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/tone-avatar",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/avatar",
       "previewUrl": "https://ui.venumity.com/preview/data-display/avatar/tone-avatar",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/avatar.webp"
@@ -1846,8 +1861,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add group-avatar",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=group-avatar",
+      "installCommand": "npx shadcn@latest add @venumityui/group-avatar",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/group-avatar",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/avatar",
       "previewUrl": "https://ui.venumity.com/preview/data-display/avatar/group-avatar",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/avatar.webp"
@@ -1866,8 +1881,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add tooltip-avatar",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=tooltip-avatar",
+      "installCommand": "npx shadcn@latest add @venumityui/tooltip-avatar",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/tooltip-avatar",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/avatar",
       "previewUrl": "https://ui.venumity.com/preview/data-display/avatar/tooltip-avatar",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/avatar.webp"
@@ -1886,8 +1901,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add upload-avatar",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=upload-avatar",
+      "installCommand": "npx shadcn@latest add @venumityui/upload-avatar",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/upload-avatar",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/avatar",
       "previewUrl": "https://ui.venumity.com/preview/data-display/avatar/upload-avatar",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/avatar.webp"
@@ -1906,8 +1921,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add animated-avatar",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=animated-avatar",
+      "installCommand": "npx shadcn@latest add @venumityui/animated-avatar",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/animated-avatar",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/avatar",
       "previewUrl": "https://ui.venumity.com/preview/data-display/avatar/animated-avatar",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/avatar.webp"
@@ -1926,8 +1941,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add size-badge",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=size-badge",
+      "installCommand": "npx shadcn@latest add @venumityui/size-badge",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/size-badge",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/badge",
       "previewUrl": "https://ui.venumity.com/preview/data-display/badge/size-badge",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/badge.webp"
@@ -1946,8 +1961,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add variant-badge",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=variant-badge",
+      "installCommand": "npx shadcn@latest add @venumityui/variant-badge",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/variant-badge",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/badge",
       "previewUrl": "https://ui.venumity.com/preview/data-display/badge/variant-badge",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/badge.webp"
@@ -1966,8 +1981,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add tone-badge",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=tone-badge",
+      "installCommand": "npx shadcn@latest add @venumityui/tone-badge",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/tone-badge",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/badge",
       "previewUrl": "https://ui.venumity.com/preview/data-display/badge/tone-badge",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/badge.webp"
@@ -1986,8 +2001,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add icon-badge",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=icon-badge",
+      "installCommand": "npx shadcn@latest add @venumityui/icon-badge",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/icon-badge",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/badge",
       "previewUrl": "https://ui.venumity.com/preview/data-display/badge/icon-badge",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/badge.webp"
@@ -2006,8 +2021,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add shape-badge",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=shape-badge",
+      "installCommand": "npx shadcn@latest add @venumityui/shape-badge",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/shape-badge",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/badge",
       "previewUrl": "https://ui.venumity.com/preview/data-display/badge/shape-badge",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/badge.webp"
@@ -2026,8 +2041,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add pulse-status-badge",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=pulse-status-badge",
+      "installCommand": "npx shadcn@latest add @venumityui/pulse-status-badge",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/pulse-status-badge",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/badge",
       "previewUrl": "https://ui.venumity.com/preview/data-display/badge/pulse-status-badge",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/badge.webp"
@@ -2046,8 +2061,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add system-status-badge",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=system-status-badge",
+      "installCommand": "npx shadcn@latest add @venumityui/system-status-badge",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/system-status-badge",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/badge",
       "previewUrl": "https://ui.venumity.com/preview/data-display/badge/system-status-badge",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/system-status-badge.webp"
@@ -2066,8 +2081,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add priority-badge",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=priority-badge",
+      "installCommand": "npx shadcn@latest add @venumityui/priority-badge",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/priority-badge",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/badge",
       "previewUrl": "https://ui.venumity.com/preview/data-display/badge/priority-badge",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/badge.webp"
@@ -2086,8 +2101,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add shiny-badge",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=shiny-badge",
+      "installCommand": "npx shadcn@latest add @venumityui/shiny-badge",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/shiny-badge",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/badge",
       "previewUrl": "https://ui.venumity.com/preview/data-display/badge/shiny-badge",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/badge.webp"
@@ -2106,8 +2121,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add interactive-badge",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=interactive-badge",
+      "installCommand": "npx shadcn@latest add @venumityui/interactive-badge",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/interactive-badge",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/badge",
       "previewUrl": "https://ui.venumity.com/preview/data-display/badge/interactive-badge",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/badge.webp"
@@ -2126,8 +2141,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add text-skeleton",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=text-skeleton",
+      "installCommand": "npx shadcn@latest add @venumityui/text-skeleton",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/text-skeleton",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/skeleton",
       "previewUrl": "https://ui.venumity.com/preview/data-display/skeleton/text-skeleton",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/skeleton.webp"
@@ -2146,8 +2161,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add avatar-skeleton",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=avatar-skeleton",
+      "installCommand": "npx shadcn@latest add @venumityui/avatar-skeleton",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/avatar-skeleton",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/skeleton",
       "previewUrl": "https://ui.venumity.com/preview/data-display/skeleton/avatar-skeleton",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/skeleton.webp"
@@ -2166,8 +2181,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add button-skeleton",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=button-skeleton",
+      "installCommand": "npx shadcn@latest add @venumityui/button-skeleton",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/button-skeleton",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/skeleton",
       "previewUrl": "https://ui.venumity.com/preview/data-display/skeleton/button-skeleton",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/skeleton.webp"
@@ -2186,8 +2201,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add badge-skeleton",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=badge-skeleton",
+      "installCommand": "npx shadcn@latest add @venumityui/badge-skeleton",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/badge-skeleton",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/skeleton",
       "previewUrl": "https://ui.venumity.com/preview/data-display/skeleton/badge-skeleton",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/skeleton.webp"
@@ -2206,8 +2221,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add card-skeleton",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=card-skeleton",
+      "installCommand": "npx shadcn@latest add @venumityui/card-skeleton",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/card-skeleton",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/skeleton",
       "previewUrl": "https://ui.venumity.com/preview/data-display/skeleton/card-skeleton",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/skeleton.webp"
@@ -2226,8 +2241,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add profile-skeleton",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=profile-skeleton",
+      "installCommand": "npx shadcn@latest add @venumityui/profile-skeleton",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/profile-skeleton",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/skeleton",
       "previewUrl": "https://ui.venumity.com/preview/data-display/skeleton/profile-skeleton",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/skeleton.webp"
@@ -2246,8 +2261,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add table-skeleton",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=table-skeleton",
+      "installCommand": "npx shadcn@latest add @venumityui/table-skeleton",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/table-skeleton",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/skeleton",
       "previewUrl": "https://ui.venumity.com/preview/data-display/skeleton/table-skeleton",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/skeleton.webp"
@@ -2266,8 +2281,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add dashboard-skeleton",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=dashboard-skeleton",
+      "installCommand": "npx shadcn@latest add @venumityui/dashboard-skeleton",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/dashboard-skeleton",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/skeleton",
       "previewUrl": "https://ui.venumity.com/preview/data-display/skeleton/dashboard-skeleton",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/skeleton.webp"
@@ -2286,8 +2301,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add sortable-table",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=sortable-table",
+      "installCommand": "npx shadcn@latest add @venumityui/sortable-table",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/sortable-table",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/table",
       "previewUrl": "https://ui.venumity.com/preview/data-display/table/sortable-table",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/filterable-table.webp"
@@ -2306,8 +2321,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add selectable-table",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=selectable-table",
+      "installCommand": "npx shadcn@latest add @venumityui/selectable-table",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/selectable-table",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/table",
       "previewUrl": "https://ui.venumity.com/preview/data-display/table/selectable-table",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/filterable-table.webp"
@@ -2326,8 +2341,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add expandable-table",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=expandable-table",
+      "installCommand": "npx shadcn@latest add @venumityui/expandable-table",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/expandable-table",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/table",
       "previewUrl": "https://ui.venumity.com/preview/data-display/table/expandable-table",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/filterable-table.webp"
@@ -2346,8 +2361,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add editable-table",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=editable-table",
+      "installCommand": "npx shadcn@latest add @venumityui/editable-table",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/editable-table",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/table",
       "previewUrl": "https://ui.venumity.com/preview/data-display/table/editable-table",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/filterable-table.webp"
@@ -2366,8 +2381,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add filterable-table",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=filterable-table",
+      "installCommand": "npx shadcn@latest add @venumityui/filterable-table",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/filterable-table",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/table",
       "previewUrl": "https://ui.venumity.com/preview/data-display/table/filterable-table",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/filterable-table.webp"
@@ -2386,8 +2401,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add paginated-table",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=paginated-table",
+      "installCommand": "npx shadcn@latest add @venumityui/paginated-table",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/paginated-table",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/table",
       "previewUrl": "https://ui.venumity.com/preview/data-display/table/paginated-table",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/filterable-table.webp"
@@ -2406,8 +2421,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add footer-table",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=footer-table",
+      "installCommand": "npx shadcn@latest add @venumityui/footer-table",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/footer-table",
       "pageUrl": "https://ui.venumity.com/primitives/data-display/table",
       "previewUrl": "https://ui.venumity.com/preview/data-display/table/footer-table",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/filterable-table.webp"
@@ -2426,8 +2441,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add default-alert",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=default-alert",
+      "installCommand": "npx shadcn@latest add @venumityui/default-alert",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/default-alert",
       "pageUrl": "https://ui.venumity.com/primitives/feedback/alert",
       "previewUrl": "https://ui.venumity.com/preview/feedback/alert/default-alert",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/alert.webp"
@@ -2446,8 +2461,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add destructive-alert",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=destructive-alert",
+      "installCommand": "npx shadcn@latest add @venumityui/destructive-alert",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/destructive-alert",
       "pageUrl": "https://ui.venumity.com/primitives/feedback/alert",
       "previewUrl": "https://ui.venumity.com/preview/feedback/alert/destructive-alert",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/alert.webp"
@@ -2466,8 +2481,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add tone-alert",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=tone-alert",
+      "installCommand": "npx shadcn@latest add @venumityui/tone-alert",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/tone-alert",
       "pageUrl": "https://ui.venumity.com/primitives/feedback/alert",
       "previewUrl": "https://ui.venumity.com/preview/feedback/alert/tone-alert",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/alert.webp"
@@ -2486,8 +2501,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add action-alert",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=action-alert",
+      "installCommand": "npx shadcn@latest add @venumityui/action-alert",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/action-alert",
       "pageUrl": "https://ui.venumity.com/primitives/feedback/alert",
       "previewUrl": "https://ui.venumity.com/preview/feedback/alert/action-alert",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/alert.webp"
@@ -2506,8 +2521,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add animated-alert",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=animated-alert",
+      "installCommand": "npx shadcn@latest add @venumityui/animated-alert",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/animated-alert",
       "pageUrl": "https://ui.venumity.com/primitives/feedback/alert",
       "previewUrl": "https://ui.venumity.com/preview/feedback/alert/animated-alert",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/alert.webp"
@@ -2526,8 +2541,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add default-spinner",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=default-spinner",
+      "installCommand": "npx shadcn@latest add @venumityui/default-spinner",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/default-spinner",
       "pageUrl": "https://ui.venumity.com/primitives/feedback/spinner",
       "previewUrl": "https://ui.venumity.com/preview/feedback/spinner/default-spinner",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/spinner.webp"
@@ -2546,8 +2561,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add label-spinner",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=label-spinner",
+      "installCommand": "npx shadcn@latest add @venumityui/label-spinner",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/label-spinner",
       "pageUrl": "https://ui.venumity.com/primitives/feedback/spinner",
       "previewUrl": "https://ui.venumity.com/preview/feedback/spinner/label-spinner",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/spinner.webp"
@@ -2566,8 +2581,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add ring-spinner",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=ring-spinner",
+      "installCommand": "npx shadcn@latest add @venumityui/ring-spinner",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/ring-spinner",
       "pageUrl": "https://ui.venumity.com/primitives/feedback/spinner",
       "previewUrl": "https://ui.venumity.com/preview/feedback/spinner/ring-spinner",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/ring-spinner.webp"
@@ -2586,8 +2601,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add dots-spinner",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=dots-spinner",
+      "installCommand": "npx shadcn@latest add @venumityui/dots-spinner",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/dots-spinner",
       "pageUrl": "https://ui.venumity.com/primitives/feedback/spinner",
       "previewUrl": "https://ui.venumity.com/preview/feedback/spinner/dots-spinner",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/spinner.webp"
@@ -2606,8 +2621,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add pulse-spinner",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=pulse-spinner",
+      "installCommand": "npx shadcn@latest add @venumityui/pulse-spinner",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/pulse-spinner",
       "pageUrl": "https://ui.venumity.com/primitives/feedback/spinner",
       "previewUrl": "https://ui.venumity.com/preview/feedback/spinner/pulse-spinner",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/spinner.webp"
@@ -2626,8 +2641,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add overlay-spinner",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=overlay-spinner",
+      "installCommand": "npx shadcn@latest add @venumityui/overlay-spinner",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/overlay-spinner",
       "pageUrl": "https://ui.venumity.com/primitives/feedback/spinner",
       "previewUrl": "https://ui.venumity.com/preview/feedback/spinner/overlay-spinner",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/spinner.webp"
@@ -2646,8 +2661,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add default-command",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=default-command",
+      "installCommand": "npx shadcn@latest add @venumityui/default-command",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/default-command",
       "pageUrl": "https://ui.venumity.com/primitives/forms/command",
       "previewUrl": "https://ui.venumity.com/preview/forms/command/default-command",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/command.webp"
@@ -2666,8 +2681,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add grouped-command",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=grouped-command",
+      "installCommand": "npx shadcn@latest add @venumityui/grouped-command",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/grouped-command",
       "pageUrl": "https://ui.venumity.com/primitives/forms/command",
       "previewUrl": "https://ui.venumity.com/preview/forms/command/grouped-command",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/command.webp"
@@ -2686,8 +2701,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add slide-command",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=slide-command",
+      "installCommand": "npx shadcn@latest add @venumityui/slide-command",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/slide-command",
       "pageUrl": "https://ui.venumity.com/primitives/forms/command",
       "previewUrl": "https://ui.venumity.com/preview/forms/command/slide-command",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/command.webp"
@@ -2706,8 +2721,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add animated-dialog-command",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=animated-dialog-command",
+      "installCommand": "npx shadcn@latest add @venumityui/animated-dialog-command",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/animated-dialog-command",
       "pageUrl": "https://ui.venumity.com/primitives/forms/command",
       "previewUrl": "https://ui.venumity.com/preview/forms/command/animated-dialog-command",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/command.webp"
@@ -2726,8 +2741,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add inbuilt-aspect-ratio",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=inbuilt-aspect-ratio",
+      "installCommand": "npx shadcn@latest add @venumityui/inbuilt-aspect-ratio",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/inbuilt-aspect-ratio",
       "pageUrl": "https://ui.venumity.com/primitives/layouts/aspect-ratio",
       "previewUrl": "https://ui.venumity.com/preview/layouts/aspect-ratio/inbuilt-aspect-ratio",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
@@ -2746,8 +2761,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add custom-ratio",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=custom-ratio",
+      "installCommand": "npx shadcn@latest add @venumityui/custom-ratio",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/custom-ratio",
       "pageUrl": "https://ui.venumity.com/primitives/layouts/aspect-ratio",
       "previewUrl": "https://ui.venumity.com/preview/layouts/aspect-ratio/custom-ratio",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
@@ -2766,8 +2781,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add video-aspect-ratio",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=video-aspect-ratio",
+      "installCommand": "npx shadcn@latest add @venumityui/video-aspect-ratio",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/video-aspect-ratio",
       "pageUrl": "https://ui.venumity.com/primitives/layouts/aspect-ratio",
       "previewUrl": "https://ui.venumity.com/preview/layouts/aspect-ratio/video-aspect-ratio",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
@@ -2786,8 +2801,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add captioned-aspect-ratio",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=captioned-aspect-ratio",
+      "installCommand": "npx shadcn@latest add @venumityui/captioned-aspect-ratio",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/captioned-aspect-ratio",
       "pageUrl": "https://ui.venumity.com/primitives/layouts/aspect-ratio",
       "previewUrl": "https://ui.venumity.com/preview/layouts/aspect-ratio/captioned-aspect-ratio",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
@@ -2806,8 +2821,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add wipe-aspect-ratio",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=wipe-aspect-ratio",
+      "installCommand": "npx shadcn@latest add @venumityui/wipe-aspect-ratio",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/wipe-aspect-ratio",
       "pageUrl": "https://ui.venumity.com/primitives/layouts/aspect-ratio",
       "previewUrl": "https://ui.venumity.com/preview/layouts/aspect-ratio/wipe-aspect-ratio",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
@@ -2826,8 +2841,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add animated-aspect-ratio",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=animated-aspect-ratio",
+      "installCommand": "npx shadcn@latest add @venumityui/animated-aspect-ratio",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/animated-aspect-ratio",
       "pageUrl": "https://ui.venumity.com/primitives/layouts/aspect-ratio",
       "previewUrl": "https://ui.venumity.com/preview/layouts/aspect-ratio/animated-aspect-ratio",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
@@ -2846,8 +2861,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add media-card",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=media-card",
+      "installCommand": "npx shadcn@latest add @venumityui/media-card",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/media-card",
       "pageUrl": "https://ui.venumity.com/primitives/layouts/card",
       "previewUrl": "https://ui.venumity.com/preview/layouts/card/media-card",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/card.webp"
@@ -2866,8 +2881,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add action-card",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=action-card",
+      "installCommand": "npx shadcn@latest add @venumityui/action-card",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/action-card",
       "pageUrl": "https://ui.venumity.com/primitives/layouts/card",
       "previewUrl": "https://ui.venumity.com/preview/layouts/card/action-card",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/card.webp"
@@ -2886,8 +2901,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add stats-card",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=stats-card",
+      "installCommand": "npx shadcn@latest add @venumityui/stats-card",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/stats-card",
       "pageUrl": "https://ui.venumity.com/primitives/layouts/card",
       "previewUrl": "https://ui.venumity.com/preview/layouts/card/stats-card",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/card.webp"
@@ -2906,8 +2921,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add notification-card",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=notification-card",
+      "installCommand": "npx shadcn@latest add @venumityui/notification-card",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/notification-card",
       "pageUrl": "https://ui.venumity.com/primitives/layouts/card",
       "previewUrl": "https://ui.venumity.com/preview/layouts/card/notification-card",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/card.webp"
@@ -2926,8 +2941,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add settings-card",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=settings-card",
+      "installCommand": "npx shadcn@latest add @venumityui/settings-card",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/settings-card",
       "pageUrl": "https://ui.venumity.com/primitives/layouts/card",
       "previewUrl": "https://ui.venumity.com/preview/layouts/card/settings-card",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/card.webp"
@@ -2946,8 +2961,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add product-card",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=product-card",
+      "installCommand": "npx shadcn@latest add @venumityui/product-card",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/product-card",
       "pageUrl": "https://ui.venumity.com/primitives/layouts/card",
       "previewUrl": "https://ui.venumity.com/preview/layouts/card/product-card",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/card.webp"
@@ -2966,8 +2981,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add update-card",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=update-card",
+      "installCommand": "npx shadcn@latest add @venumityui/update-card",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/update-card",
       "pageUrl": "https://ui.venumity.com/primitives/layouts/card",
       "previewUrl": "https://ui.venumity.com/preview/layouts/card/update-card",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/card.webp"
@@ -2986,8 +3001,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add overview-card",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=overview-card",
+      "installCommand": "npx shadcn@latest add @venumityui/overview-card",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/overview-card",
       "pageUrl": "https://ui.venumity.com/primitives/layouts/card",
       "previewUrl": "https://ui.venumity.com/preview/layouts/card/overview-card",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/card.webp"
@@ -3006,8 +3021,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add default-carousel",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=default-carousel",
+      "installCommand": "npx shadcn@latest add @venumityui/default-carousel",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/default-carousel",
       "pageUrl": "https://ui.venumity.com/primitives/layouts/carousel",
       "previewUrl": "https://ui.venumity.com/preview/layouts/carousel/default-carousel",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/carousel.webp"
@@ -3026,8 +3041,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add autoplay-carousel",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=autoplay-carousel",
+      "installCommand": "npx shadcn@latest add @venumityui/autoplay-carousel",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/autoplay-carousel",
       "pageUrl": "https://ui.venumity.com/primitives/layouts/carousel",
       "previewUrl": "https://ui.venumity.com/preview/layouts/carousel/autoplay-carousel",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/carousel.webp"
@@ -3046,8 +3061,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add thumbnails-carousel",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=thumbnails-carousel",
+      "installCommand": "npx shadcn@latest add @venumityui/thumbnails-carousel",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/thumbnails-carousel",
       "pageUrl": "https://ui.venumity.com/primitives/layouts/carousel",
       "previewUrl": "https://ui.venumity.com/preview/layouts/carousel/thumbnails-carousel",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/carousel.webp"
@@ -3066,8 +3081,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add vertical-carousel",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=vertical-carousel",
+      "installCommand": "npx shadcn@latest add @venumityui/vertical-carousel",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/vertical-carousel",
       "pageUrl": "https://ui.venumity.com/primitives/layouts/carousel",
       "previewUrl": "https://ui.venumity.com/preview/layouts/carousel/vertical-carousel",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/carousel.webp"
@@ -3086,8 +3101,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add split-showcase-carousel",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=split-showcase-carousel",
+      "installCommand": "npx shadcn@latest add @venumityui/split-showcase-carousel",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/split-showcase-carousel",
       "pageUrl": "https://ui.venumity.com/primitives/layouts/carousel",
       "previewUrl": "https://ui.venumity.com/preview/layouts/carousel/split-showcase-carousel",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/carousel.webp"
@@ -3106,8 +3121,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add compact-counter-carousel",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=compact-counter-carousel",
+      "installCommand": "npx shadcn@latest add @venumityui/compact-counter-carousel",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/compact-counter-carousel",
       "pageUrl": "https://ui.venumity.com/primitives/layouts/carousel",
       "previewUrl": "https://ui.venumity.com/preview/layouts/carousel/compact-counter-carousel",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/carousel.webp"
@@ -3126,8 +3141,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add audio-player",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=audio-player",
+      "installCommand": "npx shadcn@latest add @venumityui/audio-player",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/audio-player",
       "pageUrl": "https://ui.venumity.com/primitives/media/audio",
       "previewUrl": "https://ui.venumity.com/preview/media/audio/audio-player",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/audio.webp"
@@ -3146,8 +3161,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add compact-audio",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=compact-audio",
+      "installCommand": "npx shadcn@latest add @venumityui/compact-audio",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/compact-audio",
       "pageUrl": "https://ui.venumity.com/primitives/media/audio",
       "previewUrl": "https://ui.venumity.com/preview/media/audio/compact-audio",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/audio.webp"
@@ -3166,8 +3181,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add minimal-audio",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=minimal-audio",
+      "installCommand": "npx shadcn@latest add @venumityui/minimal-audio",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/minimal-audio",
       "pageUrl": "https://ui.venumity.com/primitives/media/audio",
       "previewUrl": "https://ui.venumity.com/preview/media/audio/minimal-audio",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/audio.webp"
@@ -3186,8 +3201,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add waveform-audio",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=waveform-audio",
+      "installCommand": "npx shadcn@latest add @venumityui/waveform-audio",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/waveform-audio",
       "pageUrl": "https://ui.venumity.com/primitives/media/audio",
       "previewUrl": "https://ui.venumity.com/preview/media/audio/waveform-audio",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/audio.webp"
@@ -3206,8 +3221,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add podcast-audio",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=podcast-audio",
+      "installCommand": "npx shadcn@latest add @venumityui/podcast-audio",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/podcast-audio",
       "pageUrl": "https://ui.venumity.com/primitives/media/audio",
       "previewUrl": "https://ui.venumity.com/preview/media/audio/podcast-audio",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/audio.webp"
@@ -3226,8 +3241,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add default-video",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=default-video",
+      "installCommand": "npx shadcn@latest add @venumityui/default-video",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/default-video",
       "pageUrl": "https://ui.venumity.com/primitives/media/video",
       "previewUrl": "https://ui.venumity.com/preview/media/video/default-video",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/video.webp"
@@ -3246,8 +3261,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add minimal-video",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=minimal-video",
+      "installCommand": "npx shadcn@latest add @venumityui/minimal-video",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/minimal-video",
       "pageUrl": "https://ui.venumity.com/primitives/media/video",
       "previewUrl": "https://ui.venumity.com/preview/media/video/minimal-video",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/video.webp"
@@ -3266,8 +3281,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add compact-video",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=compact-video",
+      "installCommand": "npx shadcn@latest add @venumityui/compact-video",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/compact-video",
       "pageUrl": "https://ui.venumity.com/primitives/media/video",
       "previewUrl": "https://ui.venumity.com/preview/media/video/compact-video",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/video.webp"
@@ -3286,8 +3301,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add theater-video",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=theater-video",
+      "installCommand": "npx shadcn@latest add @venumityui/theater-video",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/theater-video",
       "pageUrl": "https://ui.venumity.com/primitives/media/video",
       "previewUrl": "https://ui.venumity.com/preview/media/video/theater-video",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/video.webp"
@@ -3306,8 +3321,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add hero-video",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=hero-video",
+      "installCommand": "npx shadcn@latest add @venumityui/hero-video",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/hero-video",
       "pageUrl": "https://ui.venumity.com/primitives/media/video",
       "previewUrl": "https://ui.venumity.com/preview/media/video/hero-video",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/video.webp"
@@ -3326,8 +3341,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add default-breadcrumb",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=default-breadcrumb",
+      "installCommand": "npx shadcn@latest add @venumityui/default-breadcrumb",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/default-breadcrumb",
       "pageUrl": "https://ui.venumity.com/primitives/navigations/breadcrumb",
       "previewUrl": "https://ui.venumity.com/preview/navigations/breadcrumb/default-breadcrumb",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/breadcrumb.webp"
@@ -3346,8 +3361,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add icon-breadcrumb",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=icon-breadcrumb",
+      "installCommand": "npx shadcn@latest add @venumityui/icon-breadcrumb",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/icon-breadcrumb",
       "pageUrl": "https://ui.venumity.com/primitives/navigations/breadcrumb",
       "previewUrl": "https://ui.venumity.com/preview/navigations/breadcrumb/icon-breadcrumb",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/breadcrumb.webp"
@@ -3366,8 +3381,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add expandable-breadcrumb",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=expandable-breadcrumb",
+      "installCommand": "npx shadcn@latest add @venumityui/expandable-breadcrumb",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/expandable-breadcrumb",
       "pageUrl": "https://ui.venumity.com/primitives/navigations/breadcrumb",
       "previewUrl": "https://ui.venumity.com/preview/navigations/breadcrumb/expandable-breadcrumb",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/breadcrumb.webp"
@@ -3386,8 +3401,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add dropdown-breadcrumb",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=dropdown-breadcrumb",
+      "installCommand": "npx shadcn@latest add @venumityui/dropdown-breadcrumb",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/dropdown-breadcrumb",
       "pageUrl": "https://ui.venumity.com/primitives/navigations/breadcrumb",
       "previewUrl": "https://ui.venumity.com/preview/navigations/breadcrumb/dropdown-breadcrumb",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/breadcrumb.webp"
@@ -3406,8 +3421,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add custom-separator-breadcrumb",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=custom-separator-breadcrumb",
+      "installCommand": "npx shadcn@latest add @venumityui/custom-separator-breadcrumb",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/custom-separator-breadcrumb",
       "pageUrl": "https://ui.venumity.com/primitives/navigations/breadcrumb",
       "previewUrl": "https://ui.venumity.com/preview/navigations/breadcrumb/custom-separator-breadcrumb",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/breadcrumb.webp"
@@ -3426,8 +3441,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add animated-breadcrumb",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=animated-breadcrumb",
+      "installCommand": "npx shadcn@latest add @venumityui/animated-breadcrumb",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/animated-breadcrumb",
       "pageUrl": "https://ui.venumity.com/primitives/navigations/breadcrumb",
       "previewUrl": "https://ui.venumity.com/preview/navigations/breadcrumb/animated-breadcrumb",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/breadcrumb.webp"
@@ -3446,8 +3461,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add compact-pagination",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=compact-pagination",
+      "installCommand": "npx shadcn@latest add @venumityui/compact-pagination",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/compact-pagination",
       "pageUrl": "https://ui.venumity.com/primitives/navigations/pagination",
       "previewUrl": "https://ui.venumity.com/preview/navigations/pagination/compact-pagination",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3466,8 +3481,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add boundary-jump-pagination",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=boundary-jump-pagination",
+      "installCommand": "npx shadcn@latest add @venumityui/boundary-jump-pagination",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/boundary-jump-pagination",
       "pageUrl": "https://ui.venumity.com/primitives/navigations/pagination",
       "previewUrl": "https://ui.venumity.com/preview/navigations/pagination/boundary-jump-pagination",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3486,8 +3501,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add max-num-pagination",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=max-num-pagination",
+      "installCommand": "npx shadcn@latest add @venumityui/max-num-pagination",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/max-num-pagination",
       "pageUrl": "https://ui.venumity.com/primitives/navigations/pagination",
       "previewUrl": "https://ui.venumity.com/preview/navigations/pagination/max-num-pagination",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3506,8 +3521,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add named-pagination",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=named-pagination",
+      "installCommand": "npx shadcn@latest add @venumityui/named-pagination",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/named-pagination",
       "pageUrl": "https://ui.venumity.com/primitives/navigations/pagination",
       "previewUrl": "https://ui.venumity.com/preview/navigations/pagination/named-pagination",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3526,8 +3541,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add progress-pagination",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=progress-pagination",
+      "installCommand": "npx shadcn@latest add @venumityui/progress-pagination",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/progress-pagination",
       "pageUrl": "https://ui.venumity.com/primitives/navigations/pagination",
       "previewUrl": "https://ui.venumity.com/preview/navigations/pagination/progress-pagination",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3546,8 +3561,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add load-more-pagination",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=load-more-pagination",
+      "installCommand": "npx shadcn@latest add @venumityui/load-more-pagination",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/load-more-pagination",
       "pageUrl": "https://ui.venumity.com/primitives/navigations/pagination",
       "previewUrl": "https://ui.venumity.com/preview/navigations/pagination/load-more-pagination",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3566,8 +3581,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add jump-pagination",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=jump-pagination",
+      "installCommand": "npx shadcn@latest add @venumityui/jump-pagination",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/jump-pagination",
       "pageUrl": "https://ui.venumity.com/primitives/navigations/pagination",
       "previewUrl": "https://ui.venumity.com/preview/navigations/pagination/jump-pagination",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3586,8 +3601,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add ellipsis-pagination",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=ellipsis-pagination",
+      "installCommand": "npx shadcn@latest add @venumityui/ellipsis-pagination",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/ellipsis-pagination",
       "pageUrl": "https://ui.venumity.com/primitives/navigations/pagination",
       "previewUrl": "https://ui.venumity.com/preview/navigations/pagination/ellipsis-pagination",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3606,8 +3621,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add grouped-pagination",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=grouped-pagination",
+      "installCommand": "npx shadcn@latest add @venumityui/grouped-pagination",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/grouped-pagination",
       "pageUrl": "https://ui.venumity.com/primitives/navigations/pagination",
       "previewUrl": "https://ui.venumity.com/preview/navigations/pagination/grouped-pagination",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3626,8 +3641,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add disabled-pagination",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=disabled-pagination",
+      "installCommand": "npx shadcn@latest add @venumityui/disabled-pagination",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/disabled-pagination",
       "pageUrl": "https://ui.venumity.com/primitives/navigations/pagination",
       "previewUrl": "https://ui.venumity.com/preview/navigations/pagination/disabled-pagination",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3646,8 +3661,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add carousel-pagination",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=carousel-pagination",
+      "installCommand": "npx shadcn@latest add @venumityui/carousel-pagination",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/carousel-pagination",
       "pageUrl": "https://ui.venumity.com/primitives/navigations/pagination",
       "previewUrl": "https://ui.venumity.com/preview/navigations/pagination/carousel-pagination",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3666,8 +3681,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add timeline-pagination",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=timeline-pagination",
+      "installCommand": "npx shadcn@latest add @venumityui/timeline-pagination",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/timeline-pagination",
       "pageUrl": "https://ui.venumity.com/primitives/navigations/pagination",
       "previewUrl": "https://ui.venumity.com/preview/navigations/pagination/timeline-pagination",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3686,8 +3701,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add setup-pagination",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=setup-pagination",
+      "installCommand": "npx shadcn@latest add @venumityui/setup-pagination",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/setup-pagination",
       "pageUrl": "https://ui.venumity.com/primitives/navigations/pagination",
       "previewUrl": "https://ui.venumity.com/preview/navigations/pagination/setup-pagination",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3706,8 +3721,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add dual-pagination",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=dual-pagination",
+      "installCommand": "npx shadcn@latest add @venumityui/dual-pagination",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/dual-pagination",
       "pageUrl": "https://ui.venumity.com/primitives/navigations/pagination",
       "previewUrl": "https://ui.venumity.com/preview/navigations/pagination/dual-pagination",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3726,8 +3741,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add table-pagination",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=table-pagination",
+      "installCommand": "npx shadcn@latest add @venumityui/table-pagination",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/table-pagination",
       "pageUrl": "https://ui.venumity.com/primitives/navigations/pagination",
       "previewUrl": "https://ui.venumity.com/preview/navigations/pagination/table-pagination",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
@@ -3746,8 +3761,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add default-context-menu",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=default-context-menu",
+      "installCommand": "npx shadcn@latest add @venumityui/default-context-menu",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/default-context-menu",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/context-menu",
       "previewUrl": "https://ui.venumity.com/preview/overlay/context-menu/default-context-menu",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/context-menu.webp"
@@ -3766,8 +3781,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add grouped-context-menu",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=grouped-context-menu",
+      "installCommand": "npx shadcn@latest add @venumityui/grouped-context-menu",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/grouped-context-menu",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/context-menu",
       "previewUrl": "https://ui.venumity.com/preview/overlay/context-menu/grouped-context-menu",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/context-menu.webp"
@@ -3786,8 +3801,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add nested-context-menu",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=nested-context-menu",
+      "installCommand": "npx shadcn@latest add @venumityui/nested-context-menu",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/nested-context-menu",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/context-menu",
       "previewUrl": "https://ui.venumity.com/preview/overlay/context-menu/nested-context-menu",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/context-menu.webp"
@@ -3806,8 +3821,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add blur-dialog",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=blur-dialog",
+      "installCommand": "npx shadcn@latest add @venumityui/blur-dialog",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/blur-dialog",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/dialog",
       "previewUrl": "https://ui.venumity.com/preview/overlay/dialog/blur-dialog",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/dialog.webp"
@@ -3826,8 +3841,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add no-blur-dialog",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=no-blur-dialog",
+      "installCommand": "npx shadcn@latest add @venumityui/no-blur-dialog",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/no-blur-dialog",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/dialog",
       "previewUrl": "https://ui.venumity.com/preview/overlay/dialog/no-blur-dialog",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/dialog.webp"
@@ -3846,8 +3861,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add motion-disabled-dialog",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=motion-disabled-dialog",
+      "installCommand": "npx shadcn@latest add @venumityui/motion-disabled-dialog",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/motion-disabled-dialog",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/dialog",
       "previewUrl": "https://ui.venumity.com/preview/overlay/dialog/motion-disabled-dialog",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/dialog.webp"
@@ -3866,8 +3881,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add confirmation-dialog",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=confirmation-dialog",
+      "installCommand": "npx shadcn@latest add @venumityui/confirmation-dialog",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/confirmation-dialog",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/dialog",
       "previewUrl": "https://ui.venumity.com/preview/overlay/dialog/confirmation-dialog",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/dialog.webp"
@@ -3886,8 +3901,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add destructive-dialog",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=destructive-dialog",
+      "installCommand": "npx shadcn@latest add @venumityui/destructive-dialog",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/destructive-dialog",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/dialog",
       "previewUrl": "https://ui.venumity.com/preview/overlay/dialog/destructive-dialog",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/dialog.webp"
@@ -3906,8 +3921,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add edit-form-dialog",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=edit-form-dialog",
+      "installCommand": "npx shadcn@latest add @venumityui/edit-form-dialog",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/edit-form-dialog",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/dialog",
       "previewUrl": "https://ui.venumity.com/preview/overlay/dialog/edit-form-dialog",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/dialog.webp"
@@ -3926,8 +3941,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add scrollable-dialog",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=scrollable-dialog",
+      "installCommand": "npx shadcn@latest add @venumityui/scrollable-dialog",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/scrollable-dialog",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/dialog",
       "previewUrl": "https://ui.venumity.com/preview/overlay/dialog/scrollable-dialog",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/dialog.webp"
@@ -3946,8 +3961,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add fullscreen-dialog",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=fullscreen-dialog",
+      "installCommand": "npx shadcn@latest add @venumityui/fullscreen-dialog",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/fullscreen-dialog",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/dialog",
       "previewUrl": "https://ui.venumity.com/preview/overlay/dialog/fullscreen-dialog",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/dialog.webp"
@@ -3966,8 +3981,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add controlled-dialog",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=controlled-dialog",
+      "installCommand": "npx shadcn@latest add @venumityui/controlled-dialog",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/controlled-dialog",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/dialog",
       "previewUrl": "https://ui.venumity.com/preview/overlay/dialog/controlled-dialog",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/dialog.webp"
@@ -3986,8 +4001,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add consent-dialog",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=consent-dialog",
+      "installCommand": "npx shadcn@latest add @venumityui/consent-dialog",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/consent-dialog",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/dialog",
       "previewUrl": "https://ui.venumity.com/preview/overlay/dialog/consent-dialog",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/dialog.webp"
@@ -4006,8 +4021,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add nested-dialog",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=nested-dialog",
+      "installCommand": "npx shadcn@latest add @venumityui/nested-dialog",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/nested-dialog",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/dialog",
       "previewUrl": "https://ui.venumity.com/preview/overlay/dialog/nested-dialog",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/dialog.webp"
@@ -4026,8 +4041,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add bottom-drawer",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=bottom-drawer",
+      "installCommand": "npx shadcn@latest add @venumityui/bottom-drawer",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/bottom-drawer",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/drawer",
       "previewUrl": "https://ui.venumity.com/preview/overlay/drawer/bottom-drawer",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/bottom-drawer.webp"
@@ -4046,8 +4061,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add top-drawer",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=top-drawer",
+      "installCommand": "npx shadcn@latest add @venumityui/top-drawer",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/top-drawer",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/drawer",
       "previewUrl": "https://ui.venumity.com/preview/overlay/drawer/top-drawer",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/top-drawer.webp"
@@ -4066,8 +4081,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add left-drawer",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=left-drawer",
+      "installCommand": "npx shadcn@latest add @venumityui/left-drawer",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/left-drawer",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/drawer",
       "previewUrl": "https://ui.venumity.com/preview/overlay/drawer/left-drawer",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/left-drawer.webp"
@@ -4086,8 +4101,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add right-drawer",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=right-drawer",
+      "installCommand": "npx shadcn@latest add @venumityui/right-drawer",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/right-drawer",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/drawer",
       "previewUrl": "https://ui.venumity.com/preview/overlay/drawer/right-drawer",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/right-drawer.webp"
@@ -4106,8 +4121,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add scrollable-drawer",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=scrollable-drawer",
+      "installCommand": "npx shadcn@latest add @venumityui/scrollable-drawer",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/scrollable-drawer",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/drawer",
       "previewUrl": "https://ui.venumity.com/preview/overlay/drawer/scrollable-drawer",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/scrollable-drawer.webp"
@@ -4126,8 +4141,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add action-drawer",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=action-drawer",
+      "installCommand": "npx shadcn@latest add @venumityui/action-drawer",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/action-drawer",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/drawer",
       "previewUrl": "https://ui.venumity.com/preview/overlay/drawer/action-drawer",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/action-drawer.webp"
@@ -4146,8 +4161,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add instant-drawer",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=instant-drawer",
+      "installCommand": "npx shadcn@latest add @venumityui/instant-drawer",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/instant-drawer",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/drawer",
       "previewUrl": "https://ui.venumity.com/preview/overlay/drawer/instant-drawer",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/instant-drawer.webp"
@@ -4166,8 +4181,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add fullscreen-drawer",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=fullscreen-drawer",
+      "installCommand": "npx shadcn@latest add @venumityui/fullscreen-drawer",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/fullscreen-drawer",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/drawer",
       "previewUrl": "https://ui.venumity.com/preview/overlay/drawer/fullscreen-drawer",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/fullscreen-drawer.webp"
@@ -4186,8 +4201,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add left-sheet",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=left-sheet",
+      "installCommand": "npx shadcn@latest add @venumityui/left-sheet",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/left-sheet",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/sheet",
       "previewUrl": "https://ui.venumity.com/preview/overlay/sheet/left-sheet",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/top-sheet.webp"
@@ -4206,8 +4221,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add right-sheet",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=right-sheet",
+      "installCommand": "npx shadcn@latest add @venumityui/right-sheet",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/right-sheet",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/sheet",
       "previewUrl": "https://ui.venumity.com/preview/overlay/sheet/right-sheet",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/top-sheet.webp"
@@ -4226,8 +4241,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add top-sheet",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=top-sheet",
+      "installCommand": "npx shadcn@latest add @venumityui/top-sheet",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/top-sheet",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/sheet",
       "previewUrl": "https://ui.venumity.com/preview/overlay/sheet/top-sheet",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/top-sheet.webp"
@@ -4246,8 +4261,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add bottom-sheet",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=bottom-sheet",
+      "installCommand": "npx shadcn@latest add @venumityui/bottom-sheet",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/bottom-sheet",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/sheet",
       "previewUrl": "https://ui.venumity.com/preview/overlay/sheet/bottom-sheet",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/top-sheet.webp"
@@ -4266,8 +4281,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add persistent-sheet",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=persistent-sheet",
+      "installCommand": "npx shadcn@latest add @venumityui/persistent-sheet",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/persistent-sheet",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/sheet",
       "previewUrl": "https://ui.venumity.com/preview/overlay/sheet/persistent-sheet",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/top-sheet.webp"
@@ -4286,8 +4301,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add controlled-sheet",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=controlled-sheet",
+      "installCommand": "npx shadcn@latest add @venumityui/controlled-sheet",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/controlled-sheet",
       "pageUrl": "https://ui.venumity.com/primitives/overlay/sheet",
       "previewUrl": "https://ui.venumity.com/preview/overlay/sheet/controlled-sheet",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/top-sheet.webp"
@@ -4306,8 +4321,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add verse-blockquote",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=verse-blockquote",
+      "installCommand": "npx shadcn@latest add @venumityui/verse-blockquote",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/verse-blockquote",
       "pageUrl": "https://ui.venumity.com/primitives/typography/blockquote",
       "previewUrl": "https://ui.venumity.com/preview/typography/blockquote/verse-blockquote",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/blockquote.webp"
@@ -4326,8 +4341,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add pull-quote",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=pull-quote",
+      "installCommand": "npx shadcn@latest add @venumityui/pull-quote",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/pull-quote",
       "pageUrl": "https://ui.venumity.com/primitives/typography/blockquote",
       "previewUrl": "https://ui.venumity.com/preview/typography/blockquote/pull-quote",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/blockquote.webp"
@@ -4346,8 +4361,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add tone-quote",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=tone-quote",
+      "installCommand": "npx shadcn@latest add @venumityui/tone-quote",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/tone-quote",
       "pageUrl": "https://ui.venumity.com/primitives/typography/blockquote",
       "previewUrl": "https://ui.venumity.com/preview/typography/blockquote/tone-quote",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/blockquote.webp"
@@ -4366,8 +4381,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add card-blockquote",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=card-blockquote",
+      "installCommand": "npx shadcn@latest add @venumityui/card-blockquote",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/card-blockquote",
       "pageUrl": "https://ui.venumity.com/primitives/typography/blockquote",
       "previewUrl": "https://ui.venumity.com/preview/typography/blockquote/card-blockquote",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/blockquote.webp"
@@ -4386,8 +4401,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add shiny-quote",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=shiny-quote",
+      "installCommand": "npx shadcn@latest add @venumityui/shiny-quote",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/shiny-quote",
       "pageUrl": "https://ui.venumity.com/primitives/typography/blockquote",
       "previewUrl": "https://ui.venumity.com/preview/typography/blockquote/shiny-quote",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/blockquote.webp"
@@ -4406,8 +4421,8 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "installCommand": "npx venumityui@latest add testimonial-blockquote",
-      "shadcnInstallCommand": "npx shadcn@latest add https://ui.venumity.com/api/components?action=shadcn-item&slug=testimonial-blockquote",
+      "installCommand": "npx shadcn@latest add @venumityui/testimonial-blockquote",
+      "shadcnInstallCommand": "npx shadcn@latest add @venumityui/testimonial-blockquote",
       "pageUrl": "https://ui.venumity.com/primitives/typography/blockquote",
       "previewUrl": "https://ui.venumity.com/preview/typography/blockquote/testimonial-blockquote",
       "thumbnailUrl": "https://ui.venumity.com/thumbnails/blockquote.webp"

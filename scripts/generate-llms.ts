@@ -9,6 +9,7 @@ import * as fs from "fs";
 import * as path from "path";
 
 const SITE_URL = "https://ui.venumity.com";
+const SHADCN_ADD_PREFIX = "npx shadcn@latest add @venumityui";
 
 const totalComponents = COMPONENTS.reduce(
   (acc, cat) =>
@@ -50,10 +51,10 @@ function buildLlmsIndex(): string {
   lines.push("## Install");
   lines.push("");
   lines.push(
-    `- [CLI installer](${SITE_URL}/docs/cli-guide): \`npx venumityui@latest add <component-name>\` installs a single component's source directly into the project`,
+    `- [shadcn CLI installer](${SITE_URL}/docs/cli-guide): \`${SHADCN_ADD_PREFIX}/<component-name>\` installs a single component's source directly into the project`,
   );
   lines.push(
-    `- [shadcn CLI compatible](${SITE_URL}/registry.json): \`npx shadcn@latest add ${SITE_URL}/api/components?action=shadcn-item&slug=<component-name>\``,
+    `- [Registry namespace](${SITE_URL}/r/accordion.json): configured via \`"@venumityui": "${SITE_URL}/r/{name}.json"\` in \`components.json\``,
   );
   lines.push("");
 
@@ -178,7 +179,7 @@ function buildLlmsFull(): string {
 
       for (const item of sub.items) {
         lines.push(
-          `- **${item.itemName}** (\`${item.slug}\`) — \`npx venumityui@latest add ${item.slug}\` — ${SITE_URL}/components/${cat.slug}/${sub.slug}`,
+          `- **${item.itemName}** (\`${item.slug}\`) — \`${SHADCN_ADD_PREFIX}/${item.slug}\` — ${SITE_URL}/components/${cat.slug}/${sub.slug}`,
         );
       }
       lines.push("");
@@ -198,7 +199,7 @@ function buildLlmsFull(): string {
 
       for (const item of sub.items) {
         lines.push(
-          `- **${item.itemName}** (\`${item.slug}\`) — \`npx venumityui@latest add ${item.slug}\` — ${SITE_URL}/primitives/${cat.slug}/${sub.slug}`,
+          `- **${item.itemName}** (\`${item.slug}\`) — \`${SHADCN_ADD_PREFIX}/${item.slug}\` — ${SITE_URL}/primitives/${cat.slug}/${sub.slug}`,
         );
       }
       lines.push("");

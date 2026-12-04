@@ -1,4 +1,3 @@
-
 // components/site/content/overview.tsx
 "use client";
 import Link from "next/link";
@@ -69,7 +68,7 @@ function CliCopyInline({ slug }: { slug: string }) {
 
   const current =
     packageManagers.find((o) => o.name === pm) ?? packageManagers[0];
-  const command = current.command(slug);
+  const command = current.command(`@venumityui/${slug}`);
 
   const handleCopy = async () => {
     try {

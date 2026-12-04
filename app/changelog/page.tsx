@@ -69,6 +69,25 @@ function parseYearFile(markdown: string): { title: string; content: string }[] {
   return sections;
 }
 
+function scanPublicWebpPaths(
+  dirPath: string,
+  publicRoot: string,
+): string[] {
+  const results: string[] = [];
+  if (!fs.existsSync(dirPath)) return results;
+
+  for (const entry of fs.readdirSync(dirPath, { withFileTypes: true })) {
+    const fullPath = path.join(dirPath, entry.name);
+    if (entry.isDirectory()) {
+      results.push(...scanPublicWebpPaths(fullPath, publicRoot));
+    } else if (entry.isFile() && entry.name.toLowerCase().endsWith(".webp")) {
+      const rel = path.relative(publicRoot, fullPath).split(path.sep).join("/");
+      results.push(`/${rel}`);
+    }
+  }
+  return results;
+}
+
 async function getEntriesWithContent(): Promise<EntryWithContent[]> {
   const enrichedEntries: EntryWithContent[] = [];
 
@@ -119,6 +138,11 @@ async function getEntriesWithContent(): Promise<EntryWithContent[]> {
 }
 
 export default async function ChangelogPage() {
-  const entries = await getEntriesWithContent();
-  return <ChangelogClient entries={entries} />;
+  const publicRoot = path.join(process.cwd(), "public");
+  const [entries, publicImages] = await Promise.all([
+    getEntriesWithContent(),
+    Promise.resolve(scanPublicWebpPaths(publicRoot, publicRoot)),
+  ]);
+
+  return <ChangelogClient entries={entries} publicImages={publicImages} />;
 }

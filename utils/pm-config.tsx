@@ -28,7 +28,7 @@ export const packageManagers: PackageManagerConfig[] = [
         ></path>
       </svg>
     ),
-    command: (c) => `npx venumityui@latest add ${c}`,
+    command: (c) => `npx shadcn@latest add ${c}`,
   },
   {
     name: "pnpm",
@@ -51,7 +51,7 @@ export const packageManagers: PackageManagerConfig[] = [
         ></path>
       </svg>
     ),
-    command: (c) => `pnpm dlx venumityui@latest add ${c}`,
+    command: (c) => `pnpm dlx shadcn@latest add ${c}`,
   },
   {
     name: "yarn",
@@ -70,7 +70,7 @@ export const packageManagers: PackageManagerConfig[] = [
         </g>
       </svg>
     ),
-    command: (c) => `yarn dlx venumityui@latest add ${c}`,
+    command: (c) => `yarn dlx shadcn@latest add ${c}`,
   },
   {
     name: "bun",
@@ -81,7 +81,7 @@ export const packageManagers: PackageManagerConfig[] = [
         xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 128 128"
       >
-        <path d="M113.744 41.999a18.558 18.558 0 0 0-.8-.772c-.272-.246-.528-.524-.8-.771s-.528-.525-.8-.771c-.272-.247-.528-.525-.8-.772s-.528-.524-.8-.771-.528-.525-.8-.772-.528-.524-.8-.771c7.936 7.52 12.483 17.752 12.656 28.481 0 25.565-26.912 46.363-60 46.363-18.528 0-35.104-6.526-46.128-16.756l.8.772.8.771.8.772.8.771.8.772.8.771.8.771c11.008 10.662 27.952 17.527 46.928 17.527 33.088 0 60-20.797 60-46.285 0-10.893-4.864-21.215-13.456-29.33z"></path>
+        <path d="M113.744 41.999a18.558 18.558 0 0 0-.8-.772c-.272-.246-.528-.524-.8-.771s-.528-.525-.8-.771c-.272-.247-.528-.525-.8-.772s-.528-.524-.8-.771c-.528-.525-.8-.772-.528-.524-.8-.771c7.936 7.52 12.483 17.752 12.656 28.481 0 25.565-26.912 46.363-60 46.363-18.528 0-35.104-6.526-46.128-16.756l.8.772.8.771.8.772.8.771.8.772.8.771.8.771c11.008 10.662 27.952 17.527 46.928 17.527 33.088 0 60-20.797 60-46.285 0-10.893-4.864-21.215-13.456-29.33z"></path>
         <path
           fill="#fbf0df"
           d="M116.8 65.08c0 23.467-25.072 42.49-56 42.49s-56-19.023-56-42.49c0-14.55 9.6-27.401 24.352-35.023C43.904 22.435 53.088 14.628 60.8 14.628S75.104 21 92.448 30.058C107.2 37.677 116.8 50.53 116.8 65.08Z"
@@ -120,10 +120,9 @@ export const packageManagers: PackageManagerConfig[] = [
         ></path>
       </svg>
     ),
-    command: (c) => `bunx venumityui@latest add ${c}`,
+    command: (c) => `bunx shadcn@latest add ${c}`,
   },
 ];
-
 
 // ─────────────────────────────────────────────────────────────
 // GLOBAL PM PREFERENCE
@@ -160,34 +159,27 @@ export function writeStoredPM(pm: PackageManagerName) {
   if (typeof window === "undefined") return;
   try {
     window.localStorage.setItem(PM_STORAGE_KEY, pm);
-    // Notify all other component instances on the page
     window.dispatchEvent(new CustomEvent(PM_EVENT, { detail: pm }));
   } catch {
     // localStorage unavailable — ignore
   }
 }
 
-/**
- * Global, shared package manager state.
- * Any tab that changes PM updates every other tab on the page.
- */
 export function useGlobalPackageManager(): [
   PackageManagerName,
   (pm: PackageManagerName) => void,
 ] {
   const [pm, setPm] = useState<PackageManagerName>("npm");
 
-  // Initialize from storage / UA on mount
   useEffect(() => {
     const timeout = setTimeout(() => {
       const stored = readStoredPM();
       setPm(stored ?? detectPMFromUA());
-    }, 0); // change 0 to e.g. 300 or 500 if you want a real delay
+    }, 0);
 
     return () => clearTimeout(timeout);
   }, []);
 
-  // Listen for changes from other instances
   useEffect(() => {
     const handler = (e: Event) => {
       const detail = (e as CustomEvent<PackageManagerName>).detail;

@@ -14,27 +14,80 @@ import { MarkdownRenderer } from "@/components/site/common/markdown";
 
 interface ChangelogClientProps {
   entries: EntryWithContent[];
+  publicImages?: string[];
 }
 
-const IMAGE_FALLBACKS = [
-  (name: string) => `/changelog/${name}.webp`,
-  (name: string) => `/thumbnails/${name}.webp`,
-  () => `/bg.webp`,
-];
+function resolveImageSrc(imageName: string, publicImages: string[]): string {
+  const clean = imageName.replace(/^\/+/, "").replace(/\.webp$/i, "");
+  const preferred = [
+    `/changelog/${clean}.webp`,
+    `/thumbnails/${clean}.webp`,
+    `/${clean}.webp`,
+  ];
+
+  for (const candidate of preferred) {
+    if (publicImages.includes(candidate)) {
+      return candidate;
+    }
+  }
+
+  const anyMatch = publicImages.find((imgPath) =>
+    imgPath.endsWith(`/${clean}.webp`),
+  );
+  if (anyMatch) {
+    return anyMatch;
+  }
+
+  return publicImages.length > 0 ? "/bg.webp" : `/changelog/${clean}.webp`;
+}
 
 function ChangelogImage({
   imageName,
+  publicImages,
   alt,
   className,
   priority = false,
+  onResolvedSrc,
 }: {
   imageName: string;
+  publicImages: string[];
   alt: string;
   className?: string;
   priority?: boolean;
+  onResolvedSrc?: (src: string) => void;
 }) {
-  const [currentFallbackIndex, setCurrentFallbackIndex] = useState(0);
-  const src = IMAGE_FALLBACKS[currentFallbackIndex](imageName);
+  const initialSrc = useMemo(
+    () => resolveImageSrc(imageName, publicImages),
+    [imageName, publicImages],
+  );
+  const [src, setSrc] = useState(initialSrc);
+
+  useEffect(() => {
+    const timeout = setTimeout(() => {
+      setSrc(initialSrc);
+    }, 0);
+
+    return () => clearTimeout(timeout);
+  }, [initialSrc]);
+
+  const handleError = () => {
+    const clean = imageName.replace(/^\/+/, "").replace(/\.webp$/i, "");
+    const fallbackChain = [
+      `/changelog/${clean}.webp`,
+      `/thumbnails/${clean}.webp`,
+      "/bg.webp",
+    ];
+    const currentIndex = fallbackChain.indexOf(src);
+    const nextSrc =
+      currentIndex >= 0 && currentIndex < fallbackChain.length - 1
+        ? fallbackChain[currentIndex + 1]
+        : "/bg.webp";
+
+    if (nextSrc !== src) {
+      setSrc(nextSrc);
+      onResolvedSrc?.(nextSrc);
+    }
+  };
 
   return (
     <Image
@@ -46,16 +99,15 @@ function ChangelogImage({
       unoptimized
       loading={priority ? "eager" : "lazy"}
       className={className}
-      onError={() => {
-        setCurrentFallbackIndex((index) =>
-          index < IMAGE_FALLBACKS.length - 1 ? index + 1 : index,
-        );
-      }}
+      onError={handleError}
     />
   );
 }
 
-export default function ChangelogClient({ entries }: ChangelogClientProps) {
+export default function ChangelogClient({
+  entries,
+  publicImages = [],
+}: ChangelogClientProps) {
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [previewImage, setPreviewImage] = useState<string | null>(null);
 
@@ -162,23 +214,26 @@ export default function ChangelogClient({ entries }: ChangelogClientProps) {
 
                 {entry.covers && entry.covers.length > 0 && (
                   <div className="flex flex-col p-2 bg-card divide-y-5 divide-card ring-1 ring-foreground/10 shadow-lg/5 rounded-2xl overflow-hidden w-full">
-                    {entry.covers.map((image, index) => (
-                      <button
-                        type="button"
-                        key={`${slug}-cover-${index}`}
-                        onClick={() =>
-                          setPreviewImage(`/changelog/${image}.webp`)
-                        }
-                        className="cursor-zoom-in w-full"
-                      >
-                        <ChangelogImage
-                          priority
-                          imageName={image}
-                          alt={`${entry.title} cover ${index + 1}`}
-                          className="object-cover rounded-xl overflow-hidden w-full h-full"
-                        />
-                      </button>
-                    ))}
+                    {entry.covers.map((image, index) => {
+                      const resolvedSrc = resolveImageSrc(image, publicImages);
+                      return (
+                        <button
+                          type="button"
+                          key={`${slug}-cover-${index}`}
+                          onClick={() => setPreviewImage(resolvedSrc)}
+                          className="cursor-zoom-in w-full"
+                        >
+                          <ChangelogImage
+                            priority
+                            imageName={image}
+                            publicImages={publicImages}
+                            alt={`${entry.title} cover ${index + 1}`}
+                            onResolvedSrc={setPreviewImage}
+                            className="object-cover rounded-xl overflow-hidden w-full h-full"
+                          />
+                        </button>
+                      );
+                    })}
                   </div>
                 )}
 
@@ -191,22 +246,28 @@ export default function ChangelogClient({ entries }: ChangelogClientProps) {
                       </div>
 
                       <div className="grid grid-cols-1 md:grid-cols-3 gap-px border-t rounded-xl overflow-hidden w-full">
-                        {entry.gallery.map((image, index) => (
-                          <button
-                            type="button"
-                            key={`${slug}-gallery-${index}`}
-                            onClick={() =>
-                              setPreviewImage(`/changelog/${image}.webp`)
-                            }
-                            className="group cursor-zoom-in overflow-hidden w-full"
-                          >
-                            <ChangelogImage
-                              imageName={image}
-                              alt={`${entry.title} gallery ${index + 1}`}
-                              className="object-cover group-hover:scale-105 transition-all duration-500 w-full h-full"
-                            />
-                          </button>
-                        ))}
+                        {entry.gallery.map((image, index) => {
+                          const resolvedSrc = resolveImageSrc(
+                            image,
+                            publicImages,
+                          );
+                          return (
+                            <button
+                              type="button"
+                              key={`${slug}-gallery-${index}`}
+                              onClick={() => setPreviewImage(resolvedSrc)}
+                              className="group cursor-zoom-in overflow-hidden w-full"
+                            >
+                              <ChangelogImage
+                                imageName={image}
+                                publicImages={publicImages}
+                                alt={`${entry.title} gallery ${index + 1}`}
+                                onResolvedSrc={setPreviewImage}
+                                className="object-cover group-hover:scale-105 transition-all duration-500 w-full h-full"
+                              />
+                            </button>
+                          );
+                        })}
                       </div>
                     </div>
                   )}
@@ -253,9 +314,8 @@ export default function ChangelogClient({ entries }: ChangelogClientProps) {
               onClick={(event) => event.stopPropagation()}
             >
               <ChangelogImage
-                imageName={previewImage
-                  .replace(/^\/(changelog|thumbnails)\//, "")
-                  .replace(/\.webp$/, "")}
+                imageName={previewImage}
+                publicImages={publicImages}
                 alt="Preview"
                 priority
                 className="object-cover w-full h-full"

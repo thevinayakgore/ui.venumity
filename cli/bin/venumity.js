@@ -3,11 +3,9 @@ import fs from "fs";
 import ora from "ora";
 import path from "path";
 import chalk from "chalk";
-import boxen from "boxen";
 import inquirer from "inquirer";
 import { Command } from "commander";
 import { fileURLToPath } from "url";
-import gradient from "gradient-string";
 import { execSync, spawn } from "child_process";
 
 const __filename = fileURLToPath(import.meta.url);
@@ -17,11 +15,20 @@ const pkg = JSON.parse(
   fs.readFileSync(path.join(__dirname, "../package.json"), "utf8"),
 );
 
+// Production:
 const API_BASE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://ui.venumity.com";
 
-// Test
+// Local test:
 // const API_BASE_URL = "http://localhost:3000";
+
+function getRegistryUrlTemplate() {
+  const cleanBase = String(API_BASE_URL).replace(
+    /\/+$/,
+    "",
+  );
+  return `${cleanBase}/r/{name}.json`;
+}
 
 // ============================================================
 // API — SOURCE FETCH
@@ -168,7 +175,7 @@ function getRunCmd(pm, script) {
   return `npm run ${script}`;
 }
 
-function getCliInvokeCmd(pm) {
+function getVenumityCliCmd(pm) {
   if (pm === "pnpm") return "pnpm dlx venumityui@latest";
   if (pm === "bun") return "bunx venumityui@latest";
   if (pm === "yarn") {
@@ -184,7 +191,7 @@ function getCliInvokeCmd(pm) {
 // ============================================================
 function runStreamed(cmd, cwd, label) {
   return new Promise((resolve, reject) => {
-    if (label) console.log(chalk.gray(`   ${cmd}`));
+    if (label) console.log(chalk.dim(cmd));
 
     const child = spawn(cmd, {
       cwd,
@@ -199,38 +206,6 @@ function runStreamed(cmd, cwd, label) {
       else reject(new Error(`Command exited with code ${code}`));
     });
   });
-}
-
-// ============================================================
-// HEADER
-// ============================================================
-function printHeader() {
-  const venumityGradient = gradient(
-    "#ffedd5",
-    "#fed7aa",
-    "#fdba74",
-    "#fb923c",
-    "#f97316",
-    "#ea580c",
-  );
-  console.log(
-    venumityGradient(`
-╔════════════════════════════════════════════════════════════════════════╗
-║                                                                        ║
-║  ██╗   ██╗███████╗███╗   ██╗██╗   ██╗███╗   ███╗██╗████████╗██╗   ██╗  ║
-║  ██║   ██║██╔════╝████╗  ██║██║   ██║████╗ ████║██║╚══██╔══╝╚██╗ ██╔╝  ║
-║  ██║   ██║█████╗  ██╔██╗ ██║██║   ██║██╔████╔██║██║   ██║    ╚████╔╝   ║
-║  ╚██╗ ██╔╝██╔══╝  ██║╚██╗██║██║   ██║██║╚██╔╝██║██║   ██║     ╚██╔╝    ║
-║   ╚████╔╝ ███████╗██║ ╚████║╚██████╔╝██║ ╚═╝ ██║██║   ██║      ██║     ║
-║    ╚═══╝  ╚══════╝╚═╝  ╚═══╝ ╚═════╝ ╚═╝     ╚═╝╚═╝   ╚═╝      ╚═╝     ║
-║                                                                        ║
-╚════════════════════════════════════════════════════════════════════════╝
-`),
-  );
-  console.log(chalk.cyan.bold(`📦 Venumity UI CLI v${pkg.version}`));
-  console.log(
-    chalk.dim("└─ Production-ready UI components • https://ui.venumity.com\n"),
-  );
 }
 
 // ============================================================
@@ -318,7 +293,7 @@ async function fetchRegistry() {
       } else if (primRes.value.status !== 404) {
         console.log(
           chalk.yellow(
-            `⚠️  Primitives registry returned HTTP ${primRes.value.status}`,
+            `Primitives registry returned HTTP ${primRes.value.status}`,
           ),
         );
       }
@@ -374,7 +349,7 @@ async function fetchRegistry() {
 
     return Array.from(byKey.values());
   } catch (error) {
-    console.log(chalk.yellow(`⚠️  Could not fetch registry: ${error.message}`));
+    console.log(chalk.yellow(`Could not fetch registry: ${error.message}`));
     return [];
   }
 }
@@ -430,33 +405,71 @@ async function detectProject(cwd) {
   return { hasPackageJson: true, hasTypeScript, hasSrc, hasApp, cwd };
 }
 
-function setupProjectFiles(cwd) {
+function ensureShadcnRegistryConfig(cwd) {
+  const registryTemplate = getRegistryUrlTemplate();
+  const componentsJsonPath = path.join(cwd, "components.json");
+
+  let existing = {};
+  let hadFile = false;
+  if (fs.existsSync(componentsJsonPath)) {
+    hadFile = true;
+    try {
+      existing = JSON.parse(fs.readFileSync(componentsJsonPath, "utf8"));
+    } catch {
+      existing = {};
+    }
+  }
+
+  const currentRegistries =
+    existing.registries && typeof existing.registries === "object"
+      ? existing.registries
+      : {};
+
+  if (hadFile && currentRegistries["@venumityui"] === registryTemplate) {
+    return { updated: false, configPath: componentsJsonPath, registryTemplate };
+  }
+
   const componentsJson = {
     $schema: "https://ui.shadcn.com/schema.json",
-    style: "new-york",
-    rsc: false,
-    tsx: true,
-    tailwind: {
-      config: "tailwind.config.js",
+    style: existing.style || "new-york",
+    rsc: existing.rsc ?? true,
+    tsx: existing.tsx ?? true,
+    tailwind: existing.tailwind || {
+      config: "",
       css: "app/globals.css",
       baseColor: "neutral",
       cssVariables: true,
       prefix: "",
     },
-    aliases: {
+    iconLibrary: existing.iconLibrary || "lucide",
+    ...(typeof existing.rtl === "boolean" ? { rtl: existing.rtl } : {}),
+    aliases: existing.aliases || {
       components: "@/components",
       utils: "@/lib/utils",
       ui: "@/components/ui",
       lib: "@/lib",
       hooks: "@/hooks",
     },
-    iconLibrary: "lucide",
+    ...(existing.menuColor ? { menuColor: existing.menuColor } : {}),
+    ...(existing.menuAccent ? { menuAccent: existing.menuAccent } : {}),
+    ...existing,
+    registries: {
+      ...currentRegistries,
+      "@venumityui": registryTemplate,
+    },
   };
 
   fs.writeFileSync(
-    path.join(cwd, "components.json"),
-    JSON.stringify(componentsJson, null, 2),
+    componentsJsonPath,
+    JSON.stringify(componentsJson, null, 2) + "\n",
+    "utf8",
   );
+
+  return { updated: true, configPath: componentsJsonPath, registryTemplate };
+}
+
+function setupProjectFiles(cwd) {
+  const regInfo = ensureShadcnRegistryConfig(cwd);
 
   const hasSrc = fs.existsSync(path.join(cwd, "src"));
   const baseDir = hasSrc ? "src" : "";
@@ -475,7 +488,7 @@ function setupProjectFiles(cwd) {
   const uiDir = path.join(cwd, baseDir, "components", "ui");
   fs.mkdirSync(uiDir, { recursive: true });
 
-  return { baseDir, uiDir };
+  return { baseDir, uiDir, ...regInfo };
 }
 
 const CORE_DEPS = [
@@ -515,7 +528,7 @@ const CORE_DEPS = [
 // ============================================================
 async function createNextJsProjectInCurrentDir(cwd, installMotion) {
   const pm = detectPackageManager(cwd);
-  console.log(chalk.cyan(`🚀 Creating Next.js project (using ${pm})...\n`));
+  console.log(chalk.dim(`Creating Next.js project (${pm})...`));
 
   const files = fs.readdirSync(cwd);
   const hasFiles = files.some(
@@ -541,55 +554,39 @@ async function createNextJsProjectInCurrentDir(cwd, installMotion) {
       },
     ]);
     if (!proceed) {
-      console.log(
-        chalk.yellow("💡 Create a new folder or choose a different location."),
-      );
       process.exit(0);
     }
   }
 
-  const createCmd = getCreateNextAppCmd(pm, ".", "--typescript");
-  console.log(chalk.gray("   Running create-next-app...\n"));
-  await runStreamed(createCmd, cwd);
-
-  console.log(chalk.cyan("\n📦 Installing core dependencies...\n"));
+  await runStreamed(getCreateNextAppCmd(pm, ".", "--typescript"), cwd);
   await runStreamed(`${getInstallCmd(pm)} ${CORE_DEPS.join(" ")}`, cwd);
 
   if (installMotion) {
-    console.log(chalk.cyan("\n🎬 Installing motion...\n"));
     await runStreamed(`${getInstallCmd(pm)} motion`, cwd);
   }
 
-  console.log(chalk.cyan("\n🔧 Configuring shadcn/ui...\n"));
   setupProjectFiles(cwd);
-
-  console.log(chalk.green("✅ Project ready in current directory!"));
+  console.log(chalk.green("Project ready."));
   return cwd;
 }
 
 async function createNextJsProject(projectName, cwd, installMotion) {
   const pm = detectPackageManager(cwd);
   console.log(
-    chalk.cyan(`🚀 Creating Next.js project "${projectName}" (${pm})...\n`),
+    chalk.dim(`Creating Next.js project "${projectName}" (${pm})...`),
   );
 
-  const createCmd = getCreateNextAppCmd(pm, projectName, "--typescript");
-  await runStreamed(createCmd, cwd);
+  await runStreamed(getCreateNextAppCmd(pm, projectName, "--typescript"), cwd);
 
   const projectPath = path.join(cwd, projectName);
-
-  console.log(chalk.cyan("\n📦 Installing core dependencies...\n"));
   await runStreamed(`${getInstallCmd(pm)} ${CORE_DEPS.join(" ")}`, projectPath);
 
   if (installMotion) {
-    console.log(chalk.cyan("\n🎬 Installing motion...\n"));
     await runStreamed(`${getInstallCmd(pm)} motion`, projectPath);
   }
 
-  console.log(chalk.cyan("\n🔧 Configuring shadcn/ui...\n"));
   setupProjectFiles(projectPath);
-
-  console.log(chalk.green(`✅ Project "${projectName}" ready!`));
+  console.log(chalk.green(`Project "${projectName}" ready.`));
   return projectPath;
 }
 
@@ -632,7 +629,7 @@ const KNOWN_NPM_PACKAGES = {
   motion: "motion",
 };
 
-function detectShadcnDependencies(code, sourceSlug) {
+function detectShadcnDependencies(code) {
   const deps = [];
   const importRegex =
     /import\s+.*?\s+from\s+['"]@\/components\/ui\/([^"']+)['"]/g;
@@ -646,9 +643,6 @@ function detectShadcnDependencies(code, sourceSlug) {
       const baseComp = SHADCN_BASE_MAP[comp] || comp;
       if (!deps.includes(baseComp)) {
         deps.push(baseComp);
-        if (sourceSlug) {
-          console.log(`  ℹ️  ${sourceSlug} needs shadcn/ui/${baseComp}`);
-        }
       }
     }
   }
@@ -695,20 +689,12 @@ function detectNpmDependencies(code) {
 
 async function installNpmDependencies(deps, cwd, pm) {
   if (!deps || deps.length === 0) return [];
-  console.log(
-    chalk.cyan(
-      `\n📦 Installing ${deps.length} dependencies via ${pm}: ${deps.join(", ")}\n`,
-    ),
-  );
   try {
     await runStreamed(`${getInstallCmd(pm)} ${deps.join(" ")}`, cwd);
-    console.log(chalk.green("\n✅ Dependencies installed"));
     return [];
   } catch {
     console.log(
-      chalk.yellow(
-        `\n  ⚠️  Try manually: ${getInstallCmd(pm)} ${deps.join(" ")}\n`,
-      ),
+      chalk.yellow(`Try manually: ${getInstallCmd(pm)} ${deps.join(" ")}`),
     );
     return deps;
   }
@@ -735,64 +721,49 @@ async function installShadcnComponents(deps, cwd, pm) {
 }
 
 function showSuccessMessage(installed, projectDir, pm) {
-  const installCmd = getCliInvokeCmd(pm);
   const runCmd = getRunCmd(pm, "dev");
-  const listCmd = `${installCmd} list`;
-
-  const content = [
-    chalk.green.bold("🎉 Installation Completed!"),
-    chalk.dim("\n🚀 Explore it • ⚡ Use it • 📣 Share it\n"),
-    chalk.white(
-      `${installed.length} file${installed.length === 1 ? "" : "s"} installed into components/venumity/`,
-    ),
-    chalk.dim("─".repeat(80)),
-    chalk.bold("📦 Installed:"),
-    installed
-      .map(
-        (i) =>
-          `  • ${chalk.cyan(`components/venumity/${i.slug}.tsx`)} ${chalk.gray(`[${i.registryType}${i.isVariant ? "/variant" : ""}]`)}`,
-      )
-      .join("\n"),
-    chalk.dim("─".repeat(80)),
-    chalk.bold("🚀 What's Next?"),
-    chalk.dim("─".repeat(80)),
-    `  1. Start dev server : ${chalk.cyan(runCmd)}`,
-    `  2. Import           : ${chalk.cyan(`import { ... } from "@/components/venumity/<slug>"`)}`,
-    `  3. Add more         : ${chalk.cyan(`${installCmd} add <slug>`)}`,
-    `  4. See all          : ${chalk.cyan(listCmd)}`,
-    chalk.dim("─".repeat(80)),
-    chalk.dim("💡 Detected package manager: ") + chalk.cyan(pm),
-    chalk.dim("💡 Need help? ") +
-      chalk.cyan(`${installCmd} --help`) +
-      chalk.dim(" or visit: ") +
-      chalk.cyan("https://ui.venumity.com"),
-    chalk.dim("─".repeat(80)),
-    chalk.dim("\n✨ Happy Coding ✨"),
-  ]
-    .filter((line) => line !== "")
-    .join("\n");
-
+  const cliCmd = getVenumityCliCmd(pm);
+  const filesList = installed
+    .map((i) => `components/venumity/${i.slug}.tsx`)
+    .join(", ");
   console.log(
-    boxen(content, { padding: 1, borderStyle: "round", borderColor: "green" }),
+    chalk.green(
+      `Installed ${installed.length} file${installed.length === 1 ? "" : "s"} in ${projectDir}: ${filesList}`,
+    ),
+  );
+  console.log(
+    chalk.dim(
+      `Add more: ${cliCmd} add <slug> • Run "${runCmd}" to start your app.`,
+    ),
   );
 }
 
 function resolveInput(input, registry) {
-  const search = toKebabCase(input);
+  const raw = String(input || "").toLowerCase();
+  const preferredType = raw.startsWith("primitive-")
+    ? "primitives"
+    : raw.startsWith("component-")
+      ? "components"
+      : null;
+  const search = toKebabCase(raw.replace(/^(primitive-|component-)/, ""));
 
-  let match = registry.find((c) => c.name === search);
+  const pool = preferredType
+    ? registry.filter((c) => c.registryType === preferredType)
+    : registry;
+
+  let match = pool.find((c) => c.name === search);
   if (match)
     return { entry: match, matchedBy: "subcategory-slug", variantSlug: null };
 
-  match = registry.find((c) => toKebabCase(c.displayName) === search);
+  match = pool.find((c) => toKebabCase(c.displayName) === search);
   if (match)
     return { entry: match, matchedBy: "subcategory-name", variantSlug: null };
 
-  match = registry.find((c) => c.variants.includes(search));
+  match = pool.find((c) => c.variants.includes(search));
   if (match)
     return { entry: match, matchedBy: "variant-slug", variantSlug: search };
 
-  match = registry.find((c) =>
+  match = pool.find((c) =>
     c.variantNames.some((n) => toKebabCase(n) === search),
   );
   if (match) {
@@ -804,13 +775,13 @@ function resolveInput(input, registry) {
     };
   }
 
-  match = registry.find(
+  match = pool.find(
     (c) =>
       c.name.includes(search) || toKebabCase(c.displayName).includes(search),
   );
   if (match) return { entry: match, matchedBy: "fuzzy", variantSlug: null };
 
-  match = registry.find((c) => c.variants.some((v) => v.includes(search)));
+  match = pool.find((c) => c.variants.some((v) => v.includes(search)));
   if (match) {
     const vSlug = match.variants.find((v) => v.includes(search));
     return { entry: match, matchedBy: "fuzzy-variant", variantSlug: vSlug };
@@ -829,7 +800,6 @@ function rewriteAndExtractDeps(code, currentSlug, registry = []) {
     ),
   );
 
-  // 1. Rewrite `@/components/venumity/...` imports
   let out = code.replace(
     /import\s+([\s\S]*?)\s+from\s+["']@\/components\/venumity\/?([^"']*)["']/g,
     (_full, importClause, rawSubpath) => {
@@ -869,7 +839,6 @@ function rewriteAndExtractDeps(code, currentSlug, registry = []) {
     },
   );
 
-  // 2. Rewrite relative imports (`./foo` or `../bar`) to `@/components/venumity/<slug>`
   out = out.replace(
     /import\s+([\s\S]*?)\s+from\s+["'](\.\.?\/[^"']*)["']/g,
     (_full, importClause, relPath) => {
@@ -893,32 +862,43 @@ function rewriteAndExtractDeps(code, currentSlug, registry = []) {
 }
 
 // ============================================================
+// COMMAND: INIT
+// ============================================================
+async function initRegistryAction() {
+  const cwd = process.cwd();
+  const projectInfo = await detectProject(cwd);
+  const targetDir = projectInfo.hasPackageJson ? projectInfo.cwd : cwd;
+  const info = setupProjectFiles(targetDir);
+  console.log(
+    chalk.green(
+      `Configured @venumityui (${info.registryTemplate}) in ${info.configPath}`,
+    ),
+  );
+}
+
+// ============================================================
 // COMMAND: ADD
 // ============================================================
 async function addComponentAction(inputs, options) {
-  console.clear();
-  printHeader();
+  const cwd = process.cwd();
+  const preInfo = await detectProject(cwd);
+  const preTarget = preInfo.hasPackageJson ? preInfo.cwd : cwd;
+  setupProjectFiles(preTarget);
 
   const registry = await fetchRegistry();
   if (!registry.length) {
-    console.log(chalk.red("❌ No subcategories found in registry."));
-    console.log(chalk.yellow(`💡 API URL: ${API_BASE_URL}`));
+    console.log(chalk.red(`No subcategories found (${API_BASE_URL})`));
     return;
   }
 
   let requested = inputs || [];
   if (options.all) {
-    console.log(
-      chalk.blue(`\n📦 Installing all ${registry.length} subcategories...\n`),
-    );
     requested = registry.map((c) => c.name);
   }
 
   if (requested.length === 0) {
-    console.log(chalk.red("❌ Please specify at least one subcategory name."));
-    console.log(
-      chalk.yellow("💡 Usage: venumityui@latest add <subcategory-name>"),
-    );
+    const pm = detectPackageManager(process.cwd());
+    console.log(chalk.yellow(`Usage: ${getVenumityCliCmd(pm)} add <name>`));
     return;
   }
 
@@ -933,11 +913,6 @@ async function addComponentAction(inputs, options) {
     }
 
     if (r.variantSlug && r.entry.registryType === "primitives") {
-      console.log(
-        chalk.yellow(
-          `\n⚠️  "${input}" is a primitive variant — installing the whole subcategory "${r.entry.subcategory}" instead.`,
-        ),
-      );
       resolved.push({
         entry: r.entry,
         matchedBy: r.matchedBy,
@@ -955,13 +930,11 @@ async function addComponentAction(inputs, options) {
   }
 
   if (unresolved.length > 0) {
-    console.log(
-      chalk.yellow(`\n⚠️  Could not resolve: ${unresolved.join(", ")}\n`),
-    );
+    console.log(chalk.yellow(`Not found: ${unresolved.join(", ")}`));
   }
 
   if (resolved.length === 0) {
-    console.log(chalk.red("❌ Nothing to install."));
+    console.log(chalk.red("Nothing to install."));
     return;
   }
 
@@ -973,17 +946,12 @@ async function addComponentAction(inputs, options) {
   }
   const toInstall = Array.from(unique.values());
 
-  const cwd = process.cwd();
   let projectInfo = await detectProject(cwd);
   let projectPath = cwd;
 
   if (projectInfo.hasPackageJson) {
     projectPath = projectInfo.cwd;
-    console.log(
-      chalk.green(
-        `✅ Project found at: ${path.relative(cwd, projectPath) || "."}`,
-      ),
-    );
+    setupProjectFiles(projectPath);
   } else {
     const items = fs.readdirSync(cwd);
     let foundProject = false;
@@ -994,18 +962,13 @@ async function addComponentAction(inputs, options) {
         if (fs.existsSync(subPackageJson)) {
           projectPath = itemPath;
           foundProject = true;
-          console.log(chalk.green(`✅ Project found at: ${item}`));
+          setupProjectFiles(projectPath);
           break;
         }
       }
     }
 
     if (!foundProject) {
-      console.log(
-        chalk.yellow(
-          "🆕 No existing project found. Creating a new project...\n",
-        ),
-      );
       const answers = await inquirer.prompt([
         {
           type: "input",
@@ -1037,9 +1000,9 @@ async function addComponentAction(inputs, options) {
     }
   }
 
-  const pm = detectPackageManager(projectPath);
-  console.log(chalk.gray(`🔧 Using package manager: ${pm}\n`));
+  setupProjectFiles(projectPath);
 
+  const pm = detectPackageManager(projectPath);
   const hasSrc = fs.existsSync(path.join(projectPath, "src"));
   const baseDir = hasSrc ? "src" : "";
   const venumityDir = path.join(projectPath, baseDir, "components", "venumity");
@@ -1060,12 +1023,12 @@ async function addComponentAction(inputs, options) {
     installedSlugs.add(targetSlug);
 
     const targetFile = path.join(venumityDir, `${targetSlug}.tsx`);
-    const spinner = ora(`Fetching ${targetSlug}...`).start();
+    const spinner = ora(`Installing ${targetSlug}...`).start();
 
     if (fs.existsSync(targetFile) && !options.overwrite) {
       spinner.warn(
         chalk.yellow(
-          `${targetSlug}.tsx already exists. Use --overwrite (-o) to replace it.`,
+          `${targetSlug}.tsx already exists (use --overwrite to replace).`,
         ),
       );
       continue;
@@ -1111,35 +1074,25 @@ async function addComponentAction(inputs, options) {
           );
           if (depEntry) {
             installQueue.push({ entry: depEntry, variantSlug: null });
-            spinner.info(
-              chalk.blue(`Auto-discovered dependency: ${dep} (queued)`),
-            );
-            spinner.start(`Fetching ${targetSlug}...`);
-          } else {
-            console.log(
-              chalk.yellow(
-                `  ⚠️  Could not find primitive "${dep}" in registry. You may need to install it manually.`,
-              ),
-            );
           }
         }
       }
 
       for (const srcText of combinedSourceTexts) {
-        const shadcnDeps = detectShadcnDependencies(srcText, targetSlug);
+        const shadcnDeps = detectShadcnDependencies(srcText);
         const npmDeps = detectNpmDependencies(srcText);
         shadcnDeps.forEach((d) => allShadcnDeps.add(d));
         npmDeps.forEach((d) => allNpmDeps.add(d));
       }
 
-      spinner.succeed(chalk.green(`${targetSlug}.tsx installed`));
+      spinner.succeed(`${targetSlug}.tsx`);
       installedSummaries.push({
         slug: targetSlug,
         registryType: entry.registryType,
         isVariant: !!variantSlug,
       });
     } catch (err) {
-      spinner.fail(`Failed to install ${targetSlug}: ${err.message}`);
+      spinner.fail(`Failed ${targetSlug}: ${err.message}`);
     }
   }
 
@@ -1153,7 +1106,7 @@ async function addComponentAction(inputs, options) {
   if (installedSummaries.length > 0) {
     showSuccessMessage(installedSummaries, projectPath, pm);
   } else {
-    console.log(chalk.red("❌ Nothing was installed."));
+    console.log(chalk.red("Nothing installed."));
   }
 }
 
@@ -1161,81 +1114,30 @@ async function addComponentAction(inputs, options) {
 // COMMAND: LIST
 // ============================================================
 async function listComponentsAction(options) {
-  console.clear();
-  printHeader();
+  const pm = detectPackageManager(process.cwd());
+  const runner = getVenumityCliCmd(pm);
+  let registry = await fetchRegistry();
+  if (!registry.length) {
+    console.log(chalk.yellow(`No subcategories found (${API_BASE_URL})`));
+    return;
+  }
 
-  try {
-    let registry = await fetchRegistry();
-    if (!registry.length) {
-      console.log(
-        chalk.yellow(
-          "⚠️  No subcategories found. Make sure the API is running.",
-        ),
-      );
-      console.log(chalk.dim(`\n💡 API URL: ${API_BASE_URL}`));
-      return;
-    }
+  if (options && options.type) {
+    const t = options.type === "primitive" ? "primitives" : "components";
+    registry = registry.filter((c) => c.registryType === t);
+  }
 
-    if (options && options.type) {
-      const t = options.type === "primitive" ? "primitives" : "components";
-      registry = registry.filter((c) => c.registryType === t);
-    }
+  if (options && options.category) {
+    const catSlug = toKebabCase(options.category);
+    registry = registry.filter((c) => c.categorySlug === catSlug);
+  }
 
-    if (options && options.category) {
-      const catSlug = toKebabCase(options.category);
-      registry = registry.filter((c) => c.categorySlug === catSlug);
-    }
-
-    const byCategory = new Map();
-    for (const entry of registry) {
-      const key = `${entry.registryType}:${entry.categorySlug}`;
-      if (!byCategory.has(key)) {
-        byCategory.set(key, {
-          category: entry.category,
-          registryType: entry.registryType,
-          items: [],
-        });
-      }
-      byCategory.get(key).items.push(entry);
-    }
-
+  for (const item of registry.sort((a, b) =>
+    a.subcategory.localeCompare(b.subcategory),
+  )) {
     console.log(
-      chalk.bold(`\n📦 Available Subcategories (${registry.length} total):\n`),
+      `${item.displayName} (${item.registryType}) -> ${runner} add ${item.name}`,
     );
-
-    const sorted = Array.from(byCategory.values()).sort((a, b) =>
-      a.category.localeCompare(b.category),
-    );
-
-    for (const group of sorted) {
-      const badge =
-        group.registryType === "primitives"
-          ? chalk.bgBlue.white.bold(" PRIMITIVE ")
-          : chalk.bgMagenta.white.bold(" COMPONENT ");
-      console.log(`${badge} ${chalk.green.bold(group.category)}`);
-
-      group.items
-        .sort((a, b) => a.subcategory.localeCompare(b.subcategory))
-        .forEach((item) => {
-          const variantHint =
-            item.variants.length > 0
-              ? chalk.dim(
-                  ` (${item.variants.length} variant${item.variants.length === 1 ? "" : "s"})`,
-                )
-              : "";
-          console.log(
-            `  ${chalk.cyan("•")} ${chalk.white(item.displayName)}${variantHint}`,
-          );
-          console.log(`     ${chalk.dim(`add ${item.name}`)}`);
-        });
-      console.log("");
-    }
-
-    console.log(
-      chalk.dim(`💡 Add: venumityui@latest add <subcategory-or-variant-slug>`),
-    );
-  } catch (error) {
-    console.log(chalk.red(`❌ Error: ${error.message}`));
   }
 }
 
@@ -1243,56 +1145,24 @@ async function listComponentsAction(options) {
 // COMMAND: SEARCH
 // ============================================================
 async function searchComponentsAction(query) {
-  console.clear();
-  printHeader();
+  const pm = detectPackageManager(process.cwd());
+  const runner = getVenumityCliCmd(pm);
+  const registry = await fetchRegistry();
+  const q = query.toLowerCase();
 
-  try {
-    const registry = await fetchRegistry();
-    const q = query.toLowerCase();
+  const results = registry.filter(
+    (c) =>
+      c.name.toLowerCase().includes(q) ||
+      toKebabCase(c.displayName).includes(q) ||
+      c.variants.some((v) => v.includes(q)) ||
+      c.variantNames.some((n) => toKebabCase(n).includes(q)) ||
+      c.category.toLowerCase().includes(q),
+  );
 
-    const results = registry.filter(
-      (c) =>
-        c.name.toLowerCase().includes(q) ||
-        toKebabCase(c.displayName).includes(q) ||
-        c.variants.some((v) => v.includes(q)) ||
-        c.variantNames.some((n) => toKebabCase(n).includes(q)) ||
-        c.category.toLowerCase().includes(q),
-    );
-
-    if (!results.length) {
-      console.log(chalk.yellow(`❌ No subcategories found for "${query}"`));
-      return;
-    }
-
+  for (const entry of results) {
     console.log(
-      chalk.green(
-        `\n✅ Found ${results.length} subcategor${results.length === 1 ? "y" : "ies"} matching "${query}":\n`,
-      ),
+      `${entry.displayName} [${entry.category}] -> ${runner} add ${entry.name}`,
     );
-
-    for (const entry of results) {
-      const badge =
-        entry.registryType === "primitives"
-          ? chalk.bgBlue.white.bold(" PRIMITIVE ")
-          : chalk.bgMagenta.white.bold(" COMPONENT ");
-
-      console.log(`${badge} ${chalk.bold(entry.displayName)}`);
-      console.log(
-        `  ${chalk.dim(`Category: ${entry.category} | Add: ${entry.name}`)}`,
-      );
-
-      if (entry.variants.length > 0) {
-        const matchedVariants = entry.variants.filter((v) => v.includes(q));
-        if (matchedVariants.length > 0 && entry.registryType === "components") {
-          console.log(
-            `  ${chalk.dim(`Matched variants: ${matchedVariants.join(", ")}`)}`,
-          );
-        }
-      }
-      console.log("");
-    }
-  } catch (error) {
-    console.log(chalk.red(`❌ Error: ${error.message}`));
   }
 }
 
@@ -1300,125 +1170,41 @@ async function searchComponentsAction(query) {
 // COMMAND: INFO
 // ============================================================
 async function infoComponentAction(input) {
-  console.clear();
-  printHeader();
+  const pm = detectPackageManager(process.cwd());
+  const runner = getVenumityCliCmd(pm);
+  const registry = await fetchRegistry();
+  const { entry, variantSlug } = resolveInput(input, registry);
 
-  try {
-    const registry = await fetchRegistry();
-    const { entry, variantSlug } = resolveInput(input, registry);
-
-    if (!entry) {
-      console.log(chalk.red(`❌ "${input}" not found.`));
-      console.log(
-        chalk.yellow(
-          '💡 Run "venumityui list" to see all available subcategories.',
-        ),
-      );
-      return;
-    }
-
-    console.log(chalk.bold(`\n📋 Information\n`));
-    console.log(`${chalk.green("Subcategory:")} ${entry.displayName}`);
-    console.log(`${chalk.green("Registry:")} ${entry.registryType}`);
-    console.log(`${chalk.green("Category:")} ${entry.category}`);
-    console.log(`${chalk.green("Slug:")} ${entry.name}`);
-
-    if (variantSlug) {
-      console.log(`${chalk.yellow("Resolved from variant:")} ${variantSlug}`);
-      console.log(
-        `${chalk.dim("Install:")} ${chalk.cyan(`venumityui add ${variantSlug}`)}`,
-      );
-    }
-
-    if (entry.variantNames.length > 0) {
-      console.log(`\n${chalk.green("Variants:")}`);
-      entry.variantNames.forEach((v, i) => {
-        const slug = entry.variants[i] || toKebabCase(v);
-        console.log(`  • ${v} ${chalk.dim(`(${slug})`)}`);
-      });
-      if (entry.registryType === "primitives") {
-        console.log(
-          chalk.dim(
-            `\n  ⚠️  Variants can only be installed for components. Primitives always install the full subcategory.`,
-          ),
-        );
-      } else {
-        console.log(
-          chalk.dim(
-            `\n  💡 Install a single variant: venumityui add <variant-slug>`,
-          ),
-        );
-      }
-    }
-
-    console.log(
-      `\n${chalk.dim("💡 Install full subcategory: venumityui add " + entry.name)}`,
-    );
-  } catch (error) {
-    console.log(chalk.red(`❌ Error: ${error.message}`));
+  if (!entry) {
+    console.log(chalk.red(`"${input}" not found.`));
+    return;
   }
+
+  console.log(`Name: ${entry.displayName}`);
+  console.log(`Registry: ${entry.registryType}`);
+  console.log(`Category: ${entry.category}`);
+  console.log(`Slug: ${entry.name}`);
+  if (variantSlug) {
+    console.log(`Variant: ${variantSlug}`);
+  }
+  console.log(`Install: ${runner} add ${variantSlug || entry.name}`);
 }
 
 // ============================================================
 // COMMAND: CATEGORIES
 // ============================================================
 async function categoriesAction() {
-  console.clear();
-  printHeader();
+  const registry = await fetchRegistry();
+  const byTypeAndCategory = new Map();
 
-  try {
-    const registry = await fetchRegistry();
-    const byTypeAndCategory = new Map();
+  for (const entry of registry) {
+    const key = `${entry.registryType}:${entry.category}`;
+    byTypeAndCategory.set(key, (byTypeAndCategory.get(key) || 0) + 1);
+  }
 
-    for (const entry of registry) {
-      const key = `${entry.registryType}:${entry.category}`;
-      byTypeAndCategory.set(key, (byTypeAndCategory.get(key) || 0) + 1);
-    }
-
-    console.log(
-      chalk.bold(`\n📂 Available Categories (${byTypeAndCategory.size}):\n`),
-    );
-
-    const primitives = [];
-    const components = [];
-
-    for (const [key, count] of byTypeAndCategory.entries()) {
-      const [type, category] = key.split(":");
-      if (type === "primitives") primitives.push({ category, count });
-      else components.push({ category, count });
-    }
-
-    if (primitives.length > 0) {
-      console.log(chalk.bgBlue.white.bold(" PRIMITIVES "));
-      primitives
-        .sort((a, b) => a.category.localeCompare(b.category))
-        .forEach((p) => {
-          console.log(
-            `  ${chalk.green(p.category)}: ${chalk.gray(`${p.count} subcategor${p.count === 1 ? "y" : "ies"}`)}`,
-          );
-        });
-      console.log("");
-    }
-
-    if (components.length > 0) {
-      console.log(chalk.bgMagenta.white.bold(" COMPONENTS "));
-      components
-        .sort((a, b) => a.category.localeCompare(b.category))
-        .forEach((p) => {
-          console.log(
-            `  ${chalk.green(p.category)}: ${chalk.gray(`${p.count} subcategor${p.count === 1 ? "y" : "ies"}`)}`,
-          );
-        });
-      console.log("");
-    }
-
-    console.log(
-      chalk.dim(
-        `💡 List a category: venumityui list --category <category-slug>`,
-      ),
-    );
-  } catch (error) {
-    console.log(chalk.red(`❌ Error: ${error.message}`));
+  for (const [key, count] of Array.from(byTypeAndCategory.entries()).sort()) {
+    const [type, category] = key.split(":");
+    console.log(`${category} (${type}): ${count}`);
   }
 }
 
@@ -1426,55 +1212,16 @@ async function categoriesAction() {
 // COMMAND: SUBCATEGORY
 // ============================================================
 async function subcategoryAction(category) {
-  console.clear();
-  printHeader();
+  const pm = detectPackageManager(process.cwd());
+  const runner = getVenumityCliCmd(pm);
+  const registry = await fetchRegistry();
+  const catSlug = toKebabCase(category);
+  const items = registry.filter((c) => c.categorySlug === catSlug);
 
-  try {
-    const registry = await fetchRegistry();
-    const catSlug = toKebabCase(category);
-    const items = registry.filter((c) => c.categorySlug === catSlug);
-
-    if (!items.length) {
-      console.log(
-        chalk.yellow(`❌ No subcategories found for category "${category}"`),
-      );
-      console.log(
-        chalk.yellow('💡 Run "venumityui categories" to see all categories.'),
-      );
-      return;
-    }
-
-    console.log(
-      chalk.bold(
-        `\n📂 Subcategories in "${items[0].category}" (${items.length}):\n`,
-      ),
-    );
-
-    items
-      .sort((a, b) => a.subcategory.localeCompare(b.subcategory))
-      .forEach((item) => {
-        const badge =
-          item.registryType === "primitives"
-            ? chalk.bgBlue.white.bold(" P ")
-            : chalk.bgMagenta.white.bold(" C ");
-        const variantHint =
-          item.variants.length > 0
-            ? chalk.dim(` (${item.variants.length} variants)`)
-            : "";
-        console.log(`${badge} ${chalk.green(item.displayName)}${variantHint}`);
-        if (item.variantNames.length > 0) {
-          item.variantNames.forEach((v, i) => {
-            const slug = item.variants[i] || toKebabCase(v);
-            console.log(`    • ${chalk.dim(v)} ${chalk.gray(`(${slug})`)}`);
-          });
-        }
-      });
-
-    console.log(
-      `\n${chalk.dim("💡 To add: venumityui add <subcategory-or-variant-slug>")}`,
-    );
-  } catch (error) {
-    console.log(chalk.red(`❌ Error: ${error.message}`));
+  for (const item of items.sort((a, b) =>
+    a.subcategory.localeCompare(b.subcategory),
+  )) {
+    console.log(`${item.displayName} -> ${runner} add ${item.name}`);
   }
 }
 
@@ -1486,16 +1233,19 @@ async function main() {
 
   program
     .name("venumityui")
-    .description("✨ Install beautiful, production-ready UI components")
-    .version(pkg.version, "-v, --version", "Show version")
+    .description("Venumity UI CLI")
+    .version(pkg, "-v, --version", "Show version")
     .usage("<command> [options]")
     .helpOption("-h, --help", "Show help");
 
   program
+    .command("init")
+    .description("Add @venumityui registry to components.json")
+    .action(initRegistryAction);
+
+  program
     .command("add [names...]")
-    .description(
-      "Add subcategories (primitives + components) or single component variants",
-    )
+    .description("Add subcategories or single component variants")
     .option("-o, --overwrite", "Overwrite existing files")
     .option("--all", "Install all available subcategories")
     .action(addComponentAction);
@@ -1528,46 +1278,23 @@ async function main() {
     .action(subcategoryAction);
 
   program.on("--help", () => {
-    console.log(chalk.cyan.bold("\n📚 Examples (npm):"));
-    console.log(chalk.dim("━".repeat(60)));
-    console.log(`  ${chalk.green("$")} npx venumityui@latest add accordion`);
-    console.log(
-      `  ${chalk.green("$")} npx venumityui@latest add chat-card-suggestion`,
-    );
-    console.log(`  ${chalk.green("$")} npx venumityui@latest list`);
-    console.log(
-      `  ${chalk.green("$")} npx venumityui@latest list --type primitive`,
-    );
-    console.log(`  ${chalk.green("$")} npx venumityui@latest search accordion`);
-    console.log(chalk.dim("━".repeat(60)));
-    console.log(chalk.cyan.bold("\n📁 Installation paths:"));
-    console.log(chalk.dim("━".repeat(60)));
-    console.log(
-      `  Subcategory : ${chalk.cyan("components/venumity/<subcategory-slug>.tsx")}`,
-    );
-    console.log(
-      `  Variant     : ${chalk.cyan("components/venumity/<variant-slug>.tsx")} ${chalk.dim("(components only)")}`,
-    );
-    console.log(`  shadcn deps : ${chalk.cyan("components/ui/*.tsx")}`);
-    console.log(chalk.dim("━".repeat(60)));
-    console.log(chalk.dim("\n📖 Documentation: https://ui.venumity.com/cli\n"));
+    const pm = detectPackageManager(process.cwd());
+    const runner = getVenumityCliCmd(pm);
+    console.log("\nExamples:");
+    console.log(`  ${runner} init`);
+    console.log(`  ${runner} add gemini-style-chat-shell`);
+    console.log(`  ${runner} list`);
+    console.log(`  ${runner} search accordion\n`);
   });
 
-  try {
-    program.parse(process.argv);
-  } catch (error) {
-    console.error(chalk.red(`\n❌ Error: ${error.message}`));
-    process.exit(1);
-  }
+  program.parse(process.argv);
 
   if (!process.argv.slice(2).length) {
-    printHeader();
     program.help();
   }
 }
 
 main().catch((error) => {
-  console.error(chalk.red("\n❌ Unexpected error:"));
-  console.error(chalk.dim(error.message));
+  console.error(chalk.red(error.message));
   process.exit(1);
 });
