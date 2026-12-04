@@ -66,7 +66,7 @@ export const RESOURCES: ResourceCategory[] = [
         contentPath: "/registry/reso/frameworks/react.md",
         description:
           "An in-depth React guide explaining core concepts such as components, hooks, state management, performance patterns, and modern best practices for building maintainable frontend applications.",
-        officialUrl: "https://reactnative.dev/",
+        officialUrl: "https://react.dev/",
         tags: [
           "react",
           "frontend",
@@ -160,34 +160,36 @@ export const RESOURCES: ResourceCategory[] = [
         title: "Hosting",
         contentPath: "/registry/reso/tutorials/hosting.md",
         description:
-          "A practical guide to hosting and deploying modern web applications. Learn the differences between static, serverless, and VPS hosting, and how to deploy Next.js apps on platforms like Vercel, Netlify, and AWS.",
+          "A practical guide to web hosting architectures. Compare static hosting, edge/serverless runtimes, and VPS or container environments across platforms like Vercel, Netlify, and AWS, including custom domains, SSL, and caching.",
         officialUrl: "https://vercel.com/docs",
         tags: [
           "hosting",
-          "deployment",
-          "nextjs",
+          "serverless",
+          "edge",
+          "vps",
+          "containers",
+          "dns",
+          "ssl",
           "vercel",
           "netlify",
           "aws",
-          "ci/cd",
-          "devops",
         ],
       },
       {
         title: "Deployment",
         contentPath: "/registry/reso/tutorials/deployment.md",
         description:
-          "A practical guide to hosting and deploying modern web applications. Learn the differences between static, serverless, and VPS hosting, and how to deploy Next.js apps on platforms like Vercel, Netlify, and AWS.",
-        officialUrl: "https://vercel.com/docs",
+          "A step-by-step guide to application deployment workflows. Cover CI/CD pipelines, build verification, preview and production environments, environment variables, zero-downtime releases, and instant rollbacks.",
+        officialUrl: "https://vercel.com/docs/deployments",
         tags: [
-          "hosting",
           "deployment",
-          "nextjs",
-          "vercel",
-          "netlify",
-          "aws",
-          "ci/cd",
+          "cicd",
+          "pipelines",
+          "environments",
+          "rollbacks",
+          "environment-variables",
           "devops",
+          "automation",
         ],
       },
     ],
@@ -230,7 +232,7 @@ export const RESOURCES: ResourceCategory[] = [
   },
 ];
 
-// (Helper functions remain exactly the same)
+// (Helper functions remain the same)
 export function getAllResources(): ResourceCategory[] {
   return RESOURCES;
 }

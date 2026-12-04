@@ -1,6 +1,5 @@
 // app/api/registry/components/route.ts
 import { NextResponse } from "next/server";
-import { toKebabCase } from "@/utils/slug-kebab";
 import { COMPONENTS } from "@/registry/components";
 import { getMdxDescriptionsMap } from "@/registry/mdx-descriptions.server";
 
@@ -31,15 +30,17 @@ export async function GET() {
 
         const thumbCandidates = [
           sub.thumbnail,
-          sub.items[0]?.itemName ? toKebabCase(sub.items[0].itemName) : null,
-          toKebabCase(sub.name),
+          sub.items[0]?.slug || null,
+          sub.slug,
         ].filter(Boolean) as string[];
 
         const thumbnailName = thumbCandidates[0] || null;
 
         return sub.items.map((item) => ({
-          name: toKebabCase(item.itemName || ""),
+          $schema: "https://ui.shadcn.com/schema/registry-item.json",
+          name: item.slug,
           displayName: item.itemName || "",
+          slug: item.slug,
           category: cat.name || "",
           categorySlug: cat.slug || "",
           categoryIcon: cat.icon || "",
@@ -56,13 +57,30 @@ export async function GET() {
             (c) => `/api/thumbnails?name=${c}`,
           ),
           path: `${cat.slug}/${sub.slug}/${item.slug}`,
-          type: "component" as const,
+          type: "registry:ui" as const,
+          registryKind: "component" as const,
+          dependencies: ["lucide-react", "framer-motion"],
+          registryDependencies: [],
+          files: [
+            {
+              path: `components/venumity/${cat.slug}/${sub.slug}/${item.slug}.tsx`,
+              type: "registry:ui" as const,
+              target: `components/ui/${item.slug}.tsx`,
+            },
+          ],
         }));
       }),
     );
 
     return NextResponse.json(
-      { components, total: components.length },
+      {
+        $schema: "https://ui.shadcn.com/schema/registry.json",
+        name: "venumity-ui-components",
+        homepage: "https://ui.venumity.com",
+        items: components,
+        components,
+        total: components.length,
+      },
       {
         headers: {
           ...CORS_HEADERS,

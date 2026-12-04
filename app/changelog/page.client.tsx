@@ -19,6 +19,7 @@ interface ChangelogClientProps {
 const IMAGE_FALLBACKS = [
   (name: string) => `/changelog/${name}.webp`,
   (name: string) => `/thumbnails/${name}.webp`,
+  () => `/bg.webp`,
 ];
 
 function ChangelogImage({

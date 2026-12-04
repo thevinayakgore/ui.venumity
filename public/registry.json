@@ -1,0 +1,4238 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "venumity-ui",
+  "homepage": "https://ui.venumity.com",
+  "items": [
+    {
+      "name": "gemini-style-chat-shell",
+      "type": "registry:ui",
+      "title": "Gemini Style Chat Shell",
+      "description": "Gemini Style Chat Shell — a production-ready ai chat panels component from Venumity UI.",
+      "categories": [
+        "ai-features",
+        "ai-chat-panels"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/ai-features/ai-chat-panels/gemini-style-chat-shell.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/gemini-style-chat-shell.tsx"
+        }
+      ]
+    },
+    {
+      "name": "cursor-style-ai-prompt-panel",
+      "type": "registry:ui",
+      "title": "Cursor Style AI Prompt Panel",
+      "description": "Cursor Style AI Prompt Panel — a production-ready ai chat panels component from Venumity UI.",
+      "categories": [
+        "ai-features",
+        "ai-chat-panels"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/ai-features/ai-chat-panels/cursor-style-ai-prompt-panel.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/cursor-style-ai-prompt-panel.tsx"
+        }
+      ]
+    },
+    {
+      "name": "floating-cards",
+      "type": "registry:ui",
+      "title": "Floating Cards",
+      "description": "Floating Cards — a production-ready ai chat suggestion component from Venumity UI.",
+      "categories": [
+        "ai-features",
+        "ai-chat-suggestion"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/ai-features/ai-chat-suggestion/floating-cards.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/floating-cards.tsx"
+        }
+      ]
+    },
+    {
+      "name": "suggestion-box",
+      "type": "registry:ui",
+      "title": "Suggestion Box",
+      "description": "Suggestion Box — a production-ready ai chat suggestion component from Venumity UI.",
+      "categories": [
+        "ai-features",
+        "ai-chat-suggestion"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/ai-features/ai-chat-suggestion/suggestion-box.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/suggestion-box.tsx"
+        }
+      ]
+    },
+    {
+      "name": "ai-summary-page",
+      "type": "registry:ui",
+      "title": "AI Summary Page",
+      "description": "AI Summary Page — a production-ready ai summary component from Venumity UI.",
+      "categories": [
+        "ai-features",
+        "ai-summary"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/ai-features/ai-summary/ai-summary-page.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/ai-summary-page.tsx"
+        }
+      ]
+    },
+    {
+      "name": "standard-sign-in-form",
+      "type": "registry:ui",
+      "title": "Standard Sign In Form",
+      "description": "Standard Sign In Form — a production-ready auth forms component from Venumity UI.",
+      "categories": [
+        "sections",
+        "auth-forms"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/sections/auth-forms/standard-sign-in-form.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/standard-sign-in-form.tsx"
+        }
+      ]
+    },
+    {
+      "name": "product-overview-bento",
+      "type": "registry:ui",
+      "title": "Product Overview Bento",
+      "description": "Product Overview Bento — a production-ready bento grids component from Venumity UI.",
+      "categories": [
+        "sections",
+        "bento-grids"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/sections/bento-grids/product-overview-bento.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/product-overview-bento.tsx"
+        }
+      ]
+    },
+    {
+      "name": "analytics-stats-bento",
+      "type": "registry:ui",
+      "title": "Analytics Stats Bento",
+      "description": "Analytics Stats Bento — a production-ready bento grids component from Venumity UI.",
+      "categories": [
+        "sections",
+        "bento-grids"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/sections/bento-grids/analytics-stats-bento.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/analytics-stats-bento.tsx"
+        }
+      ]
+    },
+    {
+      "name": "aurora-feature-bento",
+      "type": "registry:ui",
+      "title": "Aurora Feature Bento",
+      "description": "Aurora Feature Bento — a production-ready bento grids component from Venumity UI.",
+      "categories": [
+        "sections",
+        "bento-grids"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/sections/bento-grids/aurora-feature-bento.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/aurora-feature-bento.tsx"
+        }
+      ]
+    },
+    {
+      "name": "user-profile",
+      "type": "registry:ui",
+      "title": "User Profile",
+      "description": "User Profile — a production-ready profiles component from Venumity UI.",
+      "categories": [
+        "sections",
+        "profiles"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/sections/profiles/user-profile.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/user-profile.tsx"
+        }
+      ]
+    },
+    {
+      "name": "minimal-testimonial",
+      "type": "registry:ui",
+      "title": "Minimal Testimonial",
+      "description": "Minimal Testimonial — a production-ready testimonials component from Venumity UI.",
+      "categories": [
+        "sections",
+        "testimonials"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/sections/testimonials/minimal-testimonial.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/minimal-testimonial.tsx"
+        }
+      ]
+    },
+    {
+      "name": "social-testimonial",
+      "type": "registry:ui",
+      "title": "Social Testimonial",
+      "description": "Social Testimonial — a production-ready testimonials component from Venumity UI.",
+      "categories": [
+        "sections",
+        "testimonials"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/sections/testimonials/social-testimonial.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/social-testimonial.tsx"
+        }
+      ]
+    },
+    {
+      "name": "company-testimonial",
+      "type": "registry:ui",
+      "title": "Company Testimonial",
+      "description": "Company Testimonial — a production-ready testimonials component from Venumity UI.",
+      "categories": [
+        "sections",
+        "testimonials"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/sections/testimonials/company-testimonial.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/company-testimonial.tsx"
+        }
+      ]
+    },
+    {
+      "name": "carousel-testimonial-1",
+      "type": "registry:ui",
+      "title": "Carousel Testimonial 1",
+      "description": "Carousel Testimonial 1 — a production-ready testimonials component from Venumity UI.",
+      "categories": [
+        "sections",
+        "testimonials"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/sections/testimonials/carousel-testimonial-1.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/carousel-testimonial-1.tsx"
+        }
+      ]
+    },
+    {
+      "name": "carousel-testimonial-2",
+      "type": "registry:ui",
+      "title": "Carousel Testimonial 2",
+      "description": "Carousel Testimonial 2 — a production-ready testimonials component from Venumity UI.",
+      "categories": [
+        "sections",
+        "testimonials"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/sections/testimonials/carousel-testimonial-2.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/carousel-testimonial-2.tsx"
+        }
+      ]
+    },
+    {
+      "name": "simple-pricing-table",
+      "type": "registry:ui",
+      "title": "Simple Pricing Table",
+      "description": "Simple Pricing Table — a production-ready pricing tables component from Venumity UI.",
+      "categories": [
+        "commerce",
+        "pricing-tables"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/commerce/pricing-tables/simple-pricing-table.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/simple-pricing-table.tsx"
+        }
+      ]
+    },
+    {
+      "name": "standard-pricing-table",
+      "type": "registry:ui",
+      "title": "Standard Pricing Table",
+      "description": "Standard Pricing Table — a production-ready pricing tables component from Venumity UI.",
+      "categories": [
+        "commerce",
+        "pricing-tables"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/commerce/pricing-tables/standard-pricing-table.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/standard-pricing-table.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tiered-pricing-table",
+      "type": "registry:ui",
+      "title": "Tiered Pricing Table",
+      "description": "Tiered Pricing Table — a production-ready pricing tables component from Venumity UI.",
+      "categories": [
+        "commerce",
+        "pricing-tables"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/commerce/pricing-tables/tiered-pricing-table.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/tiered-pricing-table.tsx"
+        }
+      ]
+    },
+    {
+      "name": "interactive-product-card",
+      "type": "registry:ui",
+      "title": "Interactive Product Card",
+      "description": "Interactive Product Card — a production-ready product cards component from Venumity UI.",
+      "categories": [
+        "commerce",
+        "product-cards"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/commerce/product-cards/interactive-product-card.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/interactive-product-card.tsx"
+        }
+      ]
+    },
+    {
+      "name": "detailed-product-card",
+      "type": "registry:ui",
+      "title": "Detailed Product Card",
+      "description": "Detailed Product Card — a production-ready product cards component from Venumity UI.",
+      "categories": [
+        "commerce",
+        "product-cards"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/commerce/product-cards/detailed-product-card.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/detailed-product-card.tsx"
+        }
+      ]
+    },
+    {
+      "name": "background-gradient-spotlight",
+      "type": "registry:ui",
+      "title": "Background Gradient Spotlight",
+      "description": "Background Gradient Spotlight — a production-ready gradient spotlight component from Venumity UI.",
+      "categories": [
+        "background-effects",
+        "gradient-spotlight"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/background-effects/gradient-spotlight/background-gradient-spotlight.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/background-gradient-spotlight.tsx"
+        }
+      ]
+    },
+    {
+      "name": "simple-footer",
+      "type": "registry:ui",
+      "title": "Simple Footer",
+      "description": "Simple Footer — a production-ready footers component from Venumity UI.",
+      "categories": [
+        "navigations",
+        "footers"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/footers/simple-footer.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/simple-footer.tsx"
+        }
+      ]
+    },
+    {
+      "name": "standard-footer",
+      "type": "registry:ui",
+      "title": "Standard Footer",
+      "description": "Standard Footer — a production-ready footers component from Venumity UI.",
+      "categories": [
+        "navigations",
+        "footers"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/footers/standard-footer.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/standard-footer.tsx"
+        }
+      ]
+    },
+    {
+      "name": "standard-navbar",
+      "type": "registry:ui",
+      "title": "Standard Navbar",
+      "description": "Standard Navbar — a production-ready navbars component from Venumity UI.",
+      "categories": [
+        "navigations",
+        "navbars"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/navbars/standard-navbar.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/standard-navbar.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sticky-glass-navbar",
+      "type": "registry:ui",
+      "title": "Sticky Glass Navbar",
+      "description": "Sticky Glass Navbar — a production-ready navbars component from Venumity UI.",
+      "categories": [
+        "navigations",
+        "navbars"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/navbars/sticky-glass-navbar.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/sticky-glass-navbar.tsx"
+        }
+      ]
+    },
+    {
+      "name": "analytics-dashboard",
+      "type": "registry:ui",
+      "title": "Analytics Dashboard",
+      "description": "Analytics Dashboard — a production-ready financial component from Venumity UI.",
+      "categories": [
+        "dashboards",
+        "financial"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/dashboards/financial/analytics-dashboard.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/analytics-dashboard.tsx"
+        }
+      ]
+    },
+    {
+      "name": "personal-finance-dashboard",
+      "type": "registry:ui",
+      "title": "Personal Finance Dashboard",
+      "description": "Personal Finance Dashboard — a production-ready financial component from Venumity UI.",
+      "categories": [
+        "dashboards",
+        "financial"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/dashboards/financial/personal-finance-dashboard.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/personal-finance-dashboard.tsx"
+        }
+      ]
+    },
+    {
+      "name": "single-open-faq",
+      "type": "registry:ui",
+      "title": "Single Open FAQ",
+      "description": "Single Open FAQ — a production-ready faq component from Venumity UI.",
+      "categories": [
+        "support",
+        "faq"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/support/faq/single-open-faq.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/single-open-faq.tsx"
+        }
+      ]
+    },
+    {
+      "name": "multiple-open-faq",
+      "type": "registry:ui",
+      "title": "Multiple Open FAQ",
+      "description": "Multiple Open FAQ — a production-ready faq component from Venumity UI.",
+      "categories": [
+        "support",
+        "faq"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/support/faq/multiple-open-faq.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/multiple-open-faq.tsx"
+        }
+      ]
+    },
+    {
+      "name": "masonry-grid-faq",
+      "type": "registry:ui",
+      "title": "Masonry grid FAQ",
+      "description": "Masonry grid FAQ — a production-ready faq component from Venumity UI.",
+      "categories": [
+        "support",
+        "faq"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/support/faq/masonry-grid-faq.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/masonry-grid-faq.tsx"
+        }
+      ]
+    },
+    {
+      "name": "icon-style-faq",
+      "type": "registry:ui",
+      "title": "Icon Style FAQ",
+      "description": "Icon Style FAQ — a production-ready faq component from Venumity UI.",
+      "categories": [
+        "support",
+        "faq"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/support/faq/icon-style-faq.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/icon-style-faq.tsx"
+        }
+      ]
+    },
+    {
+      "name": "variants",
+      "type": "registry:ui",
+      "title": "Variants",
+      "description": "Variants — a foundational button primitive from Venumity UI.",
+      "categories": [
+        "actions",
+        "button"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/actions/button/variants.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/variants.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sizes",
+      "type": "registry:ui",
+      "title": "Sizes",
+      "description": "Sizes — a foundational button primitive from Venumity UI.",
+      "categories": [
+        "actions",
+        "button"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/actions/button/sizes.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/sizes.tsx"
+        }
+      ]
+    },
+    {
+      "name": "custom-icon",
+      "type": "registry:ui",
+      "title": "Custom Icon",
+      "description": "Custom Icon — a foundational button primitive from Venumity UI.",
+      "categories": [
+        "actions",
+        "button"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/actions/button/custom-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/custom-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "icon-motion",
+      "type": "registry:ui",
+      "title": "Icon Motion",
+      "description": "Icon Motion — a foundational button primitive from Venumity UI.",
+      "categories": [
+        "actions",
+        "button"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/actions/button/icon-motion.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/icon-motion.tsx"
+        }
+      ]
+    },
+    {
+      "name": "scale-effect",
+      "type": "registry:ui",
+      "title": "Scale Effect",
+      "description": "Scale Effect — a foundational button primitive from Venumity UI.",
+      "categories": [
+        "actions",
+        "button"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/actions/button/scale-effect.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/scale-effect.tsx"
+        }
+      ]
+    },
+    {
+      "name": "bounce-effect",
+      "type": "registry:ui",
+      "title": "Bounce Effect",
+      "description": "Bounce Effect — a foundational button primitive from Venumity UI.",
+      "categories": [
+        "actions",
+        "button"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/actions/button/bounce-effect.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/bounce-effect.tsx"
+        }
+      ]
+    },
+    {
+      "name": "shimmer-effect",
+      "type": "registry:ui",
+      "title": "Shimmer Effect",
+      "description": "Shimmer Effect — a foundational button primitive from Venumity UI.",
+      "categories": [
+        "actions",
+        "button"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/actions/button/shimmer-effect.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/shimmer-effect.tsx"
+        }
+      ]
+    },
+    {
+      "name": "ripple-effect",
+      "type": "registry:ui",
+      "title": "Ripple Effect",
+      "description": "Ripple Effect — a foundational button primitive from Venumity UI.",
+      "categories": [
+        "actions",
+        "button"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/actions/button/ripple-effect.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/ripple-effect.tsx"
+        }
+      ]
+    },
+    {
+      "name": "line-area-chart",
+      "type": "registry:ui",
+      "title": "Line Area Chart",
+      "description": "Line Area Chart — a foundational area chart primitive from Venumity UI.",
+      "categories": [
+        "charts",
+        "area-chart"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/charts/area-chart/line-area-chart.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/line-area-chart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "monotone-area-chart",
+      "type": "registry:ui",
+      "title": "Monotone Area Chart",
+      "description": "Monotone Area Chart — a foundational area chart primitive from Venumity UI.",
+      "categories": [
+        "charts",
+        "area-chart"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/charts/area-chart/monotone-area-chart.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/monotone-area-chart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "gradient-area-chart",
+      "type": "registry:ui",
+      "title": "Gradient Area Chart",
+      "description": "Gradient Area Chart — a foundational area chart primitive from Venumity UI.",
+      "categories": [
+        "charts",
+        "area-chart"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/charts/area-chart/gradient-area-chart.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/gradient-area-chart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "overlap-area-chart",
+      "type": "registry:ui",
+      "title": "Overlap Area Chart",
+      "description": "Overlap Area Chart — a foundational area chart primitive from Venumity UI.",
+      "categories": [
+        "charts",
+        "area-chart"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/charts/area-chart/overlap-area-chart.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/overlap-area-chart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "stacked-area-chart",
+      "type": "registry:ui",
+      "title": "Stacked Area Chart",
+      "description": "Stacked Area Chart — a foundational area chart primitive from Venumity UI.",
+      "categories": [
+        "charts",
+        "area-chart"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/charts/area-chart/stacked-area-chart.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/stacked-area-chart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "single-bar-chart",
+      "type": "registry:ui",
+      "title": "Single Bar Chart",
+      "description": "Single Bar Chart — a foundational bar chart primitive from Venumity UI.",
+      "categories": [
+        "charts",
+        "bar-chart"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/charts/bar-chart/single-bar-chart.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/single-bar-chart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "grouped-bar-chart",
+      "type": "registry:ui",
+      "title": "Grouped Bar Chart",
+      "description": "Grouped Bar Chart — a foundational bar chart primitive from Venumity UI.",
+      "categories": [
+        "charts",
+        "bar-chart"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/charts/bar-chart/grouped-bar-chart.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/grouped-bar-chart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "horizontal-bar-chart",
+      "type": "registry:ui",
+      "title": "Horizontal Bar Chart",
+      "description": "Horizontal Bar Chart — a foundational bar chart primitive from Venumity UI.",
+      "categories": [
+        "charts",
+        "bar-chart"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/charts/bar-chart/horizontal-bar-chart.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/horizontal-bar-chart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "mixed-bar-chart",
+      "type": "registry:ui",
+      "title": "Mixed Bar Chart",
+      "description": "Mixed Bar Chart — a foundational bar chart primitive from Venumity UI.",
+      "categories": [
+        "charts",
+        "bar-chart"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/charts/bar-chart/mixed-bar-chart.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/mixed-bar-chart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "stacked-bar-chart",
+      "type": "registry:ui",
+      "title": "Stacked Bar Chart",
+      "description": "Stacked Bar Chart — a foundational bar chart primitive from Venumity UI.",
+      "categories": [
+        "charts",
+        "bar-chart"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/charts/bar-chart/stacked-bar-chart.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/stacked-bar-chart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "natural-line-chart",
+      "type": "registry:ui",
+      "title": "Natural Line Chart",
+      "description": "Natural Line Chart — a foundational line chart primitive from Venumity UI.",
+      "categories": [
+        "charts",
+        "line-chart"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/charts/line-chart/natural-line-chart.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/natural-line-chart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "linear-line-chart",
+      "type": "registry:ui",
+      "title": "Linear Line Chart",
+      "description": "Linear Line Chart — a foundational line chart primitive from Venumity UI.",
+      "categories": [
+        "charts",
+        "line-chart"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/charts/line-chart/linear-line-chart.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/linear-line-chart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "step-line-chart",
+      "type": "registry:ui",
+      "title": "Step Line Chart",
+      "description": "Step Line Chart — a foundational line chart primitive from Venumity UI.",
+      "categories": [
+        "charts",
+        "line-chart"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/charts/line-chart/step-line-chart.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/step-line-chart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "multiple-line-chart",
+      "type": "registry:ui",
+      "title": "Multiple Line Chart",
+      "description": "Multiple Line Chart — a foundational line chart primitive from Venumity UI.",
+      "categories": [
+        "charts",
+        "line-chart"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/charts/line-chart/multiple-line-chart.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/multiple-line-chart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "dots-line-chart",
+      "type": "registry:ui",
+      "title": "Dots Line Chart",
+      "description": "Dots Line Chart — a foundational line chart primitive from Venumity UI.",
+      "categories": [
+        "charts",
+        "line-chart"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/charts/line-chart/dots-line-chart.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/dots-line-chart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "label-line-chart",
+      "type": "registry:ui",
+      "title": "Label Line Chart",
+      "description": "Label Line Chart — a foundational line chart primitive from Venumity UI.",
+      "categories": [
+        "charts",
+        "line-chart"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/charts/line-chart/label-line-chart.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/label-line-chart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "standard-pie-chart",
+      "type": "registry:ui",
+      "title": "Standard Pie Chart",
+      "description": "Standard Pie Chart — a foundational pie chart primitive from Venumity UI.",
+      "categories": [
+        "charts",
+        "pie-chart"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/charts/pie-chart/standard-pie-chart.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/standard-pie-chart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "donut-pie-chart",
+      "type": "registry:ui",
+      "title": "Donut Pie Chart",
+      "description": "Donut Pie Chart — a foundational pie chart primitive from Venumity UI.",
+      "categories": [
+        "charts",
+        "pie-chart"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/charts/pie-chart/donut-pie-chart.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/donut-pie-chart.tsx"
+        }
+      ]
+    },
+    {
+      "name": "single-minimal-accordion",
+      "type": "registry:ui",
+      "title": "Single Minimal Accordion",
+      "description": "Single Minimal Accordion — a foundational accordion primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "accordion"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/accordion/single-minimal-accordion.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/single-minimal-accordion.tsx"
+        }
+      ]
+    },
+    {
+      "name": "minimal-separated-accordion",
+      "type": "registry:ui",
+      "title": "Minimal Separated Accordion",
+      "description": "Minimal Separated Accordion — a foundational accordion primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "accordion"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/accordion/minimal-separated-accordion.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/minimal-separated-accordion.tsx"
+        }
+      ]
+    },
+    {
+      "name": "multiple-minimal-accordion",
+      "type": "registry:ui",
+      "title": "Multiple Minimal Accordion",
+      "description": "Multiple Minimal Accordion — a foundational accordion primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "accordion"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/accordion/multiple-minimal-accordion.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/multiple-minimal-accordion.tsx"
+        }
+      ]
+    },
+    {
+      "name": "multiple-separated-accordion",
+      "type": "registry:ui",
+      "title": "Multiple Separated Accordion",
+      "description": "Multiple Separated Accordion — a foundational accordion primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "accordion"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/accordion/multiple-separated-accordion.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/multiple-separated-accordion.tsx"
+        }
+      ]
+    },
+    {
+      "name": "nested-minimal-accordion",
+      "type": "registry:ui",
+      "title": "Nested Minimal Accordion",
+      "description": "Nested Minimal Accordion — a foundational accordion primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "accordion"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/accordion/nested-minimal-accordion.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/nested-minimal-accordion.tsx"
+        }
+      ]
+    },
+    {
+      "name": "nested-separated-accordion",
+      "type": "registry:ui",
+      "title": "Nested Separated Accordion",
+      "description": "Nested Separated Accordion — a foundational accordion primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "accordion"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/accordion/nested-separated-accordion.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/nested-separated-accordion.tsx"
+        }
+      ]
+    },
+    {
+      "name": "status-attachment",
+      "type": "registry:ui",
+      "title": "Status Attachment",
+      "description": "Status Attachment — a foundational attachment primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "attachment"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/attachment/status-attachment.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/status-attachment.tsx"
+        }
+      ]
+    },
+    {
+      "name": "file-type-attachment",
+      "type": "registry:ui",
+      "title": "File Type Attachment",
+      "description": "File Type Attachment — a foundational attachment primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "attachment"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/attachment/file-type-attachment.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/file-type-attachment.tsx"
+        }
+      ]
+    },
+    {
+      "name": "upload-attachment",
+      "type": "registry:ui",
+      "title": "Upload Attachment",
+      "description": "Upload Attachment — a foundational attachment primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "attachment"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/attachment/upload-attachment.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/upload-attachment.tsx"
+        }
+      ]
+    },
+    {
+      "name": "removable-attachment",
+      "type": "registry:ui",
+      "title": "Removable Attachment",
+      "description": "Removable Attachment — a foundational attachment primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "attachment"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/attachment/removable-attachment.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/removable-attachment.tsx"
+        }
+      ]
+    },
+    {
+      "name": "preview-attachment",
+      "type": "registry:ui",
+      "title": "Preview Attachment",
+      "description": "Preview Attachment — a foundational attachment primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "attachment"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/attachment/preview-attachment.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/preview-attachment.tsx"
+        }
+      ]
+    },
+    {
+      "name": "size-avatar",
+      "type": "registry:ui",
+      "title": "Size Avatar",
+      "description": "Size Avatar — a foundational avatar primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "avatar"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/avatar/size-avatar.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/size-avatar.tsx"
+        }
+      ]
+    },
+    {
+      "name": "status-avatar",
+      "type": "registry:ui",
+      "title": "Status Avatar",
+      "description": "Status Avatar — a foundational avatar primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "avatar"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/avatar/status-avatar.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/status-avatar.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tone-avatar",
+      "type": "registry:ui",
+      "title": "Tone Avatar",
+      "description": "Tone Avatar — a foundational avatar primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "avatar"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/avatar/tone-avatar.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/tone-avatar.tsx"
+        }
+      ]
+    },
+    {
+      "name": "group-avatar",
+      "type": "registry:ui",
+      "title": "Group Avatar",
+      "description": "Group Avatar — a foundational avatar primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "avatar"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/avatar/group-avatar.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/group-avatar.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tooltip-avatar",
+      "type": "registry:ui",
+      "title": "Tooltip Avatar",
+      "description": "Tooltip Avatar — a foundational avatar primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "avatar"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/avatar/tooltip-avatar.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/tooltip-avatar.tsx"
+        }
+      ]
+    },
+    {
+      "name": "upload-avatar",
+      "type": "registry:ui",
+      "title": "Upload Avatar",
+      "description": "Upload Avatar — a foundational avatar primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "avatar"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/avatar/upload-avatar.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/upload-avatar.tsx"
+        }
+      ]
+    },
+    {
+      "name": "animated-avatar",
+      "type": "registry:ui",
+      "title": "Animated Avatar",
+      "description": "Animated Avatar — a foundational avatar primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "avatar"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/avatar/animated-avatar.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/animated-avatar.tsx"
+        }
+      ]
+    },
+    {
+      "name": "size-badge",
+      "type": "registry:ui",
+      "title": "Size Badge",
+      "description": "Size Badge — a foundational badge primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "badge"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/badge/size-badge.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/size-badge.tsx"
+        }
+      ]
+    },
+    {
+      "name": "variant-badge",
+      "type": "registry:ui",
+      "title": "Variant Badge",
+      "description": "Variant Badge — a foundational badge primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "badge"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/badge/variant-badge.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/variant-badge.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tone-badge",
+      "type": "registry:ui",
+      "title": "Tone Badge",
+      "description": "Tone Badge — a foundational badge primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "badge"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/badge/tone-badge.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/tone-badge.tsx"
+        }
+      ]
+    },
+    {
+      "name": "icon-badge",
+      "type": "registry:ui",
+      "title": "Icon Badge",
+      "description": "Icon Badge — a foundational badge primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "badge"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/badge/icon-badge.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/icon-badge.tsx"
+        }
+      ]
+    },
+    {
+      "name": "shape-badge",
+      "type": "registry:ui",
+      "title": "Shape Badge",
+      "description": "Shape Badge — a foundational badge primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "badge"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/badge/shape-badge.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/shape-badge.tsx"
+        }
+      ]
+    },
+    {
+      "name": "pulse-status-badge",
+      "type": "registry:ui",
+      "title": "Pulse Status Badge",
+      "description": "Pulse Status Badge — a foundational badge primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "badge"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/badge/pulse-status-badge.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/pulse-status-badge.tsx"
+        }
+      ]
+    },
+    {
+      "name": "system-status-badge",
+      "type": "registry:ui",
+      "title": "System Status Badge",
+      "description": "System Status Badge — a foundational badge primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "badge"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/badge/system-status-badge.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/system-status-badge.tsx"
+        }
+      ]
+    },
+    {
+      "name": "priority-badge",
+      "type": "registry:ui",
+      "title": "Priority Badge",
+      "description": "Priority Badge — a foundational badge primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "badge"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/badge/priority-badge.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/priority-badge.tsx"
+        }
+      ]
+    },
+    {
+      "name": "shiny-badge",
+      "type": "registry:ui",
+      "title": "Shiny Badge",
+      "description": "Shiny Badge — a foundational badge primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "badge"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/badge/shiny-badge.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/shiny-badge.tsx"
+        }
+      ]
+    },
+    {
+      "name": "interactive-badge",
+      "type": "registry:ui",
+      "title": "Interactive Badge",
+      "description": "Interactive Badge — a foundational badge primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "badge"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/badge/interactive-badge.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/interactive-badge.tsx"
+        }
+      ]
+    },
+    {
+      "name": "text-skeleton",
+      "type": "registry:ui",
+      "title": "Text Skeleton",
+      "description": "Text Skeleton — a foundational skeleton primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "skeleton"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/skeleton/text-skeleton.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/text-skeleton.tsx"
+        }
+      ]
+    },
+    {
+      "name": "avatar-skeleton",
+      "type": "registry:ui",
+      "title": "Avatar Skeleton",
+      "description": "Avatar Skeleton — a foundational skeleton primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "skeleton"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/skeleton/avatar-skeleton.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/avatar-skeleton.tsx"
+        }
+      ]
+    },
+    {
+      "name": "button-skeleton",
+      "type": "registry:ui",
+      "title": "Button Skeleton",
+      "description": "Button Skeleton — a foundational skeleton primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "skeleton"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/skeleton/button-skeleton.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/button-skeleton.tsx"
+        }
+      ]
+    },
+    {
+      "name": "badge-skeleton",
+      "type": "registry:ui",
+      "title": "Badge Skeleton",
+      "description": "Badge Skeleton — a foundational skeleton primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "skeleton"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/skeleton/badge-skeleton.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/badge-skeleton.tsx"
+        }
+      ]
+    },
+    {
+      "name": "card-skeleton",
+      "type": "registry:ui",
+      "title": "Card Skeleton",
+      "description": "Card Skeleton — a foundational skeleton primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "skeleton"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/skeleton/card-skeleton.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/card-skeleton.tsx"
+        }
+      ]
+    },
+    {
+      "name": "profile-skeleton",
+      "type": "registry:ui",
+      "title": "Profile Skeleton",
+      "description": "Profile Skeleton — a foundational skeleton primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "skeleton"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/skeleton/profile-skeleton.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/profile-skeleton.tsx"
+        }
+      ]
+    },
+    {
+      "name": "table-skeleton",
+      "type": "registry:ui",
+      "title": "Table Skeleton",
+      "description": "Table Skeleton — a foundational skeleton primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "skeleton"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/skeleton/table-skeleton.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/table-skeleton.tsx"
+        }
+      ]
+    },
+    {
+      "name": "dashboard-skeleton",
+      "type": "registry:ui",
+      "title": "Dashboard Skeleton",
+      "description": "Dashboard Skeleton — a foundational skeleton primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "skeleton"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/skeleton/dashboard-skeleton.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/dashboard-skeleton.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sortable-table",
+      "type": "registry:ui",
+      "title": "Sortable Table",
+      "description": "Sortable Table — a foundational table primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "table"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/table/sortable-table.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/sortable-table.tsx"
+        }
+      ]
+    },
+    {
+      "name": "selectable-table",
+      "type": "registry:ui",
+      "title": "Selectable Table",
+      "description": "Selectable Table — a foundational table primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "table"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/table/selectable-table.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/selectable-table.tsx"
+        }
+      ]
+    },
+    {
+      "name": "expandable-table",
+      "type": "registry:ui",
+      "title": "Expandable Table",
+      "description": "Expandable Table — a foundational table primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "table"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/table/expandable-table.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/expandable-table.tsx"
+        }
+      ]
+    },
+    {
+      "name": "editable-table",
+      "type": "registry:ui",
+      "title": "Editable Table",
+      "description": "Editable Table — a foundational table primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "table"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/table/editable-table.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/editable-table.tsx"
+        }
+      ]
+    },
+    {
+      "name": "filterable-table",
+      "type": "registry:ui",
+      "title": "Filterable Table",
+      "description": "Filterable Table — a foundational table primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "table"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/table/filterable-table.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/filterable-table.tsx"
+        }
+      ]
+    },
+    {
+      "name": "paginated-table",
+      "type": "registry:ui",
+      "title": "Paginated Table",
+      "description": "Paginated Table — a foundational table primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "table"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/table/paginated-table.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/paginated-table.tsx"
+        }
+      ]
+    },
+    {
+      "name": "footer-table",
+      "type": "registry:ui",
+      "title": "Footer Table",
+      "description": "Footer Table — a foundational table primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "table"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/table/footer-table.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/footer-table.tsx"
+        }
+      ]
+    },
+    {
+      "name": "default-alert",
+      "type": "registry:ui",
+      "title": "Default Alert",
+      "description": "Default Alert — a foundational alert primitive from Venumity UI.",
+      "categories": [
+        "feedback",
+        "alert"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/feedback/alert/default-alert.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/default-alert.tsx"
+        }
+      ]
+    },
+    {
+      "name": "destructive-alert",
+      "type": "registry:ui",
+      "title": "Destructive Alert",
+      "description": "Destructive Alert — a foundational alert primitive from Venumity UI.",
+      "categories": [
+        "feedback",
+        "alert"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/feedback/alert/destructive-alert.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/destructive-alert.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tone-alert",
+      "type": "registry:ui",
+      "title": "Tone Alert",
+      "description": "Tone Alert — a foundational alert primitive from Venumity UI.",
+      "categories": [
+        "feedback",
+        "alert"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/feedback/alert/tone-alert.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/tone-alert.tsx"
+        }
+      ]
+    },
+    {
+      "name": "action-alert",
+      "type": "registry:ui",
+      "title": "Action Alert",
+      "description": "Action Alert — a foundational alert primitive from Venumity UI.",
+      "categories": [
+        "feedback",
+        "alert"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/feedback/alert/action-alert.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/action-alert.tsx"
+        }
+      ]
+    },
+    {
+      "name": "animated-alert",
+      "type": "registry:ui",
+      "title": "Animated Alert",
+      "description": "Animated Alert — a foundational alert primitive from Venumity UI.",
+      "categories": [
+        "feedback",
+        "alert"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/feedback/alert/animated-alert.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/animated-alert.tsx"
+        }
+      ]
+    },
+    {
+      "name": "default-spinner",
+      "type": "registry:ui",
+      "title": "Default Spinner",
+      "description": "Default Spinner — a foundational spinner primitive from Venumity UI.",
+      "categories": [
+        "feedback",
+        "spinner"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/feedback/spinner/default-spinner.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/default-spinner.tsx"
+        }
+      ]
+    },
+    {
+      "name": "label-spinner",
+      "type": "registry:ui",
+      "title": "Label Spinner",
+      "description": "Label Spinner — a foundational spinner primitive from Venumity UI.",
+      "categories": [
+        "feedback",
+        "spinner"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/feedback/spinner/label-spinner.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/label-spinner.tsx"
+        }
+      ]
+    },
+    {
+      "name": "ring-spinner",
+      "type": "registry:ui",
+      "title": "Ring Spinner",
+      "description": "Ring Spinner — a foundational spinner primitive from Venumity UI.",
+      "categories": [
+        "feedback",
+        "spinner"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/feedback/spinner/ring-spinner.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/ring-spinner.tsx"
+        }
+      ]
+    },
+    {
+      "name": "dots-spinner",
+      "type": "registry:ui",
+      "title": "Dots Spinner",
+      "description": "Dots Spinner — a foundational spinner primitive from Venumity UI.",
+      "categories": [
+        "feedback",
+        "spinner"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/feedback/spinner/dots-spinner.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/dots-spinner.tsx"
+        }
+      ]
+    },
+    {
+      "name": "pulse-spinner",
+      "type": "registry:ui",
+      "title": "Pulse Spinner",
+      "description": "Pulse Spinner — a foundational spinner primitive from Venumity UI.",
+      "categories": [
+        "feedback",
+        "spinner"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/feedback/spinner/pulse-spinner.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/pulse-spinner.tsx"
+        }
+      ]
+    },
+    {
+      "name": "overlay-spinner",
+      "type": "registry:ui",
+      "title": "Overlay Spinner",
+      "description": "Overlay Spinner — a foundational spinner primitive from Venumity UI.",
+      "categories": [
+        "feedback",
+        "spinner"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/feedback/spinner/overlay-spinner.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/overlay-spinner.tsx"
+        }
+      ]
+    },
+    {
+      "name": "default-command",
+      "type": "registry:ui",
+      "title": "Default Command",
+      "description": "Default Command — a foundational command primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "command"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/command/default-command.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/default-command.tsx"
+        }
+      ]
+    },
+    {
+      "name": "grouped-command",
+      "type": "registry:ui",
+      "title": "Grouped Command",
+      "description": "Grouped Command — a foundational command primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "command"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/command/grouped-command.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/grouped-command.tsx"
+        }
+      ]
+    },
+    {
+      "name": "slide-command",
+      "type": "registry:ui",
+      "title": "Slide Command",
+      "description": "Slide Command — a foundational command primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "command"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/command/slide-command.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/slide-command.tsx"
+        }
+      ]
+    },
+    {
+      "name": "animated-dialog-command",
+      "type": "registry:ui",
+      "title": "Animated Dialog Command",
+      "description": "Animated Dialog Command — a foundational command primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "command"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/command/animated-dialog-command.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/animated-dialog-command.tsx"
+        }
+      ]
+    },
+    {
+      "name": "inbuilt-aspect-ratio",
+      "type": "registry:ui",
+      "title": "Inbuilt Aspect Ratio",
+      "description": "Inbuilt Aspect Ratio — a foundational aspect ratio primitive from Venumity UI.",
+      "categories": [
+        "layouts",
+        "aspect-ratio"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/layouts/aspect-ratio/inbuilt-aspect-ratio.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/inbuilt-aspect-ratio.tsx"
+        }
+      ]
+    },
+    {
+      "name": "custom-ratio",
+      "type": "registry:ui",
+      "title": "Custom Ratio",
+      "description": "Custom Ratio — a foundational aspect ratio primitive from Venumity UI.",
+      "categories": [
+        "layouts",
+        "aspect-ratio"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/layouts/aspect-ratio/custom-ratio.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/custom-ratio.tsx"
+        }
+      ]
+    },
+    {
+      "name": "video-aspect-ratio",
+      "type": "registry:ui",
+      "title": "Video Aspect Ratio",
+      "description": "Video Aspect Ratio — a foundational aspect ratio primitive from Venumity UI.",
+      "categories": [
+        "layouts",
+        "aspect-ratio"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/layouts/aspect-ratio/video-aspect-ratio.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/video-aspect-ratio.tsx"
+        }
+      ]
+    },
+    {
+      "name": "captioned-aspect-ratio",
+      "type": "registry:ui",
+      "title": "Captioned Aspect Ratio",
+      "description": "Captioned Aspect Ratio — a foundational aspect ratio primitive from Venumity UI.",
+      "categories": [
+        "layouts",
+        "aspect-ratio"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/layouts/aspect-ratio/captioned-aspect-ratio.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/captioned-aspect-ratio.tsx"
+        }
+      ]
+    },
+    {
+      "name": "wipe-aspect-ratio",
+      "type": "registry:ui",
+      "title": "Wipe Aspect Ratio",
+      "description": "Wipe Aspect Ratio — a foundational aspect ratio primitive from Venumity UI.",
+      "categories": [
+        "layouts",
+        "aspect-ratio"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/layouts/aspect-ratio/wipe-aspect-ratio.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/wipe-aspect-ratio.tsx"
+        }
+      ]
+    },
+    {
+      "name": "animated-aspect-ratio",
+      "type": "registry:ui",
+      "title": "Animated Aspect Ratio",
+      "description": "Animated Aspect Ratio — a foundational aspect ratio primitive from Venumity UI.",
+      "categories": [
+        "layouts",
+        "aspect-ratio"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/layouts/aspect-ratio/animated-aspect-ratio.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/animated-aspect-ratio.tsx"
+        }
+      ]
+    },
+    {
+      "name": "media-card",
+      "type": "registry:ui",
+      "title": "Media Card",
+      "description": "Media Card — a foundational card primitive from Venumity UI.",
+      "categories": [
+        "layouts",
+        "card"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/layouts/card/media-card.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/media-card.tsx"
+        }
+      ]
+    },
+    {
+      "name": "action-card",
+      "type": "registry:ui",
+      "title": "Action Card",
+      "description": "Action Card — a foundational card primitive from Venumity UI.",
+      "categories": [
+        "layouts",
+        "card"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/layouts/card/action-card.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/action-card.tsx"
+        }
+      ]
+    },
+    {
+      "name": "stats-card",
+      "type": "registry:ui",
+      "title": "Stats Card",
+      "description": "Stats Card — a foundational card primitive from Venumity UI.",
+      "categories": [
+        "layouts",
+        "card"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/layouts/card/stats-card.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/stats-card.tsx"
+        }
+      ]
+    },
+    {
+      "name": "notification-card",
+      "type": "registry:ui",
+      "title": "Notification Card",
+      "description": "Notification Card — a foundational card primitive from Venumity UI.",
+      "categories": [
+        "layouts",
+        "card"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/layouts/card/notification-card.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/notification-card.tsx"
+        }
+      ]
+    },
+    {
+      "name": "settings-card",
+      "type": "registry:ui",
+      "title": "Settings Card",
+      "description": "Settings Card — a foundational card primitive from Venumity UI.",
+      "categories": [
+        "layouts",
+        "card"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/layouts/card/settings-card.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/settings-card.tsx"
+        }
+      ]
+    },
+    {
+      "name": "product-card",
+      "type": "registry:ui",
+      "title": "Product Card",
+      "description": "Product Card — a foundational card primitive from Venumity UI.",
+      "categories": [
+        "layouts",
+        "card"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/layouts/card/product-card.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/product-card.tsx"
+        }
+      ]
+    },
+    {
+      "name": "update-card",
+      "type": "registry:ui",
+      "title": "Update Card",
+      "description": "Update Card — a foundational card primitive from Venumity UI.",
+      "categories": [
+        "layouts",
+        "card"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/layouts/card/update-card.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/update-card.tsx"
+        }
+      ]
+    },
+    {
+      "name": "overview-card",
+      "type": "registry:ui",
+      "title": "Overview Card",
+      "description": "Overview Card — a foundational card primitive from Venumity UI.",
+      "categories": [
+        "layouts",
+        "card"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/layouts/card/overview-card.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/overview-card.tsx"
+        }
+      ]
+    },
+    {
+      "name": "default-carousel",
+      "type": "registry:ui",
+      "title": "Default Carousel",
+      "description": "Default Carousel — a foundational carousel primitive from Venumity UI.",
+      "categories": [
+        "layouts",
+        "carousel"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/layouts/carousel/default-carousel.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/default-carousel.tsx"
+        }
+      ]
+    },
+    {
+      "name": "autoplay-carousel",
+      "type": "registry:ui",
+      "title": "Autoplay Carousel",
+      "description": "Autoplay Carousel — a foundational carousel primitive from Venumity UI.",
+      "categories": [
+        "layouts",
+        "carousel"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/layouts/carousel/autoplay-carousel.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/autoplay-carousel.tsx"
+        }
+      ]
+    },
+    {
+      "name": "thumbnails-carousel",
+      "type": "registry:ui",
+      "title": "Thumbnails Carousel",
+      "description": "Thumbnails Carousel — a foundational carousel primitive from Venumity UI.",
+      "categories": [
+        "layouts",
+        "carousel"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/layouts/carousel/thumbnails-carousel.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/thumbnails-carousel.tsx"
+        }
+      ]
+    },
+    {
+      "name": "vertical-carousel",
+      "type": "registry:ui",
+      "title": "Vertical Carousel",
+      "description": "Vertical Carousel — a foundational carousel primitive from Venumity UI.",
+      "categories": [
+        "layouts",
+        "carousel"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/layouts/carousel/vertical-carousel.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/vertical-carousel.tsx"
+        }
+      ]
+    },
+    {
+      "name": "split-showcase-carousel",
+      "type": "registry:ui",
+      "title": "Split Showcase Carousel",
+      "description": "Split Showcase Carousel — a foundational carousel primitive from Venumity UI.",
+      "categories": [
+        "layouts",
+        "carousel"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/layouts/carousel/split-showcase-carousel.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/split-showcase-carousel.tsx"
+        }
+      ]
+    },
+    {
+      "name": "compact-counter-carousel",
+      "type": "registry:ui",
+      "title": "Compact Counter Carousel",
+      "description": "Compact Counter Carousel — a foundational carousel primitive from Venumity UI.",
+      "categories": [
+        "layouts",
+        "carousel"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/layouts/carousel/compact-counter-carousel.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/compact-counter-carousel.tsx"
+        }
+      ]
+    },
+    {
+      "name": "audio-player",
+      "type": "registry:ui",
+      "title": "Audio Player",
+      "description": "Audio Player — a foundational audio primitive from Venumity UI.",
+      "categories": [
+        "media",
+        "audio"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/media/audio/audio-player.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/audio-player.tsx"
+        }
+      ]
+    },
+    {
+      "name": "compact-audio",
+      "type": "registry:ui",
+      "title": "Compact Audio",
+      "description": "Compact Audio — a foundational audio primitive from Venumity UI.",
+      "categories": [
+        "media",
+        "audio"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/media/audio/compact-audio.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/compact-audio.tsx"
+        }
+      ]
+    },
+    {
+      "name": "minimal-audio",
+      "type": "registry:ui",
+      "title": "Minimal Audio",
+      "description": "Minimal Audio — a foundational audio primitive from Venumity UI.",
+      "categories": [
+        "media",
+        "audio"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/media/audio/minimal-audio.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/minimal-audio.tsx"
+        }
+      ]
+    },
+    {
+      "name": "waveform-audio",
+      "type": "registry:ui",
+      "title": "Waveform Audio",
+      "description": "Waveform Audio — a foundational audio primitive from Venumity UI.",
+      "categories": [
+        "media",
+        "audio"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/media/audio/waveform-audio.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/waveform-audio.tsx"
+        }
+      ]
+    },
+    {
+      "name": "podcast-audio",
+      "type": "registry:ui",
+      "title": "Podcast Audio",
+      "description": "Podcast Audio — a foundational audio primitive from Venumity UI.",
+      "categories": [
+        "media",
+        "audio"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/media/audio/podcast-audio.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/podcast-audio.tsx"
+        }
+      ]
+    },
+    {
+      "name": "default-video",
+      "type": "registry:ui",
+      "title": "Default Video",
+      "description": "Default Video — a foundational video primitive from Venumity UI.",
+      "categories": [
+        "media",
+        "video"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/media/video/default-video.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/default-video.tsx"
+        }
+      ]
+    },
+    {
+      "name": "minimal-video",
+      "type": "registry:ui",
+      "title": "Minimal Video",
+      "description": "Minimal Video — a foundational video primitive from Venumity UI.",
+      "categories": [
+        "media",
+        "video"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/media/video/minimal-video.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/minimal-video.tsx"
+        }
+      ]
+    },
+    {
+      "name": "compact-video",
+      "type": "registry:ui",
+      "title": "Compact Video",
+      "description": "Compact Video — a foundational video primitive from Venumity UI.",
+      "categories": [
+        "media",
+        "video"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/media/video/compact-video.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/compact-video.tsx"
+        }
+      ]
+    },
+    {
+      "name": "theater-video",
+      "type": "registry:ui",
+      "title": "Theater Video",
+      "description": "Theater Video — a foundational video primitive from Venumity UI.",
+      "categories": [
+        "media",
+        "video"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/media/video/theater-video.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/theater-video.tsx"
+        }
+      ]
+    },
+    {
+      "name": "hero-video",
+      "type": "registry:ui",
+      "title": "Hero Video",
+      "description": "Hero Video — a foundational video primitive from Venumity UI.",
+      "categories": [
+        "media",
+        "video"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/media/video/hero-video.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/hero-video.tsx"
+        }
+      ]
+    },
+    {
+      "name": "default-breadcrumb",
+      "type": "registry:ui",
+      "title": "Default Breadcrumb",
+      "description": "Default Breadcrumb — a foundational breadcrumb primitive from Venumity UI.",
+      "categories": [
+        "navigations",
+        "breadcrumb"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/breadcrumb/default-breadcrumb.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/default-breadcrumb.tsx"
+        }
+      ]
+    },
+    {
+      "name": "icon-breadcrumb",
+      "type": "registry:ui",
+      "title": "Icon Breadcrumb",
+      "description": "Icon Breadcrumb — a foundational breadcrumb primitive from Venumity UI.",
+      "categories": [
+        "navigations",
+        "breadcrumb"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/breadcrumb/icon-breadcrumb.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/icon-breadcrumb.tsx"
+        }
+      ]
+    },
+    {
+      "name": "expandable-breadcrumb",
+      "type": "registry:ui",
+      "title": "Expandable Breadcrumb",
+      "description": "Expandable Breadcrumb — a foundational breadcrumb primitive from Venumity UI.",
+      "categories": [
+        "navigations",
+        "breadcrumb"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/breadcrumb/expandable-breadcrumb.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/expandable-breadcrumb.tsx"
+        }
+      ]
+    },
+    {
+      "name": "dropdown-breadcrumb",
+      "type": "registry:ui",
+      "title": "Dropdown Breadcrumb",
+      "description": "Dropdown Breadcrumb — a foundational breadcrumb primitive from Venumity UI.",
+      "categories": [
+        "navigations",
+        "breadcrumb"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/breadcrumb/dropdown-breadcrumb.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/dropdown-breadcrumb.tsx"
+        }
+      ]
+    },
+    {
+      "name": "custom-separator-breadcrumb",
+      "type": "registry:ui",
+      "title": "Custom Separator Breadcrumb",
+      "description": "Custom Separator Breadcrumb — a foundational breadcrumb primitive from Venumity UI.",
+      "categories": [
+        "navigations",
+        "breadcrumb"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/breadcrumb/custom-separator-breadcrumb.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/custom-separator-breadcrumb.tsx"
+        }
+      ]
+    },
+    {
+      "name": "animated-breadcrumb",
+      "type": "registry:ui",
+      "title": "Animated Breadcrumb",
+      "description": "Animated Breadcrumb — a foundational breadcrumb primitive from Venumity UI.",
+      "categories": [
+        "navigations",
+        "breadcrumb"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/breadcrumb/animated-breadcrumb.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/animated-breadcrumb.tsx"
+        }
+      ]
+    },
+    {
+      "name": "compact-pagination",
+      "type": "registry:ui",
+      "title": "Compact Pagination",
+      "description": "Compact Pagination — a foundational pagination primitive from Venumity UI.",
+      "categories": [
+        "navigations",
+        "pagination"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/pagination/compact-pagination.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/compact-pagination.tsx"
+        }
+      ]
+    },
+    {
+      "name": "boundary-jump-pagination",
+      "type": "registry:ui",
+      "title": "Boundary Jump Pagination",
+      "description": "Boundary Jump Pagination — a foundational pagination primitive from Venumity UI.",
+      "categories": [
+        "navigations",
+        "pagination"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/pagination/boundary-jump-pagination.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/boundary-jump-pagination.tsx"
+        }
+      ]
+    },
+    {
+      "name": "max-num-pagination",
+      "type": "registry:ui",
+      "title": "Max Num Pagination",
+      "description": "Max Num Pagination — a foundational pagination primitive from Venumity UI.",
+      "categories": [
+        "navigations",
+        "pagination"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/pagination/max-num-pagination.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/max-num-pagination.tsx"
+        }
+      ]
+    },
+    {
+      "name": "named-pagination",
+      "type": "registry:ui",
+      "title": "Named Pagination",
+      "description": "Named Pagination — a foundational pagination primitive from Venumity UI.",
+      "categories": [
+        "navigations",
+        "pagination"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/pagination/named-pagination.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/named-pagination.tsx"
+        }
+      ]
+    },
+    {
+      "name": "progress-pagination",
+      "type": "registry:ui",
+      "title": "Progress Pagination",
+      "description": "Progress Pagination — a foundational pagination primitive from Venumity UI.",
+      "categories": [
+        "navigations",
+        "pagination"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/pagination/progress-pagination.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/progress-pagination.tsx"
+        }
+      ]
+    },
+    {
+      "name": "load-more-pagination",
+      "type": "registry:ui",
+      "title": "Load More Pagination",
+      "description": "Load More Pagination — a foundational pagination primitive from Venumity UI.",
+      "categories": [
+        "navigations",
+        "pagination"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/pagination/load-more-pagination.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/load-more-pagination.tsx"
+        }
+      ]
+    },
+    {
+      "name": "jump-pagination",
+      "type": "registry:ui",
+      "title": "Jump Pagination",
+      "description": "Jump Pagination — a foundational pagination primitive from Venumity UI.",
+      "categories": [
+        "navigations",
+        "pagination"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/pagination/jump-pagination.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/jump-pagination.tsx"
+        }
+      ]
+    },
+    {
+      "name": "ellipsis-pagination",
+      "type": "registry:ui",
+      "title": "Ellipsis Pagination",
+      "description": "Ellipsis Pagination — a foundational pagination primitive from Venumity UI.",
+      "categories": [
+        "navigations",
+        "pagination"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/pagination/ellipsis-pagination.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/ellipsis-pagination.tsx"
+        }
+      ]
+    },
+    {
+      "name": "grouped-pagination",
+      "type": "registry:ui",
+      "title": "Grouped Pagination",
+      "description": "Grouped Pagination — a foundational pagination primitive from Venumity UI.",
+      "categories": [
+        "navigations",
+        "pagination"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/pagination/grouped-pagination.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/grouped-pagination.tsx"
+        }
+      ]
+    },
+    {
+      "name": "disabled-pagination",
+      "type": "registry:ui",
+      "title": "Disabled Pagination",
+      "description": "Disabled Pagination — a foundational pagination primitive from Venumity UI.",
+      "categories": [
+        "navigations",
+        "pagination"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/pagination/disabled-pagination.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/disabled-pagination.tsx"
+        }
+      ]
+    },
+    {
+      "name": "carousel-pagination",
+      "type": "registry:ui",
+      "title": "Carousel Pagination",
+      "description": "Carousel Pagination — a foundational pagination primitive from Venumity UI.",
+      "categories": [
+        "navigations",
+        "pagination"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/pagination/carousel-pagination.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/carousel-pagination.tsx"
+        }
+      ]
+    },
+    {
+      "name": "timeline-pagination",
+      "type": "registry:ui",
+      "title": "Timeline Pagination",
+      "description": "Timeline Pagination — a foundational pagination primitive from Venumity UI.",
+      "categories": [
+        "navigations",
+        "pagination"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/pagination/timeline-pagination.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/timeline-pagination.tsx"
+        }
+      ]
+    },
+    {
+      "name": "setup-pagination",
+      "type": "registry:ui",
+      "title": "Setup Pagination",
+      "description": "Setup Pagination — a foundational pagination primitive from Venumity UI.",
+      "categories": [
+        "navigations",
+        "pagination"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/pagination/setup-pagination.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/setup-pagination.tsx"
+        }
+      ]
+    },
+    {
+      "name": "dual-pagination",
+      "type": "registry:ui",
+      "title": "Dual Pagination",
+      "description": "Dual Pagination — a foundational pagination primitive from Venumity UI.",
+      "categories": [
+        "navigations",
+        "pagination"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/pagination/dual-pagination.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/dual-pagination.tsx"
+        }
+      ]
+    },
+    {
+      "name": "table-pagination",
+      "type": "registry:ui",
+      "title": "Table Pagination",
+      "description": "Table Pagination — a foundational pagination primitive from Venumity UI.",
+      "categories": [
+        "navigations",
+        "pagination"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/navigations/pagination/table-pagination.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/table-pagination.tsx"
+        }
+      ]
+    },
+    {
+      "name": "default-context-menu",
+      "type": "registry:ui",
+      "title": "Default Context Menu",
+      "description": "Default Context Menu — a foundational context menu primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "context-menu"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/context-menu/default-context-menu.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/default-context-menu.tsx"
+        }
+      ]
+    },
+    {
+      "name": "grouped-context-menu",
+      "type": "registry:ui",
+      "title": "Grouped Context Menu",
+      "description": "Grouped Context Menu — a foundational context menu primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "context-menu"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/context-menu/grouped-context-menu.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/grouped-context-menu.tsx"
+        }
+      ]
+    },
+    {
+      "name": "nested-context-menu",
+      "type": "registry:ui",
+      "title": "Nested Context Menu",
+      "description": "Nested Context Menu — a foundational context menu primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "context-menu"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/context-menu/nested-context-menu.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/nested-context-menu.tsx"
+        }
+      ]
+    },
+    {
+      "name": "blur-dialog",
+      "type": "registry:ui",
+      "title": "Blur Dialog",
+      "description": "Blur Dialog — a foundational dialog primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "dialog"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/dialog/blur-dialog.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/blur-dialog.tsx"
+        }
+      ]
+    },
+    {
+      "name": "no-blur-dialog",
+      "type": "registry:ui",
+      "title": "No Blur Dialog",
+      "description": "No Blur Dialog — a foundational dialog primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "dialog"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/dialog/no-blur-dialog.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/no-blur-dialog.tsx"
+        }
+      ]
+    },
+    {
+      "name": "motion-disabled-dialog",
+      "type": "registry:ui",
+      "title": "Motion Disabled Dialog",
+      "description": "Motion Disabled Dialog — a foundational dialog primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "dialog"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/dialog/motion-disabled-dialog.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/motion-disabled-dialog.tsx"
+        }
+      ]
+    },
+    {
+      "name": "confirmation-dialog",
+      "type": "registry:ui",
+      "title": "Confirmation Dialog",
+      "description": "Confirmation Dialog — a foundational dialog primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "dialog"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/dialog/confirmation-dialog.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/confirmation-dialog.tsx"
+        }
+      ]
+    },
+    {
+      "name": "destructive-dialog",
+      "type": "registry:ui",
+      "title": "Destructive Dialog",
+      "description": "Destructive Dialog — a foundational dialog primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "dialog"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/dialog/destructive-dialog.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/destructive-dialog.tsx"
+        }
+      ]
+    },
+    {
+      "name": "edit-form-dialog",
+      "type": "registry:ui",
+      "title": "Edit Form Dialog",
+      "description": "Edit Form Dialog — a foundational dialog primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "dialog"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/dialog/edit-form-dialog.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/edit-form-dialog.tsx"
+        }
+      ]
+    },
+    {
+      "name": "scrollable-dialog",
+      "type": "registry:ui",
+      "title": "Scrollable Dialog",
+      "description": "Scrollable Dialog — a foundational dialog primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "dialog"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/dialog/scrollable-dialog.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/scrollable-dialog.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fullscreen-dialog",
+      "type": "registry:ui",
+      "title": "Fullscreen Dialog",
+      "description": "Fullscreen Dialog — a foundational dialog primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "dialog"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/dialog/fullscreen-dialog.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/fullscreen-dialog.tsx"
+        }
+      ]
+    },
+    {
+      "name": "controlled-dialog",
+      "type": "registry:ui",
+      "title": "Controlled Dialog",
+      "description": "Controlled Dialog — a foundational dialog primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "dialog"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/dialog/controlled-dialog.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/controlled-dialog.tsx"
+        }
+      ]
+    },
+    {
+      "name": "consent-dialog",
+      "type": "registry:ui",
+      "title": "Consent Dialog",
+      "description": "Consent Dialog — a foundational dialog primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "dialog"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/dialog/consent-dialog.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/consent-dialog.tsx"
+        }
+      ]
+    },
+    {
+      "name": "nested-dialog",
+      "type": "registry:ui",
+      "title": "Nested Dialog",
+      "description": "Nested Dialog — a foundational dialog primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "dialog"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/dialog/nested-dialog.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/nested-dialog.tsx"
+        }
+      ]
+    },
+    {
+      "name": "bottom-drawer",
+      "type": "registry:ui",
+      "title": "Bottom Drawer",
+      "description": "Bottom Drawer — a foundational drawer primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "drawer"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/drawer/bottom-drawer.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/bottom-drawer.tsx"
+        }
+      ]
+    },
+    {
+      "name": "top-drawer",
+      "type": "registry:ui",
+      "title": "Top Drawer",
+      "description": "Top Drawer — a foundational drawer primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "drawer"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/drawer/top-drawer.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/top-drawer.tsx"
+        }
+      ]
+    },
+    {
+      "name": "left-drawer",
+      "type": "registry:ui",
+      "title": "Left Drawer",
+      "description": "Left Drawer — a foundational drawer primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "drawer"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/drawer/left-drawer.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/left-drawer.tsx"
+        }
+      ]
+    },
+    {
+      "name": "right-drawer",
+      "type": "registry:ui",
+      "title": "Right Drawer",
+      "description": "Right Drawer — a foundational drawer primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "drawer"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/drawer/right-drawer.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/right-drawer.tsx"
+        }
+      ]
+    },
+    {
+      "name": "scrollable-drawer",
+      "type": "registry:ui",
+      "title": "Scrollable Drawer",
+      "description": "Scrollable Drawer — a foundational drawer primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "drawer"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/drawer/scrollable-drawer.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/scrollable-drawer.tsx"
+        }
+      ]
+    },
+    {
+      "name": "action-drawer",
+      "type": "registry:ui",
+      "title": "Action Drawer",
+      "description": "Action Drawer — a foundational drawer primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "drawer"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/drawer/action-drawer.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/action-drawer.tsx"
+        }
+      ]
+    },
+    {
+      "name": "instant-drawer",
+      "type": "registry:ui",
+      "title": "Instant Drawer",
+      "description": "Instant Drawer — a foundational drawer primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "drawer"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/drawer/instant-drawer.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/instant-drawer.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fullscreen-drawer",
+      "type": "registry:ui",
+      "title": "Fullscreen Drawer",
+      "description": "Fullscreen Drawer — a foundational drawer primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "drawer"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/drawer/fullscreen-drawer.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/fullscreen-drawer.tsx"
+        }
+      ]
+    },
+    {
+      "name": "left-sheet",
+      "type": "registry:ui",
+      "title": "Left Sheet",
+      "description": "Left Sheet — a foundational sheet primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "sheet"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/sheet/left-sheet.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/left-sheet.tsx"
+        }
+      ]
+    },
+    {
+      "name": "right-sheet",
+      "type": "registry:ui",
+      "title": "Right Sheet",
+      "description": "Right Sheet — a foundational sheet primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "sheet"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/sheet/right-sheet.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/right-sheet.tsx"
+        }
+      ]
+    },
+    {
+      "name": "top-sheet",
+      "type": "registry:ui",
+      "title": "Top Sheet",
+      "description": "Top Sheet — a foundational sheet primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "sheet"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/sheet/top-sheet.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/top-sheet.tsx"
+        }
+      ]
+    },
+    {
+      "name": "bottom-sheet",
+      "type": "registry:ui",
+      "title": "Bottom Sheet",
+      "description": "Bottom Sheet — a foundational sheet primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "sheet"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/sheet/bottom-sheet.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/bottom-sheet.tsx"
+        }
+      ]
+    },
+    {
+      "name": "persistent-sheet",
+      "type": "registry:ui",
+      "title": "Persistent Sheet",
+      "description": "Persistent Sheet — a foundational sheet primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "sheet"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/sheet/persistent-sheet.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/persistent-sheet.tsx"
+        }
+      ]
+    },
+    {
+      "name": "controlled-sheet",
+      "type": "registry:ui",
+      "title": "Controlled Sheet",
+      "description": "Controlled Sheet — a foundational sheet primitive from Venumity UI.",
+      "categories": [
+        "overlay",
+        "sheet"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/overlay/sheet/controlled-sheet.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/controlled-sheet.tsx"
+        }
+      ]
+    },
+    {
+      "name": "verse-blockquote",
+      "type": "registry:ui",
+      "title": "Verse Blockquote",
+      "description": "Verse Blockquote — a foundational blockquote primitive from Venumity UI.",
+      "categories": [
+        "typography",
+        "blockquote"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/typography/blockquote/verse-blockquote.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/verse-blockquote.tsx"
+        }
+      ]
+    },
+    {
+      "name": "pull-quote",
+      "type": "registry:ui",
+      "title": "Pull Quote",
+      "description": "Pull Quote — a foundational blockquote primitive from Venumity UI.",
+      "categories": [
+        "typography",
+        "blockquote"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/typography/blockquote/pull-quote.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/pull-quote.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tone-quote",
+      "type": "registry:ui",
+      "title": "Tone Quote",
+      "description": "Tone Quote — a foundational blockquote primitive from Venumity UI.",
+      "categories": [
+        "typography",
+        "blockquote"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/typography/blockquote/tone-quote.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/tone-quote.tsx"
+        }
+      ]
+    },
+    {
+      "name": "card-blockquote",
+      "type": "registry:ui",
+      "title": "Card Blockquote",
+      "description": "Card Blockquote — a foundational blockquote primitive from Venumity UI.",
+      "categories": [
+        "typography",
+        "blockquote"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/typography/blockquote/card-blockquote.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/card-blockquote.tsx"
+        }
+      ]
+    },
+    {
+      "name": "shiny-quote",
+      "type": "registry:ui",
+      "title": "Shiny Quote",
+      "description": "Shiny Quote — a foundational blockquote primitive from Venumity UI.",
+      "categories": [
+        "typography",
+        "blockquote"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/typography/blockquote/shiny-quote.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/shiny-quote.tsx"
+        }
+      ]
+    },
+    {
+      "name": "testimonial-blockquote",
+      "type": "registry:ui",
+      "title": "Testimonial Blockquote",
+      "description": "Testimonial Blockquote — a foundational blockquote primitive from Venumity UI.",
+      "categories": [
+        "typography",
+        "blockquote"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/typography/blockquote/testimonial-blockquote.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/testimonial-blockquote.tsx"
+        }
+      ]
+    }
+  ]
+}

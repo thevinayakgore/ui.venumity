@@ -7,7 +7,7 @@ import { getMdxDescriptionsMap } from "@/registry/mdx-descriptions.server";
 
 export async function generateMetadata(): Promise<Metadata> {
   const baseUrl = website || "https://ui.venumity.com";
-  const title = "Free React & Next.js Primitives | Venumity UI";
+  const title = "Amazing Reusable React, Motion, Tailwind Primitives | Venumity UI";
   const description = `Browse ${PRIMITIVES.length} primitive categories — buttons, badges, inputs, and more. Copy-paste React + Tailwind primitives for Next.js.`;
 
   return {

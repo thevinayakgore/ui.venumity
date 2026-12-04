@@ -1,3 +1,4 @@
+
 // components/site/content/overview.tsx
 "use client";
 import Link from "next/link";
@@ -41,6 +42,7 @@ interface OverviewProps {
   subcategory?: string | null;
   previewComponentName?: string;
   source?: "primitives" | "components";
+  initialPreviewComponent?: React.ComponentType | null;
 }
 
 type TabValue = "Preview" | "Source";
@@ -161,6 +163,7 @@ export default function Overview({
   slugPath = "",
   githubUsername,
   previewComponentName,
+  initialPreviewComponent = null,
 }: OverviewProps) {
   const [refreshKey, setRefreshKey] = useState(0);
   const [activeTab, setActiveTab] = useState<TabValue>("Preview");
@@ -189,7 +192,6 @@ export default function Overview({
     return parts[0] || toKebabCase(componentName);
   }, [slugPath, componentName]);
 
-  // Apply the rewrite
   const displayCode = useMemo(() => {
     if (!code) return "";
     return rewriteVenumityImports(code, resolvedSubcategory || kebabItemName);
@@ -318,6 +320,7 @@ export default function Overview({
               category={resolvedCategory}
               subcategory={resolvedSubcategory}
               componentName={resolvedPreviewName}
+              initialComponent={initialPreviewComponent}
             />
           </TabsContent>
 

@@ -1,3 +1,4 @@
+// components/site/navigations/footer.tsx
 "use client";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,13 +7,6 @@ import Icons from "../common/icons";
 import { motion } from "motion/react";
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
-import {
-  devWebsite,
-  handle,
-  mainWebsite,
-  toolsWebsite,
-  username,
-} from "@/lib/brand";
 import { toKebabCase } from "@/utils/slug-kebab";
 import { RESOURCES } from "@/registry/resources";
 import { PRIMITIVES } from "@/registry/primitives";
@@ -23,12 +17,20 @@ import { ThreeDMarquee } from "@/components/ui/3d-marquee";
 import { GridLineVertical } from "@/components/utility/grid-lines";
 import { insetButtonVariants } from "@/components/ui/inset-button";
 import {
+  handle,
+  website,
+  username,
+  devWebsite,
+  mainWebsite,
+  toolsWebsite,
+} from "@/lib/brand";
+import {
   Globe,
   Scale,
   HatGlasses,
+  ArrowUpRight,
   ChevronsRight,
   HeartHandshake,
-  ArrowUpRight,
 } from "lucide-react";
 import {
   Tooltip,
@@ -36,7 +38,7 @@ import {
   TooltipTrigger,
 } from "@/components/ui/tooltip";
 
-const UI_BASE = "https://ui.venumity.com";
+const UI_BASE = (website || "https://ui.venumity.com").replace(/\/+$/, "");
 const THUMBNAILS_API = `${UI_BASE}/api/thumbnails`;
 const THUMBNAILS_CACHE_KEY = "venumity:thumbnails:v1";
 
@@ -182,7 +184,6 @@ export default function Footer() {
   useEffect(() => {
     let cancelled = false;
     async function syncThumbnails() {
-      // Yield once so state updates happen asynchronously after mount
       await Promise.resolve();
       if (cancelled) return;
       const cached = readCachedThumbnails();
@@ -346,8 +347,7 @@ export default function Footer() {
                     <Tooltip>
                       <TooltipTrigger asChild>
                         <Link
-                          target="_blank"
-                          href={`${UI_BASE}/components`}
+                          href="/components"
                           className={insetButtonVariants(
                             "relative group/btn text-sm md:text-base px-3 hover:shadow-lg shadow-primary/50 duration-500 overflow-hidden",
                             "lg",
@@ -502,33 +502,33 @@ export default function Footer() {
               </div>
               <div className="flex flex-col items-end justify-end gap-3 p-2 sm:p-3 bg-background/60 backdrop-blur-[2px] border border-foreground/20 font-medium list-none sm:ml-auto rounded-xl md:rounded-2xl lg:rounded-[1.35rem] w-fit">
                 <div className="flex flex-wrap items-center justify-center md:justify-between gap-2 md:gap-1.5 w-full">
-                  <FooterLink
+                  <Link
                     href="/legal/privacy"
                     className={insetButtonVariants(
-                      "text-white! shadow-md shadow-primary/30 rounded-lg",
+                      "flex items-center gap-1 sm:gap-1.5 text-xs md:text-sm text-white! shadow-md shadow-primary/30 rounded-lg",
                     )}
                   >
                     <HatGlasses className="size-3 sm:size-4" />
                     Privacy
-                  </FooterLink>
-                  <FooterLink
+                  </Link>
+                  <Link
                     href="/legal/terms"
                     className={insetButtonVariants(
-                      "text-white! shadow-md shadow-primary/30 rounded-lg",
+                      "flex items-center gap-1 sm:gap-1.5 text-xs md:text-sm text-white! shadow-md shadow-primary/30 rounded-lg",
                     )}
                   >
                     <HeartHandshake className="size-3 sm:size-4" />
                     Terms
-                  </FooterLink>
-                  <FooterLink
+                  </Link>
+                  <Link
                     href="/legal/license"
                     className={insetButtonVariants(
-                      "text-white! shadow-md shadow-primary/30 rounded-lg",
+                      "flex items-center gap-1 sm:gap-1.5 text-xs md:text-sm text-white! shadow-md shadow-primary/30 rounded-lg",
                     )}
                   >
                     <Scale className="size-3 sm:size-4" />
                     License
-                  </FooterLink>
+                  </Link>
                 </div>
                 <div className="flex flex-wrap items-center justify-between gap-2 px-1 text-xs font-medium text-muted-foreground w-full">
                   <Link href="/robots.txt" className="hover:text-primary">

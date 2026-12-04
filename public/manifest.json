@@ -1,28 +1,29 @@
 {
-  "name": "Venumity UI - Free React Components Library",
-  "short_name": "Venumity",                       
-  "description": "🎉 Open-Source UI library providing ready-to-use components, templates and developer resources built with Next.js, Tailwind CSS, ShadCN UI, and Framer Motion.", 
+  "name": "Venumity UI - React & Next.js Components Library",
+  "short_name": "Venumity UI",
+  "description": "Open-source UI component library and primitives built with Next.js, TypeScript, Tailwind CSS, shadcn/ui, and Framer Motion.",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#0a0a0a",                 
-  "theme_color": "#ff7200",             
-  "icons": [
-    {
-      "src": "/logo.png", 
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "/logo.png",    
-      "sizes": "512x512",
-      "type": "image/png"
-    }
-  ],
-  "splash_pages": null,
-  "orientation": "portrait",
-  "prefer_related_applications": false,
-  "categories": ["productivity", "design", "developer-tools"],
+  "orientation": "any",
+  "background_color": "#0a0a0a",
+  "theme_color": "#ff7200",
   "lang": "en-US",
   "dir": "ltr",
-  "iarc_rating_id": ""
+  "categories": ["productivity", "design", "developer-tools"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/logo.webp",
+      "sizes": "192x192",
+      "type": "image/webp",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
 }

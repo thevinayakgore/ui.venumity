@@ -43,6 +43,7 @@ interface ComponentPreviewProps {
   componentName: string;
   demoName?: string | null;
   source?: "primitives" | "components";
+  initialComponent?: React.ComponentType | null;
 }
 
 type PreviewStatus = "loading" | "ready" | "missing";
@@ -94,9 +95,14 @@ export default function ComponentPreview({
   componentName,
   demoName,
   source,
+  initialComponent = null,
 }: ComponentPreviewProps) {
-  const [status, setStatus] = useState<PreviewStatus>("loading");
-  const [Component, setComponent] = useState<React.ComponentType | null>(null);
+  const [status, setStatus] = useState<PreviewStatus>(
+    initialComponent ? "ready" : "loading",
+  );
+  const [Component, setComponent] = useState<React.ComponentType | null>(
+    initialComponent,
+  );
   const [refreshKey, setRefreshKey] = useState(0);
 
   const kebabCategory = toKebabCase(category);
@@ -112,6 +118,13 @@ export default function ComponentPreview({
 
   const loadComponent = useCallback(
     async (isCancelled: () => boolean) => {
+      if (refreshKey === 0 && initialComponent) {
+        PREVIEW_MODULE_CACHE.set(cacheKey, initialComponent);
+        setComponent(() => initialComponent);
+        setStatus("ready");
+        return;
+      }
+
       if (PREVIEW_MODULE_CACHE.has(cacheKey)) {
         const cached = PREVIEW_MODULE_CACHE.get(cacheKey);
         if (isCancelled()) return;
@@ -193,6 +206,8 @@ export default function ComponentPreview({
       setStatus("ready");
     },
     [
+      refreshKey,
+      initialComponent,
       cacheKey,
       kebabCategory,
       kebabSubcategory,

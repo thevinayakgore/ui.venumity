@@ -1,5 +1,7 @@
 // app/layout.tsx
 import "./globals.css";
+import fs from "fs";
+import path from "path";
 import { cn } from "@/lib/utils";
 import Script from "next/script";
 import MainLayout from "./mainlayout";
@@ -26,8 +28,24 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const THUMBNAILS_DIR = path.join(process.cwd(), "public", "thumbnails");
+
+function getAvailableWebpThumbnails(): Set<string> {
+  try {
+    if (!fs.existsSync(THUMBNAILS_DIR)) return new Set();
+    return new Set(
+      fs
+        .readdirSync(THUMBNAILS_DIR, { withFileTypes: true })
+        .filter((entry) => entry.isFile() && entry.name.endsWith(".webp"))
+        .map((entry) => entry.name.replace(/\.webp$/, "")),
+    );
+  } catch {
+    return new Set();
+  }
+}
+
 export async function generateMetadata(): Promise<Metadata> {
-  const baseUrl = website || "https://ui.venumity.com";
+  const baseUrl = (website || "https://ui.venumity.com").replace(/\/+$/, "");
   const categories = COMPONENTS.map((cat) => cat.name).join(", ");
   const subcategoryNames = COMPONENTS.flatMap((cat) =>
     cat.subcategories.map((sub) => sub.name),
@@ -38,20 +56,39 @@ export async function generateMetadata(): Promise<Metadata> {
 
   const description = `Venumity UI: free, open-source React & Next.js components. ${COMPONENTS.length} categories, ${subcategoryNames.length} subcategories, ${componentItems.length} components. Includes ${categories}. Built with Tailwind CSS, shadcn/ui, and Framer Motion. Copy-paste ready, MIT licensed.`;
 
-  // Generate thumbnail URLs for the first 10 component items as OG images
-  const ogImages = componentItems.slice(0, 20).map((itemName) => {
-    const slug = toKebabCase(itemName); // ← proper kebab-case
-    return {
-      url: `${baseUrl}/thumbnails/${slug}.png`,
+  const availableThumbs = getAvailableWebpThumbnails();
+  const matchedThumbs = componentItems
+    .map((itemName) => ({
+      itemName,
+      slug: toKebabCase(itemName),
+    }))
+    .filter(({ slug }) => availableThumbs.has(slug))
+    .slice(0, 10)
+    .map(({ itemName, slug }) => ({
+      url: `${baseUrl}/thumbnails/${slug}.webp`,
       width: 1200,
       height: 630,
       alt: `${itemName} component preview`,
-    };
-  });
+    }));
+
+  const ogImages =
+    matchedThumbs.length > 0
+      ? matchedThumbs
+      : [
+          {
+            url: `${baseUrl}/bg.webp`,
+            width: 1200,
+            height: 630,
+            alt: "Venumity UI — React & Next.js Component Library",
+          },
+        ];
 
   return {
     metadataBase: new URL(baseUrl),
-    title: "Venumity UI",
+    title: {
+      default: "Venumity UI",
+      template: "%s | Venumity UI",
+    },
     description,
     keywords: [
       "Venumity UI",
@@ -123,6 +160,61 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
+  const baseUrl = (website || "https://ui.venumity.com").replace(/\/+$/, "");
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        name: "Venumity UI",
+        url: baseUrl,
+        description:
+          "Free React and Next.js components, resources, and documentation.",
+        potentialAction: {
+          "@type": "SearchAction",
+          target: `${baseUrl}/search?q={search_term_string}`,
+          "query-input": "required name=search_term_string",
+        },
+      },
+      {
+        "@type": "Organization",
+        name: "Venumity",
+        url: "https://www.venumity.com",
+        logo: `${baseUrl}/logo.webp`,
+        description:
+          "Venumity is a design system and component library ecosystem for React and Next.js.",
+        sameAs: [
+          "https://github.com/thevinayakgore",
+          "https://twitter.com/thevinayakgore",
+          "https://linkedin.com/in/thevinayakgore",
+          "https://youtube.com/@TheVinayakGore",
+        ],
+        contactPoint: {
+          "@type": "ContactPoint",
+          contactType: "Support",
+          url: "https://github.com/thevinayakgore/ui.venumity/issues",
+        },
+      },
+      {
+        "@type": "SoftwareApplication",
+        name: "Venumity UI",
+        applicationCategory: "DeveloperApplication",
+        operatingSystem: "Web",
+        description:
+          "Free, open-source React and Next.js component library built with Tailwind CSS and shadcn/ui.",
+        offers: {
+          "@type": "Offer",
+          price: "0",
+          priceCurrency: "USD",
+        },
+        license: "https://opensource.org/licenses/MIT",
+        downloadUrl: baseUrl,
+        softwareVersion: "1.0.0",
+      },
+    ],
+  };
+
   return (
     <html
       lang="en"
@@ -137,59 +229,7 @@ export default function RootLayout({
           id="json-ld"
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@graph": [
-                {
-                  "@type": "WebSite",
-                  name: "Venumity UI",
-                  url: "https://ui.venumity.com",
-                  description:
-                    "Free React and Next.js components, resources, and documentation.",
-                  potentialAction: {
-                    "@type": "SearchAction",
-                    target:
-                      "https://ui.venumity.com/search?q={search_term_string}",
-                    "query-input": "required name=search_term_string",
-                  },
-                },
-                {
-                  "@type": "Organization",
-                  name: "Venumity",
-                  url: "https://www.venumity.com",
-                  logo: "https://ui.venumity.com/logo.png",
-                  description:
-                    "Venumity is a design system and component library ecosystem for React and Next.js.",
-                  sameAs: [
-                    "https://github.com/thevinayakgore",
-                    "https://twitter.com/thevinayakgore",
-                    "https://linkedin.com/in/thevinayakgore",
-                    "https://youtube.com/@TheVinayakGore",
-                  ],
-                  contactPoint: {
-                    "@type": "ContactPoint",
-                    contactType: "Support",
-                    url: "https://github.com/thevinayakgore/ui.venumity/issues",
-                  },
-                },
-                {
-                  "@type": "SoftwareApplication",
-                  name: "Venumity UI",
-                  applicationCategory: "DeveloperApplication",
-                  operatingSystem: "Web",
-                  description:
-                    "Free, open-source React and Next.js component library built with Tailwind CSS and shadcn/ui.",
-                  offers: {
-                    "@type": "Offer",
-                    price: "0",
-                    priceCurrency: "USD",
-                  },
-                  license: "https://opensource.org/licenses/MIT",
-                  downloadUrl: "https://ui.venumity.com",
-                  softwareVersion: "1.0.0",
-                },
-              ],
-            }),
+            __html: JSON.stringify(jsonLd),
           }}
         />
       </head>

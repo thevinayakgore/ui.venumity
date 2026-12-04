@@ -304,7 +304,7 @@ function findSourceWithFallback(
 export async function GET(request: NextRequest) {
   try {
     const sp = request.nextUrl.searchParams;
-    const action = sp.get("action");
+    const action: string = sp.get("action") || "";
 
     if (!action) {
       return NextResponse.json(
@@ -324,6 +324,7 @@ export async function GET(request: NextRequest) {
             "item-files",
             "check",
             "registry-summary",
+            "shadcn-item",
           ],
         },
         { headers: CORS_HEADERS },
@@ -381,6 +382,110 @@ export async function GET(request: NextRequest) {
       );
     }
 
+    if (action === "shadcn-item") {
+      const slug = toKebabCase(sp.get("slug") || "");
+      if (!slug) return jsonError("slug required", 400);
+
+      for (const cat of COMPONENTS) {
+        for (const sub of cat.subcategories) {
+          const found = sub.items.find((i) => i.slug === slug);
+          if (found) {
+            const subPath = findSubcategoryDir(cat.slug, sub.slug);
+            if (!subPath) {
+              return jsonError("Subcategory directory not found", 404);
+            }
+            const flat = path.join(
+              /*turbopackIgnore: true*/ subPath,
+              `${slug}.tsx`,
+            );
+            const folder = path.join(/*turbopackIgnore: true*/ subPath, slug);
+
+            const files =
+              fs.existsSync(/*turbopackIgnore: true*/ folder) &&
+              fs.statSync(/*turbopackIgnore: true*/ folder).isDirectory()
+                ? readAllFiles(folder, folder).map((f) => ({
+                    path: `components/venumity/${cat.slug}/${sub.slug}/${slug}/${f.path}`,
+                    type: "registry:ui",
+                    target: `components/ui/${slug}/${f.path}`,
+                    content: f.content,
+                  }))
+                : fs.existsSync(/*turbopackIgnore: true*/ flat)
+                  ? [
+                      {
+                        path: `components/venumity/${cat.slug}/${sub.slug}/${slug}.tsx`,
+                        type: "registry:ui",
+                        target: `components/ui/${slug}.tsx`,
+                        content: fs.readFileSync(
+                          /*turbopackIgnore: true*/ flat,
+                          "utf-8",
+                        ),
+                      },
+                    ]
+                  : [];
+
+            return NextResponse.json(
+              {
+                $schema: "https://ui.shadcn.com/schema/registry-item.json",
+                name: found.slug,
+                type: "registry:ui",
+                title: found.itemName,
+                description: sub.description || `${found.itemName} component`,
+                dependencies: ["lucide-react", "framer-motion"],
+                registryDependencies: [],
+                files,
+              },
+              { headers: { ...CORS_HEADERS, "Cache-Control": "no-store" } },
+            );
+          }
+        }
+      }
+
+      for (const cat of PRIMITIVES) {
+        for (const sub of cat.subcategories) {
+          const found = sub.items.find((i) => i.slug === slug);
+          if (found) {
+            const subPath = findSubcategoryDir(cat.slug, sub.slug);
+            if (!subPath) {
+              return jsonError("Subcategory directory not found", 404);
+            }
+            const flat = path.join(
+              /*turbopackIgnore: true*/ subPath,
+              `${slug}.tsx`,
+            );
+            const files = fs.existsSync(/*turbopackIgnore: true*/ flat)
+              ? [
+                  {
+                    path: `components/venumity/${cat.slug}/${sub.slug}/${slug}.tsx`,
+                    type: "registry:ui",
+                    target: `components/ui/${slug}.tsx`,
+                    content: fs.readFileSync(
+                      /*turbopackIgnore: true*/ flat,
+                      "utf-8",
+                    ),
+                  },
+                ]
+              : [];
+
+            return NextResponse.json(
+              {
+                $schema: "https://ui.shadcn.com/schema/registry-item.json",
+                name: found.slug,
+                type: "registry:ui",
+                title: found.itemName,
+                description: sub.description || `${found.itemName} primitive`,
+                dependencies: ["lucide-react"],
+                registryDependencies: [],
+                files,
+              },
+              { headers: { ...CORS_HEADERS, "Cache-Control": "no-store" } },
+            );
+          }
+        }
+      }
+
+      return jsonError(`Item "${slug}" not found`, 404);
+    }
+
     if (action === "cli-list") {
       const category = sp.get("category") || "";
       const subcategory = sp.get("subcategory") || "";
@@ -402,19 +507,31 @@ export async function GET(request: NextRequest) {
         withFileTypes: true,
       })) {
         if (item.isFile() && item.name.endsWith(".tsx")) {
-          const flatFile = path.join(/*turbopackIgnore: true*/ subPath, item.name);
+          const flatFile = path.join(
+            /*turbopackIgnore: true*/ subPath,
+            item.name,
+          );
           out.push({
             name: item.name.replace(/\.tsx$/, ""),
             code: fs.readFileSync(/*turbopackIgnore: true*/ flatFile, "utf-8"),
             isFolder: false,
           });
         } else if (item.isDirectory()) {
-          const itemFolder = path.join(/*turbopackIgnore: true*/ subPath, item.name);
-          const indexPath = path.join(/*turbopackIgnore: true*/ itemFolder, "index.tsx");
+          const itemFolder = path.join(
+            /*turbopackIgnore: true*/ subPath,
+            item.name,
+          );
+          const indexPath = path.join(
+            /*turbopackIgnore: true*/ itemFolder,
+            "index.tsx",
+          );
           if (fs.existsSync(/*turbopackIgnore: true*/ indexPath)) {
             out.push({
               name: item.name,
-              code: fs.readFileSync(/*turbopackIgnore: true*/ indexPath, "utf-8"),
+              code: fs.readFileSync(
+                /*turbopackIgnore: true*/ indexPath,
+                "utf-8",
+              ),
               isFolder: true,
               files: readAllFiles(itemFolder, itemFolder),
             });
@@ -431,7 +548,10 @@ export async function GET(request: NextRequest) {
               );
               out.push({
                 name: tsxFile.name.replace(/\.tsx$/, ""),
-                code: fs.readFileSync(/*turbopackIgnore: true*/ nestedFile, "utf-8"),
+                code: fs.readFileSync(
+                  /*turbopackIgnore: true*/ nestedFile,
+                  "utf-8",
+                ),
                 isFolder: false,
               });
             }
@@ -457,7 +577,10 @@ export async function GET(request: NextRequest) {
       if (!subPath) return jsonError("Subcategory not found", 404);
 
       const itemKebab = toKebabCase(item);
-      const flat = path.join(/*turbopackIgnore: true*/ subPath, `${itemKebab}.tsx`);
+      const flat = path.join(
+        /*turbopackIgnore: true*/ subPath,
+        `${itemKebab}.tsx`,
+      );
       const folder = path.join(/*turbopackIgnore: true*/ subPath, itemKebab);
 
       if (
@@ -638,19 +761,31 @@ export async function GET(request: NextRequest) {
         withFileTypes: true,
       })) {
         if (item.isFile() && item.name.endsWith(".tsx")) {
-          const flatFile = path.join(/*turbopackIgnore: true*/ subPath, item.name);
+          const flatFile = path.join(
+            /*turbopackIgnore: true*/ subPath,
+            item.name,
+          );
           out.push({
             name: item.name.replace(/\.tsx$/, ""),
             code: fs.readFileSync(/*turbopackIgnore: true*/ flatFile, "utf-8"),
             isFolder: false,
           });
         } else if (item.isDirectory()) {
-          const itemFolder = path.join(/*turbopackIgnore: true*/ subPath, item.name);
-          const indexPath = path.join(/*turbopackIgnore: true*/ itemFolder, "index.tsx");
+          const itemFolder = path.join(
+            /*turbopackIgnore: true*/ subPath,
+            item.name,
+          );
+          const indexPath = path.join(
+            /*turbopackIgnore: true*/ itemFolder,
+            "index.tsx",
+          );
           if (fs.existsSync(/*turbopackIgnore: true*/ indexPath)) {
             out.push({
               name: item.name,
-              code: fs.readFileSync(/*turbopackIgnore: true*/ indexPath, "utf-8"),
+              code: fs.readFileSync(
+                /*turbopackIgnore: true*/ indexPath,
+                "utf-8",
+              ),
               isFolder: true,
               files: readAllFiles(itemFolder, itemFolder),
             });
@@ -677,10 +812,7 @@ export async function GET(request: NextRequest) {
       }
 
       const etag = `"${mtimeOf(full)}-${path.basename(full)}"`;
-      const content = fs.readFileSync(
-        /*turbopackIgnore: true*/ full,
-        "utf-8",
-      );
+      const content = fs.readFileSync(/*turbopackIgnore: true*/ full, "utf-8");
 
       return jsonWithETag(
         request,
@@ -710,10 +842,7 @@ export async function GET(request: NextRequest) {
               withFileTypes: true,
             })
             .map((c) =>
-              buildTree(
-                path.join(/*turbopackIgnore: true*/ dir, c.name),
-                rel,
-              ),
+              buildTree(path.join(/*turbopackIgnore: true*/ dir, c.name), rel),
             );
         }
         return node;

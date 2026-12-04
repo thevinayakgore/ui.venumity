@@ -1,9 +1,38 @@
 // app/changelog/page.tsx
-export const dynamic = "force-dynamic";
 import fs from "fs";
 import path from "path";
+import { Metadata } from "next";
+import { website } from "@/lib/brand";
 import ChangelogClient from "./page.client";
 import { CHANGELOGS } from "@/registry/site/changelog";
+
+const baseUrl = (website || "https://ui.venumity.com").replace(/\/+$/, "");
+
+export const metadata: Metadata = {
+  title: "Changelog – Updates & Releases | Venumity UI",
+  description:
+    "Discover the latest updates, new React & Next.js components, CLI releases, and improvements to Venumity UI.",
+  metadataBase: new URL(baseUrl),
+  alternates: { canonical: `${baseUrl}/changelog` },
+  openGraph: {
+    title: "Changelog – Updates & Releases | Venumity UI",
+    description:
+      "Discover the latest updates, new React & Next.js components, CLI releases, and improvements to Venumity UI.",
+    url: `${baseUrl}/changelog`,
+    siteName: "Venumity UI",
+    images: [{ url: `${baseUrl}/bg.webp`, width: 1200, height: 630, alt: "Venumity UI Changelog" }],
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Changelog – Updates & Releases | Venumity UI",
+    description:
+      "Discover the latest updates, new React & Next.js components, CLI releases, and improvements to Venumity UI.",
+    images: [`${baseUrl}/bg.webp`],
+    creator: "@thevinayakgore",
+  },
+  robots: { index: true, follow: true },
+};
 
 export interface ChangelogLink {
   name: string;
@@ -52,7 +81,7 @@ async function getEntriesWithContent(): Promise<EntryWithContent[]> {
       "changelog",
       `${year}.md`,
     );
-    
+
     let fileContent = "";
     try {
       fileContent = fs.readFileSync(filePath, "utf-8");

@@ -1,7 +1,6 @@
 // app/api/search/route.ts
 import Fuse from "fuse.js";
 import { FAQ_DATA } from "@/registry/site/faq";
-import { VIDEOS } from "@/registry/site/videos";
 import { toKebabCase } from "@/utils/slug-kebab";
 import { DOCS_DATA } from "@/registry/site/docs";
 import { RESOURCES } from "@/registry/resources";
@@ -16,8 +15,7 @@ export type SearchType =
   | "resource"
   | "changelog"
   | "docs"
-  | "faq"
-  | "video";
+  | "faq";
 
 export interface SearchResult {
   type: SearchType;
@@ -56,6 +54,7 @@ function buildSearchIndex(): IndexItem[] {
       const subSlug = subcategory.slug;
       const subName = subcategory.name;
       const subTags = subcategory.tags ?? [];
+      const canonicalUrl = `/components/${catSlug}/${subSlug}`;
 
       subcategory.items.forEach((item) => {
         const itemSlug = item.slug;
@@ -72,7 +71,7 @@ function buildSearchIndex(): IndexItem[] {
             .toLowerCase(),
           title: displayName,
           description,
-          url: `/components/${catSlug}/${subSlug}#${itemSlug}`,
+          url: canonicalUrl,
           category: catName,
           tags: subTags.slice(0, 3),
           type: "component",
@@ -88,7 +87,7 @@ function buildSearchIndex(): IndexItem[] {
         description:
           subcategory.description ||
           `${subcategory.items.length} component${subcategory.items.length === 1 ? "" : "s"} in ${catName}`,
-        url: `/components/${catSlug}/${subSlug}`,
+        url: canonicalUrl,
         category: catName,
         tags: subTags.slice(0, 3),
         type: "component",
@@ -104,6 +103,7 @@ function buildSearchIndex(): IndexItem[] {
       const subSlug = subcategory.slug;
       const subName = subcategory.name;
       const subTags = subcategory.tags ?? [];
+      const canonicalUrl = `/primitives/${catSlug}/${subSlug}`;
 
       subcategory.items.forEach((item) => {
         const itemSlug = item.slug;
@@ -120,7 +120,7 @@ function buildSearchIndex(): IndexItem[] {
             .toLowerCase(),
           title: displayName,
           description,
-          url: `/primitives/${catSlug}/${subSlug}#${itemSlug}`,
+          url: canonicalUrl,
           category: catName,
           tags: subTags.slice(0, 3),
           type: "primitive",
@@ -136,7 +136,7 @@ function buildSearchIndex(): IndexItem[] {
         description:
           subcategory.description ||
           `${subcategory.items.length} primitive${subcategory.items.length === 1 ? "" : "s"} in ${catName}`,
-        url: `/primitives/${catSlug}/${subSlug}`,
+        url: canonicalUrl,
         category: catName,
         tags: subTags.slice(0, 3),
         type: "primitive",
@@ -146,7 +146,8 @@ function buildSearchIndex(): IndexItem[] {
 
   RESOURCES.forEach((cat) => {
     cat.pages.forEach((page) => {
-      const pageSlug = toKebabCase(page.title);
+      const pageSlug =
+        (page as { slug?: string }).slug || toKebabCase(page.title);
 
       items.push({
         id: `resource-${cat.slug}-${pageSlug}`,
@@ -176,7 +177,7 @@ function buildSearchIndex(): IndexItem[] {
         text: [entry.title, entry.date].join(" ").toLowerCase(),
         title: entry.title,
         description: `Changelog entry · ${entry.date}`,
-        url: `/changelog#${anchor}`,
+        url: "/changelog",
         category: "Changelog",
         tags: ["changelog", "update"],
         type: "changelog",
@@ -186,7 +187,8 @@ function buildSearchIndex(): IndexItem[] {
 
   DOCS_DATA.forEach((section) => {
     section.pages.forEach((page) => {
-      const slug = toKebabCase(page.page);
+      const slug =
+        (page as { slug?: string }).slug || toKebabCase(page.page);
       items.push({
         id: `docs-${slug}`,
         text: [page.page, ...(page.tags ?? []), section.title]
@@ -213,22 +215,6 @@ function buildSearchIndex(): IndexItem[] {
       category: "FAQ",
       tags: ["faq", "help"],
       type: "faq",
-    });
-  });
-
-  VIDEOS.forEach((video) => {
-    items.push({
-      id: `video-${video.id}`,
-      text: [video.title, video.description].join(" ").toLowerCase(),
-      title: video.title,
-      description:
-        video.description.length > 100
-          ? `${video.description.slice(0, 100)}…`
-          : video.description,
-      url: `/videos#${video.id}`,
-      category: "Video",
-      tags: ["video", "tutorial"],
-      type: "video",
     });
   });
 

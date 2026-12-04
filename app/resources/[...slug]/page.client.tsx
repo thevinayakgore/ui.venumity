@@ -38,7 +38,6 @@ export default function PageClient({
   markdownContent,
   nextCategorySlug,
 }: PageClientProps) {
-  // Build paths for the new catch-all routing
   const prevUrl = prevPage
     ? `/resources/${category}/${toKebabCase(prevPage.title)}`
     : "";
@@ -46,9 +45,8 @@ export default function PageClient({
     ? `/resources/${nextCategorySlug}/${nextPageSlug}`
     : "";
 
-  // ✅ Generate the cover image dynamically from the title
   const slug = toKebabCase(page.title);
-  const coverImage = `/covers/${slug}.webp`;
+  const coverImage = page.coverImage || `/covers/${slug}.webp`;
 
   return (
     <section className="relative z-10 bg-background flex flex-col items-start justify-start m-auto overflow-auto w-full h-full">
