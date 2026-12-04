@@ -18,7 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
     }
   }
 
-  const title = "Amazing React & Next.js Components | Venumity UI";
+  const title = "Amazing Ready React, Motion, Tailwind Components | Venumity UI";
   const description = `Browse ${allComponentNames.length} free, open-source UI components and subcategories. Build faster with copy-paste React, Next.js, and Tailwind CSS components.`;
 
   const images = allComponentNames.slice(0, 20).map((itemName) => ({

@@ -1,3 +1,4 @@
+// app/no-component/page.tsx
 "use client";
 import { motion, spring } from "motion/react";
 

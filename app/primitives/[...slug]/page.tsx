@@ -4,22 +4,19 @@ import path from "path";
 import { Metadata } from "next";
 import { website } from "@/lib/brand";
 import PageClient from "./page.client";
-import NoComponent from "@/app/no-component/page";
-import { toKebabCase } from "@/utils/slug-kebab";
 import type { PropDefinition } from "@/types";
+import { toKebabCase } from "@/utils/slug-kebab";
 import type { PrimitiveItem } from "@/types/primitives";
+import NoComponent from "@/components/site/content/no-component";
 import {
   getPrimitiveCategory,
   getPrimitiveSubcategory,
   getAllPrimitivePathSlugs,
 } from "@/registry/registry-utils";
 
-/* -------------------------------------------------------------------------- */
-/*                        Filesystem & MDX Helpers                            */
-/* -------------------------------------------------------------------------- */
-
 const VENUMITY_BASE = path.join(process.cwd(), "components", "venumity");
 const CONTENT_BASE = path.join(process.cwd(), "content", "primitives");
+const THUMBNAILS_DIR = path.join(process.cwd(), "public", "thumbnails");
 
 const NON_SOURCE_NAMES = new Set(["demo", "default", "index"]);
 
@@ -28,6 +25,41 @@ export interface PrimitiveMdxMeta {
   description?: string;
   tags?: string[];
   keywords?: string[];
+}
+
+function normalizeSiteUrl(): string {
+  return (website || "https://ui.venumity.com").replace(/\/+$/, "");
+}
+
+function buildCanonicalPath(baseUrl: string, parts: string[]): string {
+  const cleanParts = parts
+    .map((p) => p.replace(/^\/+|\/+$/g, ""))
+    .filter(Boolean);
+  return `${baseUrl}/${cleanParts.join("/")}`;
+}
+
+function resolveSocialImageUrl(
+  baseUrl: string,
+  candidates: Array<string | null | undefined>,
+): string {
+  const existingNames = fs.existsSync(THUMBNAILS_DIR)
+    ? new Set(
+        fs
+          .readdirSync(THUMBNAILS_DIR)
+          .filter((name) => name.endsWith(".webp"))
+          .map((name) => name.replace(/\.webp$/, "")),
+      )
+    : new Set<string>();
+
+  for (const raw of candidates) {
+    if (!raw) continue;
+    const clean = toKebabCase(raw.replace(/^\/thumbnails\/|\.webp$/g, ""));
+    if (existingNames.has(clean)) {
+      return `${baseUrl}/thumbnails/${clean}.webp`;
+    }
+  }
+
+  return `${baseUrl}/bg.webp`;
 }
 
 function isRealSourceFile(fileName: string): boolean {
@@ -99,7 +131,11 @@ function readDemoSource(
   if (demoCode) return demoCode;
 
   if (primaryItem) {
-    const primaryFile = resolveItemSourceFile(catSlug, subSlug, primaryItem.slug);
+    const primaryFile = resolveItemSourceFile(
+      catSlug,
+      subSlug,
+      primaryItem.slug,
+    );
     if (primaryFile) return safeReadFile(primaryFile);
   }
 
@@ -371,8 +407,19 @@ export async function generateMetadata({
   const mdx = readPrimitiveMdx(category.slug, subcategory.slug);
   const meta = mdx?.meta;
 
-  const baseUrl = website || "https://ui.venumity.com";
-  const title = meta?.title || subcategory.name;
+  const baseUrl = normalizeSiteUrl();
+  const baseTitle = meta?.title || subcategory.name;
+  const title = `${baseTitle} — ${category.name} Primitives | Venumity UI`;
+  const canonicalUrl = buildCanonicalPath(baseUrl, [
+    "primitives",
+    catSlug || "",
+    subSlug || "",
+  ]);
+  const ogImage = resolveSocialImageUrl(baseUrl, [
+    subcategory.thumbnail,
+    subcategory.slug,
+    category.slug,
+  ]);
 
   const exampleList = subcategory.items
     .map((i) => i.itemName)
@@ -381,13 +428,13 @@ export async function generateMetadata({
   const description =
     meta?.description ||
     subcategory.description ||
-    `${subcategory.items.length} ${title.toLowerCase()} primitives — ${exampleList}. Copy-paste ready for React, Next.js, and Tailwind CSS.`;
+    `${subcategory.items.length} ${baseTitle.toLowerCase()} primitives — ${exampleList}. Copy-paste ready for React, Next.js, and Tailwind CSS.`;
 
   return {
     title,
     description,
     keywords: [
-      title,
+      baseTitle,
       category.name,
       ...(meta?.tags || subcategory.tags || []),
       ...(meta?.keywords || []),
@@ -398,13 +445,13 @@ export async function generateMetadata({
       "tailwind css",
     ],
     metadataBase: new URL(baseUrl),
-    alternates: { canonical: `${baseUrl}/primitives/${catSlug}/${subSlug}` },
+    alternates: { canonical: canonicalUrl },
     openGraph: {
       title,
       description,
-      url: `${baseUrl}/primitives/${catSlug}/${subSlug}`,
+      url: canonicalUrl,
       siteName: "Venumity UI",
-      images: [{ url: "/logo.png", width: 1000, height: 1000, alt: title }],
+      images: [{ url: ogImage, alt: title }],
       locale: "en_US",
       type: "website",
     },
@@ -412,7 +459,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: ["/logo.png"],
+      images: [ogImage],
       creator: "@thevinayakgore",
     },
     robots: { index: true, follow: true },

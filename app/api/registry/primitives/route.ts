@@ -1,6 +1,5 @@
 // app/api/registry/primitives/route.ts
 import { NextResponse } from "next/server";
-import { toKebabCase } from "@/utils/slug-kebab";
 import { PRIMITIVES } from "@/registry/primitives";
 import { getMdxDescriptionsMap } from "@/registry/mdx-descriptions.server";
 
@@ -31,16 +30,16 @@ export async function GET() {
 
         const thumbCandidates = [
           subcategory.thumbnail,
-          subcategory.items[0]?.itemName
-            ? toKebabCase(subcategory.items[0].itemName)
-            : null,
-          toKebabCase(subcategory.name),
+          subcategory.items[0]?.slug || null,
+          subcategory.slug,
         ].filter(Boolean) as string[];
 
         const thumbnailName = thumbCandidates[0] || null;
 
         return subcategory.items.map((item) => ({
-          name: item.itemName,
+          $schema: "https://ui.shadcn.com/schema/registry-item.json",
+          name: item.slug,
+          displayName: item.itemName,
           slug: item.slug,
           category: category.name,
           categorySlug: category.slug || "",
@@ -60,13 +59,30 @@ export async function GET() {
             (c) => `/api/thumbnails?name=${c}`,
           ),
           path: `${category.slug}/${subcategory.slug}/${item.slug}`,
-          type: "primitive" as const,
+          type: "registry:ui" as const,
+          registryKind: "primitive" as const,
+          dependencies: ["lucide-react"],
+          registryDependencies: [],
+          files: [
+            {
+              path: `components/venumity/${category.slug}/${subcategory.slug}/${item.slug}.tsx`,
+              type: "registry:ui" as const,
+              target: `components/ui/${item.slug}.tsx`,
+            },
+          ],
         }));
       }),
     );
 
     return NextResponse.json(
-      { primitives, total: primitives.length },
+      {
+        $schema: "https://ui.shadcn.com/schema/registry.json",
+        name: "venumity-ui-primitives",
+        homepage: "https://ui.venumity.com",
+        items: primitives,
+        primitives,
+        total: primitives.length,
+      },
       {
         headers: {
           ...CORS_HEADERS,

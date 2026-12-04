@@ -199,16 +199,12 @@ function useItemFiles(
     if (!initialFiles || initialFiles.length === 0 || !itemSlug) return;
     const timer = setTimeout(() => {
       const first = initialFiles[0];
-      setData((prev) =>
-        prev
-          ? prev
-          : {
-              kind: initialFiles.length > 1 ? "multi" : "single",
-              entry: first?.path || `${itemSlug}.tsx`,
-              entryCode: first?.content || "",
-              files: initialFiles,
-            },
-      );
+      setData({
+        kind: initialFiles.length > 1 ? "multi" : "single",
+        entry: first?.path || `${itemSlug}.tsx`,
+        entryCode: first?.content || "",
+        files: initialFiles,
+      });
     }, 0);
     return () => {
       clearTimeout(timer);

@@ -1,6 +1,5 @@
 // app/api/registry/route.ts
 import { NextResponse } from "next/server";
-import { toKebabCase } from "@/utils/slug-kebab";
 import { COMPONENTS } from "@/registry/components";
 import { PRIMITIVES } from "@/registry/primitives";
 import { getMdxDescriptionsMap } from "@/registry/mdx-descriptions.server";
@@ -33,17 +32,19 @@ export async function GET() {
 
         const thumbCandidates = [
           subcategory.thumbnail,
-          subcategory.items[0]?.itemName
-            ? toKebabCase(subcategory.items[0].itemName)
-            : null,
-          toKebabCase(subcategory.name),
+          subcategory.items[0]?.slug || null,
+          subcategory.slug,
         ].filter(Boolean) as string[];
 
         const thumbnailName = thumbCandidates[0] || null;
 
         return subcategory.items.map((item) => ({
-          name: item.itemName,
+          $schema: "https://ui.shadcn.com/schema/registry-item.json",
+          name: item.slug,
+          displayName: item.itemName,
           slug: item.slug,
+          type: "registry:ui" as const,
+          registryKind: "component" as const,
           category: category.name,
           categorySlug: category.slug,
           categoryIcon: category.icon || "",
@@ -60,8 +61,15 @@ export async function GET() {
             (c) => `/api/thumbnails?name=${c}`,
           ),
           path: `${category.slug}/${subcategory.slug}/${item.slug}`,
-          dependencies: [],
-          type: "component" as const,
+          dependencies: ["lucide-react", "framer-motion"],
+          registryDependencies: [],
+          files: [
+            {
+              path: `components/venumity/${category.slug}/${subcategory.slug}/${item.slug}.tsx`,
+              type: "registry:ui" as const,
+              target: `components/ui/${item.slug}.tsx`,
+            },
+          ],
         }));
       }),
     );
@@ -81,17 +89,19 @@ export async function GET() {
 
         const thumbCandidates = [
           subcategory.thumbnail,
-          subcategory.items[0]?.itemName
-            ? toKebabCase(subcategory.items[0].itemName)
-            : null,
-          toKebabCase(subcategory.name),
+          subcategory.items[0]?.slug || null,
+          subcategory.slug,
         ].filter(Boolean) as string[];
 
         const thumbnailName = thumbCandidates[0] || null;
 
         return subcategory.items.map((item) => ({
-          name: item.itemName,
+          $schema: "https://ui.shadcn.com/schema/registry-item.json",
+          name: item.slug,
+          displayName: item.itemName,
           slug: item.slug,
+          type: "registry:ui" as const,
+          registryKind: "primitive" as const,
           category: category.name,
           categorySlug: category.slug,
           categoryIcon: category.icon || "",
@@ -110,8 +120,15 @@ export async function GET() {
             (c) => `/api/thumbnails?name=${c}`,
           ),
           path: `${category.slug}/${subcategory.slug}/${item.slug}`,
-          dependencies: [],
-          type: "primitive" as const,
+          dependencies: ["lucide-react"],
+          registryDependencies: [],
+          files: [
+            {
+              path: `components/venumity/${category.slug}/${subcategory.slug}/${item.slug}.tsx`,
+              type: "registry:ui" as const,
+              target: `components/ui/${item.slug}.tsx`,
+            },
+          ],
         }));
       }),
     );

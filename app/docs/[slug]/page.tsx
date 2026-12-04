@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { toKebabCase } from "@/utils/slug-kebab";
 import { COMPONENTS } from "@/registry/components";
 import { readFileSync, existsSync, statSync } from "fs";
+import Contributors from "@/registry/docs/contributors";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { MarkdownRenderer } from "@/components/site/common/markdown";
 import { brandName, website, authorName, gitRepo, handle } from "@/lib/brand";
@@ -14,9 +15,7 @@ import {
   getPageBySlug,
   getPageNavigation,
 } from "@/registry/site/docs";
-import Contributors from "@/registry/docs/contributors";
 
-// ── Helpers ──────────────────────────────────────────────
 function readDocsMarkdownContent(slug: string): {
   content: string | null;
   lastModified: Date | null;
@@ -45,13 +44,12 @@ function getFirstComponent() {
     const firstSubcategory = firstCategory.subcategories[0];
     return {
       title: firstSubcategory.name,
-      slug: `/components/${toKebabCase(firstCategory.name)}/${toKebabCase(firstSubcategory.name)}`,
+      slug: `/components/${firstCategory.slug}/${firstSubcategory.slug}`,
     };
   }
   return null;
 }
 
-// ── Static paths ──────────────────────────────────────────
 export async function generateStaticParams() {
   const slugs: { slug: string }[] = [];
   DOCS_DATA.forEach((section) => {
@@ -62,7 +60,6 @@ export async function generateStaticParams() {
   return slugs;
 }
 
-// ── Metadata ──────────────────────────────────────────────
 export async function generateMetadata({
   params,
 }: {
@@ -70,7 +67,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const page = getPageBySlug(slug);
-  const baseUrl = website || "https://ui.venumity.com";
+  const baseUrl = (website || "https://ui.venumity.com").replace(/\/+$/, "");
 
   if (!page) {
     return {
@@ -79,12 +76,16 @@ export async function generateMetadata({
     };
   }
 
-  // Handle custom page metadata
   let description = `Learn more about ${page.page} documentation.`;
+  let modifiedDate = "2025-01-26";
+
   if (slug !== "contributors") {
-    const { content } = readDocsMarkdownContent(slug);
+    const { content, lastModified } = readDocsMarkdownContent(slug);
     const firstParagraph = content?.split("\n\n")[1] || description;
     description = firstParagraph.substring(0, 160).replace(/[#`*]/g, "");
+    if (lastModified) {
+      modifiedDate = lastModified.toISOString().split("T")[0];
+    }
   } else {
     description =
       "Meet the amazing contributors who make Venumity UI possible.";
@@ -92,6 +93,7 @@ export async function generateMetadata({
 
   const title = `${page.page} – ${brandName} Docs`;
   const canonicalUrl = `${baseUrl}/docs/${slug}`;
+  const ogImage = `${baseUrl}/bg.webp`;
 
   const structuredData = {
     "@context": "https://schema.org",
@@ -109,8 +111,8 @@ export async function generateMetadata({
       name: brandName,
       url: baseUrl,
     },
-    datePublished: new Date().toISOString().split("T")[0],
-    dateModified: new Date().toISOString().split("T")[0],
+    datePublished: "2025-01-26",
+    dateModified: modifiedDate,
     mainEntityOfPage: canonicalUrl,
   };
 
@@ -130,7 +132,7 @@ export async function generateMetadata({
       siteName: brandName,
       images: [
         {
-          url: new URL("/logo.jpg", baseUrl).toString(),
+          url: ogImage,
           width: 1200,
           height: 630,
           alt: page.page,
@@ -141,7 +143,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: [new URL("/logo.jpg", baseUrl).toString()],
+      images: [ogImage],
       creator: `@${handle || "thevinayakgore"}`,
     },
     robots: {
@@ -160,7 +162,6 @@ export async function generateMetadata({
   };
 }
 
-// ── Page Component ────────────────────────────────────────
 interface PageProps {
   params: Promise<{ slug: string }>;
 }
@@ -174,7 +175,6 @@ export default async function Page({ params }: PageProps) {
   const firstComponent = getFirstComponent();
   const isLastPage = !nextPage;
 
-  // 👈 Check if this is a custom TSX page or a Markdown page
   const isCustomPage = slug === "contributors";
 
   let content = "";
@@ -200,7 +200,6 @@ export default async function Page({ params }: PageProps) {
 
   return (
     <section className="w-full h-full">
-      {/* 👈 Render Custom TSX Page OR Markdown Page */}
       {isCustomPage ? (
         <div className="p-3 md:p-5 w-full">
           <Contributors />

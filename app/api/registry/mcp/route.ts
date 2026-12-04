@@ -51,7 +51,13 @@ export async function GET() {
         description: t.description,
         inputSchema: t.inputSchema,
       })),
-      counts: index.counts,
+      counts: {
+        ...index.counts,
+        components: index.data.components.length,
+        primitives: index.data.primitives.length,
+        totalItems:
+          index.data.components.length + index.data.primitives.length,
+      },
       generatedAt: index.generatedAt,
     },
     {

@@ -1,4 +1,6 @@
 // app/preview/[...slug]/page.tsx
+import fs from "fs";
+import path from "path";
 import { Metadata } from "next";
 import PageClient from "./page.client";
 import { notFound } from "next/navigation";
@@ -8,6 +10,16 @@ import { brandName, website, handle, username } from "@/lib/brand";
 
 interface PageProps {
   params: Promise<{ slug: string[] }>;
+}
+
+const THUMBNAILS_DIR = path.join(process.cwd(), "public", "thumbnails");
+
+function resolvePreviewImage(baseUrl: string, itemSlug: string): string {
+  const thumbPath = path.join(THUMBNAILS_DIR, `${itemSlug}.webp`);
+  if (fs.existsSync(thumbPath)) {
+    return `${baseUrl}/thumbnails/${itemSlug}.webp`;
+  }
+  return `${baseUrl}/bg.webp`;
 }
 
 export async function generateMetadata({
@@ -35,16 +47,15 @@ export async function generateMetadata({
     slugPath: canonicalPath,
   } = resolved;
 
-  /* ── Detect the "demo" preview case ─────────────────────── */
-  // /preview/<cat>/<sub>/demo → showing the whole subcategory demo
   const isDemoPreview = lastSegment === "demo";
+  const baseUrl = (website || "https://ui.venumity.com").replace(/\/+$/, "");
 
-  const pageUrl = `${website}/preview/${canonicalPath}`;
-  const ogImage = `${website}/thumbnails/${toKebabCase(itemName)}.webp`;
+  const pageUrl = `${baseUrl}/preview/${canonicalPath}`;
+  const ogImage = resolvePreviewImage(baseUrl, toKebabCase(itemName));
 
   const title = isDemoPreview
-    ? `${subcategoryName} — ${brandName}`
-    : `${itemName} — ${brandName}`;
+    ? `${subcategoryName} Preview — ${brandName}`
+    : `${itemName} Preview — ${brandName}`;
 
   const finalDescription = isDemoPreview
     ? `Live preview of the ${subcategoryName} demo from the ${categoryName} collection. ${description}`
@@ -79,7 +90,7 @@ export async function generateMetadata({
     title,
     description: finalDescription,
     keywords,
-    metadataBase: new URL(website),
+    metadataBase: new URL(baseUrl),
     alternates: { canonical: pageUrl },
     authors: [{ name: "Vinayak Gore", url: handle }],
     creator: `@${username}`,
@@ -109,14 +120,8 @@ export async function generateMetadata({
       site: "@venumityui",
     },
     robots: {
-      index: true,
+      index: false,
       follow: true,
-      googleBot: {
-        index: true,
-        follow: true,
-        "max-image-preview": "large",
-        "max-snippet": -1,
-      },
     },
     category: categoryName,
   };

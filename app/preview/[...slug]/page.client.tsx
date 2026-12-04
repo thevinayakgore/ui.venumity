@@ -1,8 +1,8 @@
 // app/preview/[...slug]/page.client.tsx
 "use client";
+import NotFound from "@/app/not-found";
 import { toKebabCase } from "@/utils/slug-kebab";
 import { useState, useEffect, useMemo } from "react";
-import NotFound from "@/components/site/common/not-found";
 import ThemeToggle from "@/components/site/navigations/theme";
 import { resolvePreviewBySlug } from "@/registry/registry-utils";
 import ComponentPreview from "@/components/site/content/preview";
@@ -16,8 +16,6 @@ export default function PreviewClient({ slugPath }: PreviewClientProps) {
 
   const resolved = useMemo(() => resolvePreviewBySlug(slugPath), [slugPath]);
 
-  // Take the LAST segment of slugPath — this is either a variant slug
-  // (single-open-accordion) or the special "demo"
   const previewName = useMemo(() => {
     const parts = slugPath.split("/").filter(Boolean);
     return toKebabCase(parts[parts.length - 1] || "");
