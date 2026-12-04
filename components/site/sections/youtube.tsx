@@ -1,4 +1,6 @@
+// components/site/sections/youtube.tsx
 "use client";
+
 import { cn } from "@/lib/utils";
 import Autoplay from "embla-carousel-autoplay";
 import { VIDEOS } from "@/registry/site/videos";
@@ -11,7 +13,7 @@ const EMBLA_OPTIONS = {
   skipSnaps: false,
 } as const;
 
-// ─── Video card ───────────────────────────────────────────────────
+// ─── Video card (lazy-loads iframe on click) ──────────────────────
 const VideoCard = memo(function VideoCard({
   video,
   active,
@@ -19,7 +21,36 @@ const VideoCard = memo(function VideoCard({
   video: (typeof VIDEOS)[0];
   active: boolean;
 }) {
-  const embedUrl = `https://www.youtube.com/embed/${video.id}?modestbranding=1&rel=0&controls=1&showinfo=0&color=white`;
+  const [isPlaying, setIsPlaying] = useState(false);
+  const [thumbStep, setThumbStep] = useState<"maxres" | "sd" | "hq" | "custom">(
+    video.thumbnail ? "custom" : "maxres",
+  );
+
+  const thumbnailUrl =
+    thumbStep === "custom" && video.thumbnail
+      ? video.thumbnail
+      : thumbStep === "maxres"
+        ? `https://i.ytimg.com/vi/${video.id}/maxresdefault.jpg`
+        : thumbStep === "sd"
+          ? `https://i.ytimg.com/vi/${video.id}/sddefault.jpg`
+          : `https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`;
+
+  const embedUrl = `https://www.youtube-nocookie.com/embed/${video.id}?autoplay=1&modestbranding=1&rel=0&controls=1&color=white`;
+
+  useEffect(() => {
+    if (!active && isPlaying) {
+      const timeout = setTimeout(() => {
+        setIsPlaying(false);
+      }, 300);
+      return () => clearTimeout(timeout);
+    }
+  }, [active, isPlaying]);
+
+  const handleThumbError = () => {
+    if (thumbStep === "custom") setThumbStep("maxres");
+    else if (thumbStep === "maxres") setThumbStep("sd");
+    else if (thumbStep === "sd") setThumbStep("hq");
+  };
 
   return (
     <div
@@ -30,13 +61,30 @@ const VideoCard = memo(function VideoCard({
     >
       <div className="group border-border from-secondary/20 to-card flex h-full flex-col overflow-hidden">
         <div className="relative aspect-video p-0.5 md:p-1.5 bg-linear-to-tl from-rose-500 via-transparent to-rose-500 rounded-2xl md:rounded-3xl lg:rounded-4xl overflow-hidden w-full h-full">
-          <iframe
-            src={embedUrl}
-            allowFullScreen
-            title={video.title}
-            className="rounded-2xl md:rounded-3xl overflow-hidden w-full h-full"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          />
+          {isPlaying ? (
+            <iframe
+              src={embedUrl}
+              allowFullScreen
+              title={video.title}
+              loading="lazy"
+              className="rounded-2xl md:rounded-3xl overflow-hidden w-full h-full"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            />
+          ) : (
+            <button
+              type="button"
+              onClick={() => setIsPlaying(true)}
+              aria-label={`Play video: ${video.title}`}
+              className="relative w-full h-full rounded-2xl md:rounded-3xl overflow-hidden bg-black block cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-rose-500"
+            >
+              <img
+                src={thumbnailUrl}
+                alt={video.title}
+                onError={handleThumbError}
+                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+            </button>
+          )}
         </div>
         <div className="flex flex-1 flex-col items-center justify-center gap-2 text-center pt-3 sm:pt-5 md:pt-10 m-auto max-w-lg">
           <h3 className="line-clamp-1 text-base md:text-xl font-medium">
@@ -93,7 +141,6 @@ const VideoCarousel = memo(function VideoCarousel() {
     }
   }, [emblaApi]);
 
-  // Update selected index on scroll
   useEffect(() => {
     if (!emblaApi) return;
     const onSelect = () => setSelectedIndex(emblaApi.selectedScrollSnap());
@@ -131,7 +178,6 @@ const VideoCarousel = memo(function VideoCarousel() {
         </div>
       </div>
 
-      {/* Controls – now using totalSlides to generate dots */}
       <div className="flex items-center justify-center m-auto gap-2 sm:gap-3 mt-3">
         {Array.from({ length: totalSlides }).map((_, idx) => (
           <DotButton
@@ -166,12 +212,10 @@ function YouTubeCarousel() {
           subscribe to the YouTube channel.
         </p>
         <div className="group relative flex items-center justify-center mt-5 md:mt-10">
-          {/* Top drawer */}
           <div className="pointer-events-none absolute left-0 top-0 flex min-h-10 items-start justify-center rounded-t-xl bg-indigo-500 text-white px-3 py-1 text-[0.8em] font-semibold opacity-0 transition-all duration-300 ease-out group-hover:-translate-y-7 group-hover:rotate-[4deg] group-hover:opacity-100 group-hover:animate-hue group-active:translate-y-0 group-active:scale-50">
             ⚡️ Building...
           </div>
 
-          {/* Bottom drawer */}
           <div className="pointer-events-none absolute bottom-0 right-0 flex min-h-10 items-end justify-center rounded-b-xl bg-yellow-500 text-white px-3 py-1 text-[0.8em] font-semibold opacity-0 transition-all duration-300 ease-out group-hover:translate-y-7 group-hover:rotate-[4deg] group-hover:opacity-100 group-hover:animate-hue group-active:translate-y-0 group-active:scale-50">
             ☘️ Deploying...
           </div>

@@ -157,7 +157,7 @@ export default function ChangelogClient({ entries }: ChangelogClientProps) {
                 </button>
               </div>
 
-              <div className="flex flex-col gap-1.5 p-1.5 bg-accent border rounded-2xl overflow-hidden w-full">
+              <div className="flex flex-col gap-1.5 p-1.5 bg-accent border rounded-3xl overflow-hidden w-full">
                 <h2 className="px-3 py-2 text-xl font-medium">{entry.title}</h2>
 
                 {entry.covers && entry.covers.length > 0 && (

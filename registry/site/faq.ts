@@ -25,7 +25,7 @@ export type Category = {
 export const CATEGORIES: Category[] = [
   {
     title: "UI Components",
-    articles: "50+ Components",
+    articles: "Explore Components",
     description:
       "Browse production-ready UI components, landing page sections, navigation systems, hero layouts, testimonials, pricing blocks, footers, and reusable interface patterns.",
     icon: Layers,
