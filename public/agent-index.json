@@ -4,7 +4,7 @@
   "author": "Vinayak Gore",
   "authorUrl": "https://github.com/thevinayakgore",
   "license": "MIT",
-  "generatedAt": "2026-12-04T06:08:51.289Z",
+  "generatedAt": "2026-12-04T07:26:36.980Z",
   "cli": {
     "command": "npx venumityui@latest",
     "install": "npx venumityui@latest add <slug>",
@@ -20,7 +20,7 @@
     "faqs": 9,
     "docs": 5,
     "resources": 15,
-    "changelog": 20
+    "changelog": 21
   },
   "endpoints": {
     "llms": "https://ui.venumity.com/llms.txt",
@@ -327,6 +327,11 @@
   ],
   "changelog": [
     {
+      "title": "🔍 SEO, SSR, YouTube Lazy-Loading & README Contributors Update",
+      "date": "Dec-04-2026",
+      "url": "https://ui.venumity.com/changelog"
+    },
+    {
       "title": "⚡ CLI v1.0.7 : Folder-Based Resolution & README.md Update",
       "date": "Dec-03-2026",
       "url": "https://ui.venumity.com/changelog"
@@ -372,7 +377,7 @@
       "url": "https://ui.venumity.com/changelog"
     },
     {
-      "title": "✅ Added Legal Pgaes",
+      "title": "✅ Added Legal Pages",
       "date": "Nov-05-2026",
       "url": "https://ui.venumity.com/changelog"
     },
@@ -382,7 +387,7 @@
       "url": "https://ui.venumity.com/changelog"
     },
     {
-      "title": "🚀 New in CLI v1.0.4 - Multi–Package Manager Support",
+      "title": "🚀 New in CLI v1.0.4 : Multi-Package Manager Support",
       "date": "Sep-26-2026",
       "url": "https://ui.venumity.com/changelog"
     },

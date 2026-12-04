@@ -22,9 +22,25 @@ export const CHANGELOGS: ChangelogCategory[] = [
     year: "2026",
     items: [
       {
+        title: "🔍 SEO, SSR, YouTube Lazy-Loading & README Contributors Update",
+        date: "Dec-04-2026",
+        links: [
+          {
+            name: "ui.venumity/README.md",
+            href: "https://github.com/thevinayakgore/ui.venumity/blob/main/README.md",
+          },
+        ],
+      },
+      {
         title: "⚡ CLI v1.0.7 : Folder-Based Resolution & README.md Update",
         date: "Dec-03-2026",
         covers: ["cli-v1.0.7"],
+        links: [
+          {
+            name: "CLI v1.0.7",
+            href: "https://www.npmjs.com/package/venumityui?activeTab=readme",
+          },
+        ],
       },
       {
         title: "🎉 Release Update : Static Generation with MDX Content & Updated Component Rendering",
@@ -151,7 +167,7 @@ export const CHANGELOGS: ChangelogCategory[] = [
         ],
       },
       {
-        title: "✅ Added Legal Pgaes",
+        title: "✅ Added Legal Pages",
         date: "Nov-05-2026",
         links: [
           {
@@ -197,7 +213,7 @@ export const CHANGELOGS: ChangelogCategory[] = [
         ],
       },
       {
-        title: "🚀 New in CLI v1.0.4 - Multi–Package Manager Support",
+        title: "🚀 New in CLI v1.0.4 : Multi-Package Manager Support",
         date: "Sep-26-2026",
         covers: ["npm-cli-update", "cli-update"],
         links: [

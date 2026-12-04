@@ -4,6 +4,7 @@ export interface VideoProps {
   date: string;
   title: string;
   description: string;
+  thumbnail?: string;
 }
 
 export const VIDEOS: VideoProps[] = [

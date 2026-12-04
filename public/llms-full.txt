@@ -9,7 +9,7 @@
 - **NPM Package:** https://www.npmjs.com/package/venumityui
 - **Creator:** Vinayak Gore (@thevinayakgore)
 - **License:** MIT
-- **Counts:** 31 components, 169 primitives, 15 resources, 5 docs, 20 changelog entries
+- **Counts:** 31 components, 169 primitives, 15 resources, 5 docs, 21 changelog entries
 
 ## Component Library Structure
 
@@ -578,6 +578,7 @@
 ## Changelog
 
 ### 2026
+- **🔍 SEO, SSR, YouTube Lazy-Loading & README Contributors Update** — Dec-04-2026 — https://ui.venumity.com/changelog
 - **⚡ CLI v1.0.7 : Folder-Based Resolution & README.md Update** — Dec-03-2026 — https://ui.venumity.com/changelog
 - **🎉 Release Update : Static Generation with MDX Content & Updated Component Rendering** — Dec-03-2026 — https://ui.venumity.com/changelog
 - **🔌 Registry API Updates, CORS & MCP Preparation** — Dec-02-2026 — https://ui.venumity.com/changelog
@@ -587,9 +588,9 @@
 - **🧹 Cleaned Unused Thumbnails** — Nov-26-2026 — https://ui.venumity.com/changelog
 - **📊 New Charts : Bar Charts & Area Charts** — Nov-24-2026 — https://ui.venumity.com/changelog
 - **⚡ Unified Directory & CLI Installation Update** — Nov-21-2026 — https://ui.venumity.com/changelog
-- **✅ Added Legal Pgaes** — Nov-05-2026 — https://ui.venumity.com/changelog
+- **✅ Added Legal Pages** — Nov-05-2026 — https://ui.venumity.com/changelog
 - **🎉 Major Release : New Primitives, Components & Resources with completely reimagined Architecture** — Oct-31-2026 — https://ui.venumity.com/changelog
-- **🚀 New in CLI v1.0.4 - Multi–Package Manager Support** — Sep-26-2026 — https://ui.venumity.com/changelog
+- **🚀 New in CLI v1.0.4 : Multi-Package Manager Support** — Sep-26-2026 — https://ui.venumity.com/changelog
 - **🚀 Venumity UI CLI v1.0.0** — Jun-19-2026 — https://ui.venumity.com/changelog
 - **🎨 Site Redesign, SEO & llms.txt Added** — Jun-19-2026 — https://ui.venumity.com/changelog
 - **🧩 122+ New Components** — Jun-19-2026 — https://ui.venumity.com/changelog
