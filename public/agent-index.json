@@ -4,7 +4,7 @@
   "author": "Vinayak Gore",
   "authorUrl": "https://github.com/thevinayakgore",
   "license": "MIT",
-  "generatedAt": "2026-12-04T14:46:41.355Z",
+  "generatedAt": "2026-12-07T19:01:47.883Z",
   "cli": {
     "command": "npx venumityui@latest",
     "install": "npx shadcn@latest add @venumityui/<slug>",

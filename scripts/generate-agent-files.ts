@@ -710,6 +710,31 @@ function main() {
 
   const root = process.cwd();
   const publicDir = path.join(root, "public");
+  
+  const publicRDir = path.join(publicDir, "r");
+  if (!fs.existsSync(publicRDir)) {
+    fs.mkdirSync(publicRDir, { recursive: true });
+  }
+
+  const registryJsonString = JSON.stringify(
+    buildShadcnRegistryJson(components, primitives),
+    null,
+    2,
+  );
+
+  fs.writeFileSync(
+    path.join(publicDir, "registry.json"),
+    registryJsonString,
+    "utf-8",
+  );
+  console.log("[agents] ✅ Wrote public/registry.json");
+
+  fs.writeFileSync(
+    path.join(publicRDir, "registry.json"),
+    registryJsonString,
+    "utf-8",
+  );
+  console.log("[agents] ✅ Wrote public/r/registry.json");
 
   if (!fs.existsSync(publicDir)) {
     fs.mkdirSync(publicDir, { recursive: true });

@@ -18,7 +18,7 @@ Venumity UI is an **MIT-licensed, open-source React component library** built wi
 **GitHub:** https://github.com/thevinayakgore/ui.venumity
 **Author:** Vinayak Gore (https://github.com/thevinayakgore)
 **License:** MIT
-**Last updated:** 2026-12-04
+**Last updated:** 2026-12-07
 **Total components:** 31
 **Total primitives:** 169
 **Total resources:** 15
@@ -2224,4 +2224,4 @@ New open-source components, sections, animations, improvements, and developer re
 - **MCP static JSON:** https://ui.venumity.com/mcp.json
 - **Sitemap:** https://ui.venumity.com/sitemap.xml
 
-_Generated on 2026-12-04. Do not edit manually._
+_Generated on 2026-12-07. Do not edit manually._

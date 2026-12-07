@@ -279,8 +279,78 @@ function resolveSourceFiles(
   return null;
 }
 
-function matchesSlug(cleanSlug: string, ...candidates: Array<string | undefined | null>): boolean {
+function matchesSlug(
+  cleanSlug: string,
+  ...candidates: Array<string | undefined | null>
+): boolean {
   return candidates.some((c) => Boolean(c) && toKebabCase(c!) === cleanSlug);
+}
+
+function buildRegistryCatalog() {
+  const items: Array<{
+    name: string;
+    type: "registry:ui";
+    title: string;
+    description: string;
+    dependencies: string[];
+    registryDependencies: string[];
+    files: Array<{ path: string; type: "registry:ui"; target: string }>;
+  }> = [];
+
+  for (const category of COMPONENTS) {
+    for (const sub of category.subcategories || []) {
+      for (const item of sub.items || []) {
+        items.push({
+          name: item.slug,
+          type: "registry:ui",
+          title: item.itemName,
+          description:
+            sub.description?.trim() ||
+            `${item.itemName} component from Venumity UI.`,
+          dependencies: ["lucide-react", "motion"],
+          registryDependencies: [],
+          files: [
+            {
+              path: `components/venumity/${category.slug}/${sub.slug}/${item.slug}.tsx`,
+              type: "registry:ui",
+              target: `components/venumity/${item.slug}.tsx`,
+            },
+          ],
+        });
+      }
+    }
+  }
+
+  for (const category of PRIMITIVES) {
+    for (const sub of category.subcategories || []) {
+      for (const item of sub.items || []) {
+        items.push({
+          name: item.slug,
+          type: "registry:ui",
+          title: item.itemName,
+          description:
+            sub.description?.trim() ||
+            `${item.itemName} primitive from Venumity UI.`,
+          dependencies: ["lucide-react"],
+          registryDependencies: [],
+          files: [
+            {
+              path: `components/venumity/${category.slug}/${sub.slug}/${item.slug}.tsx`,
+              type: "registry:ui",
+              target: `components/venumity/${item.slug}.tsx`,
+            },
+          ],
+        });
+      }
+    }
+  }
+
+  return {
+    $schema: "https://ui.shadcn.com/schema/registry.json",
+    name: "venumity-ui",
+    homepage: "https://ui.venumity.com",
+    items,
+  };
 }
 
 function buildRegistryItem(rawName: string) {
@@ -415,6 +485,17 @@ export async function GET(
   context: { params: Promise<{ name: string }> },
 ) {
   const { name } = await context.params;
+  const cleanParam = decodeURIComponent(name || "").trim().toLowerCase();
+
+  if (cleanParam === "registry" || cleanParam === "registry.json") {
+    return NextResponse.json(buildRegistryCatalog(), {
+      headers: {
+        ...CORS_HEADERS,
+        "Cache-Control": "public, max-age=60, s-maxage=60, must-revalidate",
+      },
+    });
+  }
+
   const item = buildRegistryItem(name);
 
   if (!item) {
