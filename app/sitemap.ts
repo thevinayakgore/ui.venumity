@@ -41,25 +41,6 @@ function getLatestChangelogDate(fallback: Date): Date {
   return latest > 0 ? new Date(latest) : fallback;
 }
 
-function allItemsHaveSource(
-  catSlug: string,
-  subSlug: string,
-  itemSlugs: string[],
-): boolean {
-  const dir = path.join(VENUMITY_BASE, catSlug, subSlug);
-  if (!fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) return false;
-  if (itemSlugs.length === 0) return false;
-
-  for (const itemSlug of itemSlugs) {
-    const flat = path.join(dir, `${itemSlug}.tsx`);
-    const folderIndex = path.join(dir, itemSlug, "index.tsx");
-    if (!fs.existsSync(flat) && !fs.existsSync(folderIndex)) {
-      return false;
-    }
-  }
-  return true;
-}
-
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = (website || "https://ui.venumity.com").replace(/\/+$/, "");
   const pages: MetadataRoute.Sitemap = [];
@@ -137,10 +118,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const category of COMPONENTS) {
     for (const subcategory of category.subcategories) {
       const itemSlugs = subcategory.items.map((i) => i.slug);
-      if (!allItemsHaveSource(category.slug, subcategory.slug, itemSlugs)) {
-        continue;
-      }
-
       const subDir = path.join(VENUMITY_BASE, category.slug, subcategory.slug);
       const mdxPath = path.join(
         CONTENT_BASE,
@@ -169,10 +146,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const category of PRIMITIVES) {
     for (const subcategory of category.subcategories) {
       const itemSlugs = subcategory.items.map((i) => i.slug);
-      if (!allItemsHaveSource(category.slug, subcategory.slug, itemSlugs)) {
-        continue;
-      }
-
       const subDir = path.join(VENUMITY_BASE, category.slug, subcategory.slug);
       const mdxPath = path.join(
         CONTENT_BASE,

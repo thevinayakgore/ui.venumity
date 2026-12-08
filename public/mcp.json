@@ -4,13 +4,13 @@
   "name": "venumity-ui",
   "title": "Venumity UI Component Registry",
   "description": "Open-source React + Next.js + Tailwind CSS component library with copy-paste components and primitives. Use `search_components` to find components by category, tag, or tech, and `get_component` to fetch full metadata for one component.",
-  "version": "2026-12-07",
-  "homepage": "https://ui.venumity.com",
+  "version": "2026-12-08",
+  "homepage": "",
   "repository": "https://github.com/thevinayakgore/ui.venumity",
   "license": "MIT",
   "author": {
     "name": "Vinayak Gore",
-    "url": "https://github.com/thevinayakgore"
+    "url": ""
   },
   "tools": [
     {
@@ -263,9 +263,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/gemini-style-chat-shell",
         "shadcnInstall": "npx shadcn@latest add @venumityui/gemini-style-chat-shell",
-        "source": "https://ui.venumity.com/components/ai-features/ai-chat-panels",
-        "preview": "https://ui.venumity.com/preview/ai-features/ai-chat-panels/gemini-style-chat-shell",
-        "thumbnail": "https://ui.venumity.com/thumbnails/gemini-style-chat-shell.webp",
+        "source": "/components/ai-features/ai-chat-panels",
+        "preview": "/preview/ai-features/ai-chat-panels/gemini-style-chat-shell",
+        "thumbnail": "/thumbnails/gemini-style-chat-shell.webp",
         "author": "thevinayakgore"
       },
       {
@@ -281,9 +281,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/cursor-style-ai-prompt-panel",
         "shadcnInstall": "npx shadcn@latest add @venumityui/cursor-style-ai-prompt-panel",
-        "source": "https://ui.venumity.com/components/ai-features/ai-chat-panels",
-        "preview": "https://ui.venumity.com/preview/ai-features/ai-chat-panels/cursor-style-ai-prompt-panel",
-        "thumbnail": "https://ui.venumity.com/bg.webp"
+        "source": "/components/ai-features/ai-chat-panels",
+        "preview": "/preview/ai-features/ai-chat-panels/cursor-style-ai-prompt-panel",
+        "thumbnail": "/bg.webp"
       },
       {
         "name": "Floating Cards",
@@ -298,9 +298,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/floating-cards",
         "shadcnInstall": "npx shadcn@latest add @venumityui/floating-cards",
-        "source": "https://ui.venumity.com/components/ai-features/ai-chat-suggestion",
-        "preview": "https://ui.venumity.com/preview/ai-features/ai-chat-suggestion/floating-cards",
-        "thumbnail": "https://ui.venumity.com/thumbnails/ai-chat-suggestion.webp"
+        "source": "/components/ai-features/ai-chat-suggestion",
+        "preview": "/preview/ai-features/ai-chat-suggestion/floating-cards",
+        "thumbnail": "/thumbnails/ai-chat-suggestion.webp"
       },
       {
         "name": "Suggestion Box",
@@ -315,9 +315,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/suggestion-box",
         "shadcnInstall": "npx shadcn@latest add @venumityui/suggestion-box",
-        "source": "https://ui.venumity.com/components/ai-features/ai-chat-suggestion",
-        "preview": "https://ui.venumity.com/preview/ai-features/ai-chat-suggestion/suggestion-box",
-        "thumbnail": "https://ui.venumity.com/thumbnails/ai-chat-suggestion.webp"
+        "source": "/components/ai-features/ai-chat-suggestion",
+        "preview": "/preview/ai-features/ai-chat-suggestion/suggestion-box",
+        "thumbnail": "/thumbnails/ai-chat-suggestion.webp"
       },
       {
         "name": "AI Summary Page",
@@ -332,9 +332,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/ai-summary-page",
         "shadcnInstall": "npx shadcn@latest add @venumityui/ai-summary-page",
-        "source": "https://ui.venumity.com/components/ai-features/ai-summary",
-        "preview": "https://ui.venumity.com/preview/ai-features/ai-summary/ai-summary-page",
-        "thumbnail": "https://ui.venumity.com/thumbnails/ai-summary-page.webp"
+        "source": "/components/ai-features/ai-summary",
+        "preview": "/preview/ai-features/ai-summary/ai-summary-page",
+        "thumbnail": "/thumbnails/ai-summary-page.webp"
       },
       {
         "name": "Standard Sign In Form",
@@ -349,9 +349,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/standard-sign-in-form",
         "shadcnInstall": "npx shadcn@latest add @venumityui/standard-sign-in-form",
-        "source": "https://ui.venumity.com/components/sections/auth-forms",
-        "preview": "https://ui.venumity.com/preview/sections/auth-forms/standard-sign-in-form",
-        "thumbnail": "https://ui.venumity.com/thumbnails/standard-sign-in-form.webp"
+        "source": "/components/sections/auth-forms",
+        "preview": "/preview/sections/auth-forms/standard-sign-in-form",
+        "thumbnail": "/thumbnails/standard-sign-in-form.webp"
       },
       {
         "name": "Product Overview Bento",
@@ -366,9 +366,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/product-overview-bento",
         "shadcnInstall": "npx shadcn@latest add @venumityui/product-overview-bento",
-        "source": "https://ui.venumity.com/components/sections/bento-grids",
-        "preview": "https://ui.venumity.com/preview/sections/bento-grids/product-overview-bento",
-        "thumbnail": "https://ui.venumity.com/thumbnails/analytics-stats-bento.webp"
+        "source": "/components/sections/bento-grids",
+        "preview": "/preview/sections/bento-grids/product-overview-bento",
+        "thumbnail": "/thumbnails/analytics-stats-bento.webp"
       },
       {
         "name": "Analytics Stats Bento",
@@ -383,9 +383,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/analytics-stats-bento",
         "shadcnInstall": "npx shadcn@latest add @venumityui/analytics-stats-bento",
-        "source": "https://ui.venumity.com/components/sections/bento-grids",
-        "preview": "https://ui.venumity.com/preview/sections/bento-grids/analytics-stats-bento",
-        "thumbnail": "https://ui.venumity.com/thumbnails/analytics-stats-bento.webp"
+        "source": "/components/sections/bento-grids",
+        "preview": "/preview/sections/bento-grids/analytics-stats-bento",
+        "thumbnail": "/thumbnails/analytics-stats-bento.webp"
       },
       {
         "name": "Aurora Feature Bento",
@@ -400,9 +400,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/aurora-feature-bento",
         "shadcnInstall": "npx shadcn@latest add @venumityui/aurora-feature-bento",
-        "source": "https://ui.venumity.com/components/sections/bento-grids",
-        "preview": "https://ui.venumity.com/preview/sections/bento-grids/aurora-feature-bento",
-        "thumbnail": "https://ui.venumity.com/thumbnails/analytics-stats-bento.webp"
+        "source": "/components/sections/bento-grids",
+        "preview": "/preview/sections/bento-grids/aurora-feature-bento",
+        "thumbnail": "/thumbnails/analytics-stats-bento.webp"
       },
       {
         "name": "User Profile",
@@ -417,9 +417,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/user-profile",
         "shadcnInstall": "npx shadcn@latest add @venumityui/user-profile",
-        "source": "https://ui.venumity.com/components/sections/profiles",
-        "preview": "https://ui.venumity.com/preview/sections/profiles/user-profile",
-        "thumbnail": "https://ui.venumity.com/thumbnails/user-profile.webp"
+        "source": "/components/sections/profiles",
+        "preview": "/preview/sections/profiles/user-profile",
+        "thumbnail": "/thumbnails/user-profile.webp"
       },
       {
         "name": "Minimal Testimonial",
@@ -434,9 +434,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/minimal-testimonial",
         "shadcnInstall": "npx shadcn@latest add @venumityui/minimal-testimonial",
-        "source": "https://ui.venumity.com/components/sections/testimonials",
-        "preview": "https://ui.venumity.com/preview/sections/testimonials/minimal-testimonial",
-        "thumbnail": "https://ui.venumity.com/thumbnails/carousel-testimonial-2.webp"
+        "source": "/components/sections/testimonials",
+        "preview": "/preview/sections/testimonials/minimal-testimonial",
+        "thumbnail": "/thumbnails/carousel-testimonial-2.webp"
       },
       {
         "name": "Social Testimonial",
@@ -451,9 +451,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/social-testimonial",
         "shadcnInstall": "npx shadcn@latest add @venumityui/social-testimonial",
-        "source": "https://ui.venumity.com/components/sections/testimonials",
-        "preview": "https://ui.venumity.com/preview/sections/testimonials/social-testimonial",
-        "thumbnail": "https://ui.venumity.com/thumbnails/carousel-testimonial-2.webp"
+        "source": "/components/sections/testimonials",
+        "preview": "/preview/sections/testimonials/social-testimonial",
+        "thumbnail": "/thumbnails/carousel-testimonial-2.webp"
       },
       {
         "name": "Company Testimonial",
@@ -468,9 +468,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/company-testimonial",
         "shadcnInstall": "npx shadcn@latest add @venumityui/company-testimonial",
-        "source": "https://ui.venumity.com/components/sections/testimonials",
-        "preview": "https://ui.venumity.com/preview/sections/testimonials/company-testimonial",
-        "thumbnail": "https://ui.venumity.com/thumbnails/carousel-testimonial-2.webp"
+        "source": "/components/sections/testimonials",
+        "preview": "/preview/sections/testimonials/company-testimonial",
+        "thumbnail": "/thumbnails/carousel-testimonial-2.webp"
       },
       {
         "name": "Carousel Testimonial 1",
@@ -485,9 +485,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/carousel-testimonial-1",
         "shadcnInstall": "npx shadcn@latest add @venumityui/carousel-testimonial-1",
-        "source": "https://ui.venumity.com/components/sections/testimonials",
-        "preview": "https://ui.venumity.com/preview/sections/testimonials/carousel-testimonial-1",
-        "thumbnail": "https://ui.venumity.com/thumbnails/carousel-testimonial-2.webp"
+        "source": "/components/sections/testimonials",
+        "preview": "/preview/sections/testimonials/carousel-testimonial-1",
+        "thumbnail": "/thumbnails/carousel-testimonial-2.webp"
       },
       {
         "name": "Carousel Testimonial 2",
@@ -502,9 +502,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/carousel-testimonial-2",
         "shadcnInstall": "npx shadcn@latest add @venumityui/carousel-testimonial-2",
-        "source": "https://ui.venumity.com/components/sections/testimonials",
-        "preview": "https://ui.venumity.com/preview/sections/testimonials/carousel-testimonial-2",
-        "thumbnail": "https://ui.venumity.com/thumbnails/carousel-testimonial-2.webp"
+        "source": "/components/sections/testimonials",
+        "preview": "/preview/sections/testimonials/carousel-testimonial-2",
+        "thumbnail": "/thumbnails/carousel-testimonial-2.webp"
       },
       {
         "name": "Simple Pricing Table",
@@ -519,9 +519,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/simple-pricing-table",
         "shadcnInstall": "npx shadcn@latest add @venumityui/simple-pricing-table",
-        "source": "https://ui.venumity.com/components/commerce/pricing-tables",
-        "preview": "https://ui.venumity.com/preview/commerce/pricing-tables/simple-pricing-table",
-        "thumbnail": "https://ui.venumity.com/thumbnails/simple-pricing-table.webp"
+        "source": "/components/commerce/pricing-tables",
+        "preview": "/preview/commerce/pricing-tables/simple-pricing-table",
+        "thumbnail": "/thumbnails/simple-pricing-table.webp"
       },
       {
         "name": "Standard Pricing Table",
@@ -536,9 +536,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/standard-pricing-table",
         "shadcnInstall": "npx shadcn@latest add @venumityui/standard-pricing-table",
-        "source": "https://ui.venumity.com/components/commerce/pricing-tables",
-        "preview": "https://ui.venumity.com/preview/commerce/pricing-tables/standard-pricing-table",
-        "thumbnail": "https://ui.venumity.com/thumbnails/standard-pricing-table.webp"
+        "source": "/components/commerce/pricing-tables",
+        "preview": "/preview/commerce/pricing-tables/standard-pricing-table",
+        "thumbnail": "/thumbnails/standard-pricing-table.webp"
       },
       {
         "name": "Tiered Pricing Table",
@@ -553,9 +553,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/tiered-pricing-table",
         "shadcnInstall": "npx shadcn@latest add @venumityui/tiered-pricing-table",
-        "source": "https://ui.venumity.com/components/commerce/pricing-tables",
-        "preview": "https://ui.venumity.com/preview/commerce/pricing-tables/tiered-pricing-table",
-        "thumbnail": "https://ui.venumity.com/bg.webp"
+        "source": "/components/commerce/pricing-tables",
+        "preview": "/preview/commerce/pricing-tables/tiered-pricing-table",
+        "thumbnail": "/bg.webp"
       },
       {
         "name": "Interactive Product Card",
@@ -570,9 +570,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/interactive-product-card",
         "shadcnInstall": "npx shadcn@latest add @venumityui/interactive-product-card",
-        "source": "https://ui.venumity.com/components/commerce/product-cards",
-        "preview": "https://ui.venumity.com/preview/commerce/product-cards/interactive-product-card",
-        "thumbnail": "https://ui.venumity.com/thumbnails/interactive-product-card.webp"
+        "source": "/components/commerce/product-cards",
+        "preview": "/preview/commerce/product-cards/interactive-product-card",
+        "thumbnail": "/thumbnails/interactive-product-card.webp"
       },
       {
         "name": "Detailed Product Card",
@@ -587,9 +587,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/detailed-product-card",
         "shadcnInstall": "npx shadcn@latest add @venumityui/detailed-product-card",
-        "source": "https://ui.venumity.com/components/commerce/product-cards",
-        "preview": "https://ui.venumity.com/preview/commerce/product-cards/detailed-product-card",
-        "thumbnail": "https://ui.venumity.com/thumbnails/detailed-product-card.webp"
+        "source": "/components/commerce/product-cards",
+        "preview": "/preview/commerce/product-cards/detailed-product-card",
+        "thumbnail": "/thumbnails/detailed-product-card.webp"
       },
       {
         "name": "Background Gradient Spotlight",
@@ -604,9 +604,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/background-gradient-spotlight",
         "shadcnInstall": "npx shadcn@latest add @venumityui/background-gradient-spotlight",
-        "source": "https://ui.venumity.com/components/background-effects/gradient-spotlight",
-        "preview": "https://ui.venumity.com/preview/background-effects/gradient-spotlight/background-gradient-spotlight",
-        "thumbnail": "https://ui.venumity.com/thumbnails/background-gradient-spotlight.webp"
+        "source": "/components/background-effects/gradient-spotlight",
+        "preview": "/preview/background-effects/gradient-spotlight/background-gradient-spotlight",
+        "thumbnail": "/thumbnails/background-gradient-spotlight.webp"
       },
       {
         "name": "Simple Footer",
@@ -621,9 +621,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/simple-footer",
         "shadcnInstall": "npx shadcn@latest add @venumityui/simple-footer",
-        "source": "https://ui.venumity.com/components/navigations/footers",
-        "preview": "https://ui.venumity.com/preview/navigations/footers/simple-footer",
-        "thumbnail": "https://ui.venumity.com/thumbnails/simple-footer.webp"
+        "source": "/components/navigations/footers",
+        "preview": "/preview/navigations/footers/simple-footer",
+        "thumbnail": "/thumbnails/simple-footer.webp"
       },
       {
         "name": "Standard Footer",
@@ -638,9 +638,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/standard-footer",
         "shadcnInstall": "npx shadcn@latest add @venumityui/standard-footer",
-        "source": "https://ui.venumity.com/components/navigations/footers",
-        "preview": "https://ui.venumity.com/preview/navigations/footers/standard-footer",
-        "thumbnail": "https://ui.venumity.com/thumbnails/standard-footer.webp"
+        "source": "/components/navigations/footers",
+        "preview": "/preview/navigations/footers/standard-footer",
+        "thumbnail": "/thumbnails/standard-footer.webp"
       },
       {
         "name": "Standard Navbar",
@@ -655,9 +655,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/standard-navbar",
         "shadcnInstall": "npx shadcn@latest add @venumityui/standard-navbar",
-        "source": "https://ui.venumity.com/components/navigations/navbars",
-        "preview": "https://ui.venumity.com/preview/navigations/navbars/standard-navbar",
-        "thumbnail": "https://ui.venumity.com/thumbnails/sticky-glass-navbar.webp"
+        "source": "/components/navigations/navbars",
+        "preview": "/preview/navigations/navbars/standard-navbar",
+        "thumbnail": "/thumbnails/sticky-glass-navbar.webp"
       },
       {
         "name": "Sticky Glass Navbar",
@@ -672,9 +672,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/sticky-glass-navbar",
         "shadcnInstall": "npx shadcn@latest add @venumityui/sticky-glass-navbar",
-        "source": "https://ui.venumity.com/components/navigations/navbars",
-        "preview": "https://ui.venumity.com/preview/navigations/navbars/sticky-glass-navbar",
-        "thumbnail": "https://ui.venumity.com/thumbnails/sticky-glass-navbar.webp"
+        "source": "/components/navigations/navbars",
+        "preview": "/preview/navigations/navbars/sticky-glass-navbar",
+        "thumbnail": "/thumbnails/sticky-glass-navbar.webp"
       },
       {
         "name": "Analytics Dashboard",
@@ -689,9 +689,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/analytics-dashboard",
         "shadcnInstall": "npx shadcn@latest add @venumityui/analytics-dashboard",
-        "source": "https://ui.venumity.com/components/dashboards/financial",
-        "preview": "https://ui.venumity.com/preview/dashboards/financial/analytics-dashboard",
-        "thumbnail": "https://ui.venumity.com/thumbnails/analytics-dashboard.webp"
+        "source": "/components/dashboards/financial",
+        "preview": "/preview/dashboards/financial/analytics-dashboard",
+        "thumbnail": "/thumbnails/analytics-dashboard.webp"
       },
       {
         "name": "Personal Finance Dashboard",
@@ -706,9 +706,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/personal-finance-dashboard",
         "shadcnInstall": "npx shadcn@latest add @venumityui/personal-finance-dashboard",
-        "source": "https://ui.venumity.com/components/dashboards/financial",
-        "preview": "https://ui.venumity.com/preview/dashboards/financial/personal-finance-dashboard",
-        "thumbnail": "https://ui.venumity.com/thumbnails/personal-finance-dashboard.webp"
+        "source": "/components/dashboards/financial",
+        "preview": "/preview/dashboards/financial/personal-finance-dashboard",
+        "thumbnail": "/thumbnails/personal-finance-dashboard.webp"
       },
       {
         "name": "Single Open FAQ",
@@ -723,9 +723,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/single-open-faq",
         "shadcnInstall": "npx shadcn@latest add @venumityui/single-open-faq",
-        "source": "https://ui.venumity.com/components/support/faq",
-        "preview": "https://ui.venumity.com/preview/support/faq/single-open-faq",
-        "thumbnail": "https://ui.venumity.com/thumbnails/icon-style-faq.webp"
+        "source": "/components/support/faq",
+        "preview": "/preview/support/faq/single-open-faq",
+        "thumbnail": "/thumbnails/icon-style-faq.webp"
       },
       {
         "name": "Multiple Open FAQ",
@@ -740,9 +740,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/multiple-open-faq",
         "shadcnInstall": "npx shadcn@latest add @venumityui/multiple-open-faq",
-        "source": "https://ui.venumity.com/components/support/faq",
-        "preview": "https://ui.venumity.com/preview/support/faq/multiple-open-faq",
-        "thumbnail": "https://ui.venumity.com/thumbnails/icon-style-faq.webp"
+        "source": "/components/support/faq",
+        "preview": "/preview/support/faq/multiple-open-faq",
+        "thumbnail": "/thumbnails/icon-style-faq.webp"
       },
       {
         "name": "Masonry grid FAQ",
@@ -757,9 +757,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/masonry-grid-faq",
         "shadcnInstall": "npx shadcn@latest add @venumityui/masonry-grid-faq",
-        "source": "https://ui.venumity.com/components/support/faq",
-        "preview": "https://ui.venumity.com/preview/support/faq/masonry-grid-faq",
-        "thumbnail": "https://ui.venumity.com/thumbnails/icon-style-faq.webp"
+        "source": "/components/support/faq",
+        "preview": "/preview/support/faq/masonry-grid-faq",
+        "thumbnail": "/thumbnails/icon-style-faq.webp"
       },
       {
         "name": "Icon Style FAQ",
@@ -774,9 +774,9 @@
         "techs": [],
         "install": "npx shadcn@latest add @venumityui/icon-style-faq",
         "shadcnInstall": "npx shadcn@latest add @venumityui/icon-style-faq",
-        "source": "https://ui.venumity.com/components/support/faq",
-        "preview": "https://ui.venumity.com/preview/support/faq/icon-style-faq",
-        "thumbnail": "https://ui.venumity.com/thumbnails/icon-style-faq.webp"
+        "source": "/components/support/faq",
+        "preview": "/preview/support/faq/icon-style-faq",
+        "thumbnail": "/thumbnails/icon-style-faq.webp"
       }
     ],
     "primitives": [
@@ -796,9 +796,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/variants",
         "shadcnInstall": "npx shadcn@latest add @venumityui/variants",
-        "source": "https://ui.venumity.com/primitives/actions/button",
-        "preview": "https://ui.venumity.com/preview/actions/button/variants",
-        "thumbnail": "https://ui.venumity.com/thumbnails/button.webp"
+        "source": "/primitives/actions/button",
+        "preview": "/preview/actions/button/variants",
+        "thumbnail": "/thumbnails/button.webp"
       },
       {
         "name": "Sizes",
@@ -816,9 +816,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/sizes",
         "shadcnInstall": "npx shadcn@latest add @venumityui/sizes",
-        "source": "https://ui.venumity.com/primitives/actions/button",
-        "preview": "https://ui.venumity.com/preview/actions/button/sizes",
-        "thumbnail": "https://ui.venumity.com/thumbnails/button.webp"
+        "source": "/primitives/actions/button",
+        "preview": "/preview/actions/button/sizes",
+        "thumbnail": "/thumbnails/button.webp"
       },
       {
         "name": "Custom Icon",
@@ -836,9 +836,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/custom-icon",
         "shadcnInstall": "npx shadcn@latest add @venumityui/custom-icon",
-        "source": "https://ui.venumity.com/primitives/actions/button",
-        "preview": "https://ui.venumity.com/preview/actions/button/custom-icon",
-        "thumbnail": "https://ui.venumity.com/thumbnails/button.webp"
+        "source": "/primitives/actions/button",
+        "preview": "/preview/actions/button/custom-icon",
+        "thumbnail": "/thumbnails/button.webp"
       },
       {
         "name": "Icon Motion",
@@ -856,9 +856,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/icon-motion",
         "shadcnInstall": "npx shadcn@latest add @venumityui/icon-motion",
-        "source": "https://ui.venumity.com/primitives/actions/button",
-        "preview": "https://ui.venumity.com/preview/actions/button/icon-motion",
-        "thumbnail": "https://ui.venumity.com/thumbnails/button.webp"
+        "source": "/primitives/actions/button",
+        "preview": "/preview/actions/button/icon-motion",
+        "thumbnail": "/thumbnails/button.webp"
       },
       {
         "name": "Scale Effect",
@@ -876,9 +876,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/scale-effect",
         "shadcnInstall": "npx shadcn@latest add @venumityui/scale-effect",
-        "source": "https://ui.venumity.com/primitives/actions/button",
-        "preview": "https://ui.venumity.com/preview/actions/button/scale-effect",
-        "thumbnail": "https://ui.venumity.com/thumbnails/button.webp"
+        "source": "/primitives/actions/button",
+        "preview": "/preview/actions/button/scale-effect",
+        "thumbnail": "/thumbnails/button.webp"
       },
       {
         "name": "Bounce Effect",
@@ -896,9 +896,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/bounce-effect",
         "shadcnInstall": "npx shadcn@latest add @venumityui/bounce-effect",
-        "source": "https://ui.venumity.com/primitives/actions/button",
-        "preview": "https://ui.venumity.com/preview/actions/button/bounce-effect",
-        "thumbnail": "https://ui.venumity.com/thumbnails/button.webp"
+        "source": "/primitives/actions/button",
+        "preview": "/preview/actions/button/bounce-effect",
+        "thumbnail": "/thumbnails/button.webp"
       },
       {
         "name": "Shimmer Effect",
@@ -916,9 +916,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/shimmer-effect",
         "shadcnInstall": "npx shadcn@latest add @venumityui/shimmer-effect",
-        "source": "https://ui.venumity.com/primitives/actions/button",
-        "preview": "https://ui.venumity.com/preview/actions/button/shimmer-effect",
-        "thumbnail": "https://ui.venumity.com/thumbnails/button.webp"
+        "source": "/primitives/actions/button",
+        "preview": "/preview/actions/button/shimmer-effect",
+        "thumbnail": "/thumbnails/button.webp"
       },
       {
         "name": "Ripple Effect",
@@ -936,9 +936,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/ripple-effect",
         "shadcnInstall": "npx shadcn@latest add @venumityui/ripple-effect",
-        "source": "https://ui.venumity.com/primitives/actions/button",
-        "preview": "https://ui.venumity.com/preview/actions/button/ripple-effect",
-        "thumbnail": "https://ui.venumity.com/thumbnails/button.webp"
+        "source": "/primitives/actions/button",
+        "preview": "/preview/actions/button/ripple-effect",
+        "thumbnail": "/thumbnails/button.webp"
       },
       {
         "name": "Line Area Chart",
@@ -956,9 +956,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/line-area-chart",
         "shadcnInstall": "npx shadcn@latest add @venumityui/line-area-chart",
-        "source": "https://ui.venumity.com/primitives/charts/area-chart",
-        "preview": "https://ui.venumity.com/preview/charts/area-chart/line-area-chart",
-        "thumbnail": "https://ui.venumity.com/thumbnails/area-chart.webp"
+        "source": "/primitives/charts/area-chart",
+        "preview": "/preview/charts/area-chart/line-area-chart",
+        "thumbnail": "/thumbnails/area-chart.webp"
       },
       {
         "name": "Monotone Area Chart",
@@ -976,9 +976,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/monotone-area-chart",
         "shadcnInstall": "npx shadcn@latest add @venumityui/monotone-area-chart",
-        "source": "https://ui.venumity.com/primitives/charts/area-chart",
-        "preview": "https://ui.venumity.com/preview/charts/area-chart/monotone-area-chart",
-        "thumbnail": "https://ui.venumity.com/thumbnails/area-chart.webp"
+        "source": "/primitives/charts/area-chart",
+        "preview": "/preview/charts/area-chart/monotone-area-chart",
+        "thumbnail": "/thumbnails/area-chart.webp"
       },
       {
         "name": "Gradient Area Chart",
@@ -996,9 +996,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/gradient-area-chart",
         "shadcnInstall": "npx shadcn@latest add @venumityui/gradient-area-chart",
-        "source": "https://ui.venumity.com/primitives/charts/area-chart",
-        "preview": "https://ui.venumity.com/preview/charts/area-chart/gradient-area-chart",
-        "thumbnail": "https://ui.venumity.com/thumbnails/area-chart.webp"
+        "source": "/primitives/charts/area-chart",
+        "preview": "/preview/charts/area-chart/gradient-area-chart",
+        "thumbnail": "/thumbnails/area-chart.webp"
       },
       {
         "name": "Overlap Area Chart",
@@ -1016,9 +1016,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/overlap-area-chart",
         "shadcnInstall": "npx shadcn@latest add @venumityui/overlap-area-chart",
-        "source": "https://ui.venumity.com/primitives/charts/area-chart",
-        "preview": "https://ui.venumity.com/preview/charts/area-chart/overlap-area-chart",
-        "thumbnail": "https://ui.venumity.com/thumbnails/area-chart.webp"
+        "source": "/primitives/charts/area-chart",
+        "preview": "/preview/charts/area-chart/overlap-area-chart",
+        "thumbnail": "/thumbnails/area-chart.webp"
       },
       {
         "name": "Stacked Area Chart",
@@ -1036,9 +1036,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/stacked-area-chart",
         "shadcnInstall": "npx shadcn@latest add @venumityui/stacked-area-chart",
-        "source": "https://ui.venumity.com/primitives/charts/area-chart",
-        "preview": "https://ui.venumity.com/preview/charts/area-chart/stacked-area-chart",
-        "thumbnail": "https://ui.venumity.com/thumbnails/area-chart.webp"
+        "source": "/primitives/charts/area-chart",
+        "preview": "/preview/charts/area-chart/stacked-area-chart",
+        "thumbnail": "/thumbnails/area-chart.webp"
       },
       {
         "name": "Single Bar Chart",
@@ -1056,9 +1056,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/single-bar-chart",
         "shadcnInstall": "npx shadcn@latest add @venumityui/single-bar-chart",
-        "source": "https://ui.venumity.com/primitives/charts/bar-chart",
-        "preview": "https://ui.venumity.com/preview/charts/bar-chart/single-bar-chart",
-        "thumbnail": "https://ui.venumity.com/thumbnails/mixed-bar-chart.webp"
+        "source": "/primitives/charts/bar-chart",
+        "preview": "/preview/charts/bar-chart/single-bar-chart",
+        "thumbnail": "/thumbnails/mixed-bar-chart.webp"
       },
       {
         "name": "Grouped Bar Chart",
@@ -1076,9 +1076,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/grouped-bar-chart",
         "shadcnInstall": "npx shadcn@latest add @venumityui/grouped-bar-chart",
-        "source": "https://ui.venumity.com/primitives/charts/bar-chart",
-        "preview": "https://ui.venumity.com/preview/charts/bar-chart/grouped-bar-chart",
-        "thumbnail": "https://ui.venumity.com/thumbnails/mixed-bar-chart.webp"
+        "source": "/primitives/charts/bar-chart",
+        "preview": "/preview/charts/bar-chart/grouped-bar-chart",
+        "thumbnail": "/thumbnails/mixed-bar-chart.webp"
       },
       {
         "name": "Horizontal Bar Chart",
@@ -1096,9 +1096,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/horizontal-bar-chart",
         "shadcnInstall": "npx shadcn@latest add @venumityui/horizontal-bar-chart",
-        "source": "https://ui.venumity.com/primitives/charts/bar-chart",
-        "preview": "https://ui.venumity.com/preview/charts/bar-chart/horizontal-bar-chart",
-        "thumbnail": "https://ui.venumity.com/thumbnails/mixed-bar-chart.webp"
+        "source": "/primitives/charts/bar-chart",
+        "preview": "/preview/charts/bar-chart/horizontal-bar-chart",
+        "thumbnail": "/thumbnails/mixed-bar-chart.webp"
       },
       {
         "name": "Mixed Bar Chart",
@@ -1116,9 +1116,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/mixed-bar-chart",
         "shadcnInstall": "npx shadcn@latest add @venumityui/mixed-bar-chart",
-        "source": "https://ui.venumity.com/primitives/charts/bar-chart",
-        "preview": "https://ui.venumity.com/preview/charts/bar-chart/mixed-bar-chart",
-        "thumbnail": "https://ui.venumity.com/thumbnails/mixed-bar-chart.webp"
+        "source": "/primitives/charts/bar-chart",
+        "preview": "/preview/charts/bar-chart/mixed-bar-chart",
+        "thumbnail": "/thumbnails/mixed-bar-chart.webp"
       },
       {
         "name": "Stacked Bar Chart",
@@ -1136,9 +1136,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/stacked-bar-chart",
         "shadcnInstall": "npx shadcn@latest add @venumityui/stacked-bar-chart",
-        "source": "https://ui.venumity.com/primitives/charts/bar-chart",
-        "preview": "https://ui.venumity.com/preview/charts/bar-chart/stacked-bar-chart",
-        "thumbnail": "https://ui.venumity.com/thumbnails/mixed-bar-chart.webp"
+        "source": "/primitives/charts/bar-chart",
+        "preview": "/preview/charts/bar-chart/stacked-bar-chart",
+        "thumbnail": "/thumbnails/mixed-bar-chart.webp"
       },
       {
         "name": "Natural Line Chart",
@@ -1156,9 +1156,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/natural-line-chart",
         "shadcnInstall": "npx shadcn@latest add @venumityui/natural-line-chart",
-        "source": "https://ui.venumity.com/primitives/charts/line-chart",
-        "preview": "https://ui.venumity.com/preview/charts/line-chart/natural-line-chart",
-        "thumbnail": "https://ui.venumity.com/thumbnails/line-chart.webp"
+        "source": "/primitives/charts/line-chart",
+        "preview": "/preview/charts/line-chart/natural-line-chart",
+        "thumbnail": "/thumbnails/line-chart.webp"
       },
       {
         "name": "Linear Line Chart",
@@ -1176,9 +1176,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/linear-line-chart",
         "shadcnInstall": "npx shadcn@latest add @venumityui/linear-line-chart",
-        "source": "https://ui.venumity.com/primitives/charts/line-chart",
-        "preview": "https://ui.venumity.com/preview/charts/line-chart/linear-line-chart",
-        "thumbnail": "https://ui.venumity.com/thumbnails/line-chart.webp"
+        "source": "/primitives/charts/line-chart",
+        "preview": "/preview/charts/line-chart/linear-line-chart",
+        "thumbnail": "/thumbnails/line-chart.webp"
       },
       {
         "name": "Step Line Chart",
@@ -1196,9 +1196,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/step-line-chart",
         "shadcnInstall": "npx shadcn@latest add @venumityui/step-line-chart",
-        "source": "https://ui.venumity.com/primitives/charts/line-chart",
-        "preview": "https://ui.venumity.com/preview/charts/line-chart/step-line-chart",
-        "thumbnail": "https://ui.venumity.com/thumbnails/line-chart.webp"
+        "source": "/primitives/charts/line-chart",
+        "preview": "/preview/charts/line-chart/step-line-chart",
+        "thumbnail": "/thumbnails/line-chart.webp"
       },
       {
         "name": "Multiple Line Chart",
@@ -1216,9 +1216,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/multiple-line-chart",
         "shadcnInstall": "npx shadcn@latest add @venumityui/multiple-line-chart",
-        "source": "https://ui.venumity.com/primitives/charts/line-chart",
-        "preview": "https://ui.venumity.com/preview/charts/line-chart/multiple-line-chart",
-        "thumbnail": "https://ui.venumity.com/thumbnails/line-chart.webp"
+        "source": "/primitives/charts/line-chart",
+        "preview": "/preview/charts/line-chart/multiple-line-chart",
+        "thumbnail": "/thumbnails/line-chart.webp"
       },
       {
         "name": "Dots Line Chart",
@@ -1236,9 +1236,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/dots-line-chart",
         "shadcnInstall": "npx shadcn@latest add @venumityui/dots-line-chart",
-        "source": "https://ui.venumity.com/primitives/charts/line-chart",
-        "preview": "https://ui.venumity.com/preview/charts/line-chart/dots-line-chart",
-        "thumbnail": "https://ui.venumity.com/thumbnails/line-chart.webp"
+        "source": "/primitives/charts/line-chart",
+        "preview": "/preview/charts/line-chart/dots-line-chart",
+        "thumbnail": "/thumbnails/line-chart.webp"
       },
       {
         "name": "Label Line Chart",
@@ -1256,9 +1256,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/label-line-chart",
         "shadcnInstall": "npx shadcn@latest add @venumityui/label-line-chart",
-        "source": "https://ui.venumity.com/primitives/charts/line-chart",
-        "preview": "https://ui.venumity.com/preview/charts/line-chart/label-line-chart",
-        "thumbnail": "https://ui.venumity.com/thumbnails/line-chart.webp"
+        "source": "/primitives/charts/line-chart",
+        "preview": "/preview/charts/line-chart/label-line-chart",
+        "thumbnail": "/thumbnails/line-chart.webp"
       },
       {
         "name": "Standard Pie Chart",
@@ -1276,9 +1276,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/standard-pie-chart",
         "shadcnInstall": "npx shadcn@latest add @venumityui/standard-pie-chart",
-        "source": "https://ui.venumity.com/primitives/charts/pie-chart",
-        "preview": "https://ui.venumity.com/preview/charts/pie-chart/standard-pie-chart",
-        "thumbnail": "https://ui.venumity.com/thumbnails/donut-pie-chart.webp"
+        "source": "/primitives/charts/pie-chart",
+        "preview": "/preview/charts/pie-chart/standard-pie-chart",
+        "thumbnail": "/thumbnails/donut-pie-chart.webp"
       },
       {
         "name": "Donut Pie Chart",
@@ -1296,9 +1296,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/donut-pie-chart",
         "shadcnInstall": "npx shadcn@latest add @venumityui/donut-pie-chart",
-        "source": "https://ui.venumity.com/primitives/charts/pie-chart",
-        "preview": "https://ui.venumity.com/preview/charts/pie-chart/donut-pie-chart",
-        "thumbnail": "https://ui.venumity.com/thumbnails/donut-pie-chart.webp"
+        "source": "/primitives/charts/pie-chart",
+        "preview": "/preview/charts/pie-chart/donut-pie-chart",
+        "thumbnail": "/thumbnails/donut-pie-chart.webp"
       },
       {
         "name": "Single Minimal Accordion",
@@ -1316,9 +1316,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/single-minimal-accordion",
         "shadcnInstall": "npx shadcn@latest add @venumityui/single-minimal-accordion",
-        "source": "https://ui.venumity.com/primitives/data-display/accordion",
-        "preview": "https://ui.venumity.com/preview/data-display/accordion/single-minimal-accordion",
-        "thumbnail": "https://ui.venumity.com/thumbnails/accordion.webp"
+        "source": "/primitives/data-display/accordion",
+        "preview": "/preview/data-display/accordion/single-minimal-accordion",
+        "thumbnail": "/thumbnails/accordion.webp"
       },
       {
         "name": "Minimal Separated Accordion",
@@ -1336,9 +1336,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/minimal-separated-accordion",
         "shadcnInstall": "npx shadcn@latest add @venumityui/minimal-separated-accordion",
-        "source": "https://ui.venumity.com/primitives/data-display/accordion",
-        "preview": "https://ui.venumity.com/preview/data-display/accordion/minimal-separated-accordion",
-        "thumbnail": "https://ui.venumity.com/thumbnails/accordion.webp"
+        "source": "/primitives/data-display/accordion",
+        "preview": "/preview/data-display/accordion/minimal-separated-accordion",
+        "thumbnail": "/thumbnails/accordion.webp"
       },
       {
         "name": "Multiple Minimal Accordion",
@@ -1356,9 +1356,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/multiple-minimal-accordion",
         "shadcnInstall": "npx shadcn@latest add @venumityui/multiple-minimal-accordion",
-        "source": "https://ui.venumity.com/primitives/data-display/accordion",
-        "preview": "https://ui.venumity.com/preview/data-display/accordion/multiple-minimal-accordion",
-        "thumbnail": "https://ui.venumity.com/thumbnails/accordion.webp"
+        "source": "/primitives/data-display/accordion",
+        "preview": "/preview/data-display/accordion/multiple-minimal-accordion",
+        "thumbnail": "/thumbnails/accordion.webp"
       },
       {
         "name": "Multiple Separated Accordion",
@@ -1376,9 +1376,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/multiple-separated-accordion",
         "shadcnInstall": "npx shadcn@latest add @venumityui/multiple-separated-accordion",
-        "source": "https://ui.venumity.com/primitives/data-display/accordion",
-        "preview": "https://ui.venumity.com/preview/data-display/accordion/multiple-separated-accordion",
-        "thumbnail": "https://ui.venumity.com/thumbnails/accordion.webp"
+        "source": "/primitives/data-display/accordion",
+        "preview": "/preview/data-display/accordion/multiple-separated-accordion",
+        "thumbnail": "/thumbnails/accordion.webp"
       },
       {
         "name": "Nested Minimal Accordion",
@@ -1396,9 +1396,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/nested-minimal-accordion",
         "shadcnInstall": "npx shadcn@latest add @venumityui/nested-minimal-accordion",
-        "source": "https://ui.venumity.com/primitives/data-display/accordion",
-        "preview": "https://ui.venumity.com/preview/data-display/accordion/nested-minimal-accordion",
-        "thumbnail": "https://ui.venumity.com/thumbnails/accordion.webp"
+        "source": "/primitives/data-display/accordion",
+        "preview": "/preview/data-display/accordion/nested-minimal-accordion",
+        "thumbnail": "/thumbnails/accordion.webp"
       },
       {
         "name": "Nested Separated Accordion",
@@ -1416,9 +1416,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/nested-separated-accordion",
         "shadcnInstall": "npx shadcn@latest add @venumityui/nested-separated-accordion",
-        "source": "https://ui.venumity.com/primitives/data-display/accordion",
-        "preview": "https://ui.venumity.com/preview/data-display/accordion/nested-separated-accordion",
-        "thumbnail": "https://ui.venumity.com/thumbnails/accordion.webp"
+        "source": "/primitives/data-display/accordion",
+        "preview": "/preview/data-display/accordion/nested-separated-accordion",
+        "thumbnail": "/thumbnails/accordion.webp"
       },
       {
         "name": "Status Attachment",
@@ -1436,9 +1436,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/status-attachment",
         "shadcnInstall": "npx shadcn@latest add @venumityui/status-attachment",
-        "source": "https://ui.venumity.com/primitives/data-display/attachment",
-        "preview": "https://ui.venumity.com/preview/data-display/attachment/status-attachment",
-        "thumbnail": "https://ui.venumity.com/thumbnails/attachment.webp"
+        "source": "/primitives/data-display/attachment",
+        "preview": "/preview/data-display/attachment/status-attachment",
+        "thumbnail": "/thumbnails/attachment.webp"
       },
       {
         "name": "File Type Attachment",
@@ -1456,9 +1456,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/file-type-attachment",
         "shadcnInstall": "npx shadcn@latest add @venumityui/file-type-attachment",
-        "source": "https://ui.venumity.com/primitives/data-display/attachment",
-        "preview": "https://ui.venumity.com/preview/data-display/attachment/file-type-attachment",
-        "thumbnail": "https://ui.venumity.com/thumbnails/attachment.webp"
+        "source": "/primitives/data-display/attachment",
+        "preview": "/preview/data-display/attachment/file-type-attachment",
+        "thumbnail": "/thumbnails/attachment.webp"
       },
       {
         "name": "Upload Attachment",
@@ -1476,9 +1476,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/upload-attachment",
         "shadcnInstall": "npx shadcn@latest add @venumityui/upload-attachment",
-        "source": "https://ui.venumity.com/primitives/data-display/attachment",
-        "preview": "https://ui.venumity.com/preview/data-display/attachment/upload-attachment",
-        "thumbnail": "https://ui.venumity.com/thumbnails/attachment.webp"
+        "source": "/primitives/data-display/attachment",
+        "preview": "/preview/data-display/attachment/upload-attachment",
+        "thumbnail": "/thumbnails/attachment.webp"
       },
       {
         "name": "Removable Attachment",
@@ -1496,9 +1496,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/removable-attachment",
         "shadcnInstall": "npx shadcn@latest add @venumityui/removable-attachment",
-        "source": "https://ui.venumity.com/primitives/data-display/attachment",
-        "preview": "https://ui.venumity.com/preview/data-display/attachment/removable-attachment",
-        "thumbnail": "https://ui.venumity.com/thumbnails/attachment.webp"
+        "source": "/primitives/data-display/attachment",
+        "preview": "/preview/data-display/attachment/removable-attachment",
+        "thumbnail": "/thumbnails/attachment.webp"
       },
       {
         "name": "Preview Attachment",
@@ -1516,9 +1516,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/preview-attachment",
         "shadcnInstall": "npx shadcn@latest add @venumityui/preview-attachment",
-        "source": "https://ui.venumity.com/primitives/data-display/attachment",
-        "preview": "https://ui.venumity.com/preview/data-display/attachment/preview-attachment",
-        "thumbnail": "https://ui.venumity.com/thumbnails/attachment.webp"
+        "source": "/primitives/data-display/attachment",
+        "preview": "/preview/data-display/attachment/preview-attachment",
+        "thumbnail": "/thumbnails/attachment.webp"
       },
       {
         "name": "Size Avatar",
@@ -1536,9 +1536,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/size-avatar",
         "shadcnInstall": "npx shadcn@latest add @venumityui/size-avatar",
-        "source": "https://ui.venumity.com/primitives/data-display/avatar",
-        "preview": "https://ui.venumity.com/preview/data-display/avatar/size-avatar",
-        "thumbnail": "https://ui.venumity.com/thumbnails/avatar.webp"
+        "source": "/primitives/data-display/avatar",
+        "preview": "/preview/data-display/avatar/size-avatar",
+        "thumbnail": "/thumbnails/avatar.webp"
       },
       {
         "name": "Status Avatar",
@@ -1556,9 +1556,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/status-avatar",
         "shadcnInstall": "npx shadcn@latest add @venumityui/status-avatar",
-        "source": "https://ui.venumity.com/primitives/data-display/avatar",
-        "preview": "https://ui.venumity.com/preview/data-display/avatar/status-avatar",
-        "thumbnail": "https://ui.venumity.com/thumbnails/avatar.webp"
+        "source": "/primitives/data-display/avatar",
+        "preview": "/preview/data-display/avatar/status-avatar",
+        "thumbnail": "/thumbnails/avatar.webp"
       },
       {
         "name": "Tone Avatar",
@@ -1576,9 +1576,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/tone-avatar",
         "shadcnInstall": "npx shadcn@latest add @venumityui/tone-avatar",
-        "source": "https://ui.venumity.com/primitives/data-display/avatar",
-        "preview": "https://ui.venumity.com/preview/data-display/avatar/tone-avatar",
-        "thumbnail": "https://ui.venumity.com/thumbnails/avatar.webp"
+        "source": "/primitives/data-display/avatar",
+        "preview": "/preview/data-display/avatar/tone-avatar",
+        "thumbnail": "/thumbnails/avatar.webp"
       },
       {
         "name": "Group Avatar",
@@ -1596,9 +1596,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/group-avatar",
         "shadcnInstall": "npx shadcn@latest add @venumityui/group-avatar",
-        "source": "https://ui.venumity.com/primitives/data-display/avatar",
-        "preview": "https://ui.venumity.com/preview/data-display/avatar/group-avatar",
-        "thumbnail": "https://ui.venumity.com/thumbnails/avatar.webp"
+        "source": "/primitives/data-display/avatar",
+        "preview": "/preview/data-display/avatar/group-avatar",
+        "thumbnail": "/thumbnails/avatar.webp"
       },
       {
         "name": "Tooltip Avatar",
@@ -1616,9 +1616,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/tooltip-avatar",
         "shadcnInstall": "npx shadcn@latest add @venumityui/tooltip-avatar",
-        "source": "https://ui.venumity.com/primitives/data-display/avatar",
-        "preview": "https://ui.venumity.com/preview/data-display/avatar/tooltip-avatar",
-        "thumbnail": "https://ui.venumity.com/thumbnails/avatar.webp"
+        "source": "/primitives/data-display/avatar",
+        "preview": "/preview/data-display/avatar/tooltip-avatar",
+        "thumbnail": "/thumbnails/avatar.webp"
       },
       {
         "name": "Upload Avatar",
@@ -1636,9 +1636,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/upload-avatar",
         "shadcnInstall": "npx shadcn@latest add @venumityui/upload-avatar",
-        "source": "https://ui.venumity.com/primitives/data-display/avatar",
-        "preview": "https://ui.venumity.com/preview/data-display/avatar/upload-avatar",
-        "thumbnail": "https://ui.venumity.com/thumbnails/avatar.webp"
+        "source": "/primitives/data-display/avatar",
+        "preview": "/preview/data-display/avatar/upload-avatar",
+        "thumbnail": "/thumbnails/avatar.webp"
       },
       {
         "name": "Animated Avatar",
@@ -1656,9 +1656,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/animated-avatar",
         "shadcnInstall": "npx shadcn@latest add @venumityui/animated-avatar",
-        "source": "https://ui.venumity.com/primitives/data-display/avatar",
-        "preview": "https://ui.venumity.com/preview/data-display/avatar/animated-avatar",
-        "thumbnail": "https://ui.venumity.com/thumbnails/avatar.webp"
+        "source": "/primitives/data-display/avatar",
+        "preview": "/preview/data-display/avatar/animated-avatar",
+        "thumbnail": "/thumbnails/avatar.webp"
       },
       {
         "name": "Size Badge",
@@ -1676,9 +1676,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/size-badge",
         "shadcnInstall": "npx shadcn@latest add @venumityui/size-badge",
-        "source": "https://ui.venumity.com/primitives/data-display/badge",
-        "preview": "https://ui.venumity.com/preview/data-display/badge/size-badge",
-        "thumbnail": "https://ui.venumity.com/thumbnails/badge.webp"
+        "source": "/primitives/data-display/badge",
+        "preview": "/preview/data-display/badge/size-badge",
+        "thumbnail": "/thumbnails/badge.webp"
       },
       {
         "name": "Variant Badge",
@@ -1696,9 +1696,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/variant-badge",
         "shadcnInstall": "npx shadcn@latest add @venumityui/variant-badge",
-        "source": "https://ui.venumity.com/primitives/data-display/badge",
-        "preview": "https://ui.venumity.com/preview/data-display/badge/variant-badge",
-        "thumbnail": "https://ui.venumity.com/thumbnails/badge.webp"
+        "source": "/primitives/data-display/badge",
+        "preview": "/preview/data-display/badge/variant-badge",
+        "thumbnail": "/thumbnails/badge.webp"
       },
       {
         "name": "Tone Badge",
@@ -1716,9 +1716,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/tone-badge",
         "shadcnInstall": "npx shadcn@latest add @venumityui/tone-badge",
-        "source": "https://ui.venumity.com/primitives/data-display/badge",
-        "preview": "https://ui.venumity.com/preview/data-display/badge/tone-badge",
-        "thumbnail": "https://ui.venumity.com/thumbnails/badge.webp"
+        "source": "/primitives/data-display/badge",
+        "preview": "/preview/data-display/badge/tone-badge",
+        "thumbnail": "/thumbnails/badge.webp"
       },
       {
         "name": "Icon Badge",
@@ -1736,9 +1736,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/icon-badge",
         "shadcnInstall": "npx shadcn@latest add @venumityui/icon-badge",
-        "source": "https://ui.venumity.com/primitives/data-display/badge",
-        "preview": "https://ui.venumity.com/preview/data-display/badge/icon-badge",
-        "thumbnail": "https://ui.venumity.com/thumbnails/badge.webp"
+        "source": "/primitives/data-display/badge",
+        "preview": "/preview/data-display/badge/icon-badge",
+        "thumbnail": "/thumbnails/badge.webp"
       },
       {
         "name": "Shape Badge",
@@ -1756,9 +1756,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/shape-badge",
         "shadcnInstall": "npx shadcn@latest add @venumityui/shape-badge",
-        "source": "https://ui.venumity.com/primitives/data-display/badge",
-        "preview": "https://ui.venumity.com/preview/data-display/badge/shape-badge",
-        "thumbnail": "https://ui.venumity.com/thumbnails/badge.webp"
+        "source": "/primitives/data-display/badge",
+        "preview": "/preview/data-display/badge/shape-badge",
+        "thumbnail": "/thumbnails/badge.webp"
       },
       {
         "name": "Pulse Status Badge",
@@ -1776,9 +1776,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/pulse-status-badge",
         "shadcnInstall": "npx shadcn@latest add @venumityui/pulse-status-badge",
-        "source": "https://ui.venumity.com/primitives/data-display/badge",
-        "preview": "https://ui.venumity.com/preview/data-display/badge/pulse-status-badge",
-        "thumbnail": "https://ui.venumity.com/thumbnails/badge.webp"
+        "source": "/primitives/data-display/badge",
+        "preview": "/preview/data-display/badge/pulse-status-badge",
+        "thumbnail": "/thumbnails/badge.webp"
       },
       {
         "name": "System Status Badge",
@@ -1796,9 +1796,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/system-status-badge",
         "shadcnInstall": "npx shadcn@latest add @venumityui/system-status-badge",
-        "source": "https://ui.venumity.com/primitives/data-display/badge",
-        "preview": "https://ui.venumity.com/preview/data-display/badge/system-status-badge",
-        "thumbnail": "https://ui.venumity.com/thumbnails/system-status-badge.webp"
+        "source": "/primitives/data-display/badge",
+        "preview": "/preview/data-display/badge/system-status-badge",
+        "thumbnail": "/thumbnails/system-status-badge.webp"
       },
       {
         "name": "Priority Badge",
@@ -1816,9 +1816,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/priority-badge",
         "shadcnInstall": "npx shadcn@latest add @venumityui/priority-badge",
-        "source": "https://ui.venumity.com/primitives/data-display/badge",
-        "preview": "https://ui.venumity.com/preview/data-display/badge/priority-badge",
-        "thumbnail": "https://ui.venumity.com/thumbnails/badge.webp"
+        "source": "/primitives/data-display/badge",
+        "preview": "/preview/data-display/badge/priority-badge",
+        "thumbnail": "/thumbnails/badge.webp"
       },
       {
         "name": "Shiny Badge",
@@ -1836,9 +1836,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/shiny-badge",
         "shadcnInstall": "npx shadcn@latest add @venumityui/shiny-badge",
-        "source": "https://ui.venumity.com/primitives/data-display/badge",
-        "preview": "https://ui.venumity.com/preview/data-display/badge/shiny-badge",
-        "thumbnail": "https://ui.venumity.com/thumbnails/badge.webp"
+        "source": "/primitives/data-display/badge",
+        "preview": "/preview/data-display/badge/shiny-badge",
+        "thumbnail": "/thumbnails/badge.webp"
       },
       {
         "name": "Interactive Badge",
@@ -1856,9 +1856,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/interactive-badge",
         "shadcnInstall": "npx shadcn@latest add @venumityui/interactive-badge",
-        "source": "https://ui.venumity.com/primitives/data-display/badge",
-        "preview": "https://ui.venumity.com/preview/data-display/badge/interactive-badge",
-        "thumbnail": "https://ui.venumity.com/thumbnails/badge.webp"
+        "source": "/primitives/data-display/badge",
+        "preview": "/preview/data-display/badge/interactive-badge",
+        "thumbnail": "/thumbnails/badge.webp"
       },
       {
         "name": "Text Skeleton",
@@ -1876,9 +1876,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/text-skeleton",
         "shadcnInstall": "npx shadcn@latest add @venumityui/text-skeleton",
-        "source": "https://ui.venumity.com/primitives/data-display/skeleton",
-        "preview": "https://ui.venumity.com/preview/data-display/skeleton/text-skeleton",
-        "thumbnail": "https://ui.venumity.com/thumbnails/skeleton.webp"
+        "source": "/primitives/data-display/skeleton",
+        "preview": "/preview/data-display/skeleton/text-skeleton",
+        "thumbnail": "/thumbnails/skeleton.webp"
       },
       {
         "name": "Avatar Skeleton",
@@ -1896,9 +1896,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/avatar-skeleton",
         "shadcnInstall": "npx shadcn@latest add @venumityui/avatar-skeleton",
-        "source": "https://ui.venumity.com/primitives/data-display/skeleton",
-        "preview": "https://ui.venumity.com/preview/data-display/skeleton/avatar-skeleton",
-        "thumbnail": "https://ui.venumity.com/thumbnails/skeleton.webp"
+        "source": "/primitives/data-display/skeleton",
+        "preview": "/preview/data-display/skeleton/avatar-skeleton",
+        "thumbnail": "/thumbnails/skeleton.webp"
       },
       {
         "name": "Button Skeleton",
@@ -1916,9 +1916,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/button-skeleton",
         "shadcnInstall": "npx shadcn@latest add @venumityui/button-skeleton",
-        "source": "https://ui.venumity.com/primitives/data-display/skeleton",
-        "preview": "https://ui.venumity.com/preview/data-display/skeleton/button-skeleton",
-        "thumbnail": "https://ui.venumity.com/thumbnails/skeleton.webp"
+        "source": "/primitives/data-display/skeleton",
+        "preview": "/preview/data-display/skeleton/button-skeleton",
+        "thumbnail": "/thumbnails/skeleton.webp"
       },
       {
         "name": "Badge Skeleton",
@@ -1936,9 +1936,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/badge-skeleton",
         "shadcnInstall": "npx shadcn@latest add @venumityui/badge-skeleton",
-        "source": "https://ui.venumity.com/primitives/data-display/skeleton",
-        "preview": "https://ui.venumity.com/preview/data-display/skeleton/badge-skeleton",
-        "thumbnail": "https://ui.venumity.com/thumbnails/skeleton.webp"
+        "source": "/primitives/data-display/skeleton",
+        "preview": "/preview/data-display/skeleton/badge-skeleton",
+        "thumbnail": "/thumbnails/skeleton.webp"
       },
       {
         "name": "Card Skeleton",
@@ -1956,9 +1956,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/card-skeleton",
         "shadcnInstall": "npx shadcn@latest add @venumityui/card-skeleton",
-        "source": "https://ui.venumity.com/primitives/data-display/skeleton",
-        "preview": "https://ui.venumity.com/preview/data-display/skeleton/card-skeleton",
-        "thumbnail": "https://ui.venumity.com/thumbnails/skeleton.webp"
+        "source": "/primitives/data-display/skeleton",
+        "preview": "/preview/data-display/skeleton/card-skeleton",
+        "thumbnail": "/thumbnails/skeleton.webp"
       },
       {
         "name": "Profile Skeleton",
@@ -1976,9 +1976,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/profile-skeleton",
         "shadcnInstall": "npx shadcn@latest add @venumityui/profile-skeleton",
-        "source": "https://ui.venumity.com/primitives/data-display/skeleton",
-        "preview": "https://ui.venumity.com/preview/data-display/skeleton/profile-skeleton",
-        "thumbnail": "https://ui.venumity.com/thumbnails/skeleton.webp"
+        "source": "/primitives/data-display/skeleton",
+        "preview": "/preview/data-display/skeleton/profile-skeleton",
+        "thumbnail": "/thumbnails/skeleton.webp"
       },
       {
         "name": "Table Skeleton",
@@ -1996,9 +1996,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/table-skeleton",
         "shadcnInstall": "npx shadcn@latest add @venumityui/table-skeleton",
-        "source": "https://ui.venumity.com/primitives/data-display/skeleton",
-        "preview": "https://ui.venumity.com/preview/data-display/skeleton/table-skeleton",
-        "thumbnail": "https://ui.venumity.com/thumbnails/skeleton.webp"
+        "source": "/primitives/data-display/skeleton",
+        "preview": "/preview/data-display/skeleton/table-skeleton",
+        "thumbnail": "/thumbnails/skeleton.webp"
       },
       {
         "name": "Dashboard Skeleton",
@@ -2016,9 +2016,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/dashboard-skeleton",
         "shadcnInstall": "npx shadcn@latest add @venumityui/dashboard-skeleton",
-        "source": "https://ui.venumity.com/primitives/data-display/skeleton",
-        "preview": "https://ui.venumity.com/preview/data-display/skeleton/dashboard-skeleton",
-        "thumbnail": "https://ui.venumity.com/thumbnails/skeleton.webp"
+        "source": "/primitives/data-display/skeleton",
+        "preview": "/preview/data-display/skeleton/dashboard-skeleton",
+        "thumbnail": "/thumbnails/skeleton.webp"
       },
       {
         "name": "Sortable Table",
@@ -2036,9 +2036,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/sortable-table",
         "shadcnInstall": "npx shadcn@latest add @venumityui/sortable-table",
-        "source": "https://ui.venumity.com/primitives/data-display/table",
-        "preview": "https://ui.venumity.com/preview/data-display/table/sortable-table",
-        "thumbnail": "https://ui.venumity.com/thumbnails/filterable-table.webp"
+        "source": "/primitives/data-display/table",
+        "preview": "/preview/data-display/table/sortable-table",
+        "thumbnail": "/thumbnails/filterable-table.webp"
       },
       {
         "name": "Selectable Table",
@@ -2056,9 +2056,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/selectable-table",
         "shadcnInstall": "npx shadcn@latest add @venumityui/selectable-table",
-        "source": "https://ui.venumity.com/primitives/data-display/table",
-        "preview": "https://ui.venumity.com/preview/data-display/table/selectable-table",
-        "thumbnail": "https://ui.venumity.com/thumbnails/filterable-table.webp"
+        "source": "/primitives/data-display/table",
+        "preview": "/preview/data-display/table/selectable-table",
+        "thumbnail": "/thumbnails/filterable-table.webp"
       },
       {
         "name": "Expandable Table",
@@ -2076,9 +2076,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/expandable-table",
         "shadcnInstall": "npx shadcn@latest add @venumityui/expandable-table",
-        "source": "https://ui.venumity.com/primitives/data-display/table",
-        "preview": "https://ui.venumity.com/preview/data-display/table/expandable-table",
-        "thumbnail": "https://ui.venumity.com/thumbnails/filterable-table.webp"
+        "source": "/primitives/data-display/table",
+        "preview": "/preview/data-display/table/expandable-table",
+        "thumbnail": "/thumbnails/filterable-table.webp"
       },
       {
         "name": "Editable Table",
@@ -2096,9 +2096,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/editable-table",
         "shadcnInstall": "npx shadcn@latest add @venumityui/editable-table",
-        "source": "https://ui.venumity.com/primitives/data-display/table",
-        "preview": "https://ui.venumity.com/preview/data-display/table/editable-table",
-        "thumbnail": "https://ui.venumity.com/thumbnails/filterable-table.webp"
+        "source": "/primitives/data-display/table",
+        "preview": "/preview/data-display/table/editable-table",
+        "thumbnail": "/thumbnails/filterable-table.webp"
       },
       {
         "name": "Filterable Table",
@@ -2116,9 +2116,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/filterable-table",
         "shadcnInstall": "npx shadcn@latest add @venumityui/filterable-table",
-        "source": "https://ui.venumity.com/primitives/data-display/table",
-        "preview": "https://ui.venumity.com/preview/data-display/table/filterable-table",
-        "thumbnail": "https://ui.venumity.com/thumbnails/filterable-table.webp"
+        "source": "/primitives/data-display/table",
+        "preview": "/preview/data-display/table/filterable-table",
+        "thumbnail": "/thumbnails/filterable-table.webp"
       },
       {
         "name": "Paginated Table",
@@ -2136,9 +2136,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/paginated-table",
         "shadcnInstall": "npx shadcn@latest add @venumityui/paginated-table",
-        "source": "https://ui.venumity.com/primitives/data-display/table",
-        "preview": "https://ui.venumity.com/preview/data-display/table/paginated-table",
-        "thumbnail": "https://ui.venumity.com/thumbnails/filterable-table.webp"
+        "source": "/primitives/data-display/table",
+        "preview": "/preview/data-display/table/paginated-table",
+        "thumbnail": "/thumbnails/filterable-table.webp"
       },
       {
         "name": "Footer Table",
@@ -2156,9 +2156,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/footer-table",
         "shadcnInstall": "npx shadcn@latest add @venumityui/footer-table",
-        "source": "https://ui.venumity.com/primitives/data-display/table",
-        "preview": "https://ui.venumity.com/preview/data-display/table/footer-table",
-        "thumbnail": "https://ui.venumity.com/thumbnails/filterable-table.webp"
+        "source": "/primitives/data-display/table",
+        "preview": "/preview/data-display/table/footer-table",
+        "thumbnail": "/thumbnails/filterable-table.webp"
       },
       {
         "name": "Default Alert",
@@ -2176,9 +2176,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/default-alert",
         "shadcnInstall": "npx shadcn@latest add @venumityui/default-alert",
-        "source": "https://ui.venumity.com/primitives/feedback/alert",
-        "preview": "https://ui.venumity.com/preview/feedback/alert/default-alert",
-        "thumbnail": "https://ui.venumity.com/thumbnails/alert.webp"
+        "source": "/primitives/feedback/alert",
+        "preview": "/preview/feedback/alert/default-alert",
+        "thumbnail": "/thumbnails/alert.webp"
       },
       {
         "name": "Destructive Alert",
@@ -2196,9 +2196,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/destructive-alert",
         "shadcnInstall": "npx shadcn@latest add @venumityui/destructive-alert",
-        "source": "https://ui.venumity.com/primitives/feedback/alert",
-        "preview": "https://ui.venumity.com/preview/feedback/alert/destructive-alert",
-        "thumbnail": "https://ui.venumity.com/thumbnails/alert.webp"
+        "source": "/primitives/feedback/alert",
+        "preview": "/preview/feedback/alert/destructive-alert",
+        "thumbnail": "/thumbnails/alert.webp"
       },
       {
         "name": "Tone Alert",
@@ -2216,9 +2216,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/tone-alert",
         "shadcnInstall": "npx shadcn@latest add @venumityui/tone-alert",
-        "source": "https://ui.venumity.com/primitives/feedback/alert",
-        "preview": "https://ui.venumity.com/preview/feedback/alert/tone-alert",
-        "thumbnail": "https://ui.venumity.com/thumbnails/alert.webp"
+        "source": "/primitives/feedback/alert",
+        "preview": "/preview/feedback/alert/tone-alert",
+        "thumbnail": "/thumbnails/alert.webp"
       },
       {
         "name": "Action Alert",
@@ -2236,9 +2236,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/action-alert",
         "shadcnInstall": "npx shadcn@latest add @venumityui/action-alert",
-        "source": "https://ui.venumity.com/primitives/feedback/alert",
-        "preview": "https://ui.venumity.com/preview/feedback/alert/action-alert",
-        "thumbnail": "https://ui.venumity.com/thumbnails/alert.webp"
+        "source": "/primitives/feedback/alert",
+        "preview": "/preview/feedback/alert/action-alert",
+        "thumbnail": "/thumbnails/alert.webp"
       },
       {
         "name": "Animated Alert",
@@ -2256,9 +2256,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/animated-alert",
         "shadcnInstall": "npx shadcn@latest add @venumityui/animated-alert",
-        "source": "https://ui.venumity.com/primitives/feedback/alert",
-        "preview": "https://ui.venumity.com/preview/feedback/alert/animated-alert",
-        "thumbnail": "https://ui.venumity.com/thumbnails/alert.webp"
+        "source": "/primitives/feedback/alert",
+        "preview": "/preview/feedback/alert/animated-alert",
+        "thumbnail": "/thumbnails/alert.webp"
       },
       {
         "name": "Default Spinner",
@@ -2276,9 +2276,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/default-spinner",
         "shadcnInstall": "npx shadcn@latest add @venumityui/default-spinner",
-        "source": "https://ui.venumity.com/primitives/feedback/spinner",
-        "preview": "https://ui.venumity.com/preview/feedback/spinner/default-spinner",
-        "thumbnail": "https://ui.venumity.com/thumbnails/spinner.webp"
+        "source": "/primitives/feedback/spinner",
+        "preview": "/preview/feedback/spinner/default-spinner",
+        "thumbnail": "/thumbnails/spinner.webp"
       },
       {
         "name": "Label Spinner",
@@ -2296,9 +2296,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/label-spinner",
         "shadcnInstall": "npx shadcn@latest add @venumityui/label-spinner",
-        "source": "https://ui.venumity.com/primitives/feedback/spinner",
-        "preview": "https://ui.venumity.com/preview/feedback/spinner/label-spinner",
-        "thumbnail": "https://ui.venumity.com/thumbnails/spinner.webp"
+        "source": "/primitives/feedback/spinner",
+        "preview": "/preview/feedback/spinner/label-spinner",
+        "thumbnail": "/thumbnails/spinner.webp"
       },
       {
         "name": "Ring Spinner",
@@ -2316,9 +2316,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/ring-spinner",
         "shadcnInstall": "npx shadcn@latest add @venumityui/ring-spinner",
-        "source": "https://ui.venumity.com/primitives/feedback/spinner",
-        "preview": "https://ui.venumity.com/preview/feedback/spinner/ring-spinner",
-        "thumbnail": "https://ui.venumity.com/thumbnails/ring-spinner.webp"
+        "source": "/primitives/feedback/spinner",
+        "preview": "/preview/feedback/spinner/ring-spinner",
+        "thumbnail": "/thumbnails/ring-spinner.webp"
       },
       {
         "name": "Dots Spinner",
@@ -2336,9 +2336,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/dots-spinner",
         "shadcnInstall": "npx shadcn@latest add @venumityui/dots-spinner",
-        "source": "https://ui.venumity.com/primitives/feedback/spinner",
-        "preview": "https://ui.venumity.com/preview/feedback/spinner/dots-spinner",
-        "thumbnail": "https://ui.venumity.com/thumbnails/spinner.webp"
+        "source": "/primitives/feedback/spinner",
+        "preview": "/preview/feedback/spinner/dots-spinner",
+        "thumbnail": "/thumbnails/spinner.webp"
       },
       {
         "name": "Pulse Spinner",
@@ -2356,9 +2356,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/pulse-spinner",
         "shadcnInstall": "npx shadcn@latest add @venumityui/pulse-spinner",
-        "source": "https://ui.venumity.com/primitives/feedback/spinner",
-        "preview": "https://ui.venumity.com/preview/feedback/spinner/pulse-spinner",
-        "thumbnail": "https://ui.venumity.com/thumbnails/spinner.webp"
+        "source": "/primitives/feedback/spinner",
+        "preview": "/preview/feedback/spinner/pulse-spinner",
+        "thumbnail": "/thumbnails/spinner.webp"
       },
       {
         "name": "Overlay Spinner",
@@ -2376,9 +2376,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/overlay-spinner",
         "shadcnInstall": "npx shadcn@latest add @venumityui/overlay-spinner",
-        "source": "https://ui.venumity.com/primitives/feedback/spinner",
-        "preview": "https://ui.venumity.com/preview/feedback/spinner/overlay-spinner",
-        "thumbnail": "https://ui.venumity.com/thumbnails/spinner.webp"
+        "source": "/primitives/feedback/spinner",
+        "preview": "/preview/feedback/spinner/overlay-spinner",
+        "thumbnail": "/thumbnails/spinner.webp"
       },
       {
         "name": "Default Command",
@@ -2396,9 +2396,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/default-command",
         "shadcnInstall": "npx shadcn@latest add @venumityui/default-command",
-        "source": "https://ui.venumity.com/primitives/forms/command",
-        "preview": "https://ui.venumity.com/preview/forms/command/default-command",
-        "thumbnail": "https://ui.venumity.com/thumbnails/command.webp"
+        "source": "/primitives/forms/command",
+        "preview": "/preview/forms/command/default-command",
+        "thumbnail": "/thumbnails/command.webp"
       },
       {
         "name": "Grouped Command",
@@ -2416,9 +2416,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/grouped-command",
         "shadcnInstall": "npx shadcn@latest add @venumityui/grouped-command",
-        "source": "https://ui.venumity.com/primitives/forms/command",
-        "preview": "https://ui.venumity.com/preview/forms/command/grouped-command",
-        "thumbnail": "https://ui.venumity.com/thumbnails/command.webp"
+        "source": "/primitives/forms/command",
+        "preview": "/preview/forms/command/grouped-command",
+        "thumbnail": "/thumbnails/command.webp"
       },
       {
         "name": "Slide Command",
@@ -2436,9 +2436,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/slide-command",
         "shadcnInstall": "npx shadcn@latest add @venumityui/slide-command",
-        "source": "https://ui.venumity.com/primitives/forms/command",
-        "preview": "https://ui.venumity.com/preview/forms/command/slide-command",
-        "thumbnail": "https://ui.venumity.com/thumbnails/command.webp"
+        "source": "/primitives/forms/command",
+        "preview": "/preview/forms/command/slide-command",
+        "thumbnail": "/thumbnails/command.webp"
       },
       {
         "name": "Animated Dialog Command",
@@ -2456,9 +2456,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/animated-dialog-command",
         "shadcnInstall": "npx shadcn@latest add @venumityui/animated-dialog-command",
-        "source": "https://ui.venumity.com/primitives/forms/command",
-        "preview": "https://ui.venumity.com/preview/forms/command/animated-dialog-command",
-        "thumbnail": "https://ui.venumity.com/thumbnails/command.webp"
+        "source": "/primitives/forms/command",
+        "preview": "/preview/forms/command/animated-dialog-command",
+        "thumbnail": "/thumbnails/command.webp"
       },
       {
         "name": "Inbuilt Aspect Ratio",
@@ -2476,9 +2476,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/inbuilt-aspect-ratio",
         "shadcnInstall": "npx shadcn@latest add @venumityui/inbuilt-aspect-ratio",
-        "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio",
-        "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/inbuilt-aspect-ratio",
-        "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
+        "source": "/primitives/layouts/aspect-ratio",
+        "preview": "/preview/layouts/aspect-ratio/inbuilt-aspect-ratio",
+        "thumbnail": "/thumbnails/aspect-ratio.webp"
       },
       {
         "name": "Custom Ratio",
@@ -2496,9 +2496,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/custom-ratio",
         "shadcnInstall": "npx shadcn@latest add @venumityui/custom-ratio",
-        "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio",
-        "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/custom-ratio",
-        "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
+        "source": "/primitives/layouts/aspect-ratio",
+        "preview": "/preview/layouts/aspect-ratio/custom-ratio",
+        "thumbnail": "/thumbnails/aspect-ratio.webp"
       },
       {
         "name": "Video Aspect Ratio",
@@ -2516,9 +2516,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/video-aspect-ratio",
         "shadcnInstall": "npx shadcn@latest add @venumityui/video-aspect-ratio",
-        "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio",
-        "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/video-aspect-ratio",
-        "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
+        "source": "/primitives/layouts/aspect-ratio",
+        "preview": "/preview/layouts/aspect-ratio/video-aspect-ratio",
+        "thumbnail": "/thumbnails/aspect-ratio.webp"
       },
       {
         "name": "Captioned Aspect Ratio",
@@ -2536,9 +2536,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/captioned-aspect-ratio",
         "shadcnInstall": "npx shadcn@latest add @venumityui/captioned-aspect-ratio",
-        "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio",
-        "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/captioned-aspect-ratio",
-        "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
+        "source": "/primitives/layouts/aspect-ratio",
+        "preview": "/preview/layouts/aspect-ratio/captioned-aspect-ratio",
+        "thumbnail": "/thumbnails/aspect-ratio.webp"
       },
       {
         "name": "Wipe Aspect Ratio",
@@ -2556,9 +2556,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/wipe-aspect-ratio",
         "shadcnInstall": "npx shadcn@latest add @venumityui/wipe-aspect-ratio",
-        "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio",
-        "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/wipe-aspect-ratio",
-        "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
+        "source": "/primitives/layouts/aspect-ratio",
+        "preview": "/preview/layouts/aspect-ratio/wipe-aspect-ratio",
+        "thumbnail": "/thumbnails/aspect-ratio.webp"
       },
       {
         "name": "Animated Aspect Ratio",
@@ -2576,9 +2576,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/animated-aspect-ratio",
         "shadcnInstall": "npx shadcn@latest add @venumityui/animated-aspect-ratio",
-        "source": "https://ui.venumity.com/primitives/layouts/aspect-ratio",
-        "preview": "https://ui.venumity.com/preview/layouts/aspect-ratio/animated-aspect-ratio",
-        "thumbnail": "https://ui.venumity.com/thumbnails/aspect-ratio.webp"
+        "source": "/primitives/layouts/aspect-ratio",
+        "preview": "/preview/layouts/aspect-ratio/animated-aspect-ratio",
+        "thumbnail": "/thumbnails/aspect-ratio.webp"
       },
       {
         "name": "Media Card",
@@ -2596,9 +2596,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/media-card",
         "shadcnInstall": "npx shadcn@latest add @venumityui/media-card",
-        "source": "https://ui.venumity.com/primitives/layouts/card",
-        "preview": "https://ui.venumity.com/preview/layouts/card/media-card",
-        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
+        "source": "/primitives/layouts/card",
+        "preview": "/preview/layouts/card/media-card",
+        "thumbnail": "/thumbnails/card.webp"
       },
       {
         "name": "Action Card",
@@ -2616,9 +2616,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/action-card",
         "shadcnInstall": "npx shadcn@latest add @venumityui/action-card",
-        "source": "https://ui.venumity.com/primitives/layouts/card",
-        "preview": "https://ui.venumity.com/preview/layouts/card/action-card",
-        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
+        "source": "/primitives/layouts/card",
+        "preview": "/preview/layouts/card/action-card",
+        "thumbnail": "/thumbnails/card.webp"
       },
       {
         "name": "Stats Card",
@@ -2636,9 +2636,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/stats-card",
         "shadcnInstall": "npx shadcn@latest add @venumityui/stats-card",
-        "source": "https://ui.venumity.com/primitives/layouts/card",
-        "preview": "https://ui.venumity.com/preview/layouts/card/stats-card",
-        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
+        "source": "/primitives/layouts/card",
+        "preview": "/preview/layouts/card/stats-card",
+        "thumbnail": "/thumbnails/card.webp"
       },
       {
         "name": "Notification Card",
@@ -2656,9 +2656,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/notification-card",
         "shadcnInstall": "npx shadcn@latest add @venumityui/notification-card",
-        "source": "https://ui.venumity.com/primitives/layouts/card",
-        "preview": "https://ui.venumity.com/preview/layouts/card/notification-card",
-        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
+        "source": "/primitives/layouts/card",
+        "preview": "/preview/layouts/card/notification-card",
+        "thumbnail": "/thumbnails/card.webp"
       },
       {
         "name": "Settings Card",
@@ -2676,9 +2676,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/settings-card",
         "shadcnInstall": "npx shadcn@latest add @venumityui/settings-card",
-        "source": "https://ui.venumity.com/primitives/layouts/card",
-        "preview": "https://ui.venumity.com/preview/layouts/card/settings-card",
-        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
+        "source": "/primitives/layouts/card",
+        "preview": "/preview/layouts/card/settings-card",
+        "thumbnail": "/thumbnails/card.webp"
       },
       {
         "name": "Product Card",
@@ -2696,9 +2696,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/product-card",
         "shadcnInstall": "npx shadcn@latest add @venumityui/product-card",
-        "source": "https://ui.venumity.com/primitives/layouts/card",
-        "preview": "https://ui.venumity.com/preview/layouts/card/product-card",
-        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
+        "source": "/primitives/layouts/card",
+        "preview": "/preview/layouts/card/product-card",
+        "thumbnail": "/thumbnails/card.webp"
       },
       {
         "name": "Update Card",
@@ -2716,9 +2716,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/update-card",
         "shadcnInstall": "npx shadcn@latest add @venumityui/update-card",
-        "source": "https://ui.venumity.com/primitives/layouts/card",
-        "preview": "https://ui.venumity.com/preview/layouts/card/update-card",
-        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
+        "source": "/primitives/layouts/card",
+        "preview": "/preview/layouts/card/update-card",
+        "thumbnail": "/thumbnails/card.webp"
       },
       {
         "name": "Overview Card",
@@ -2736,9 +2736,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/overview-card",
         "shadcnInstall": "npx shadcn@latest add @venumityui/overview-card",
-        "source": "https://ui.venumity.com/primitives/layouts/card",
-        "preview": "https://ui.venumity.com/preview/layouts/card/overview-card",
-        "thumbnail": "https://ui.venumity.com/thumbnails/card.webp"
+        "source": "/primitives/layouts/card",
+        "preview": "/preview/layouts/card/overview-card",
+        "thumbnail": "/thumbnails/card.webp"
       },
       {
         "name": "Default Carousel",
@@ -2756,9 +2756,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/default-carousel",
         "shadcnInstall": "npx shadcn@latest add @venumityui/default-carousel",
-        "source": "https://ui.venumity.com/primitives/layouts/carousel",
-        "preview": "https://ui.venumity.com/preview/layouts/carousel/default-carousel",
-        "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
+        "source": "/primitives/layouts/carousel",
+        "preview": "/preview/layouts/carousel/default-carousel",
+        "thumbnail": "/thumbnails/carousel.webp"
       },
       {
         "name": "Autoplay Carousel",
@@ -2776,9 +2776,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/autoplay-carousel",
         "shadcnInstall": "npx shadcn@latest add @venumityui/autoplay-carousel",
-        "source": "https://ui.venumity.com/primitives/layouts/carousel",
-        "preview": "https://ui.venumity.com/preview/layouts/carousel/autoplay-carousel",
-        "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
+        "source": "/primitives/layouts/carousel",
+        "preview": "/preview/layouts/carousel/autoplay-carousel",
+        "thumbnail": "/thumbnails/carousel.webp"
       },
       {
         "name": "Thumbnails Carousel",
@@ -2796,9 +2796,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/thumbnails-carousel",
         "shadcnInstall": "npx shadcn@latest add @venumityui/thumbnails-carousel",
-        "source": "https://ui.venumity.com/primitives/layouts/carousel",
-        "preview": "https://ui.venumity.com/preview/layouts/carousel/thumbnails-carousel",
-        "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
+        "source": "/primitives/layouts/carousel",
+        "preview": "/preview/layouts/carousel/thumbnails-carousel",
+        "thumbnail": "/thumbnails/carousel.webp"
       },
       {
         "name": "Vertical Carousel",
@@ -2816,9 +2816,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/vertical-carousel",
         "shadcnInstall": "npx shadcn@latest add @venumityui/vertical-carousel",
-        "source": "https://ui.venumity.com/primitives/layouts/carousel",
-        "preview": "https://ui.venumity.com/preview/layouts/carousel/vertical-carousel",
-        "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
+        "source": "/primitives/layouts/carousel",
+        "preview": "/preview/layouts/carousel/vertical-carousel",
+        "thumbnail": "/thumbnails/carousel.webp"
       },
       {
         "name": "Split Showcase Carousel",
@@ -2836,9 +2836,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/split-showcase-carousel",
         "shadcnInstall": "npx shadcn@latest add @venumityui/split-showcase-carousel",
-        "source": "https://ui.venumity.com/primitives/layouts/carousel",
-        "preview": "https://ui.venumity.com/preview/layouts/carousel/split-showcase-carousel",
-        "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
+        "source": "/primitives/layouts/carousel",
+        "preview": "/preview/layouts/carousel/split-showcase-carousel",
+        "thumbnail": "/thumbnails/carousel.webp"
       },
       {
         "name": "Compact Counter Carousel",
@@ -2856,9 +2856,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/compact-counter-carousel",
         "shadcnInstall": "npx shadcn@latest add @venumityui/compact-counter-carousel",
-        "source": "https://ui.venumity.com/primitives/layouts/carousel",
-        "preview": "https://ui.venumity.com/preview/layouts/carousel/compact-counter-carousel",
-        "thumbnail": "https://ui.venumity.com/thumbnails/carousel.webp"
+        "source": "/primitives/layouts/carousel",
+        "preview": "/preview/layouts/carousel/compact-counter-carousel",
+        "thumbnail": "/thumbnails/carousel.webp"
       },
       {
         "name": "Audio Player",
@@ -2876,9 +2876,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/audio-player",
         "shadcnInstall": "npx shadcn@latest add @venumityui/audio-player",
-        "source": "https://ui.venumity.com/primitives/media/audio",
-        "preview": "https://ui.venumity.com/preview/media/audio/audio-player",
-        "thumbnail": "https://ui.venumity.com/thumbnails/audio.webp"
+        "source": "/primitives/media/audio",
+        "preview": "/preview/media/audio/audio-player",
+        "thumbnail": "/thumbnails/audio.webp"
       },
       {
         "name": "Compact Audio",
@@ -2896,9 +2896,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/compact-audio",
         "shadcnInstall": "npx shadcn@latest add @venumityui/compact-audio",
-        "source": "https://ui.venumity.com/primitives/media/audio",
-        "preview": "https://ui.venumity.com/preview/media/audio/compact-audio",
-        "thumbnail": "https://ui.venumity.com/thumbnails/audio.webp"
+        "source": "/primitives/media/audio",
+        "preview": "/preview/media/audio/compact-audio",
+        "thumbnail": "/thumbnails/audio.webp"
       },
       {
         "name": "Minimal Audio",
@@ -2916,9 +2916,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/minimal-audio",
         "shadcnInstall": "npx shadcn@latest add @venumityui/minimal-audio",
-        "source": "https://ui.venumity.com/primitives/media/audio",
-        "preview": "https://ui.venumity.com/preview/media/audio/minimal-audio",
-        "thumbnail": "https://ui.venumity.com/thumbnails/audio.webp"
+        "source": "/primitives/media/audio",
+        "preview": "/preview/media/audio/minimal-audio",
+        "thumbnail": "/thumbnails/audio.webp"
       },
       {
         "name": "Waveform Audio",
@@ -2936,9 +2936,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/waveform-audio",
         "shadcnInstall": "npx shadcn@latest add @venumityui/waveform-audio",
-        "source": "https://ui.venumity.com/primitives/media/audio",
-        "preview": "https://ui.venumity.com/preview/media/audio/waveform-audio",
-        "thumbnail": "https://ui.venumity.com/thumbnails/audio.webp"
+        "source": "/primitives/media/audio",
+        "preview": "/preview/media/audio/waveform-audio",
+        "thumbnail": "/thumbnails/audio.webp"
       },
       {
         "name": "Podcast Audio",
@@ -2956,9 +2956,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/podcast-audio",
         "shadcnInstall": "npx shadcn@latest add @venumityui/podcast-audio",
-        "source": "https://ui.venumity.com/primitives/media/audio",
-        "preview": "https://ui.venumity.com/preview/media/audio/podcast-audio",
-        "thumbnail": "https://ui.venumity.com/thumbnails/audio.webp"
+        "source": "/primitives/media/audio",
+        "preview": "/preview/media/audio/podcast-audio",
+        "thumbnail": "/thumbnails/audio.webp"
       },
       {
         "name": "Default Video",
@@ -2976,9 +2976,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/default-video",
         "shadcnInstall": "npx shadcn@latest add @venumityui/default-video",
-        "source": "https://ui.venumity.com/primitives/media/video",
-        "preview": "https://ui.venumity.com/preview/media/video/default-video",
-        "thumbnail": "https://ui.venumity.com/thumbnails/video.webp"
+        "source": "/primitives/media/video",
+        "preview": "/preview/media/video/default-video",
+        "thumbnail": "/thumbnails/video.webp"
       },
       {
         "name": "Minimal Video",
@@ -2996,9 +2996,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/minimal-video",
         "shadcnInstall": "npx shadcn@latest add @venumityui/minimal-video",
-        "source": "https://ui.venumity.com/primitives/media/video",
-        "preview": "https://ui.venumity.com/preview/media/video/minimal-video",
-        "thumbnail": "https://ui.venumity.com/thumbnails/video.webp"
+        "source": "/primitives/media/video",
+        "preview": "/preview/media/video/minimal-video",
+        "thumbnail": "/thumbnails/video.webp"
       },
       {
         "name": "Compact Video",
@@ -3016,9 +3016,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/compact-video",
         "shadcnInstall": "npx shadcn@latest add @venumityui/compact-video",
-        "source": "https://ui.venumity.com/primitives/media/video",
-        "preview": "https://ui.venumity.com/preview/media/video/compact-video",
-        "thumbnail": "https://ui.venumity.com/thumbnails/video.webp"
+        "source": "/primitives/media/video",
+        "preview": "/preview/media/video/compact-video",
+        "thumbnail": "/thumbnails/video.webp"
       },
       {
         "name": "Theater Video",
@@ -3036,9 +3036,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/theater-video",
         "shadcnInstall": "npx shadcn@latest add @venumityui/theater-video",
-        "source": "https://ui.venumity.com/primitives/media/video",
-        "preview": "https://ui.venumity.com/preview/media/video/theater-video",
-        "thumbnail": "https://ui.venumity.com/thumbnails/video.webp"
+        "source": "/primitives/media/video",
+        "preview": "/preview/media/video/theater-video",
+        "thumbnail": "/thumbnails/video.webp"
       },
       {
         "name": "Hero Video",
@@ -3056,9 +3056,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/hero-video",
         "shadcnInstall": "npx shadcn@latest add @venumityui/hero-video",
-        "source": "https://ui.venumity.com/primitives/media/video",
-        "preview": "https://ui.venumity.com/preview/media/video/hero-video",
-        "thumbnail": "https://ui.venumity.com/thumbnails/video.webp"
+        "source": "/primitives/media/video",
+        "preview": "/preview/media/video/hero-video",
+        "thumbnail": "/thumbnails/video.webp"
       },
       {
         "name": "Default Breadcrumb",
@@ -3076,9 +3076,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/default-breadcrumb",
         "shadcnInstall": "npx shadcn@latest add @venumityui/default-breadcrumb",
-        "source": "https://ui.venumity.com/primitives/navigations/breadcrumb",
-        "preview": "https://ui.venumity.com/preview/navigations/breadcrumb/default-breadcrumb",
-        "thumbnail": "https://ui.venumity.com/thumbnails/breadcrumb.webp"
+        "source": "/primitives/navigations/breadcrumb",
+        "preview": "/preview/navigations/breadcrumb/default-breadcrumb",
+        "thumbnail": "/thumbnails/breadcrumb.webp"
       },
       {
         "name": "Icon Breadcrumb",
@@ -3096,9 +3096,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/icon-breadcrumb",
         "shadcnInstall": "npx shadcn@latest add @venumityui/icon-breadcrumb",
-        "source": "https://ui.venumity.com/primitives/navigations/breadcrumb",
-        "preview": "https://ui.venumity.com/preview/navigations/breadcrumb/icon-breadcrumb",
-        "thumbnail": "https://ui.venumity.com/thumbnails/breadcrumb.webp"
+        "source": "/primitives/navigations/breadcrumb",
+        "preview": "/preview/navigations/breadcrumb/icon-breadcrumb",
+        "thumbnail": "/thumbnails/breadcrumb.webp"
       },
       {
         "name": "Expandable Breadcrumb",
@@ -3116,9 +3116,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/expandable-breadcrumb",
         "shadcnInstall": "npx shadcn@latest add @venumityui/expandable-breadcrumb",
-        "source": "https://ui.venumity.com/primitives/navigations/breadcrumb",
-        "preview": "https://ui.venumity.com/preview/navigations/breadcrumb/expandable-breadcrumb",
-        "thumbnail": "https://ui.venumity.com/thumbnails/breadcrumb.webp"
+        "source": "/primitives/navigations/breadcrumb",
+        "preview": "/preview/navigations/breadcrumb/expandable-breadcrumb",
+        "thumbnail": "/thumbnails/breadcrumb.webp"
       },
       {
         "name": "Dropdown Breadcrumb",
@@ -3136,9 +3136,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/dropdown-breadcrumb",
         "shadcnInstall": "npx shadcn@latest add @venumityui/dropdown-breadcrumb",
-        "source": "https://ui.venumity.com/primitives/navigations/breadcrumb",
-        "preview": "https://ui.venumity.com/preview/navigations/breadcrumb/dropdown-breadcrumb",
-        "thumbnail": "https://ui.venumity.com/thumbnails/breadcrumb.webp"
+        "source": "/primitives/navigations/breadcrumb",
+        "preview": "/preview/navigations/breadcrumb/dropdown-breadcrumb",
+        "thumbnail": "/thumbnails/breadcrumb.webp"
       },
       {
         "name": "Custom Separator Breadcrumb",
@@ -3156,9 +3156,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/custom-separator-breadcrumb",
         "shadcnInstall": "npx shadcn@latest add @venumityui/custom-separator-breadcrumb",
-        "source": "https://ui.venumity.com/primitives/navigations/breadcrumb",
-        "preview": "https://ui.venumity.com/preview/navigations/breadcrumb/custom-separator-breadcrumb",
-        "thumbnail": "https://ui.venumity.com/thumbnails/breadcrumb.webp"
+        "source": "/primitives/navigations/breadcrumb",
+        "preview": "/preview/navigations/breadcrumb/custom-separator-breadcrumb",
+        "thumbnail": "/thumbnails/breadcrumb.webp"
       },
       {
         "name": "Animated Breadcrumb",
@@ -3176,9 +3176,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/animated-breadcrumb",
         "shadcnInstall": "npx shadcn@latest add @venumityui/animated-breadcrumb",
-        "source": "https://ui.venumity.com/primitives/navigations/breadcrumb",
-        "preview": "https://ui.venumity.com/preview/navigations/breadcrumb/animated-breadcrumb",
-        "thumbnail": "https://ui.venumity.com/thumbnails/breadcrumb.webp"
+        "source": "/primitives/navigations/breadcrumb",
+        "preview": "/preview/navigations/breadcrumb/animated-breadcrumb",
+        "thumbnail": "/thumbnails/breadcrumb.webp"
       },
       {
         "name": "Compact Pagination",
@@ -3196,9 +3196,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/compact-pagination",
         "shadcnInstall": "npx shadcn@latest add @venumityui/compact-pagination",
-        "source": "https://ui.venumity.com/primitives/navigations/pagination",
-        "preview": "https://ui.venumity.com/preview/navigations/pagination/compact-pagination",
-        "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
+        "source": "/primitives/navigations/pagination",
+        "preview": "/preview/navigations/pagination/compact-pagination",
+        "thumbnail": "/thumbnails/grouped-pagination.webp"
       },
       {
         "name": "Boundary Jump Pagination",
@@ -3216,9 +3216,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/boundary-jump-pagination",
         "shadcnInstall": "npx shadcn@latest add @venumityui/boundary-jump-pagination",
-        "source": "https://ui.venumity.com/primitives/navigations/pagination",
-        "preview": "https://ui.venumity.com/preview/navigations/pagination/boundary-jump-pagination",
-        "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
+        "source": "/primitives/navigations/pagination",
+        "preview": "/preview/navigations/pagination/boundary-jump-pagination",
+        "thumbnail": "/thumbnails/grouped-pagination.webp"
       },
       {
         "name": "Max Num Pagination",
@@ -3236,9 +3236,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/max-num-pagination",
         "shadcnInstall": "npx shadcn@latest add @venumityui/max-num-pagination",
-        "source": "https://ui.venumity.com/primitives/navigations/pagination",
-        "preview": "https://ui.venumity.com/preview/navigations/pagination/max-num-pagination",
-        "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
+        "source": "/primitives/navigations/pagination",
+        "preview": "/preview/navigations/pagination/max-num-pagination",
+        "thumbnail": "/thumbnails/grouped-pagination.webp"
       },
       {
         "name": "Named Pagination",
@@ -3256,9 +3256,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/named-pagination",
         "shadcnInstall": "npx shadcn@latest add @venumityui/named-pagination",
-        "source": "https://ui.venumity.com/primitives/navigations/pagination",
-        "preview": "https://ui.venumity.com/preview/navigations/pagination/named-pagination",
-        "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
+        "source": "/primitives/navigations/pagination",
+        "preview": "/preview/navigations/pagination/named-pagination",
+        "thumbnail": "/thumbnails/grouped-pagination.webp"
       },
       {
         "name": "Progress Pagination",
@@ -3276,9 +3276,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/progress-pagination",
         "shadcnInstall": "npx shadcn@latest add @venumityui/progress-pagination",
-        "source": "https://ui.venumity.com/primitives/navigations/pagination",
-        "preview": "https://ui.venumity.com/preview/navigations/pagination/progress-pagination",
-        "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
+        "source": "/primitives/navigations/pagination",
+        "preview": "/preview/navigations/pagination/progress-pagination",
+        "thumbnail": "/thumbnails/grouped-pagination.webp"
       },
       {
         "name": "Load More Pagination",
@@ -3296,9 +3296,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/load-more-pagination",
         "shadcnInstall": "npx shadcn@latest add @venumityui/load-more-pagination",
-        "source": "https://ui.venumity.com/primitives/navigations/pagination",
-        "preview": "https://ui.venumity.com/preview/navigations/pagination/load-more-pagination",
-        "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
+        "source": "/primitives/navigations/pagination",
+        "preview": "/preview/navigations/pagination/load-more-pagination",
+        "thumbnail": "/thumbnails/grouped-pagination.webp"
       },
       {
         "name": "Jump Pagination",
@@ -3316,9 +3316,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/jump-pagination",
         "shadcnInstall": "npx shadcn@latest add @venumityui/jump-pagination",
-        "source": "https://ui.venumity.com/primitives/navigations/pagination",
-        "preview": "https://ui.venumity.com/preview/navigations/pagination/jump-pagination",
-        "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
+        "source": "/primitives/navigations/pagination",
+        "preview": "/preview/navigations/pagination/jump-pagination",
+        "thumbnail": "/thumbnails/grouped-pagination.webp"
       },
       {
         "name": "Ellipsis Pagination",
@@ -3336,9 +3336,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/ellipsis-pagination",
         "shadcnInstall": "npx shadcn@latest add @venumityui/ellipsis-pagination",
-        "source": "https://ui.venumity.com/primitives/navigations/pagination",
-        "preview": "https://ui.venumity.com/preview/navigations/pagination/ellipsis-pagination",
-        "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
+        "source": "/primitives/navigations/pagination",
+        "preview": "/preview/navigations/pagination/ellipsis-pagination",
+        "thumbnail": "/thumbnails/grouped-pagination.webp"
       },
       {
         "name": "Grouped Pagination",
@@ -3356,9 +3356,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/grouped-pagination",
         "shadcnInstall": "npx shadcn@latest add @venumityui/grouped-pagination",
-        "source": "https://ui.venumity.com/primitives/navigations/pagination",
-        "preview": "https://ui.venumity.com/preview/navigations/pagination/grouped-pagination",
-        "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
+        "source": "/primitives/navigations/pagination",
+        "preview": "/preview/navigations/pagination/grouped-pagination",
+        "thumbnail": "/thumbnails/grouped-pagination.webp"
       },
       {
         "name": "Disabled Pagination",
@@ -3376,9 +3376,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/disabled-pagination",
         "shadcnInstall": "npx shadcn@latest add @venumityui/disabled-pagination",
-        "source": "https://ui.venumity.com/primitives/navigations/pagination",
-        "preview": "https://ui.venumity.com/preview/navigations/pagination/disabled-pagination",
-        "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
+        "source": "/primitives/navigations/pagination",
+        "preview": "/preview/navigations/pagination/disabled-pagination",
+        "thumbnail": "/thumbnails/grouped-pagination.webp"
       },
       {
         "name": "Carousel Pagination",
@@ -3396,9 +3396,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/carousel-pagination",
         "shadcnInstall": "npx shadcn@latest add @venumityui/carousel-pagination",
-        "source": "https://ui.venumity.com/primitives/navigations/pagination",
-        "preview": "https://ui.venumity.com/preview/navigations/pagination/carousel-pagination",
-        "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
+        "source": "/primitives/navigations/pagination",
+        "preview": "/preview/navigations/pagination/carousel-pagination",
+        "thumbnail": "/thumbnails/grouped-pagination.webp"
       },
       {
         "name": "Timeline Pagination",
@@ -3416,9 +3416,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/timeline-pagination",
         "shadcnInstall": "npx shadcn@latest add @venumityui/timeline-pagination",
-        "source": "https://ui.venumity.com/primitives/navigations/pagination",
-        "preview": "https://ui.venumity.com/preview/navigations/pagination/timeline-pagination",
-        "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
+        "source": "/primitives/navigations/pagination",
+        "preview": "/preview/navigations/pagination/timeline-pagination",
+        "thumbnail": "/thumbnails/grouped-pagination.webp"
       },
       {
         "name": "Setup Pagination",
@@ -3436,9 +3436,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/setup-pagination",
         "shadcnInstall": "npx shadcn@latest add @venumityui/setup-pagination",
-        "source": "https://ui.venumity.com/primitives/navigations/pagination",
-        "preview": "https://ui.venumity.com/preview/navigations/pagination/setup-pagination",
-        "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
+        "source": "/primitives/navigations/pagination",
+        "preview": "/preview/navigations/pagination/setup-pagination",
+        "thumbnail": "/thumbnails/grouped-pagination.webp"
       },
       {
         "name": "Dual Pagination",
@@ -3456,9 +3456,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/dual-pagination",
         "shadcnInstall": "npx shadcn@latest add @venumityui/dual-pagination",
-        "source": "https://ui.venumity.com/primitives/navigations/pagination",
-        "preview": "https://ui.venumity.com/preview/navigations/pagination/dual-pagination",
-        "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
+        "source": "/primitives/navigations/pagination",
+        "preview": "/preview/navigations/pagination/dual-pagination",
+        "thumbnail": "/thumbnails/grouped-pagination.webp"
       },
       {
         "name": "Table Pagination",
@@ -3476,9 +3476,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/table-pagination",
         "shadcnInstall": "npx shadcn@latest add @venumityui/table-pagination",
-        "source": "https://ui.venumity.com/primitives/navigations/pagination",
-        "preview": "https://ui.venumity.com/preview/navigations/pagination/table-pagination",
-        "thumbnail": "https://ui.venumity.com/thumbnails/grouped-pagination.webp"
+        "source": "/primitives/navigations/pagination",
+        "preview": "/preview/navigations/pagination/table-pagination",
+        "thumbnail": "/thumbnails/grouped-pagination.webp"
       },
       {
         "name": "Default Context Menu",
@@ -3496,9 +3496,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/default-context-menu",
         "shadcnInstall": "npx shadcn@latest add @venumityui/default-context-menu",
-        "source": "https://ui.venumity.com/primitives/overlay/context-menu",
-        "preview": "https://ui.venumity.com/preview/overlay/context-menu/default-context-menu",
-        "thumbnail": "https://ui.venumity.com/thumbnails/context-menu.webp"
+        "source": "/primitives/overlay/context-menu",
+        "preview": "/preview/overlay/context-menu/default-context-menu",
+        "thumbnail": "/thumbnails/context-menu.webp"
       },
       {
         "name": "Grouped Context Menu",
@@ -3516,9 +3516,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/grouped-context-menu",
         "shadcnInstall": "npx shadcn@latest add @venumityui/grouped-context-menu",
-        "source": "https://ui.venumity.com/primitives/overlay/context-menu",
-        "preview": "https://ui.venumity.com/preview/overlay/context-menu/grouped-context-menu",
-        "thumbnail": "https://ui.venumity.com/thumbnails/context-menu.webp"
+        "source": "/primitives/overlay/context-menu",
+        "preview": "/preview/overlay/context-menu/grouped-context-menu",
+        "thumbnail": "/thumbnails/context-menu.webp"
       },
       {
         "name": "Nested Context Menu",
@@ -3536,9 +3536,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/nested-context-menu",
         "shadcnInstall": "npx shadcn@latest add @venumityui/nested-context-menu",
-        "source": "https://ui.venumity.com/primitives/overlay/context-menu",
-        "preview": "https://ui.venumity.com/preview/overlay/context-menu/nested-context-menu",
-        "thumbnail": "https://ui.venumity.com/thumbnails/context-menu.webp"
+        "source": "/primitives/overlay/context-menu",
+        "preview": "/preview/overlay/context-menu/nested-context-menu",
+        "thumbnail": "/thumbnails/context-menu.webp"
       },
       {
         "name": "Blur Dialog",
@@ -3556,9 +3556,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/blur-dialog",
         "shadcnInstall": "npx shadcn@latest add @venumityui/blur-dialog",
-        "source": "https://ui.venumity.com/primitives/overlay/dialog",
-        "preview": "https://ui.venumity.com/preview/overlay/dialog/blur-dialog",
-        "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
+        "source": "/primitives/overlay/dialog",
+        "preview": "/preview/overlay/dialog/blur-dialog",
+        "thumbnail": "/thumbnails/dialog.webp"
       },
       {
         "name": "No Blur Dialog",
@@ -3576,9 +3576,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/no-blur-dialog",
         "shadcnInstall": "npx shadcn@latest add @venumityui/no-blur-dialog",
-        "source": "https://ui.venumity.com/primitives/overlay/dialog",
-        "preview": "https://ui.venumity.com/preview/overlay/dialog/no-blur-dialog",
-        "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
+        "source": "/primitives/overlay/dialog",
+        "preview": "/preview/overlay/dialog/no-blur-dialog",
+        "thumbnail": "/thumbnails/dialog.webp"
       },
       {
         "name": "Motion Disabled Dialog",
@@ -3596,9 +3596,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/motion-disabled-dialog",
         "shadcnInstall": "npx shadcn@latest add @venumityui/motion-disabled-dialog",
-        "source": "https://ui.venumity.com/primitives/overlay/dialog",
-        "preview": "https://ui.venumity.com/preview/overlay/dialog/motion-disabled-dialog",
-        "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
+        "source": "/primitives/overlay/dialog",
+        "preview": "/preview/overlay/dialog/motion-disabled-dialog",
+        "thumbnail": "/thumbnails/dialog.webp"
       },
       {
         "name": "Confirmation Dialog",
@@ -3616,9 +3616,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/confirmation-dialog",
         "shadcnInstall": "npx shadcn@latest add @venumityui/confirmation-dialog",
-        "source": "https://ui.venumity.com/primitives/overlay/dialog",
-        "preview": "https://ui.venumity.com/preview/overlay/dialog/confirmation-dialog",
-        "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
+        "source": "/primitives/overlay/dialog",
+        "preview": "/preview/overlay/dialog/confirmation-dialog",
+        "thumbnail": "/thumbnails/dialog.webp"
       },
       {
         "name": "Destructive Dialog",
@@ -3636,9 +3636,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/destructive-dialog",
         "shadcnInstall": "npx shadcn@latest add @venumityui/destructive-dialog",
-        "source": "https://ui.venumity.com/primitives/overlay/dialog",
-        "preview": "https://ui.venumity.com/preview/overlay/dialog/destructive-dialog",
-        "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
+        "source": "/primitives/overlay/dialog",
+        "preview": "/preview/overlay/dialog/destructive-dialog",
+        "thumbnail": "/thumbnails/dialog.webp"
       },
       {
         "name": "Edit Form Dialog",
@@ -3656,9 +3656,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/edit-form-dialog",
         "shadcnInstall": "npx shadcn@latest add @venumityui/edit-form-dialog",
-        "source": "https://ui.venumity.com/primitives/overlay/dialog",
-        "preview": "https://ui.venumity.com/preview/overlay/dialog/edit-form-dialog",
-        "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
+        "source": "/primitives/overlay/dialog",
+        "preview": "/preview/overlay/dialog/edit-form-dialog",
+        "thumbnail": "/thumbnails/dialog.webp"
       },
       {
         "name": "Scrollable Dialog",
@@ -3676,9 +3676,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/scrollable-dialog",
         "shadcnInstall": "npx shadcn@latest add @venumityui/scrollable-dialog",
-        "source": "https://ui.venumity.com/primitives/overlay/dialog",
-        "preview": "https://ui.venumity.com/preview/overlay/dialog/scrollable-dialog",
-        "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
+        "source": "/primitives/overlay/dialog",
+        "preview": "/preview/overlay/dialog/scrollable-dialog",
+        "thumbnail": "/thumbnails/dialog.webp"
       },
       {
         "name": "Fullscreen Dialog",
@@ -3696,9 +3696,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/fullscreen-dialog",
         "shadcnInstall": "npx shadcn@latest add @venumityui/fullscreen-dialog",
-        "source": "https://ui.venumity.com/primitives/overlay/dialog",
-        "preview": "https://ui.venumity.com/preview/overlay/dialog/fullscreen-dialog",
-        "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
+        "source": "/primitives/overlay/dialog",
+        "preview": "/preview/overlay/dialog/fullscreen-dialog",
+        "thumbnail": "/thumbnails/dialog.webp"
       },
       {
         "name": "Controlled Dialog",
@@ -3716,9 +3716,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/controlled-dialog",
         "shadcnInstall": "npx shadcn@latest add @venumityui/controlled-dialog",
-        "source": "https://ui.venumity.com/primitives/overlay/dialog",
-        "preview": "https://ui.venumity.com/preview/overlay/dialog/controlled-dialog",
-        "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
+        "source": "/primitives/overlay/dialog",
+        "preview": "/preview/overlay/dialog/controlled-dialog",
+        "thumbnail": "/thumbnails/dialog.webp"
       },
       {
         "name": "Consent Dialog",
@@ -3736,9 +3736,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/consent-dialog",
         "shadcnInstall": "npx shadcn@latest add @venumityui/consent-dialog",
-        "source": "https://ui.venumity.com/primitives/overlay/dialog",
-        "preview": "https://ui.venumity.com/preview/overlay/dialog/consent-dialog",
-        "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
+        "source": "/primitives/overlay/dialog",
+        "preview": "/preview/overlay/dialog/consent-dialog",
+        "thumbnail": "/thumbnails/dialog.webp"
       },
       {
         "name": "Nested Dialog",
@@ -3756,9 +3756,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/nested-dialog",
         "shadcnInstall": "npx shadcn@latest add @venumityui/nested-dialog",
-        "source": "https://ui.venumity.com/primitives/overlay/dialog",
-        "preview": "https://ui.venumity.com/preview/overlay/dialog/nested-dialog",
-        "thumbnail": "https://ui.venumity.com/thumbnails/dialog.webp"
+        "source": "/primitives/overlay/dialog",
+        "preview": "/preview/overlay/dialog/nested-dialog",
+        "thumbnail": "/thumbnails/dialog.webp"
       },
       {
         "name": "Bottom Drawer",
@@ -3776,9 +3776,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/bottom-drawer",
         "shadcnInstall": "npx shadcn@latest add @venumityui/bottom-drawer",
-        "source": "https://ui.venumity.com/primitives/overlay/drawer",
-        "preview": "https://ui.venumity.com/preview/overlay/drawer/bottom-drawer",
-        "thumbnail": "https://ui.venumity.com/thumbnails/bottom-drawer.webp"
+        "source": "/primitives/overlay/drawer",
+        "preview": "/preview/overlay/drawer/bottom-drawer",
+        "thumbnail": "/thumbnails/bottom-drawer.webp"
       },
       {
         "name": "Top Drawer",
@@ -3796,9 +3796,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/top-drawer",
         "shadcnInstall": "npx shadcn@latest add @venumityui/top-drawer",
-        "source": "https://ui.venumity.com/primitives/overlay/drawer",
-        "preview": "https://ui.venumity.com/preview/overlay/drawer/top-drawer",
-        "thumbnail": "https://ui.venumity.com/thumbnails/top-drawer.webp"
+        "source": "/primitives/overlay/drawer",
+        "preview": "/preview/overlay/drawer/top-drawer",
+        "thumbnail": "/thumbnails/top-drawer.webp"
       },
       {
         "name": "Left Drawer",
@@ -3816,9 +3816,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/left-drawer",
         "shadcnInstall": "npx shadcn@latest add @venumityui/left-drawer",
-        "source": "https://ui.venumity.com/primitives/overlay/drawer",
-        "preview": "https://ui.venumity.com/preview/overlay/drawer/left-drawer",
-        "thumbnail": "https://ui.venumity.com/thumbnails/left-drawer.webp"
+        "source": "/primitives/overlay/drawer",
+        "preview": "/preview/overlay/drawer/left-drawer",
+        "thumbnail": "/thumbnails/left-drawer.webp"
       },
       {
         "name": "Right Drawer",
@@ -3836,9 +3836,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/right-drawer",
         "shadcnInstall": "npx shadcn@latest add @venumityui/right-drawer",
-        "source": "https://ui.venumity.com/primitives/overlay/drawer",
-        "preview": "https://ui.venumity.com/preview/overlay/drawer/right-drawer",
-        "thumbnail": "https://ui.venumity.com/thumbnails/right-drawer.webp"
+        "source": "/primitives/overlay/drawer",
+        "preview": "/preview/overlay/drawer/right-drawer",
+        "thumbnail": "/thumbnails/right-drawer.webp"
       },
       {
         "name": "Scrollable Drawer",
@@ -3856,9 +3856,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/scrollable-drawer",
         "shadcnInstall": "npx shadcn@latest add @venumityui/scrollable-drawer",
-        "source": "https://ui.venumity.com/primitives/overlay/drawer",
-        "preview": "https://ui.venumity.com/preview/overlay/drawer/scrollable-drawer",
-        "thumbnail": "https://ui.venumity.com/thumbnails/scrollable-drawer.webp"
+        "source": "/primitives/overlay/drawer",
+        "preview": "/preview/overlay/drawer/scrollable-drawer",
+        "thumbnail": "/thumbnails/scrollable-drawer.webp"
       },
       {
         "name": "Action Drawer",
@@ -3876,9 +3876,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/action-drawer",
         "shadcnInstall": "npx shadcn@latest add @venumityui/action-drawer",
-        "source": "https://ui.venumity.com/primitives/overlay/drawer",
-        "preview": "https://ui.venumity.com/preview/overlay/drawer/action-drawer",
-        "thumbnail": "https://ui.venumity.com/thumbnails/action-drawer.webp"
+        "source": "/primitives/overlay/drawer",
+        "preview": "/preview/overlay/drawer/action-drawer",
+        "thumbnail": "/thumbnails/action-drawer.webp"
       },
       {
         "name": "Instant Drawer",
@@ -3896,9 +3896,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/instant-drawer",
         "shadcnInstall": "npx shadcn@latest add @venumityui/instant-drawer",
-        "source": "https://ui.venumity.com/primitives/overlay/drawer",
-        "preview": "https://ui.venumity.com/preview/overlay/drawer/instant-drawer",
-        "thumbnail": "https://ui.venumity.com/thumbnails/instant-drawer.webp"
+        "source": "/primitives/overlay/drawer",
+        "preview": "/preview/overlay/drawer/instant-drawer",
+        "thumbnail": "/thumbnails/instant-drawer.webp"
       },
       {
         "name": "Fullscreen Drawer",
@@ -3916,9 +3916,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/fullscreen-drawer",
         "shadcnInstall": "npx shadcn@latest add @venumityui/fullscreen-drawer",
-        "source": "https://ui.venumity.com/primitives/overlay/drawer",
-        "preview": "https://ui.venumity.com/preview/overlay/drawer/fullscreen-drawer",
-        "thumbnail": "https://ui.venumity.com/thumbnails/fullscreen-drawer.webp"
+        "source": "/primitives/overlay/drawer",
+        "preview": "/preview/overlay/drawer/fullscreen-drawer",
+        "thumbnail": "/thumbnails/fullscreen-drawer.webp"
       },
       {
         "name": "Left Sheet",
@@ -3936,9 +3936,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/left-sheet",
         "shadcnInstall": "npx shadcn@latest add @venumityui/left-sheet",
-        "source": "https://ui.venumity.com/primitives/overlay/sheet",
-        "preview": "https://ui.venumity.com/preview/overlay/sheet/left-sheet",
-        "thumbnail": "https://ui.venumity.com/thumbnails/top-sheet.webp"
+        "source": "/primitives/overlay/sheet",
+        "preview": "/preview/overlay/sheet/left-sheet",
+        "thumbnail": "/thumbnails/top-sheet.webp"
       },
       {
         "name": "Right Sheet",
@@ -3956,9 +3956,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/right-sheet",
         "shadcnInstall": "npx shadcn@latest add @venumityui/right-sheet",
-        "source": "https://ui.venumity.com/primitives/overlay/sheet",
-        "preview": "https://ui.venumity.com/preview/overlay/sheet/right-sheet",
-        "thumbnail": "https://ui.venumity.com/thumbnails/top-sheet.webp"
+        "source": "/primitives/overlay/sheet",
+        "preview": "/preview/overlay/sheet/right-sheet",
+        "thumbnail": "/thumbnails/top-sheet.webp"
       },
       {
         "name": "Top Sheet",
@@ -3976,9 +3976,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/top-sheet",
         "shadcnInstall": "npx shadcn@latest add @venumityui/top-sheet",
-        "source": "https://ui.venumity.com/primitives/overlay/sheet",
-        "preview": "https://ui.venumity.com/preview/overlay/sheet/top-sheet",
-        "thumbnail": "https://ui.venumity.com/thumbnails/top-sheet.webp"
+        "source": "/primitives/overlay/sheet",
+        "preview": "/preview/overlay/sheet/top-sheet",
+        "thumbnail": "/thumbnails/top-sheet.webp"
       },
       {
         "name": "Bottom Sheet",
@@ -3996,9 +3996,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/bottom-sheet",
         "shadcnInstall": "npx shadcn@latest add @venumityui/bottom-sheet",
-        "source": "https://ui.venumity.com/primitives/overlay/sheet",
-        "preview": "https://ui.venumity.com/preview/overlay/sheet/bottom-sheet",
-        "thumbnail": "https://ui.venumity.com/thumbnails/top-sheet.webp"
+        "source": "/primitives/overlay/sheet",
+        "preview": "/preview/overlay/sheet/bottom-sheet",
+        "thumbnail": "/thumbnails/top-sheet.webp"
       },
       {
         "name": "Persistent Sheet",
@@ -4016,9 +4016,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/persistent-sheet",
         "shadcnInstall": "npx shadcn@latest add @venumityui/persistent-sheet",
-        "source": "https://ui.venumity.com/primitives/overlay/sheet",
-        "preview": "https://ui.venumity.com/preview/overlay/sheet/persistent-sheet",
-        "thumbnail": "https://ui.venumity.com/thumbnails/top-sheet.webp"
+        "source": "/primitives/overlay/sheet",
+        "preview": "/preview/overlay/sheet/persistent-sheet",
+        "thumbnail": "/thumbnails/top-sheet.webp"
       },
       {
         "name": "Controlled Sheet",
@@ -4036,9 +4036,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/controlled-sheet",
         "shadcnInstall": "npx shadcn@latest add @venumityui/controlled-sheet",
-        "source": "https://ui.venumity.com/primitives/overlay/sheet",
-        "preview": "https://ui.venumity.com/preview/overlay/sheet/controlled-sheet",
-        "thumbnail": "https://ui.venumity.com/thumbnails/top-sheet.webp"
+        "source": "/primitives/overlay/sheet",
+        "preview": "/preview/overlay/sheet/controlled-sheet",
+        "thumbnail": "/thumbnails/top-sheet.webp"
       },
       {
         "name": "Verse Blockquote",
@@ -4056,9 +4056,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/verse-blockquote",
         "shadcnInstall": "npx shadcn@latest add @venumityui/verse-blockquote",
-        "source": "https://ui.venumity.com/primitives/typography/blockquote",
-        "preview": "https://ui.venumity.com/preview/typography/blockquote/verse-blockquote",
-        "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
+        "source": "/primitives/typography/blockquote",
+        "preview": "/preview/typography/blockquote/verse-blockquote",
+        "thumbnail": "/thumbnails/blockquote.webp"
       },
       {
         "name": "Pull Quote",
@@ -4076,9 +4076,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/pull-quote",
         "shadcnInstall": "npx shadcn@latest add @venumityui/pull-quote",
-        "source": "https://ui.venumity.com/primitives/typography/blockquote",
-        "preview": "https://ui.venumity.com/preview/typography/blockquote/pull-quote",
-        "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
+        "source": "/primitives/typography/blockquote",
+        "preview": "/preview/typography/blockquote/pull-quote",
+        "thumbnail": "/thumbnails/blockquote.webp"
       },
       {
         "name": "Tone Quote",
@@ -4096,9 +4096,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/tone-quote",
         "shadcnInstall": "npx shadcn@latest add @venumityui/tone-quote",
-        "source": "https://ui.venumity.com/primitives/typography/blockquote",
-        "preview": "https://ui.venumity.com/preview/typography/blockquote/tone-quote",
-        "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
+        "source": "/primitives/typography/blockquote",
+        "preview": "/preview/typography/blockquote/tone-quote",
+        "thumbnail": "/thumbnails/blockquote.webp"
       },
       {
         "name": "Card Blockquote",
@@ -4116,9 +4116,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/card-blockquote",
         "shadcnInstall": "npx shadcn@latest add @venumityui/card-blockquote",
-        "source": "https://ui.venumity.com/primitives/typography/blockquote",
-        "preview": "https://ui.venumity.com/preview/typography/blockquote/card-blockquote",
-        "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
+        "source": "/primitives/typography/blockquote",
+        "preview": "/preview/typography/blockquote/card-blockquote",
+        "thumbnail": "/thumbnails/blockquote.webp"
       },
       {
         "name": "Shiny Quote",
@@ -4136,9 +4136,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/shiny-quote",
         "shadcnInstall": "npx shadcn@latest add @venumityui/shiny-quote",
-        "source": "https://ui.venumity.com/primitives/typography/blockquote",
-        "preview": "https://ui.venumity.com/preview/typography/blockquote/shiny-quote",
-        "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
+        "source": "/primitives/typography/blockquote",
+        "preview": "/preview/typography/blockquote/shiny-quote",
+        "thumbnail": "/thumbnails/blockquote.webp"
       },
       {
         "name": "Testimonial Blockquote",
@@ -4156,9 +4156,9 @@
         ],
         "install": "npx shadcn@latest add @venumityui/testimonial-blockquote",
         "shadcnInstall": "npx shadcn@latest add @venumityui/testimonial-blockquote",
-        "source": "https://ui.venumity.com/primitives/typography/blockquote",
-        "preview": "https://ui.venumity.com/preview/typography/blockquote/testimonial-blockquote",
-        "thumbnail": "https://ui.venumity.com/thumbnails/blockquote.webp"
+        "source": "/primitives/typography/blockquote",
+        "preview": "/preview/typography/blockquote/testimonial-blockquote",
+        "thumbnail": "/thumbnails/blockquote.webp"
       }
     ]
   },
@@ -4172,5 +4172,5 @@
     "resources": 15,
     "changelog": 24
   },
-  "generatedAt": "2026-12-07T19:01:47.883Z"
+  "generatedAt": "2026-12-08T05:04:12.697Z"
 }

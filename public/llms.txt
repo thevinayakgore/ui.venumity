@@ -6,58 +6,58 @@ Maintained by Vinayak Gore (@thevinayakgore). Component source is copied directl
 
 ## Install
 
-- [shadcn CLI installer](https://ui.venumity.com/docs/cli-guide): `npx shadcn@latest add @venumityui/<component-name>` installs a single component's source directly into the project
-- [Registry namespace](https://ui.venumity.com/r/accordion.json): configured via `"@venumityui": "https://ui.venumity.com/r/{name}.json"` in `components.json`
+- [shadcn CLI installer](/docs/cli-guide): `npx shadcn@latest add @venumityui/<component-name>` installs a single component's source directly into the project
+- [Registry namespace](/r/accordion.json): configured via `"@venumityui": "/r/{name}.json"` in `components.json`
 
 ## Machine-Readable Registry (MCP & shadcn)
 
-- [shadcn registry JSON](https://ui.venumity.com/registry.json): shadcn-schema-compatible registry manifest.
-- [MCP endpoint](https://ui.venumity.com/api/registry/mcp): AI coding assistants can call `search_components`, `get_component`, and `list_categories`.
-- [Static MCP JSON](https://ui.venumity.com/mcp.json): build-time static MCP JSON registry.
-- [Component registry JSON](https://ui.venumity.com/api/registry/components): raw component metadata over HTTP.
-- [Agent index](https://ui.venumity.com/agent-index.json): full structured index of components, primitives, thumbnails, docs, resources, and changelog.
+- [shadcn registry JSON](/r/registry.json): shadcn-schema-compatible registry manifest.
+- [MCP endpoint](/api/registry/mcp): AI coding assistants can call `search_components`, `get_component`, and `list_categories`.
+- [Static MCP JSON](/mcp.json): build-time static MCP JSON registry.
+- [Component registry JSON](/api/registry/components): raw component metadata over HTTP.
+- [Agent index](/agent-index.json): full structured index of components, primitives, thumbnails, docs, resources, and changelog.
 
 ## Components
 
-- [Browse all components](https://ui.venumity.com/components): human-facing component browser, organized by category
-- [AI Features](https://ui.venumity.com/components): 5 components
-- [Sections](https://ui.venumity.com/components): 10 components
-- [Commerce](https://ui.venumity.com/components): 5 components
-- [Background Effects](https://ui.venumity.com/components): 1 components
-- [Navigations](https://ui.venumity.com/components): 4 components
-- [Dashboards](https://ui.venumity.com/components): 2 components
-- [Support](https://ui.venumity.com/components): 4 components
+- [Browse all components](/components): human-facing component browser, organized by category
+- [AI Features](/components): 5 components
+- [Sections](/components): 10 components
+- [Commerce](/components): 5 components
+- [Background Effects](/components): 1 components
+- [Navigations](/components): 4 components
+- [Dashboards](/components): 2 components
+- [Support](/components): 4 components
 
 ## Primitives
 
-- [Browse all primitives](https://ui.venumity.com/primitives): foundational, lower-level building blocks
-- [Actions](https://ui.venumity.com/primitives): 8 primitives
-- [Charts](https://ui.venumity.com/primitives): 18 primitives
-- [Data Display](https://ui.venumity.com/primitives): 43 primitives
-- [Feedback](https://ui.venumity.com/primitives): 11 primitives
-- [Forms](https://ui.venumity.com/primitives): 4 primitives
-- [Layouts](https://ui.venumity.com/primitives): 20 primitives
-- [Media](https://ui.venumity.com/primitives): 10 primitives
-- [Navigations](https://ui.venumity.com/primitives): 21 primitives
-- [Overlay](https://ui.venumity.com/primitives): 28 primitives
-- [Typography](https://ui.venumity.com/primitives): 6 primitives
+- [Browse all primitives](/primitives): foundational, lower-level building blocks
+- [Actions](/primitives): 8 primitives
+- [Charts](/primitives): 18 primitives
+- [Data Display](/primitives): 43 primitives
+- [Feedback](/primitives): 11 primitives
+- [Forms](/primitives): 4 primitives
+- [Layouts](/primitives): 20 primitives
+- [Media](/primitives): 10 primitives
+- [Navigations](/primitives): 21 primitives
+- [Overlay](/primitives): 28 primitives
+- [Typography](/primitives): 6 primitives
 
 ## Documentation
 
-- [Introduction](https://ui.venumity.com/docs/introduction)
-- [Overview](https://ui.venumity.com/docs/overview)
-- [Add Resources](https://ui.venumity.com/docs/add-resources)
-- [CLI Guide](https://ui.venumity.com/docs/cli-guide)
-- [Contributors](https://ui.venumity.com/docs/contributors)
+- [Introduction](/docs/introduction)
+- [Overview](/docs/overview)
+- [Add Resources](/docs/add-resources)
+- [CLI Guide](/docs/cli-guide)
+- [Contributors](/docs/contributors)
 
 ## Resources
 
-- [Animation Libraries](https://ui.venumity.com/resources): 2 guide(s)
-- [Framework Guides](https://ui.venumity.com/resources): 2 guide(s)
-- [Tutorials](https://ui.venumity.com/resources): 7 guide(s)
-- [Cheat Sheets](https://ui.venumity.com/resources): 4 guide(s)
+- [Animation Libraries](/resources): 2 guide(s)
+- [Framework Guides](/resources): 2 guide(s)
+- [Tutorials](/resources): 7 guide(s)
+- [Cheat Sheets](/resources): 4 guide(s)
 
 ## Optional
 
-- [Changelog](https://ui.venumity.com/changelog): version history, 24 entries
-- [Full detail dump](https://ui.venumity.com/llms-full.txt): every component, primitive, doc, resource, and changelog entry inlined in full markdown
+- [Changelog](/changelog): version history, 24 entries
+- [Full detail dump](/llms-full.txt): every component, primitive, doc, resource, and changelog entry inlined in full markdown

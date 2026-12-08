@@ -4,9 +4,9 @@
 
 ## Project Overview
 
-- **Website:** https://ui.venumity.com
+- **Website:** 
 - **GitHub:** https://github.com/thevinayakgore/ui.venumity
-- **Author:** Vinayak Gore (https://github.com/thevinayakgore)
+- **Author:** Vinayak Gore ()
 - **License:** MIT
 - **Components:** 31
 - **Primitives:** 169
@@ -37,4 +37,4 @@
 - **Overlay** (28)
 - **Typography** (6)
 
-_Generated on 2026-12-07._
+_Generated on 2026-12-08._

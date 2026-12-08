@@ -195,7 +195,6 @@ function resolveSourceFiles(
 ): ResolvedFile[] | null {
   const targetSlug = itemSlug || entrySlug;
 
-  // 1. Dedicated subfolder for the specific item/entry
   const dedicatedFolders = Array.from(
     new Set(
       [
@@ -237,7 +236,6 @@ function resolveSourceFiles(
     }
   }
 
-  // 2. Single file directly under subcategory folder
   const singleCandidates = Array.from(
     new Set(
       [

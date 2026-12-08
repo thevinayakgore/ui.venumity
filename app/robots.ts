@@ -26,15 +26,7 @@ export default function robots(): MetadataRoute.Robots {
   const aiRules: MetadataRoute.Robots["rules"] = AI_CRAWLERS.map(
     (userAgent) => ({
       userAgent,
-      allow: [
-        "/",
-        "/llms.txt",
-        "/llms-full.txt",
-        "/agent-index.json",
-        "/mcp.json",
-        "/registry.json",
-      ],
-      disallow: ["/api/", "/no-component"],
+      allow: "/",
     }),
   );
 
@@ -43,7 +35,6 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/api/", "/no-component"],
       },
       ...aiRules,
     ],

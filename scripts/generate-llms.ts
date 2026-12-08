@@ -7,8 +7,9 @@ import { PRIMITIVES } from "../registry/primitives";
 import { CHANGELOGS } from "../registry/site/changelog";
 import * as fs from "fs";
 import * as path from "path";
+import { website } from "@/lib/brand";
 
-const SITE_URL = "https://ui.venumity.com";
+const SITE_URL = website;
 const SHADCN_ADD_PREFIX = "npx shadcn@latest add @venumityui";
 
 const totalComponents = COMPONENTS.reduce(
@@ -61,7 +62,7 @@ function buildLlmsIndex(): string {
   lines.push("## Machine-Readable Registry (MCP & shadcn)");
   lines.push("");
   lines.push(
-    `- [shadcn registry JSON](${SITE_URL}/registry.json): shadcn-schema-compatible registry manifest.`,
+    `- [shadcn registry JSON](${SITE_URL}/r/registry.json): shadcn-schema-compatible registry manifest.`,
   );
   lines.push(
     `- [MCP endpoint](${SITE_URL}/api/registry/mcp): AI coding assistants can call \`search_components\`, \`get_component\`, and \`list_categories\`.`,

@@ -1,7 +1,7 @@
 {
   "$schema": "https://ui.shadcn.com/schema/registry.json",
   "name": "venumity-ui",
-  "homepage": "https://ui.venumity.com",
+  "homepage": "",
   "items": [
     {
       "name": "gemini-style-chat-shell",

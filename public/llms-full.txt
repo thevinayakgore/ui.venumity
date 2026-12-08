@@ -4,7 +4,7 @@
 
 ## Quick Facts
 
-- **Website:** https://ui.venumity.com
+- **Website:** 
 - **GitHub:** https://github.com/thevinayakgore/ui.venumity
 - **NPM Package:** https://www.npmjs.com/package/venumityui
 - **Creator:** Vinayak Gore (@thevinayakgore)
@@ -17,144 +17,144 @@
 
 #### AI Chat Panels
 
-**URL:** https://ui.venumity.com/components/ai-features/ai-chat-panels
+**URL:** /components/ai-features/ai-chat-panels
 **Description:** 2 components available
 **Components:** 2
 
-- **Gemini Style Chat Shell** (`gemini-style-chat-shell`) — `npx shadcn@latest add @venumityui/gemini-style-chat-shell` — https://ui.venumity.com/components/ai-features/ai-chat-panels
-- **Cursor Style AI Prompt Panel** (`cursor-style-ai-prompt-panel`) — `npx shadcn@latest add @venumityui/cursor-style-ai-prompt-panel` — https://ui.venumity.com/components/ai-features/ai-chat-panels
+- **Gemini Style Chat Shell** (`gemini-style-chat-shell`) — `npx shadcn@latest add @venumityui/gemini-style-chat-shell` — /components/ai-features/ai-chat-panels
+- **Cursor Style AI Prompt Panel** (`cursor-style-ai-prompt-panel`) — `npx shadcn@latest add @venumityui/cursor-style-ai-prompt-panel` — /components/ai-features/ai-chat-panels
 
 #### AI Chat Suggestion
 
-**URL:** https://ui.venumity.com/components/ai-features/ai-chat-suggestion
+**URL:** /components/ai-features/ai-chat-suggestion
 **Description:** 2 components available
 **Components:** 2
 
-- **Floating Cards** (`floating-cards`) — `npx shadcn@latest add @venumityui/floating-cards` — https://ui.venumity.com/components/ai-features/ai-chat-suggestion
-- **Suggestion Box** (`suggestion-box`) — `npx shadcn@latest add @venumityui/suggestion-box` — https://ui.venumity.com/components/ai-features/ai-chat-suggestion
+- **Floating Cards** (`floating-cards`) — `npx shadcn@latest add @venumityui/floating-cards` — /components/ai-features/ai-chat-suggestion
+- **Suggestion Box** (`suggestion-box`) — `npx shadcn@latest add @venumityui/suggestion-box` — /components/ai-features/ai-chat-suggestion
 
 #### AI Summary
 
-**URL:** https://ui.venumity.com/components/ai-features/ai-summary
+**URL:** /components/ai-features/ai-summary
 **Description:** 1 components available
 **Components:** 1
 
-- **AI Summary Page** (`ai-summary-page`) — `npx shadcn@latest add @venumityui/ai-summary-page` — https://ui.venumity.com/components/ai-features/ai-summary
+- **AI Summary Page** (`ai-summary-page`) — `npx shadcn@latest add @venumityui/ai-summary-page` — /components/ai-features/ai-summary
 
 ### Sections
 
 #### Auth Forms
 
-**URL:** https://ui.venumity.com/components/sections/auth-forms
+**URL:** /components/sections/auth-forms
 **Description:** 1 components available
 **Components:** 1
 
-- **Standard Sign In Form** (`standard-sign-in-form`) — `npx shadcn@latest add @venumityui/standard-sign-in-form` — https://ui.venumity.com/components/sections/auth-forms
+- **Standard Sign In Form** (`standard-sign-in-form`) — `npx shadcn@latest add @venumityui/standard-sign-in-form` — /components/sections/auth-forms
 
 #### Bento Grids
 
-**URL:** https://ui.venumity.com/components/sections/bento-grids
+**URL:** /components/sections/bento-grids
 **Description:** 3 components available
 **Components:** 3
 
-- **Product Overview Bento** (`product-overview-bento`) — `npx shadcn@latest add @venumityui/product-overview-bento` — https://ui.venumity.com/components/sections/bento-grids
-- **Analytics Stats Bento** (`analytics-stats-bento`) — `npx shadcn@latest add @venumityui/analytics-stats-bento` — https://ui.venumity.com/components/sections/bento-grids
-- **Aurora Feature Bento** (`aurora-feature-bento`) — `npx shadcn@latest add @venumityui/aurora-feature-bento` — https://ui.venumity.com/components/sections/bento-grids
+- **Product Overview Bento** (`product-overview-bento`) — `npx shadcn@latest add @venumityui/product-overview-bento` — /components/sections/bento-grids
+- **Analytics Stats Bento** (`analytics-stats-bento`) — `npx shadcn@latest add @venumityui/analytics-stats-bento` — /components/sections/bento-grids
+- **Aurora Feature Bento** (`aurora-feature-bento`) — `npx shadcn@latest add @venumityui/aurora-feature-bento` — /components/sections/bento-grids
 
 #### Profiles
 
-**URL:** https://ui.venumity.com/components/sections/profiles
+**URL:** /components/sections/profiles
 **Description:** 1 components available
 **Components:** 1
 
-- **User Profile** (`user-profile`) — `npx shadcn@latest add @venumityui/user-profile` — https://ui.venumity.com/components/sections/profiles
+- **User Profile** (`user-profile`) — `npx shadcn@latest add @venumityui/user-profile` — /components/sections/profiles
 
 #### Testimonials
 
-**URL:** https://ui.venumity.com/components/sections/testimonials
+**URL:** /components/sections/testimonials
 **Description:** 5 components available
 **Components:** 5
 
-- **Minimal Testimonial** (`minimal-testimonial`) — `npx shadcn@latest add @venumityui/minimal-testimonial` — https://ui.venumity.com/components/sections/testimonials
-- **Social Testimonial** (`social-testimonial`) — `npx shadcn@latest add @venumityui/social-testimonial` — https://ui.venumity.com/components/sections/testimonials
-- **Company Testimonial** (`company-testimonial`) — `npx shadcn@latest add @venumityui/company-testimonial` — https://ui.venumity.com/components/sections/testimonials
-- **Carousel Testimonial 1** (`carousel-testimonial-1`) — `npx shadcn@latest add @venumityui/carousel-testimonial-1` — https://ui.venumity.com/components/sections/testimonials
-- **Carousel Testimonial 2** (`carousel-testimonial-2`) — `npx shadcn@latest add @venumityui/carousel-testimonial-2` — https://ui.venumity.com/components/sections/testimonials
+- **Minimal Testimonial** (`minimal-testimonial`) — `npx shadcn@latest add @venumityui/minimal-testimonial` — /components/sections/testimonials
+- **Social Testimonial** (`social-testimonial`) — `npx shadcn@latest add @venumityui/social-testimonial` — /components/sections/testimonials
+- **Company Testimonial** (`company-testimonial`) — `npx shadcn@latest add @venumityui/company-testimonial` — /components/sections/testimonials
+- **Carousel Testimonial 1** (`carousel-testimonial-1`) — `npx shadcn@latest add @venumityui/carousel-testimonial-1` — /components/sections/testimonials
+- **Carousel Testimonial 2** (`carousel-testimonial-2`) — `npx shadcn@latest add @venumityui/carousel-testimonial-2` — /components/sections/testimonials
 
 ### Commerce
 
 #### Pricing Tables
 
-**URL:** https://ui.venumity.com/components/commerce/pricing-tables
+**URL:** /components/commerce/pricing-tables
 **Description:** 3 components available
 **Components:** 3
 
-- **Simple Pricing Table** (`simple-pricing-table`) — `npx shadcn@latest add @venumityui/simple-pricing-table` — https://ui.venumity.com/components/commerce/pricing-tables
-- **Standard Pricing Table** (`standard-pricing-table`) — `npx shadcn@latest add @venumityui/standard-pricing-table` — https://ui.venumity.com/components/commerce/pricing-tables
-- **Tiered Pricing Table** (`tiered-pricing-table`) — `npx shadcn@latest add @venumityui/tiered-pricing-table` — https://ui.venumity.com/components/commerce/pricing-tables
+- **Simple Pricing Table** (`simple-pricing-table`) — `npx shadcn@latest add @venumityui/simple-pricing-table` — /components/commerce/pricing-tables
+- **Standard Pricing Table** (`standard-pricing-table`) — `npx shadcn@latest add @venumityui/standard-pricing-table` — /components/commerce/pricing-tables
+- **Tiered Pricing Table** (`tiered-pricing-table`) — `npx shadcn@latest add @venumityui/tiered-pricing-table` — /components/commerce/pricing-tables
 
 #### Product Cards
 
-**URL:** https://ui.venumity.com/components/commerce/product-cards
+**URL:** /components/commerce/product-cards
 **Description:** 2 components available
 **Components:** 2
 
-- **Interactive Product Card** (`interactive-product-card`) — `npx shadcn@latest add @venumityui/interactive-product-card` — https://ui.venumity.com/components/commerce/product-cards
-- **Detailed Product Card** (`detailed-product-card`) — `npx shadcn@latest add @venumityui/detailed-product-card` — https://ui.venumity.com/components/commerce/product-cards
+- **Interactive Product Card** (`interactive-product-card`) — `npx shadcn@latest add @venumityui/interactive-product-card` — /components/commerce/product-cards
+- **Detailed Product Card** (`detailed-product-card`) — `npx shadcn@latest add @venumityui/detailed-product-card` — /components/commerce/product-cards
 
 ### Background Effects
 
 #### Gradient Spotlight
 
-**URL:** https://ui.venumity.com/components/background-effects/gradient-spotlight
+**URL:** /components/background-effects/gradient-spotlight
 **Description:** 1 components available
 **Components:** 1
 
-- **Background Gradient Spotlight** (`background-gradient-spotlight`) — `npx shadcn@latest add @venumityui/background-gradient-spotlight` — https://ui.venumity.com/components/background-effects/gradient-spotlight
+- **Background Gradient Spotlight** (`background-gradient-spotlight`) — `npx shadcn@latest add @venumityui/background-gradient-spotlight` — /components/background-effects/gradient-spotlight
 
 ### Navigations
 
 #### Footers
 
-**URL:** https://ui.venumity.com/components/navigations/footers
+**URL:** /components/navigations/footers
 **Description:** 2 components available
 **Components:** 2
 
-- **Simple Footer** (`simple-footer`) — `npx shadcn@latest add @venumityui/simple-footer` — https://ui.venumity.com/components/navigations/footers
-- **Standard Footer** (`standard-footer`) — `npx shadcn@latest add @venumityui/standard-footer` — https://ui.venumity.com/components/navigations/footers
+- **Simple Footer** (`simple-footer`) — `npx shadcn@latest add @venumityui/simple-footer` — /components/navigations/footers
+- **Standard Footer** (`standard-footer`) — `npx shadcn@latest add @venumityui/standard-footer` — /components/navigations/footers
 
 #### Navbars
 
-**URL:** https://ui.venumity.com/components/navigations/navbars
+**URL:** /components/navigations/navbars
 **Description:** 2 components available
 **Components:** 2
 
-- **Standard Navbar** (`standard-navbar`) — `npx shadcn@latest add @venumityui/standard-navbar` — https://ui.venumity.com/components/navigations/navbars
-- **Sticky Glass Navbar** (`sticky-glass-navbar`) — `npx shadcn@latest add @venumityui/sticky-glass-navbar` — https://ui.venumity.com/components/navigations/navbars
+- **Standard Navbar** (`standard-navbar`) — `npx shadcn@latest add @venumityui/standard-navbar` — /components/navigations/navbars
+- **Sticky Glass Navbar** (`sticky-glass-navbar`) — `npx shadcn@latest add @venumityui/sticky-glass-navbar` — /components/navigations/navbars
 
 ### Dashboards
 
 #### Financial
 
-**URL:** https://ui.venumity.com/components/dashboards/financial
+**URL:** /components/dashboards/financial
 **Description:** 2 components available
 **Components:** 2
 
-- **Analytics Dashboard** (`analytics-dashboard`) — `npx shadcn@latest add @venumityui/analytics-dashboard` — https://ui.venumity.com/components/dashboards/financial
-- **Personal Finance Dashboard** (`personal-finance-dashboard`) — `npx shadcn@latest add @venumityui/personal-finance-dashboard` — https://ui.venumity.com/components/dashboards/financial
+- **Analytics Dashboard** (`analytics-dashboard`) — `npx shadcn@latest add @venumityui/analytics-dashboard` — /components/dashboards/financial
+- **Personal Finance Dashboard** (`personal-finance-dashboard`) — `npx shadcn@latest add @venumityui/personal-finance-dashboard` — /components/dashboards/financial
 
 ### Support
 
 #### FAQ
 
-**URL:** https://ui.venumity.com/components/support/faq
+**URL:** /components/support/faq
 **Description:** 4 components available
 **Components:** 4
 
-- **Single Open FAQ** (`single-open-faq`) — `npx shadcn@latest add @venumityui/single-open-faq` — https://ui.venumity.com/components/support/faq
-- **Multiple Open FAQ** (`multiple-open-faq`) — `npx shadcn@latest add @venumityui/multiple-open-faq` — https://ui.venumity.com/components/support/faq
-- **Masonry grid FAQ** (`masonry-grid-faq`) — `npx shadcn@latest add @venumityui/masonry-grid-faq` — https://ui.venumity.com/components/support/faq
-- **Icon Style FAQ** (`icon-style-faq`) — `npx shadcn@latest add @venumityui/icon-style-faq` — https://ui.venumity.com/components/support/faq
+- **Single Open FAQ** (`single-open-faq`) — `npx shadcn@latest add @venumityui/single-open-faq` — /components/support/faq
+- **Multiple Open FAQ** (`multiple-open-faq`) — `npx shadcn@latest add @venumityui/multiple-open-faq` — /components/support/faq
+- **Masonry grid FAQ** (`masonry-grid-faq`) — `npx shadcn@latest add @venumityui/masonry-grid-faq` — /components/support/faq
+- **Icon Style FAQ** (`icon-style-faq`) — `npx shadcn@latest add @venumityui/icon-style-faq` — /components/support/faq
 
 ---
 
@@ -164,372 +164,372 @@
 
 #### Button
 
-**URL:** https://ui.venumity.com/primitives/actions/button
+**URL:** /primitives/actions/button
 **Description:** 8 primitives available
 **Primitives:** 8
 
-- **Variants** (`variants`) — `npx shadcn@latest add @venumityui/variants` — https://ui.venumity.com/primitives/actions/button
-- **Sizes** (`sizes`) — `npx shadcn@latest add @venumityui/sizes` — https://ui.venumity.com/primitives/actions/button
-- **Custom Icon** (`custom-icon`) — `npx shadcn@latest add @venumityui/custom-icon` — https://ui.venumity.com/primitives/actions/button
-- **Icon Motion** (`icon-motion`) — `npx shadcn@latest add @venumityui/icon-motion` — https://ui.venumity.com/primitives/actions/button
-- **Scale Effect** (`scale-effect`) — `npx shadcn@latest add @venumityui/scale-effect` — https://ui.venumity.com/primitives/actions/button
-- **Bounce Effect** (`bounce-effect`) — `npx shadcn@latest add @venumityui/bounce-effect` — https://ui.venumity.com/primitives/actions/button
-- **Shimmer Effect** (`shimmer-effect`) — `npx shadcn@latest add @venumityui/shimmer-effect` — https://ui.venumity.com/primitives/actions/button
-- **Ripple Effect** (`ripple-effect`) — `npx shadcn@latest add @venumityui/ripple-effect` — https://ui.venumity.com/primitives/actions/button
+- **Variants** (`variants`) — `npx shadcn@latest add @venumityui/variants` — /primitives/actions/button
+- **Sizes** (`sizes`) — `npx shadcn@latest add @venumityui/sizes` — /primitives/actions/button
+- **Custom Icon** (`custom-icon`) — `npx shadcn@latest add @venumityui/custom-icon` — /primitives/actions/button
+- **Icon Motion** (`icon-motion`) — `npx shadcn@latest add @venumityui/icon-motion` — /primitives/actions/button
+- **Scale Effect** (`scale-effect`) — `npx shadcn@latest add @venumityui/scale-effect` — /primitives/actions/button
+- **Bounce Effect** (`bounce-effect`) — `npx shadcn@latest add @venumityui/bounce-effect` — /primitives/actions/button
+- **Shimmer Effect** (`shimmer-effect`) — `npx shadcn@latest add @venumityui/shimmer-effect` — /primitives/actions/button
+- **Ripple Effect** (`ripple-effect`) — `npx shadcn@latest add @venumityui/ripple-effect` — /primitives/actions/button
 
 ### Charts
 
 #### Area Chart
 
-**URL:** https://ui.venumity.com/primitives/charts/area-chart
+**URL:** /primitives/charts/area-chart
 **Description:** 5 primitives available
 **Primitives:** 5
 
-- **Line Area Chart** (`line-area-chart`) — `npx shadcn@latest add @venumityui/line-area-chart` — https://ui.venumity.com/primitives/charts/area-chart
-- **Monotone Area Chart** (`monotone-area-chart`) — `npx shadcn@latest add @venumityui/monotone-area-chart` — https://ui.venumity.com/primitives/charts/area-chart
-- **Gradient Area Chart** (`gradient-area-chart`) — `npx shadcn@latest add @venumityui/gradient-area-chart` — https://ui.venumity.com/primitives/charts/area-chart
-- **Overlap Area Chart** (`overlap-area-chart`) — `npx shadcn@latest add @venumityui/overlap-area-chart` — https://ui.venumity.com/primitives/charts/area-chart
-- **Stacked Area Chart** (`stacked-area-chart`) — `npx shadcn@latest add @venumityui/stacked-area-chart` — https://ui.venumity.com/primitives/charts/area-chart
+- **Line Area Chart** (`line-area-chart`) — `npx shadcn@latest add @venumityui/line-area-chart` — /primitives/charts/area-chart
+- **Monotone Area Chart** (`monotone-area-chart`) — `npx shadcn@latest add @venumityui/monotone-area-chart` — /primitives/charts/area-chart
+- **Gradient Area Chart** (`gradient-area-chart`) — `npx shadcn@latest add @venumityui/gradient-area-chart` — /primitives/charts/area-chart
+- **Overlap Area Chart** (`overlap-area-chart`) — `npx shadcn@latest add @venumityui/overlap-area-chart` — /primitives/charts/area-chart
+- **Stacked Area Chart** (`stacked-area-chart`) — `npx shadcn@latest add @venumityui/stacked-area-chart` — /primitives/charts/area-chart
 
 #### Bar Chart
 
-**URL:** https://ui.venumity.com/primitives/charts/bar-chart
+**URL:** /primitives/charts/bar-chart
 **Description:** 5 primitives available
 **Primitives:** 5
 
-- **Single Bar Chart** (`single-bar-chart`) — `npx shadcn@latest add @venumityui/single-bar-chart` — https://ui.venumity.com/primitives/charts/bar-chart
-- **Grouped Bar Chart** (`grouped-bar-chart`) — `npx shadcn@latest add @venumityui/grouped-bar-chart` — https://ui.venumity.com/primitives/charts/bar-chart
-- **Horizontal Bar Chart** (`horizontal-bar-chart`) — `npx shadcn@latest add @venumityui/horizontal-bar-chart` — https://ui.venumity.com/primitives/charts/bar-chart
-- **Mixed Bar Chart** (`mixed-bar-chart`) — `npx shadcn@latest add @venumityui/mixed-bar-chart` — https://ui.venumity.com/primitives/charts/bar-chart
-- **Stacked Bar Chart** (`stacked-bar-chart`) — `npx shadcn@latest add @venumityui/stacked-bar-chart` — https://ui.venumity.com/primitives/charts/bar-chart
+- **Single Bar Chart** (`single-bar-chart`) — `npx shadcn@latest add @venumityui/single-bar-chart` — /primitives/charts/bar-chart
+- **Grouped Bar Chart** (`grouped-bar-chart`) — `npx shadcn@latest add @venumityui/grouped-bar-chart` — /primitives/charts/bar-chart
+- **Horizontal Bar Chart** (`horizontal-bar-chart`) — `npx shadcn@latest add @venumityui/horizontal-bar-chart` — /primitives/charts/bar-chart
+- **Mixed Bar Chart** (`mixed-bar-chart`) — `npx shadcn@latest add @venumityui/mixed-bar-chart` — /primitives/charts/bar-chart
+- **Stacked Bar Chart** (`stacked-bar-chart`) — `npx shadcn@latest add @venumityui/stacked-bar-chart` — /primitives/charts/bar-chart
 
 #### Line Chart
 
-**URL:** https://ui.venumity.com/primitives/charts/line-chart
+**URL:** /primitives/charts/line-chart
 **Description:** 6 primitives available
 **Primitives:** 6
 
-- **Natural Line Chart** (`natural-line-chart`) — `npx shadcn@latest add @venumityui/natural-line-chart` — https://ui.venumity.com/primitives/charts/line-chart
-- **Linear Line Chart** (`linear-line-chart`) — `npx shadcn@latest add @venumityui/linear-line-chart` — https://ui.venumity.com/primitives/charts/line-chart
-- **Step Line Chart** (`step-line-chart`) — `npx shadcn@latest add @venumityui/step-line-chart` — https://ui.venumity.com/primitives/charts/line-chart
-- **Multiple Line Chart** (`multiple-line-chart`) — `npx shadcn@latest add @venumityui/multiple-line-chart` — https://ui.venumity.com/primitives/charts/line-chart
-- **Dots Line Chart** (`dots-line-chart`) — `npx shadcn@latest add @venumityui/dots-line-chart` — https://ui.venumity.com/primitives/charts/line-chart
-- **Label Line Chart** (`label-line-chart`) — `npx shadcn@latest add @venumityui/label-line-chart` — https://ui.venumity.com/primitives/charts/line-chart
+- **Natural Line Chart** (`natural-line-chart`) — `npx shadcn@latest add @venumityui/natural-line-chart` — /primitives/charts/line-chart
+- **Linear Line Chart** (`linear-line-chart`) — `npx shadcn@latest add @venumityui/linear-line-chart` — /primitives/charts/line-chart
+- **Step Line Chart** (`step-line-chart`) — `npx shadcn@latest add @venumityui/step-line-chart` — /primitives/charts/line-chart
+- **Multiple Line Chart** (`multiple-line-chart`) — `npx shadcn@latest add @venumityui/multiple-line-chart` — /primitives/charts/line-chart
+- **Dots Line Chart** (`dots-line-chart`) — `npx shadcn@latest add @venumityui/dots-line-chart` — /primitives/charts/line-chart
+- **Label Line Chart** (`label-line-chart`) — `npx shadcn@latest add @venumityui/label-line-chart` — /primitives/charts/line-chart
 
 #### Pie Chart
 
-**URL:** https://ui.venumity.com/primitives/charts/pie-chart
+**URL:** /primitives/charts/pie-chart
 **Description:** 2 primitives available
 **Primitives:** 2
 
-- **Standard Pie Chart** (`standard-pie-chart`) — `npx shadcn@latest add @venumityui/standard-pie-chart` — https://ui.venumity.com/primitives/charts/pie-chart
-- **Donut Pie Chart** (`donut-pie-chart`) — `npx shadcn@latest add @venumityui/donut-pie-chart` — https://ui.venumity.com/primitives/charts/pie-chart
+- **Standard Pie Chart** (`standard-pie-chart`) — `npx shadcn@latest add @venumityui/standard-pie-chart` — /primitives/charts/pie-chart
+- **Donut Pie Chart** (`donut-pie-chart`) — `npx shadcn@latest add @venumityui/donut-pie-chart` — /primitives/charts/pie-chart
 
 ### Data Display
 
 #### Accordion
 
-**URL:** https://ui.venumity.com/primitives/data-display/accordion
+**URL:** /primitives/data-display/accordion
 **Description:** 6 primitives available
 **Primitives:** 6
 
-- **Single Minimal Accordion** (`single-minimal-accordion`) — `npx shadcn@latest add @venumityui/single-minimal-accordion` — https://ui.venumity.com/primitives/data-display/accordion
-- **Minimal Separated Accordion** (`minimal-separated-accordion`) — `npx shadcn@latest add @venumityui/minimal-separated-accordion` — https://ui.venumity.com/primitives/data-display/accordion
-- **Multiple Minimal Accordion** (`multiple-minimal-accordion`) — `npx shadcn@latest add @venumityui/multiple-minimal-accordion` — https://ui.venumity.com/primitives/data-display/accordion
-- **Multiple Separated Accordion** (`multiple-separated-accordion`) — `npx shadcn@latest add @venumityui/multiple-separated-accordion` — https://ui.venumity.com/primitives/data-display/accordion
-- **Nested Minimal Accordion** (`nested-minimal-accordion`) — `npx shadcn@latest add @venumityui/nested-minimal-accordion` — https://ui.venumity.com/primitives/data-display/accordion
-- **Nested Separated Accordion** (`nested-separated-accordion`) — `npx shadcn@latest add @venumityui/nested-separated-accordion` — https://ui.venumity.com/primitives/data-display/accordion
+- **Single Minimal Accordion** (`single-minimal-accordion`) — `npx shadcn@latest add @venumityui/single-minimal-accordion` — /primitives/data-display/accordion
+- **Minimal Separated Accordion** (`minimal-separated-accordion`) — `npx shadcn@latest add @venumityui/minimal-separated-accordion` — /primitives/data-display/accordion
+- **Multiple Minimal Accordion** (`multiple-minimal-accordion`) — `npx shadcn@latest add @venumityui/multiple-minimal-accordion` — /primitives/data-display/accordion
+- **Multiple Separated Accordion** (`multiple-separated-accordion`) — `npx shadcn@latest add @venumityui/multiple-separated-accordion` — /primitives/data-display/accordion
+- **Nested Minimal Accordion** (`nested-minimal-accordion`) — `npx shadcn@latest add @venumityui/nested-minimal-accordion` — /primitives/data-display/accordion
+- **Nested Separated Accordion** (`nested-separated-accordion`) — `npx shadcn@latest add @venumityui/nested-separated-accordion` — /primitives/data-display/accordion
 
 #### Attachment
 
-**URL:** https://ui.venumity.com/primitives/data-display/attachment
+**URL:** /primitives/data-display/attachment
 **Description:** 5 primitives available
 **Primitives:** 5
 
-- **Status Attachment** (`status-attachment`) — `npx shadcn@latest add @venumityui/status-attachment` — https://ui.venumity.com/primitives/data-display/attachment
-- **File Type Attachment** (`file-type-attachment`) — `npx shadcn@latest add @venumityui/file-type-attachment` — https://ui.venumity.com/primitives/data-display/attachment
-- **Upload Attachment** (`upload-attachment`) — `npx shadcn@latest add @venumityui/upload-attachment` — https://ui.venumity.com/primitives/data-display/attachment
-- **Removable Attachment** (`removable-attachment`) — `npx shadcn@latest add @venumityui/removable-attachment` — https://ui.venumity.com/primitives/data-display/attachment
-- **Preview Attachment** (`preview-attachment`) — `npx shadcn@latest add @venumityui/preview-attachment` — https://ui.venumity.com/primitives/data-display/attachment
+- **Status Attachment** (`status-attachment`) — `npx shadcn@latest add @venumityui/status-attachment` — /primitives/data-display/attachment
+- **File Type Attachment** (`file-type-attachment`) — `npx shadcn@latest add @venumityui/file-type-attachment` — /primitives/data-display/attachment
+- **Upload Attachment** (`upload-attachment`) — `npx shadcn@latest add @venumityui/upload-attachment` — /primitives/data-display/attachment
+- **Removable Attachment** (`removable-attachment`) — `npx shadcn@latest add @venumityui/removable-attachment` — /primitives/data-display/attachment
+- **Preview Attachment** (`preview-attachment`) — `npx shadcn@latest add @venumityui/preview-attachment` — /primitives/data-display/attachment
 
 #### Avatar
 
-**URL:** https://ui.venumity.com/primitives/data-display/avatar
+**URL:** /primitives/data-display/avatar
 **Description:** 7 primitives available
 **Primitives:** 7
 
-- **Size Avatar** (`size-avatar`) — `npx shadcn@latest add @venumityui/size-avatar` — https://ui.venumity.com/primitives/data-display/avatar
-- **Status Avatar** (`status-avatar`) — `npx shadcn@latest add @venumityui/status-avatar` — https://ui.venumity.com/primitives/data-display/avatar
-- **Tone Avatar** (`tone-avatar`) — `npx shadcn@latest add @venumityui/tone-avatar` — https://ui.venumity.com/primitives/data-display/avatar
-- **Group Avatar** (`group-avatar`) — `npx shadcn@latest add @venumityui/group-avatar` — https://ui.venumity.com/primitives/data-display/avatar
-- **Tooltip Avatar** (`tooltip-avatar`) — `npx shadcn@latest add @venumityui/tooltip-avatar` — https://ui.venumity.com/primitives/data-display/avatar
-- **Upload Avatar** (`upload-avatar`) — `npx shadcn@latest add @venumityui/upload-avatar` — https://ui.venumity.com/primitives/data-display/avatar
-- **Animated Avatar** (`animated-avatar`) — `npx shadcn@latest add @venumityui/animated-avatar` — https://ui.venumity.com/primitives/data-display/avatar
+- **Size Avatar** (`size-avatar`) — `npx shadcn@latest add @venumityui/size-avatar` — /primitives/data-display/avatar
+- **Status Avatar** (`status-avatar`) — `npx shadcn@latest add @venumityui/status-avatar` — /primitives/data-display/avatar
+- **Tone Avatar** (`tone-avatar`) — `npx shadcn@latest add @venumityui/tone-avatar` — /primitives/data-display/avatar
+- **Group Avatar** (`group-avatar`) — `npx shadcn@latest add @venumityui/group-avatar` — /primitives/data-display/avatar
+- **Tooltip Avatar** (`tooltip-avatar`) — `npx shadcn@latest add @venumityui/tooltip-avatar` — /primitives/data-display/avatar
+- **Upload Avatar** (`upload-avatar`) — `npx shadcn@latest add @venumityui/upload-avatar` — /primitives/data-display/avatar
+- **Animated Avatar** (`animated-avatar`) — `npx shadcn@latest add @venumityui/animated-avatar` — /primitives/data-display/avatar
 
 #### Badge
 
-**URL:** https://ui.venumity.com/primitives/data-display/badge
+**URL:** /primitives/data-display/badge
 **Description:** 10 primitives available
 **Primitives:** 10
 
-- **Size Badge** (`size-badge`) — `npx shadcn@latest add @venumityui/size-badge` — https://ui.venumity.com/primitives/data-display/badge
-- **Variant Badge** (`variant-badge`) — `npx shadcn@latest add @venumityui/variant-badge` — https://ui.venumity.com/primitives/data-display/badge
-- **Tone Badge** (`tone-badge`) — `npx shadcn@latest add @venumityui/tone-badge` — https://ui.venumity.com/primitives/data-display/badge
-- **Icon Badge** (`icon-badge`) — `npx shadcn@latest add @venumityui/icon-badge` — https://ui.venumity.com/primitives/data-display/badge
-- **Shape Badge** (`shape-badge`) — `npx shadcn@latest add @venumityui/shape-badge` — https://ui.venumity.com/primitives/data-display/badge
-- **Pulse Status Badge** (`pulse-status-badge`) — `npx shadcn@latest add @venumityui/pulse-status-badge` — https://ui.venumity.com/primitives/data-display/badge
-- **System Status Badge** (`system-status-badge`) — `npx shadcn@latest add @venumityui/system-status-badge` — https://ui.venumity.com/primitives/data-display/badge
-- **Priority Badge** (`priority-badge`) — `npx shadcn@latest add @venumityui/priority-badge` — https://ui.venumity.com/primitives/data-display/badge
-- **Shiny Badge** (`shiny-badge`) — `npx shadcn@latest add @venumityui/shiny-badge` — https://ui.venumity.com/primitives/data-display/badge
-- **Interactive Badge** (`interactive-badge`) — `npx shadcn@latest add @venumityui/interactive-badge` — https://ui.venumity.com/primitives/data-display/badge
+- **Size Badge** (`size-badge`) — `npx shadcn@latest add @venumityui/size-badge` — /primitives/data-display/badge
+- **Variant Badge** (`variant-badge`) — `npx shadcn@latest add @venumityui/variant-badge` — /primitives/data-display/badge
+- **Tone Badge** (`tone-badge`) — `npx shadcn@latest add @venumityui/tone-badge` — /primitives/data-display/badge
+- **Icon Badge** (`icon-badge`) — `npx shadcn@latest add @venumityui/icon-badge` — /primitives/data-display/badge
+- **Shape Badge** (`shape-badge`) — `npx shadcn@latest add @venumityui/shape-badge` — /primitives/data-display/badge
+- **Pulse Status Badge** (`pulse-status-badge`) — `npx shadcn@latest add @venumityui/pulse-status-badge` — /primitives/data-display/badge
+- **System Status Badge** (`system-status-badge`) — `npx shadcn@latest add @venumityui/system-status-badge` — /primitives/data-display/badge
+- **Priority Badge** (`priority-badge`) — `npx shadcn@latest add @venumityui/priority-badge` — /primitives/data-display/badge
+- **Shiny Badge** (`shiny-badge`) — `npx shadcn@latest add @venumityui/shiny-badge` — /primitives/data-display/badge
+- **Interactive Badge** (`interactive-badge`) — `npx shadcn@latest add @venumityui/interactive-badge` — /primitives/data-display/badge
 
 #### Skeleton
 
-**URL:** https://ui.venumity.com/primitives/data-display/skeleton
+**URL:** /primitives/data-display/skeleton
 **Description:** 8 primitives available
 **Primitives:** 8
 
-- **Text Skeleton** (`text-skeleton`) — `npx shadcn@latest add @venumityui/text-skeleton` — https://ui.venumity.com/primitives/data-display/skeleton
-- **Avatar Skeleton** (`avatar-skeleton`) — `npx shadcn@latest add @venumityui/avatar-skeleton` — https://ui.venumity.com/primitives/data-display/skeleton
-- **Button Skeleton** (`button-skeleton`) — `npx shadcn@latest add @venumityui/button-skeleton` — https://ui.venumity.com/primitives/data-display/skeleton
-- **Badge Skeleton** (`badge-skeleton`) — `npx shadcn@latest add @venumityui/badge-skeleton` — https://ui.venumity.com/primitives/data-display/skeleton
-- **Card Skeleton** (`card-skeleton`) — `npx shadcn@latest add @venumityui/card-skeleton` — https://ui.venumity.com/primitives/data-display/skeleton
-- **Profile Skeleton** (`profile-skeleton`) — `npx shadcn@latest add @venumityui/profile-skeleton` — https://ui.venumity.com/primitives/data-display/skeleton
-- **Table Skeleton** (`table-skeleton`) — `npx shadcn@latest add @venumityui/table-skeleton` — https://ui.venumity.com/primitives/data-display/skeleton
-- **Dashboard Skeleton** (`dashboard-skeleton`) — `npx shadcn@latest add @venumityui/dashboard-skeleton` — https://ui.venumity.com/primitives/data-display/skeleton
+- **Text Skeleton** (`text-skeleton`) — `npx shadcn@latest add @venumityui/text-skeleton` — /primitives/data-display/skeleton
+- **Avatar Skeleton** (`avatar-skeleton`) — `npx shadcn@latest add @venumityui/avatar-skeleton` — /primitives/data-display/skeleton
+- **Button Skeleton** (`button-skeleton`) — `npx shadcn@latest add @venumityui/button-skeleton` — /primitives/data-display/skeleton
+- **Badge Skeleton** (`badge-skeleton`) — `npx shadcn@latest add @venumityui/badge-skeleton` — /primitives/data-display/skeleton
+- **Card Skeleton** (`card-skeleton`) — `npx shadcn@latest add @venumityui/card-skeleton` — /primitives/data-display/skeleton
+- **Profile Skeleton** (`profile-skeleton`) — `npx shadcn@latest add @venumityui/profile-skeleton` — /primitives/data-display/skeleton
+- **Table Skeleton** (`table-skeleton`) — `npx shadcn@latest add @venumityui/table-skeleton` — /primitives/data-display/skeleton
+- **Dashboard Skeleton** (`dashboard-skeleton`) — `npx shadcn@latest add @venumityui/dashboard-skeleton` — /primitives/data-display/skeleton
 
 #### Table
 
-**URL:** https://ui.venumity.com/primitives/data-display/table
+**URL:** /primitives/data-display/table
 **Description:** 7 primitives available
 **Primitives:** 7
 
-- **Sortable Table** (`sortable-table`) — `npx shadcn@latest add @venumityui/sortable-table` — https://ui.venumity.com/primitives/data-display/table
-- **Selectable Table** (`selectable-table`) — `npx shadcn@latest add @venumityui/selectable-table` — https://ui.venumity.com/primitives/data-display/table
-- **Expandable Table** (`expandable-table`) — `npx shadcn@latest add @venumityui/expandable-table` — https://ui.venumity.com/primitives/data-display/table
-- **Editable Table** (`editable-table`) — `npx shadcn@latest add @venumityui/editable-table` — https://ui.venumity.com/primitives/data-display/table
-- **Filterable Table** (`filterable-table`) — `npx shadcn@latest add @venumityui/filterable-table` — https://ui.venumity.com/primitives/data-display/table
-- **Paginated Table** (`paginated-table`) — `npx shadcn@latest add @venumityui/paginated-table` — https://ui.venumity.com/primitives/data-display/table
-- **Footer Table** (`footer-table`) — `npx shadcn@latest add @venumityui/footer-table` — https://ui.venumity.com/primitives/data-display/table
+- **Sortable Table** (`sortable-table`) — `npx shadcn@latest add @venumityui/sortable-table` — /primitives/data-display/table
+- **Selectable Table** (`selectable-table`) — `npx shadcn@latest add @venumityui/selectable-table` — /primitives/data-display/table
+- **Expandable Table** (`expandable-table`) — `npx shadcn@latest add @venumityui/expandable-table` — /primitives/data-display/table
+- **Editable Table** (`editable-table`) — `npx shadcn@latest add @venumityui/editable-table` — /primitives/data-display/table
+- **Filterable Table** (`filterable-table`) — `npx shadcn@latest add @venumityui/filterable-table` — /primitives/data-display/table
+- **Paginated Table** (`paginated-table`) — `npx shadcn@latest add @venumityui/paginated-table` — /primitives/data-display/table
+- **Footer Table** (`footer-table`) — `npx shadcn@latest add @venumityui/footer-table` — /primitives/data-display/table
 
 ### Feedback
 
 #### Alert
 
-**URL:** https://ui.venumity.com/primitives/feedback/alert
+**URL:** /primitives/feedback/alert
 **Description:** 5 primitives available
 **Primitives:** 5
 
-- **Default Alert** (`default-alert`) — `npx shadcn@latest add @venumityui/default-alert` — https://ui.venumity.com/primitives/feedback/alert
-- **Destructive Alert** (`destructive-alert`) — `npx shadcn@latest add @venumityui/destructive-alert` — https://ui.venumity.com/primitives/feedback/alert
-- **Tone Alert** (`tone-alert`) — `npx shadcn@latest add @venumityui/tone-alert` — https://ui.venumity.com/primitives/feedback/alert
-- **Action Alert** (`action-alert`) — `npx shadcn@latest add @venumityui/action-alert` — https://ui.venumity.com/primitives/feedback/alert
-- **Animated Alert** (`animated-alert`) — `npx shadcn@latest add @venumityui/animated-alert` — https://ui.venumity.com/primitives/feedback/alert
+- **Default Alert** (`default-alert`) — `npx shadcn@latest add @venumityui/default-alert` — /primitives/feedback/alert
+- **Destructive Alert** (`destructive-alert`) — `npx shadcn@latest add @venumityui/destructive-alert` — /primitives/feedback/alert
+- **Tone Alert** (`tone-alert`) — `npx shadcn@latest add @venumityui/tone-alert` — /primitives/feedback/alert
+- **Action Alert** (`action-alert`) — `npx shadcn@latest add @venumityui/action-alert` — /primitives/feedback/alert
+- **Animated Alert** (`animated-alert`) — `npx shadcn@latest add @venumityui/animated-alert` — /primitives/feedback/alert
 
 #### Spinner
 
-**URL:** https://ui.venumity.com/primitives/feedback/spinner
+**URL:** /primitives/feedback/spinner
 **Description:** 6 primitives available
 **Primitives:** 6
 
-- **Default Spinner** (`default-spinner`) — `npx shadcn@latest add @venumityui/default-spinner` — https://ui.venumity.com/primitives/feedback/spinner
-- **Label Spinner** (`label-spinner`) — `npx shadcn@latest add @venumityui/label-spinner` — https://ui.venumity.com/primitives/feedback/spinner
-- **Ring Spinner** (`ring-spinner`) — `npx shadcn@latest add @venumityui/ring-spinner` — https://ui.venumity.com/primitives/feedback/spinner
-- **Dots Spinner** (`dots-spinner`) — `npx shadcn@latest add @venumityui/dots-spinner` — https://ui.venumity.com/primitives/feedback/spinner
-- **Pulse Spinner** (`pulse-spinner`) — `npx shadcn@latest add @venumityui/pulse-spinner` — https://ui.venumity.com/primitives/feedback/spinner
-- **Overlay Spinner** (`overlay-spinner`) — `npx shadcn@latest add @venumityui/overlay-spinner` — https://ui.venumity.com/primitives/feedback/spinner
+- **Default Spinner** (`default-spinner`) — `npx shadcn@latest add @venumityui/default-spinner` — /primitives/feedback/spinner
+- **Label Spinner** (`label-spinner`) — `npx shadcn@latest add @venumityui/label-spinner` — /primitives/feedback/spinner
+- **Ring Spinner** (`ring-spinner`) — `npx shadcn@latest add @venumityui/ring-spinner` — /primitives/feedback/spinner
+- **Dots Spinner** (`dots-spinner`) — `npx shadcn@latest add @venumityui/dots-spinner` — /primitives/feedback/spinner
+- **Pulse Spinner** (`pulse-spinner`) — `npx shadcn@latest add @venumityui/pulse-spinner` — /primitives/feedback/spinner
+- **Overlay Spinner** (`overlay-spinner`) — `npx shadcn@latest add @venumityui/overlay-spinner` — /primitives/feedback/spinner
 
 ### Forms
 
 #### Command
 
-**URL:** https://ui.venumity.com/primitives/forms/command
+**URL:** /primitives/forms/command
 **Description:** 4 primitives available
 **Primitives:** 4
 
-- **Default Command** (`default-command`) — `npx shadcn@latest add @venumityui/default-command` — https://ui.venumity.com/primitives/forms/command
-- **Grouped Command** (`grouped-command`) — `npx shadcn@latest add @venumityui/grouped-command` — https://ui.venumity.com/primitives/forms/command
-- **Slide Command** (`slide-command`) — `npx shadcn@latest add @venumityui/slide-command` — https://ui.venumity.com/primitives/forms/command
-- **Animated Dialog Command** (`animated-dialog-command`) — `npx shadcn@latest add @venumityui/animated-dialog-command` — https://ui.venumity.com/primitives/forms/command
+- **Default Command** (`default-command`) — `npx shadcn@latest add @venumityui/default-command` — /primitives/forms/command
+- **Grouped Command** (`grouped-command`) — `npx shadcn@latest add @venumityui/grouped-command` — /primitives/forms/command
+- **Slide Command** (`slide-command`) — `npx shadcn@latest add @venumityui/slide-command` — /primitives/forms/command
+- **Animated Dialog Command** (`animated-dialog-command`) — `npx shadcn@latest add @venumityui/animated-dialog-command` — /primitives/forms/command
 
 ### Layouts
 
 #### Aspect Ratio
 
-**URL:** https://ui.venumity.com/primitives/layouts/aspect-ratio
+**URL:** /primitives/layouts/aspect-ratio
 **Description:** 6 primitives available
 **Primitives:** 6
 
-- **Inbuilt Aspect Ratio** (`inbuilt-aspect-ratio`) — `npx shadcn@latest add @venumityui/inbuilt-aspect-ratio` — https://ui.venumity.com/primitives/layouts/aspect-ratio
-- **Custom Ratio** (`custom-ratio`) — `npx shadcn@latest add @venumityui/custom-ratio` — https://ui.venumity.com/primitives/layouts/aspect-ratio
-- **Video Aspect Ratio** (`video-aspect-ratio`) — `npx shadcn@latest add @venumityui/video-aspect-ratio` — https://ui.venumity.com/primitives/layouts/aspect-ratio
-- **Captioned Aspect Ratio** (`captioned-aspect-ratio`) — `npx shadcn@latest add @venumityui/captioned-aspect-ratio` — https://ui.venumity.com/primitives/layouts/aspect-ratio
-- **Wipe Aspect Ratio** (`wipe-aspect-ratio`) — `npx shadcn@latest add @venumityui/wipe-aspect-ratio` — https://ui.venumity.com/primitives/layouts/aspect-ratio
-- **Animated Aspect Ratio** (`animated-aspect-ratio`) — `npx shadcn@latest add @venumityui/animated-aspect-ratio` — https://ui.venumity.com/primitives/layouts/aspect-ratio
+- **Inbuilt Aspect Ratio** (`inbuilt-aspect-ratio`) — `npx shadcn@latest add @venumityui/inbuilt-aspect-ratio` — /primitives/layouts/aspect-ratio
+- **Custom Ratio** (`custom-ratio`) — `npx shadcn@latest add @venumityui/custom-ratio` — /primitives/layouts/aspect-ratio
+- **Video Aspect Ratio** (`video-aspect-ratio`) — `npx shadcn@latest add @venumityui/video-aspect-ratio` — /primitives/layouts/aspect-ratio
+- **Captioned Aspect Ratio** (`captioned-aspect-ratio`) — `npx shadcn@latest add @venumityui/captioned-aspect-ratio` — /primitives/layouts/aspect-ratio
+- **Wipe Aspect Ratio** (`wipe-aspect-ratio`) — `npx shadcn@latest add @venumityui/wipe-aspect-ratio` — /primitives/layouts/aspect-ratio
+- **Animated Aspect Ratio** (`animated-aspect-ratio`) — `npx shadcn@latest add @venumityui/animated-aspect-ratio` — /primitives/layouts/aspect-ratio
 
 #### Card
 
-**URL:** https://ui.venumity.com/primitives/layouts/card
+**URL:** /primitives/layouts/card
 **Description:** 8 primitives available
 **Primitives:** 8
 
-- **Media Card** (`media-card`) — `npx shadcn@latest add @venumityui/media-card` — https://ui.venumity.com/primitives/layouts/card
-- **Action Card** (`action-card`) — `npx shadcn@latest add @venumityui/action-card` — https://ui.venumity.com/primitives/layouts/card
-- **Stats Card** (`stats-card`) — `npx shadcn@latest add @venumityui/stats-card` — https://ui.venumity.com/primitives/layouts/card
-- **Notification Card** (`notification-card`) — `npx shadcn@latest add @venumityui/notification-card` — https://ui.venumity.com/primitives/layouts/card
-- **Settings Card** (`settings-card`) — `npx shadcn@latest add @venumityui/settings-card` — https://ui.venumity.com/primitives/layouts/card
-- **Product Card** (`product-card`) — `npx shadcn@latest add @venumityui/product-card` — https://ui.venumity.com/primitives/layouts/card
-- **Update Card** (`update-card`) — `npx shadcn@latest add @venumityui/update-card` — https://ui.venumity.com/primitives/layouts/card
-- **Overview Card** (`overview-card`) — `npx shadcn@latest add @venumityui/overview-card` — https://ui.venumity.com/primitives/layouts/card
+- **Media Card** (`media-card`) — `npx shadcn@latest add @venumityui/media-card` — /primitives/layouts/card
+- **Action Card** (`action-card`) — `npx shadcn@latest add @venumityui/action-card` — /primitives/layouts/card
+- **Stats Card** (`stats-card`) — `npx shadcn@latest add @venumityui/stats-card` — /primitives/layouts/card
+- **Notification Card** (`notification-card`) — `npx shadcn@latest add @venumityui/notification-card` — /primitives/layouts/card
+- **Settings Card** (`settings-card`) — `npx shadcn@latest add @venumityui/settings-card` — /primitives/layouts/card
+- **Product Card** (`product-card`) — `npx shadcn@latest add @venumityui/product-card` — /primitives/layouts/card
+- **Update Card** (`update-card`) — `npx shadcn@latest add @venumityui/update-card` — /primitives/layouts/card
+- **Overview Card** (`overview-card`) — `npx shadcn@latest add @venumityui/overview-card` — /primitives/layouts/card
 
 #### Carousel
 
-**URL:** https://ui.venumity.com/primitives/layouts/carousel
+**URL:** /primitives/layouts/carousel
 **Description:** 6 primitives available
 **Primitives:** 6
 
-- **Default Carousel** (`default-carousel`) — `npx shadcn@latest add @venumityui/default-carousel` — https://ui.venumity.com/primitives/layouts/carousel
-- **Autoplay Carousel** (`autoplay-carousel`) — `npx shadcn@latest add @venumityui/autoplay-carousel` — https://ui.venumity.com/primitives/layouts/carousel
-- **Thumbnails Carousel** (`thumbnails-carousel`) — `npx shadcn@latest add @venumityui/thumbnails-carousel` — https://ui.venumity.com/primitives/layouts/carousel
-- **Vertical Carousel** (`vertical-carousel`) — `npx shadcn@latest add @venumityui/vertical-carousel` — https://ui.venumity.com/primitives/layouts/carousel
-- **Split Showcase Carousel** (`split-showcase-carousel`) — `npx shadcn@latest add @venumityui/split-showcase-carousel` — https://ui.venumity.com/primitives/layouts/carousel
-- **Compact Counter Carousel** (`compact-counter-carousel`) — `npx shadcn@latest add @venumityui/compact-counter-carousel` — https://ui.venumity.com/primitives/layouts/carousel
+- **Default Carousel** (`default-carousel`) — `npx shadcn@latest add @venumityui/default-carousel` — /primitives/layouts/carousel
+- **Autoplay Carousel** (`autoplay-carousel`) — `npx shadcn@latest add @venumityui/autoplay-carousel` — /primitives/layouts/carousel
+- **Thumbnails Carousel** (`thumbnails-carousel`) — `npx shadcn@latest add @venumityui/thumbnails-carousel` — /primitives/layouts/carousel
+- **Vertical Carousel** (`vertical-carousel`) — `npx shadcn@latest add @venumityui/vertical-carousel` — /primitives/layouts/carousel
+- **Split Showcase Carousel** (`split-showcase-carousel`) — `npx shadcn@latest add @venumityui/split-showcase-carousel` — /primitives/layouts/carousel
+- **Compact Counter Carousel** (`compact-counter-carousel`) — `npx shadcn@latest add @venumityui/compact-counter-carousel` — /primitives/layouts/carousel
 
 ### Media
 
 #### Audio
 
-**URL:** https://ui.venumity.com/primitives/media/audio
+**URL:** /primitives/media/audio
 **Description:** 5 primitives available
 **Primitives:** 5
 
-- **Audio Player** (`audio-player`) — `npx shadcn@latest add @venumityui/audio-player` — https://ui.venumity.com/primitives/media/audio
-- **Compact Audio** (`compact-audio`) — `npx shadcn@latest add @venumityui/compact-audio` — https://ui.venumity.com/primitives/media/audio
-- **Minimal Audio** (`minimal-audio`) — `npx shadcn@latest add @venumityui/minimal-audio` — https://ui.venumity.com/primitives/media/audio
-- **Waveform Audio** (`waveform-audio`) — `npx shadcn@latest add @venumityui/waveform-audio` — https://ui.venumity.com/primitives/media/audio
-- **Podcast Audio** (`podcast-audio`) — `npx shadcn@latest add @venumityui/podcast-audio` — https://ui.venumity.com/primitives/media/audio
+- **Audio Player** (`audio-player`) — `npx shadcn@latest add @venumityui/audio-player` — /primitives/media/audio
+- **Compact Audio** (`compact-audio`) — `npx shadcn@latest add @venumityui/compact-audio` — /primitives/media/audio
+- **Minimal Audio** (`minimal-audio`) — `npx shadcn@latest add @venumityui/minimal-audio` — /primitives/media/audio
+- **Waveform Audio** (`waveform-audio`) — `npx shadcn@latest add @venumityui/waveform-audio` — /primitives/media/audio
+- **Podcast Audio** (`podcast-audio`) — `npx shadcn@latest add @venumityui/podcast-audio` — /primitives/media/audio
 
 #### Video
 
-**URL:** https://ui.venumity.com/primitives/media/video
+**URL:** /primitives/media/video
 **Description:** 5 primitives available
 **Primitives:** 5
 
-- **Default Video** (`default-video`) — `npx shadcn@latest add @venumityui/default-video` — https://ui.venumity.com/primitives/media/video
-- **Minimal Video** (`minimal-video`) — `npx shadcn@latest add @venumityui/minimal-video` — https://ui.venumity.com/primitives/media/video
-- **Compact Video** (`compact-video`) — `npx shadcn@latest add @venumityui/compact-video` — https://ui.venumity.com/primitives/media/video
-- **Theater Video** (`theater-video`) — `npx shadcn@latest add @venumityui/theater-video` — https://ui.venumity.com/primitives/media/video
-- **Hero Video** (`hero-video`) — `npx shadcn@latest add @venumityui/hero-video` — https://ui.venumity.com/primitives/media/video
+- **Default Video** (`default-video`) — `npx shadcn@latest add @venumityui/default-video` — /primitives/media/video
+- **Minimal Video** (`minimal-video`) — `npx shadcn@latest add @venumityui/minimal-video` — /primitives/media/video
+- **Compact Video** (`compact-video`) — `npx shadcn@latest add @venumityui/compact-video` — /primitives/media/video
+- **Theater Video** (`theater-video`) — `npx shadcn@latest add @venumityui/theater-video` — /primitives/media/video
+- **Hero Video** (`hero-video`) — `npx shadcn@latest add @venumityui/hero-video` — /primitives/media/video
 
 ### Navigations
 
 #### Breadcrumb
 
-**URL:** https://ui.venumity.com/primitives/navigations/breadcrumb
+**URL:** /primitives/navigations/breadcrumb
 **Description:** 6 primitives available
 **Primitives:** 6
 
-- **Default Breadcrumb** (`default-breadcrumb`) — `npx shadcn@latest add @venumityui/default-breadcrumb` — https://ui.venumity.com/primitives/navigations/breadcrumb
-- **Icon Breadcrumb** (`icon-breadcrumb`) — `npx shadcn@latest add @venumityui/icon-breadcrumb` — https://ui.venumity.com/primitives/navigations/breadcrumb
-- **Expandable Breadcrumb** (`expandable-breadcrumb`) — `npx shadcn@latest add @venumityui/expandable-breadcrumb` — https://ui.venumity.com/primitives/navigations/breadcrumb
-- **Dropdown Breadcrumb** (`dropdown-breadcrumb`) — `npx shadcn@latest add @venumityui/dropdown-breadcrumb` — https://ui.venumity.com/primitives/navigations/breadcrumb
-- **Custom Separator Breadcrumb** (`custom-separator-breadcrumb`) — `npx shadcn@latest add @venumityui/custom-separator-breadcrumb` — https://ui.venumity.com/primitives/navigations/breadcrumb
-- **Animated Breadcrumb** (`animated-breadcrumb`) — `npx shadcn@latest add @venumityui/animated-breadcrumb` — https://ui.venumity.com/primitives/navigations/breadcrumb
+- **Default Breadcrumb** (`default-breadcrumb`) — `npx shadcn@latest add @venumityui/default-breadcrumb` — /primitives/navigations/breadcrumb
+- **Icon Breadcrumb** (`icon-breadcrumb`) — `npx shadcn@latest add @venumityui/icon-breadcrumb` — /primitives/navigations/breadcrumb
+- **Expandable Breadcrumb** (`expandable-breadcrumb`) — `npx shadcn@latest add @venumityui/expandable-breadcrumb` — /primitives/navigations/breadcrumb
+- **Dropdown Breadcrumb** (`dropdown-breadcrumb`) — `npx shadcn@latest add @venumityui/dropdown-breadcrumb` — /primitives/navigations/breadcrumb
+- **Custom Separator Breadcrumb** (`custom-separator-breadcrumb`) — `npx shadcn@latest add @venumityui/custom-separator-breadcrumb` — /primitives/navigations/breadcrumb
+- **Animated Breadcrumb** (`animated-breadcrumb`) — `npx shadcn@latest add @venumityui/animated-breadcrumb` — /primitives/navigations/breadcrumb
 
 #### Pagination
 
-**URL:** https://ui.venumity.com/primitives/navigations/pagination
+**URL:** /primitives/navigations/pagination
 **Description:** 15 primitives available
 **Primitives:** 15
 
-- **Compact Pagination** (`compact-pagination`) — `npx shadcn@latest add @venumityui/compact-pagination` — https://ui.venumity.com/primitives/navigations/pagination
-- **Boundary Jump Pagination** (`boundary-jump-pagination`) — `npx shadcn@latest add @venumityui/boundary-jump-pagination` — https://ui.venumity.com/primitives/navigations/pagination
-- **Max Num Pagination** (`max-num-pagination`) — `npx shadcn@latest add @venumityui/max-num-pagination` — https://ui.venumity.com/primitives/navigations/pagination
-- **Named Pagination** (`named-pagination`) — `npx shadcn@latest add @venumityui/named-pagination` — https://ui.venumity.com/primitives/navigations/pagination
-- **Progress Pagination** (`progress-pagination`) — `npx shadcn@latest add @venumityui/progress-pagination` — https://ui.venumity.com/primitives/navigations/pagination
-- **Load More Pagination** (`load-more-pagination`) — `npx shadcn@latest add @venumityui/load-more-pagination` — https://ui.venumity.com/primitives/navigations/pagination
-- **Jump Pagination** (`jump-pagination`) — `npx shadcn@latest add @venumityui/jump-pagination` — https://ui.venumity.com/primitives/navigations/pagination
-- **Ellipsis Pagination** (`ellipsis-pagination`) — `npx shadcn@latest add @venumityui/ellipsis-pagination` — https://ui.venumity.com/primitives/navigations/pagination
-- **Grouped Pagination** (`grouped-pagination`) — `npx shadcn@latest add @venumityui/grouped-pagination` — https://ui.venumity.com/primitives/navigations/pagination
-- **Disabled Pagination** (`disabled-pagination`) — `npx shadcn@latest add @venumityui/disabled-pagination` — https://ui.venumity.com/primitives/navigations/pagination
-- **Carousel Pagination** (`carousel-pagination`) — `npx shadcn@latest add @venumityui/carousel-pagination` — https://ui.venumity.com/primitives/navigations/pagination
-- **Timeline Pagination** (`timeline-pagination`) — `npx shadcn@latest add @venumityui/timeline-pagination` — https://ui.venumity.com/primitives/navigations/pagination
-- **Setup Pagination** (`setup-pagination`) — `npx shadcn@latest add @venumityui/setup-pagination` — https://ui.venumity.com/primitives/navigations/pagination
-- **Dual Pagination** (`dual-pagination`) — `npx shadcn@latest add @venumityui/dual-pagination` — https://ui.venumity.com/primitives/navigations/pagination
-- **Table Pagination** (`table-pagination`) — `npx shadcn@latest add @venumityui/table-pagination` — https://ui.venumity.com/primitives/navigations/pagination
+- **Compact Pagination** (`compact-pagination`) — `npx shadcn@latest add @venumityui/compact-pagination` — /primitives/navigations/pagination
+- **Boundary Jump Pagination** (`boundary-jump-pagination`) — `npx shadcn@latest add @venumityui/boundary-jump-pagination` — /primitives/navigations/pagination
+- **Max Num Pagination** (`max-num-pagination`) — `npx shadcn@latest add @venumityui/max-num-pagination` — /primitives/navigations/pagination
+- **Named Pagination** (`named-pagination`) — `npx shadcn@latest add @venumityui/named-pagination` — /primitives/navigations/pagination
+- **Progress Pagination** (`progress-pagination`) — `npx shadcn@latest add @venumityui/progress-pagination` — /primitives/navigations/pagination
+- **Load More Pagination** (`load-more-pagination`) — `npx shadcn@latest add @venumityui/load-more-pagination` — /primitives/navigations/pagination
+- **Jump Pagination** (`jump-pagination`) — `npx shadcn@latest add @venumityui/jump-pagination` — /primitives/navigations/pagination
+- **Ellipsis Pagination** (`ellipsis-pagination`) — `npx shadcn@latest add @venumityui/ellipsis-pagination` — /primitives/navigations/pagination
+- **Grouped Pagination** (`grouped-pagination`) — `npx shadcn@latest add @venumityui/grouped-pagination` — /primitives/navigations/pagination
+- **Disabled Pagination** (`disabled-pagination`) — `npx shadcn@latest add @venumityui/disabled-pagination` — /primitives/navigations/pagination
+- **Carousel Pagination** (`carousel-pagination`) — `npx shadcn@latest add @venumityui/carousel-pagination` — /primitives/navigations/pagination
+- **Timeline Pagination** (`timeline-pagination`) — `npx shadcn@latest add @venumityui/timeline-pagination` — /primitives/navigations/pagination
+- **Setup Pagination** (`setup-pagination`) — `npx shadcn@latest add @venumityui/setup-pagination` — /primitives/navigations/pagination
+- **Dual Pagination** (`dual-pagination`) — `npx shadcn@latest add @venumityui/dual-pagination` — /primitives/navigations/pagination
+- **Table Pagination** (`table-pagination`) — `npx shadcn@latest add @venumityui/table-pagination` — /primitives/navigations/pagination
 
 ### Overlay
 
 #### Context Menu
 
-**URL:** https://ui.venumity.com/primitives/overlay/context-menu
+**URL:** /primitives/overlay/context-menu
 **Description:** 3 primitives available
 **Primitives:** 3
 
-- **Default Context Menu** (`default-context-menu`) — `npx shadcn@latest add @venumityui/default-context-menu` — https://ui.venumity.com/primitives/overlay/context-menu
-- **Grouped Context Menu** (`grouped-context-menu`) — `npx shadcn@latest add @venumityui/grouped-context-menu` — https://ui.venumity.com/primitives/overlay/context-menu
-- **Nested Context Menu** (`nested-context-menu`) — `npx shadcn@latest add @venumityui/nested-context-menu` — https://ui.venumity.com/primitives/overlay/context-menu
+- **Default Context Menu** (`default-context-menu`) — `npx shadcn@latest add @venumityui/default-context-menu` — /primitives/overlay/context-menu
+- **Grouped Context Menu** (`grouped-context-menu`) — `npx shadcn@latest add @venumityui/grouped-context-menu` — /primitives/overlay/context-menu
+- **Nested Context Menu** (`nested-context-menu`) — `npx shadcn@latest add @venumityui/nested-context-menu` — /primitives/overlay/context-menu
 
 #### Dialog
 
-**URL:** https://ui.venumity.com/primitives/overlay/dialog
+**URL:** /primitives/overlay/dialog
 **Description:** 11 primitives available
 **Primitives:** 11
 
-- **Blur Dialog** (`blur-dialog`) — `npx shadcn@latest add @venumityui/blur-dialog` — https://ui.venumity.com/primitives/overlay/dialog
-- **No Blur Dialog** (`no-blur-dialog`) — `npx shadcn@latest add @venumityui/no-blur-dialog` — https://ui.venumity.com/primitives/overlay/dialog
-- **Motion Disabled Dialog** (`motion-disabled-dialog`) — `npx shadcn@latest add @venumityui/motion-disabled-dialog` — https://ui.venumity.com/primitives/overlay/dialog
-- **Confirmation Dialog** (`confirmation-dialog`) — `npx shadcn@latest add @venumityui/confirmation-dialog` — https://ui.venumity.com/primitives/overlay/dialog
-- **Destructive Dialog** (`destructive-dialog`) — `npx shadcn@latest add @venumityui/destructive-dialog` — https://ui.venumity.com/primitives/overlay/dialog
-- **Edit Form Dialog** (`edit-form-dialog`) — `npx shadcn@latest add @venumityui/edit-form-dialog` — https://ui.venumity.com/primitives/overlay/dialog
-- **Scrollable Dialog** (`scrollable-dialog`) — `npx shadcn@latest add @venumityui/scrollable-dialog` — https://ui.venumity.com/primitives/overlay/dialog
-- **Fullscreen Dialog** (`fullscreen-dialog`) — `npx shadcn@latest add @venumityui/fullscreen-dialog` — https://ui.venumity.com/primitives/overlay/dialog
-- **Controlled Dialog** (`controlled-dialog`) — `npx shadcn@latest add @venumityui/controlled-dialog` — https://ui.venumity.com/primitives/overlay/dialog
-- **Consent Dialog** (`consent-dialog`) — `npx shadcn@latest add @venumityui/consent-dialog` — https://ui.venumity.com/primitives/overlay/dialog
-- **Nested Dialog** (`nested-dialog`) — `npx shadcn@latest add @venumityui/nested-dialog` — https://ui.venumity.com/primitives/overlay/dialog
+- **Blur Dialog** (`blur-dialog`) — `npx shadcn@latest add @venumityui/blur-dialog` — /primitives/overlay/dialog
+- **No Blur Dialog** (`no-blur-dialog`) — `npx shadcn@latest add @venumityui/no-blur-dialog` — /primitives/overlay/dialog
+- **Motion Disabled Dialog** (`motion-disabled-dialog`) — `npx shadcn@latest add @venumityui/motion-disabled-dialog` — /primitives/overlay/dialog
+- **Confirmation Dialog** (`confirmation-dialog`) — `npx shadcn@latest add @venumityui/confirmation-dialog` — /primitives/overlay/dialog
+- **Destructive Dialog** (`destructive-dialog`) — `npx shadcn@latest add @venumityui/destructive-dialog` — /primitives/overlay/dialog
+- **Edit Form Dialog** (`edit-form-dialog`) — `npx shadcn@latest add @venumityui/edit-form-dialog` — /primitives/overlay/dialog
+- **Scrollable Dialog** (`scrollable-dialog`) — `npx shadcn@latest add @venumityui/scrollable-dialog` — /primitives/overlay/dialog
+- **Fullscreen Dialog** (`fullscreen-dialog`) — `npx shadcn@latest add @venumityui/fullscreen-dialog` — /primitives/overlay/dialog
+- **Controlled Dialog** (`controlled-dialog`) — `npx shadcn@latest add @venumityui/controlled-dialog` — /primitives/overlay/dialog
+- **Consent Dialog** (`consent-dialog`) — `npx shadcn@latest add @venumityui/consent-dialog` — /primitives/overlay/dialog
+- **Nested Dialog** (`nested-dialog`) — `npx shadcn@latest add @venumityui/nested-dialog` — /primitives/overlay/dialog
 
 #### Drawer
 
-**URL:** https://ui.venumity.com/primitives/overlay/drawer
+**URL:** /primitives/overlay/drawer
 **Description:** 8 primitives available
 **Primitives:** 8
 
-- **Bottom Drawer** (`bottom-drawer`) — `npx shadcn@latest add @venumityui/bottom-drawer` — https://ui.venumity.com/primitives/overlay/drawer
-- **Top Drawer** (`top-drawer`) — `npx shadcn@latest add @venumityui/top-drawer` — https://ui.venumity.com/primitives/overlay/drawer
-- **Left Drawer** (`left-drawer`) — `npx shadcn@latest add @venumityui/left-drawer` — https://ui.venumity.com/primitives/overlay/drawer
-- **Right Drawer** (`right-drawer`) — `npx shadcn@latest add @venumityui/right-drawer` — https://ui.venumity.com/primitives/overlay/drawer
-- **Scrollable Drawer** (`scrollable-drawer`) — `npx shadcn@latest add @venumityui/scrollable-drawer` — https://ui.venumity.com/primitives/overlay/drawer
-- **Action Drawer** (`action-drawer`) — `npx shadcn@latest add @venumityui/action-drawer` — https://ui.venumity.com/primitives/overlay/drawer
-- **Instant Drawer** (`instant-drawer`) — `npx shadcn@latest add @venumityui/instant-drawer` — https://ui.venumity.com/primitives/overlay/drawer
-- **Fullscreen Drawer** (`fullscreen-drawer`) — `npx shadcn@latest add @venumityui/fullscreen-drawer` — https://ui.venumity.com/primitives/overlay/drawer
+- **Bottom Drawer** (`bottom-drawer`) — `npx shadcn@latest add @venumityui/bottom-drawer` — /primitives/overlay/drawer
+- **Top Drawer** (`top-drawer`) — `npx shadcn@latest add @venumityui/top-drawer` — /primitives/overlay/drawer
+- **Left Drawer** (`left-drawer`) — `npx shadcn@latest add @venumityui/left-drawer` — /primitives/overlay/drawer
+- **Right Drawer** (`right-drawer`) — `npx shadcn@latest add @venumityui/right-drawer` — /primitives/overlay/drawer
+- **Scrollable Drawer** (`scrollable-drawer`) — `npx shadcn@latest add @venumityui/scrollable-drawer` — /primitives/overlay/drawer
+- **Action Drawer** (`action-drawer`) — `npx shadcn@latest add @venumityui/action-drawer` — /primitives/overlay/drawer
+- **Instant Drawer** (`instant-drawer`) — `npx shadcn@latest add @venumityui/instant-drawer` — /primitives/overlay/drawer
+- **Fullscreen Drawer** (`fullscreen-drawer`) — `npx shadcn@latest add @venumityui/fullscreen-drawer` — /primitives/overlay/drawer
 
 #### Sheet
 
-**URL:** https://ui.venumity.com/primitives/overlay/sheet
+**URL:** /primitives/overlay/sheet
 **Description:** 6 primitives available
 **Primitives:** 6
 
-- **Left Sheet** (`left-sheet`) — `npx shadcn@latest add @venumityui/left-sheet` — https://ui.venumity.com/primitives/overlay/sheet
-- **Right Sheet** (`right-sheet`) — `npx shadcn@latest add @venumityui/right-sheet` — https://ui.venumity.com/primitives/overlay/sheet
-- **Top Sheet** (`top-sheet`) — `npx shadcn@latest add @venumityui/top-sheet` — https://ui.venumity.com/primitives/overlay/sheet
-- **Bottom Sheet** (`bottom-sheet`) — `npx shadcn@latest add @venumityui/bottom-sheet` — https://ui.venumity.com/primitives/overlay/sheet
-- **Persistent Sheet** (`persistent-sheet`) — `npx shadcn@latest add @venumityui/persistent-sheet` — https://ui.venumity.com/primitives/overlay/sheet
-- **Controlled Sheet** (`controlled-sheet`) — `npx shadcn@latest add @venumityui/controlled-sheet` — https://ui.venumity.com/primitives/overlay/sheet
+- **Left Sheet** (`left-sheet`) — `npx shadcn@latest add @venumityui/left-sheet` — /primitives/overlay/sheet
+- **Right Sheet** (`right-sheet`) — `npx shadcn@latest add @venumityui/right-sheet` — /primitives/overlay/sheet
+- **Top Sheet** (`top-sheet`) — `npx shadcn@latest add @venumityui/top-sheet` — /primitives/overlay/sheet
+- **Bottom Sheet** (`bottom-sheet`) — `npx shadcn@latest add @venumityui/bottom-sheet` — /primitives/overlay/sheet
+- **Persistent Sheet** (`persistent-sheet`) — `npx shadcn@latest add @venumityui/persistent-sheet` — /primitives/overlay/sheet
+- **Controlled Sheet** (`controlled-sheet`) — `npx shadcn@latest add @venumityui/controlled-sheet` — /primitives/overlay/sheet
 
 ### Typography
 
 #### Blockquote
 
-**URL:** https://ui.venumity.com/primitives/typography/blockquote
+**URL:** /primitives/typography/blockquote
 **Description:** 6 primitives available
 **Primitives:** 6
 
-- **Verse Blockquote** (`verse-blockquote`) — `npx shadcn@latest add @venumityui/verse-blockquote` — https://ui.venumity.com/primitives/typography/blockquote
-- **Pull Quote** (`pull-quote`) — `npx shadcn@latest add @venumityui/pull-quote` — https://ui.venumity.com/primitives/typography/blockquote
-- **Tone Quote** (`tone-quote`) — `npx shadcn@latest add @venumityui/tone-quote` — https://ui.venumity.com/primitives/typography/blockquote
-- **Card Blockquote** (`card-blockquote`) — `npx shadcn@latest add @venumityui/card-blockquote` — https://ui.venumity.com/primitives/typography/blockquote
-- **Shiny Quote** (`shiny-quote`) — `npx shadcn@latest add @venumityui/shiny-quote` — https://ui.venumity.com/primitives/typography/blockquote
-- **Testimonial Blockquote** (`testimonial-blockquote`) — `npx shadcn@latest add @venumityui/testimonial-blockquote` — https://ui.venumity.com/primitives/typography/blockquote
+- **Verse Blockquote** (`verse-blockquote`) — `npx shadcn@latest add @venumityui/verse-blockquote` — /primitives/typography/blockquote
+- **Pull Quote** (`pull-quote`) — `npx shadcn@latest add @venumityui/pull-quote` — /primitives/typography/blockquote
+- **Tone Quote** (`tone-quote`) — `npx shadcn@latest add @venumityui/tone-quote` — /primitives/typography/blockquote
+- **Card Blockquote** (`card-blockquote`) — `npx shadcn@latest add @venumityui/card-blockquote` — /primitives/typography/blockquote
+- **Shiny Quote** (`shiny-quote`) — `npx shadcn@latest add @venumityui/shiny-quote` — /primitives/typography/blockquote
+- **Testimonial Blockquote** (`testimonial-blockquote`) — `npx shadcn@latest add @venumityui/testimonial-blockquote` — /primitives/typography/blockquote
 
 ---
 
@@ -537,68 +537,68 @@
 
 ### Animation Libraries
 
-- **Framer Motion** — https://ui.venumity.com/resources/animations/framer-motion — A practical guide to Framer Motion for building smooth, interactive animations and micro-interactions in modern React applications with minimal effort.
-- **GSAP** — https://ui.venumity.com/resources/animations/gsap — A complete GSAP tutorial covering timelines, scroll-based animations, and advanced motion techniques for creating high-performance web animations.
+- **Framer Motion** — /resources/animations/framer-motion — A practical guide to Framer Motion for building smooth, interactive animations and micro-interactions in modern React applications with minimal effort.
+- **GSAP** — /resources/animations/gsap — A complete GSAP tutorial covering timelines, scroll-based animations, and advanced motion techniques for creating high-performance web animations.
 
 ### Framework Guides
 
-- **Next.js** — https://ui.venumity.com/resources/frameworks/next-js — A comprehensive Next.js guide covering server components, routing, data fetching, performance optimization, and best practices for building scalable, production-ready web applications.
-- **React** — https://ui.venumity.com/resources/frameworks/react — An in-depth React guide explaining core concepts such as components, hooks, state management, performance patterns, and modern best practices for building maintainable frontend applications.
+- **Next.js** — /resources/frameworks/next-js — A comprehensive Next.js guide covering server components, routing, data fetching, performance optimization, and best practices for building scalable, production-ready web applications.
+- **React** — /resources/frameworks/react — An in-depth React guide explaining core concepts such as components, hooks, state management, performance patterns, and modern best practices for building maintainable frontend applications.
 
 ### Tutorials
 
-- **Sanity CMS** — https://ui.venumity.com/resources/tutorials/sanity-cms — A step-by-step Sanity CMS tutorial explaining schema design, content modeling, GROQ queries, and integration with modern frontend frameworks.
-- **Strapi** — https://ui.venumity.com/resources/tutorials/strapi — A complete Strapi CMS guide covering API creation, authentication, content types, and integration with frontend applications.
-- **Frontend** — https://ui.venumity.com/resources/tutorials/frontend — A practical guide to modern frontend development. Learn React, Next.js, component architecture, responsive UI, state management, performance optimization, and accessibility.
-- **Backend** — https://ui.venumity.com/resources/tutorials/backend — A practical guide to backend development for modern web applications. Learn APIs, authentication, server-side logic, databases, caching, security, and deployment using Node.js, Next.js, and related tools.
-- **Database** — https://ui.venumity.com/resources/tutorials/database — A practical guide to databases for web applications. Learn relational and NoSQL databases, data modeling, queries, migrations, indexing, ORM usage, and database-backed features in Next.js apps.
-- **Hosting** — https://ui.venumity.com/resources/tutorials/hosting — A practical guide to web hosting architectures. Compare static hosting, edge/serverless runtimes, and VPS or container environments across platforms like Vercel, Netlify, and AWS, including custom domains, SSL, and caching.
-- **Deployment** — https://ui.venumity.com/resources/tutorials/deployment — A step-by-step guide to application deployment workflows. Cover CI/CD pipelines, build verification, preview and production environments, environment variables, zero-downtime releases, and instant rollbacks.
+- **Sanity CMS** — /resources/tutorials/sanity-cms — A step-by-step Sanity CMS tutorial explaining schema design, content modeling, GROQ queries, and integration with modern frontend frameworks.
+- **Strapi** — /resources/tutorials/strapi — A complete Strapi CMS guide covering API creation, authentication, content types, and integration with frontend applications.
+- **Frontend** — /resources/tutorials/frontend — A practical guide to modern frontend development. Learn React, Next.js, component architecture, responsive UI, state management, performance optimization, and accessibility.
+- **Backend** — /resources/tutorials/backend — A practical guide to backend development for modern web applications. Learn APIs, authentication, server-side logic, databases, caching, security, and deployment using Node.js, Next.js, and related tools.
+- **Database** — /resources/tutorials/database — A practical guide to databases for web applications. Learn relational and NoSQL databases, data modeling, queries, migrations, indexing, ORM usage, and database-backed features in Next.js apps.
+- **Hosting** — /resources/tutorials/hosting — A practical guide to web hosting architectures. Compare static hosting, edge/serverless runtimes, and VPS or container environments across platforms like Vercel, Netlify, and AWS, including custom domains, SSL, and caching.
+- **Deployment** — /resources/tutorials/deployment — A step-by-step guide to application deployment workflows. Cover CI/CD pipelines, build verification, preview and production environments, environment variables, zero-downtime releases, and instant rollbacks.
 
 ### Cheat Sheets
 
-- **JavaScript ES6+** — https://ui.venumity.com/resources/cheat-sheets/javascript-es6 — A concise JavaScript ES6+ cheat sheet covering modern syntax, language features, and commonly used patterns for efficient development.
-- **TypeScript** — https://ui.venumity.com/resources/cheat-sheets/typescript — A practical TypeScript cheat sheet covering types, interfaces, generics, and common patterns for building scalable and type-safe applications.
-- **Git Commands** — https://ui.venumity.com/resources/cheat-sheets/git-commands — 100s of handy Git commands in this cheat sheet covering essential commands, workflows, and tips for effective version control and collaboration.
-- **C++** — https://ui.venumity.com/resources/cheat-sheets/c — A comprehensive C++ cheat sheet covering syntax, standard libraries, common idioms, and best practices for efficient C++ programming.
+- **JavaScript ES6+** — /resources/cheat-sheets/javascript-es6 — A concise JavaScript ES6+ cheat sheet covering modern syntax, language features, and commonly used patterns for efficient development.
+- **TypeScript** — /resources/cheat-sheets/typescript — A practical TypeScript cheat sheet covering types, interfaces, generics, and common patterns for building scalable and type-safe applications.
+- **Git Commands** — /resources/cheat-sheets/git-commands — 100s of handy Git commands in this cheat sheet covering essential commands, workflows, and tips for effective version control and collaboration.
+- **C++** — /resources/cheat-sheets/c — A comprehensive C++ cheat sheet covering syntax, standard libraries, common idioms, and best practices for efficient C++ programming.
 
 ---
 
 ## Documentation
 
 ### Documents
-- **Introduction** — https://ui.venumity.com/docs/introduction
-- **Overview** — https://ui.venumity.com/docs/overview
-- **Add Resources** — https://ui.venumity.com/docs/add-resources
-- **CLI Guide** — https://ui.venumity.com/docs/cli-guide
-- **Contributors** — https://ui.venumity.com/docs/contributors
+- **Introduction** — /docs/introduction
+- **Overview** — /docs/overview
+- **Add Resources** — /docs/add-resources
+- **CLI Guide** — /docs/cli-guide
+- **Contributors** — /docs/contributors
 
 ---
 
 ## Changelog
 
 ### 2026
-- **⚡ CLI v1.1.2 : Production Registry Base URL Fix** — Dec-04-2026 — https://ui.venumity.com/changelog
-- **⚡ CLI v1.1.1 : Scoped `/r/[name]` Resolution & Safe `components.json` Config** — Dec-04-2026 — https://ui.venumity.com/changelog
-- **⚡ CLI v1.1.0 : shadcn @venumityui Registry & Other small updates** — Dec-04-2026 — https://ui.venumity.com/changelog
-- **🔍 SEO, SSR, YouTube Lazy-Loading & README Contributors Update** — Dec-04-2026 — https://ui.venumity.com/changelog
-- **⚡ CLI v1.0.7 : Folder-Based Resolution & README.md Update** — Dec-03-2026 — https://ui.venumity.com/changelog
-- **🎉 Release Update : Static Generation with MDX Content & Updated Component Rendering** — Dec-03-2026 — https://ui.venumity.com/changelog
-- **🔌 Registry API Updates, CORS & MCP Preparation** — Dec-02-2026 — https://ui.venumity.com/changelog
-- **🧩 Added Primitives : Dialog, Drawer & Sheet** — Nov-29-2026 — https://ui.venumity.com/changelog
-- **🧩 Added Primitives : Card, Carousel & Pagination** — Nov-29-2026 — https://ui.venumity.com/changelog
-- **📊 New Charts : Line Charts & Pie Charts** — Nov-26-2026 — https://ui.venumity.com/changelog
-- **🧹 Cleaned Unused Thumbnails** — Nov-26-2026 — https://ui.venumity.com/changelog
-- **📊 New Charts : Bar Charts & Area Charts** — Nov-24-2026 — https://ui.venumity.com/changelog
-- **⚡ Unified Directory & CLI Installation Update** — Nov-21-2026 — https://ui.venumity.com/changelog
-- **✅ Added Legal Pages** — Nov-05-2026 — https://ui.venumity.com/changelog
-- **🎉 Major Release : New Primitives, Components & Resources with completely reimagined Architecture** — Oct-31-2026 — https://ui.venumity.com/changelog
-- **🚀 New in CLI v1.0.4 : Multi-Package Manager Support** — Sep-26-2026 — https://ui.venumity.com/changelog
-- **🚀 Venumity UI CLI v1.0.0** — Jun-19-2026 — https://ui.venumity.com/changelog
-- **🎨 Site Redesign, SEO & llms.txt Added** — Jun-19-2026 — https://ui.venumity.com/changelog
-- **🧩 122+ New Components** — Jun-19-2026 — https://ui.venumity.com/changelog
-- **🔎 Component Search & Advanced Filtering** — May-28-2026 — https://ui.venumity.com/changelog
-- **🧭 New Background-Effect Components** — Apr-21-2026 — https://ui.venumity.com/changelog
-- **📱 Full Site Responsiveness** — Apr-5-2026 — https://ui.venumity.com/changelog
-- **💰 Pricing Table Components** — Mar-11-2026 — https://ui.venumity.com/changelog
-- **🚀 Venumity UI - Initial Launch** — Jan-26-2026 — https://ui.venumity.com/changelog
+- **⚡ CLI v1.1.2 : Production Registry Base URL Fix** — Dec-04-2026 — /changelog
+- **⚡ CLI v1.1.1 : Scoped `/r/[name]` Resolution & Safe `components.json` Config** — Dec-04-2026 — /changelog
+- **⚡ CLI v1.1.0 : shadcn @venumityui Registry & Other small updates** — Dec-04-2026 — /changelog
+- **🔍 SEO, SSR, YouTube Lazy-Loading & README Contributors Update** — Dec-04-2026 — /changelog
+- **⚡ CLI v1.0.7 : Folder-Based Resolution & README.md Update** — Dec-03-2026 — /changelog
+- **🎉 Release Update : Static Generation with MDX Content & Updated Component Rendering** — Dec-03-2026 — /changelog
+- **🔌 Registry API Updates, CORS & MCP Preparation** — Dec-02-2026 — /changelog
+- **🧩 Added Primitives : Dialog, Drawer & Sheet** — Nov-29-2026 — /changelog
+- **🧩 Added Primitives : Card, Carousel & Pagination** — Nov-29-2026 — /changelog
+- **📊 New Charts : Line Charts & Pie Charts** — Nov-26-2026 — /changelog
+- **🧹 Cleaned Unused Thumbnails** — Nov-26-2026 — /changelog
+- **📊 New Charts : Bar Charts & Area Charts** — Nov-24-2026 — /changelog
+- **⚡ Unified Directory & CLI Installation Update** — Nov-21-2026 — /changelog
+- **✅ Added Legal Pages** — Nov-05-2026 — /changelog
+- **🎉 Major Release : New Primitives, Components & Resources with completely reimagined Architecture** — Oct-31-2026 — /changelog
+- **🚀 New in CLI v1.0.4 : Multi-Package Manager Support** — Sep-26-2026 — /changelog
+- **🚀 Venumity UI CLI v1.0.0** — Jun-19-2026 — /changelog
+- **🎨 Site Redesign, SEO & llms.txt Added** — Jun-19-2026 — /changelog
+- **🧩 122+ New Components** — Jun-19-2026 — /changelog
+- **🔎 Component Search & Advanced Filtering** — May-28-2026 — /changelog
+- **🧭 New Background-Effect Components** — Apr-21-2026 — /changelog
+- **📱 Full Site Responsiveness** — Apr-5-2026 — /changelog
+- **💰 Pricing Table Components** — Mar-11-2026 — /changelog
+- **🚀 Venumity UI - Initial Launch** — Jan-26-2026 — /changelog

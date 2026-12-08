@@ -7,14 +7,15 @@ import { toKebabCase } from "../utils/slug-kebab";
 import { PRIMITIVES } from "../registry/primitives";
 import { COMPONENTS } from "../registry/components";
 import { CHANGELOGS } from "../registry/site/changelog";
+import { gitRepo, tvgWebsite, website } from "@/lib/brand";
 import { RESOURCES as RESOURCE_CATEGORIES } from "../registry/resources";
 
-const SITE_URL = "https://ui.venumity.com";
+const SITE_URL = website;
 const CLI_COMMAND = "npx venumityui@latest";
 const SHADCN_ADD_PREFIX = "npx shadcn@latest add @venumityui";
 const AUTHOR = "Vinayak Gore";
-const AUTHOR_GITHUB = "https://github.com/thevinayakgore";
-const REPO_URL = "https://github.com/thevinayakgore/ui.venumity";
+const AUTHOR_URL = tvgWebsite;
+const REPO_URL = gitRepo;
 const LICENSE = "MIT";
 const LAST_UPDATED = new Date().toISOString().split("T")[0];
 
@@ -345,7 +346,7 @@ function buildMcpIndex(
     license: LICENSE,
     author: {
       name: AUTHOR,
-      url: AUTHOR_GITHUB,
+      url: AUTHOR_URL,
     },
     tools: [
       {
@@ -446,7 +447,7 @@ function buildAgentsMd(
     "",
     `**Website:** ${SITE_URL}`,
     `**GitHub:** ${REPO_URL}`,
-    `**Author:** ${AUTHOR} (${AUTHOR_GITHUB})`,
+    `**Author:** ${AUTHOR} (${AUTHOR_URL})`,
     `**License:** ${LICENSE}`,
     `**Last updated:** ${LAST_UPDATED}`,
     `**Total components:** ${components.length}`,
@@ -599,7 +600,7 @@ function buildClaudeMd(
     "",
     `- **Website:** ${SITE_URL}`,
     `- **GitHub:** ${REPO_URL}`,
-    `- **Author:** ${AUTHOR} (${AUTHOR_GITHUB})`,
+    `- **Author:** ${AUTHOR} (${AUTHOR_URL})`,
     `- **License:** ${LICENSE}`,
     `- **Components:** ${components.length}`,
     `- **Primitives:** ${primitives.length}`,
@@ -635,7 +636,7 @@ function buildAgentIndex(
     site: "Venumity UI",
     url: SITE_URL,
     author: AUTHOR,
-    authorUrl: AUTHOR_GITHUB,
+    authorUrl: AUTHOR_URL,
     license: LICENSE,
     generatedAt: new Date().toISOString(),
     cli: {
@@ -710,11 +711,10 @@ function main() {
 
   const root = process.cwd();
   const publicDir = path.join(root, "public");
-  
   const publicRDir = path.join(publicDir, "r");
-  if (!fs.existsSync(publicRDir)) {
-    fs.mkdirSync(publicRDir, { recursive: true });
-  }
+
+  fs.mkdirSync(publicDir, { recursive: true });
+  fs.mkdirSync(publicRDir, { recursive: true });
 
   const registryJsonString = JSON.stringify(
     buildShadcnRegistryJson(components, primitives),
@@ -735,10 +735,6 @@ function main() {
     "utf-8",
   );
   console.log("[agents] ✅ Wrote public/r/registry.json");
-
-  if (!fs.existsSync(publicDir)) {
-    fs.mkdirSync(publicDir, { recursive: true });
-  }
 
   fs.writeFileSync(
     path.join(root, "AGENTS.md"),
@@ -771,13 +767,6 @@ function main() {
     "utf-8",
   );
   console.log("[agents] ✅ Wrote public/mcp.json");
-
-  fs.writeFileSync(
-    path.join(publicDir, "registry.json"),
-    JSON.stringify(buildShadcnRegistryJson(components, primitives), null, 2),
-    "utf-8",
-  );
-  console.log("[agents] ✅ Wrote public/registry.json");
 
   console.log("[agents] 🎉 Done.");
 }
