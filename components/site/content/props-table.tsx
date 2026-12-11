@@ -24,8 +24,8 @@ export default function PropsTable({ props }: PropsTableProps) {
   );
 
   return (
-    <div className="p-1 md:p-2 bg-foreground/5 inset-shadow-sm inset-shadow-foreground/15 rounded-xl md:rounded-4xl overflow-hidden w-full">
-      <div className="bg-background border shadow-lg/5 rounded-lg md:rounded-3xl overflow-x-auto w-full h-full">
+    <div className="p-1 bg-foreground/5 inset-shadow-sm inset-shadow-foreground/15 rounded-xl md:rounded-3xl overflow-hidden w-full">
+      <div className="bg-background border shadow-lg/5 rounded-lg md:rounded-2xl overflow-hidden w-full h-full">
         <Table className="w-full table-fixed text-sm text-foreground">
           <TableHeader className="rounded-t-lg md:rounded-t-3xl overflow-hidden">
             <TableRow className="bg-accent!">

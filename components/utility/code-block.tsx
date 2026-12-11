@@ -73,7 +73,7 @@ const CodeBlock: React.FC<CodeBlockProps> = ({
         )}
 
         <div
-          className={`${!isComponentsPage && "border rounded-md md:rounded-lg overflow-hidden"}`}
+          className={`${!isComponentsPage && "border rounded-md md:rounded-lg overflow-hidden w-full h-full"}`}
         >
           {mounted && (
             <SyntaxHighlighter

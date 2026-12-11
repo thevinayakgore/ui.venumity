@@ -635,11 +635,7 @@ export default function PageClient({
         if (segment.type === "usage" && usageCode) {
           return (
             <section key={`usage-${index}`} className="mb-5 md:mb-10 w-full">
-              <Usage
-                code={usageCode}
-                categorySlug={category.slug}
-                subcategorySlug={subcategory.slug}
-              />
+              <Usage code={usageCode} />
             </section>
           );
         }

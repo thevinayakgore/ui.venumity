@@ -1,6 +1,6 @@
 # Venumity UI – Complete Reference
 
-> Free, MIT-licensed React/Next.js component library with 31 production-ready UI components, 169 primitives, 15 resources, and 5 docs.
+> Free, MIT-licensed React/Next.js component library with 31 production-ready UI components, 190 primitives, 15 resources, and 5 docs.
 
 ## Quick Facts
 
@@ -9,7 +9,7 @@
 - **NPM Package:** https://www.npmjs.com/package/venumityui
 - **Creator:** Vinayak Gore (@thevinayakgore)
 - **License:** MIT
-- **Counts:** 31 components, 169 primitives, 15 resources, 5 docs, 24 changelog entries
+- **Counts:** 31 components, 190 primitives, 15 resources, 5 docs, 24 changelog entries
 
 ## Component Library Structure
 
@@ -282,6 +282,41 @@
 - **Priority Badge** (`priority-badge`) — `npx shadcn@latest add @venumityui/priority-badge` — /primitives/data-display/badge
 - **Shiny Badge** (`shiny-badge`) — `npx shadcn@latest add @venumityui/shiny-badge` — /primitives/data-display/badge
 - **Interactive Badge** (`interactive-badge`) — `npx shadcn@latest add @venumityui/interactive-badge` — /primitives/data-display/badge
+
+#### Calendar
+
+**URL:** /primitives/data-display/calendar
+**Description:** 11 primitives available
+**Primitives:** 11
+
+- **Single Date & Events** (`single-date-events`) — `npx shadcn@latest add @venumityui/single-date-events` — /primitives/data-display/calendar
+- **Multiple Dates** (`multiple-dates`) — `npx shadcn@latest add @venumityui/multiple-dates` — /primitives/data-display/calendar
+- **Range & Booked Dates** (`range-booked-dates`) — `npx shadcn@latest add @venumityui/range-booked-dates` — /primitives/data-display/calendar
+- **Reserved Range Dates** (`reserved-range-dates`) — `npx shadcn@latest add @venumityui/reserved-range-dates` — /primitives/data-display/calendar
+- **Range Quick Presets** (`range-quick-presets`) — `npx shadcn@latest add @venumityui/range-quick-presets` — /primitives/data-display/calendar
+- **Jump Today** (`jump-today`) — `npx shadcn@latest add @venumityui/jump-today` — /primitives/data-display/calendar
+- **Business Days Only** (`business-days-only`) — `npx shadcn@latest add @venumityui/business-days-only` — /primitives/data-display/calendar
+- **Locked Month & Year** (`locked-month-year`) — `npx shadcn@latest add @venumityui/locked-month-year` — /primitives/data-display/calendar
+- **Custom Stagger Timing** (`custom-stagger-timing`) — `npx shadcn@latest add @venumityui/custom-stagger-timing` — /primitives/data-display/calendar
+- **No Motion** (`no-motion`) — `npx shadcn@latest add @venumityui/no-motion` — /primitives/data-display/calendar
+- **Min/Max Date Window** (`min-max-date-window`) — `npx shadcn@latest add @venumityui/min-max-date-window` — /primitives/data-display/calendar
+
+#### Date
+
+**URL:** /primitives/data-display/date
+**Description:** 10 primitives available
+**Primitives:** 10
+
+- **Single Date Picker** (`single-date-picker`) — `npx shadcn@latest add @venumityui/single-date-picker` — /primitives/data-display/date
+- **Date Range Picker** (`date-range-picker`) — `npx shadcn@latest add @venumityui/date-range-picker` — /primitives/data-display/date
+- **Multiple Dates Picker** (`multiple-dates-picker`) — `npx shadcn@latest add @venumityui/multiple-dates-picker` — /primitives/data-display/date
+- **Presets Sidebar** (`presets-sidebar`) — `npx shadcn@latest add @venumityui/presets-sidebar` — /primitives/data-display/date
+- **Custom Range Presets** (`custom-range-presets`) — `npx shadcn@latest add @venumityui/custom-range-presets` — /primitives/data-display/date
+- **Date Time Picker** (`date-time-picker`) — `npx shadcn@latest add @venumityui/date-time-picker` — /primitives/data-display/date
+- **Monday Week Start** (`monday-week-start`) — `npx shadcn@latest add @venumityui/monday-week-start` — /primitives/data-display/date
+- **Min/Max Date Bounds** (`min-max-date-bounds`) — `npx shadcn@latest add @venumityui/min-max-date-bounds` — /primitives/data-display/date
+- **Weekdays Only** (`weekdays-only`) — `npx shadcn@latest add @venumityui/weekdays-only` — /primitives/data-display/date
+- **Disabled State** (`disabled-state`) — `npx shadcn@latest add @venumityui/disabled-state` — /primitives/data-display/date
 
 #### Skeleton
 

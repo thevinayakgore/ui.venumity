@@ -214,7 +214,7 @@ export default function Actions({
           href={getLinkIssueUrl("bug")}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-center gap-1.5 py-1.5 leading-none group opacity-40 hover:opacity-100 transition-all duration-500 w-fit!"
+          className="flex items-center gap-1.5 py-1.5 leading-none group opacity-40 hover:opacity-100 w-fit!"
         >
           <Bug className="size-3.5! group-hover:animate-[wiggle_0.6s_ease-in-out]" />
           <span>Report an issue</span>
@@ -223,7 +223,7 @@ export default function Actions({
           href={getLinkIssueUrl("feature")}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-center gap-1.5 py-1.5 leading-none group opacity-40 hover:opacity-100 transition-all duration-500 w-fit!"
+          className="flex items-center gap-1.5 py-1.5 leading-none group opacity-40 hover:opacity-100 w-fit!"
         >
           <WandSparkles className="size-3.5! group-hover:animate-[wiggle_0.6s_ease-in-out]" />
           <span>Request a feature</span>
@@ -232,7 +232,7 @@ export default function Actions({
           href={getLinkEditUrl()}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-center gap-1.5 py-1.5 leading-none group opacity-40 hover:opacity-100 transition-all duration-500 w-fit!"
+          className="flex items-center gap-1.5 py-1.5 leading-none group opacity-40 hover:opacity-100 w-fit!"
         >
           <PencilLine className="size-3.5! group-hover:animate-[wiggle_0.6s_ease-in-out]" />
           <span>Edit this page</span>
@@ -242,7 +242,7 @@ export default function Actions({
           className="font-medium! tracking-wide!"
           onClick={handleShare}
         >
-          <div className="flex items-center gap-1.5 py-1.5 text-[0.8rem] leading-none opacity-40 hover:opacity-100 group cursor-pointer transition-all duration-500 w-fit!">
+          <div className="flex items-center gap-1.5 py-1.5 text-[0.8rem] leading-none opacity-40 hover:opacity-100 group cursor-pointer w-fit!">
             {copied ? (
               <CheckCheck className="size-3.5! text-green-500" />
             ) : (
@@ -270,7 +270,7 @@ export default function Actions({
         </span>
 
         <ChevronDown
-          className={`p-1.5 size-7.25! text-foreground transition-all duration-500 rounded-sm ${open ? "rotate-x-180 rotate-y-180" : ""}`}
+          className={`p-1.5 size-7.25! text-foreground rounded-sm ${open ? "rotate-x-180 rotate-y-180" : ""}`}
         />
       </Button>
 
@@ -281,7 +281,7 @@ export default function Actions({
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => setOpen(false)}
-            className="flex items-center gap-1.5 p-1.5 text-left hover:bg-foreground/10 text-foreground transition-all duration-500 rounded-md w-full"
+            className="flex items-center gap-1.5 p-1.5 text-left hover:bg-foreground/10 text-foreground rounded-md w-full"
           >
             <Bug className="size-3.5 shrink-0" />
             <span className="flex-1">Report an issue</span>
@@ -292,7 +292,7 @@ export default function Actions({
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => setOpen(false)}
-            className="flex items-center gap-1.5 p-1.5 text-left hover:bg-foreground/10 text-foreground transition-all duration-500 rounded-md w-full"
+            className="flex items-center gap-1.5 p-1.5 text-left hover:bg-foreground/10 text-foreground rounded-md w-full"
           >
             <WandSparkles className="size-3.5 shrink-0" />
             <span className="flex-1">Request a feature</span>
@@ -303,7 +303,7 @@ export default function Actions({
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => setOpen(false)}
-            className="flex items-center gap-1.5 p-1.5 text-left hover:bg-foreground/10 text-foreground transition-all duration-500 rounded-md w-full"
+            className="flex items-center gap-1.5 p-1.5 text-left hover:bg-foreground/10 text-foreground rounded-md w-full"
           >
             <PencilLine className="size-3.5 shrink-0" />
             <span className="flex-1">Edit this page</span>
@@ -312,7 +312,7 @@ export default function Actions({
           <button
             type="button"
             onClick={handleShare}
-            className="flex items-center gap-1.5 p-1.5 text-left hover:bg-foreground/10 text-foreground transition-all duration-500 rounded-md w-full"
+            className="flex items-center gap-1.5 p-1.5 text-left hover:bg-foreground/10 text-foreground rounded-md w-full"
           >
             {copied ? (
               <CheckCheck className="size-4 shrink-0 text-green-500" />

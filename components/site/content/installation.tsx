@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { toKebabCase } from "@/utils/slug-kebab";
 import Shimmer from "@/components/utility/shimmer";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useId, useMemo, useState } from "react";
 import { PencilRuler, Terminal } from "lucide-react";
 import CodeBlock from "@/components/utility/code-block";
 import { rewriteVenumityImports } from "@/utils/import-rewrite";
@@ -92,8 +92,8 @@ function SelfPanel({
 
     return (
       <StepItem
-        key={file.path}
         number={3 + i}
+        key={file.path}
         title={stepTitle}
         fileName={stepFileName}
         isLast={i === displayFiles.length - 1}
@@ -208,7 +208,7 @@ function StepItem({
             </p>
           )}
         </div>
-        <div className="p-0.75 md:p-1.5 bg-foreground/5 backdrop-blur-md inset-shadow-sm inset-shadow-foreground/15 rounded-lg md:rounded-xl w-full">
+        <div className="p-1 bg-foreground/5 backdrop-blur-md inset-shadow-sm inset-shadow-foreground/15 rounded-lg md:rounded-xl w-full">
           <div className="border shadow-lg/8 rounded-md md:rounded-lg overflow-hidden w-full">
             {children}
           </div>
@@ -223,17 +223,16 @@ type TabValue = "CLI" | "Self";
 const TABS: TabValue[] = ["CLI", "Self"];
 
 export default function Installation({
-  subcategorySlug,
   filePath,
-  registry = "primitives",
   itemFiles,
+  subcategorySlug,
+  registry = "primitives",
 }: InstallationProps) {
+  const layoutId = useId();
   const [activeTab, setActiveTab] = useState<TabValue>("CLI");
   const [selectedPM, setSelectedPM] = useGlobalPackageManager();
 
   const currentCommand = getShadcnAddCommand(selectedPM, subcategorySlug);
-
-  const activeIndex = TABS.indexOf(activeTab);
 
   return (
     <section className="w-full">
@@ -248,34 +247,37 @@ export default function Installation({
 
       <Tabs
         value={activeTab}
-        onValueChange={(v) => setActiveTab(v as TabValue)}
         className="w-full"
+        onValueChange={(v) => setActiveTab(v as TabValue)}
       >
         <div className="md:px-3 w-full">
-          <TabsList className="relative grid grid-cols-2 p-1 mb-3 bg-foreground/10 border-0! rounded-lg max-w-fit! h-11!">
-            <motion.span
-              initial={false}
-              animate={{ x: `${activeIndex * 100}%` }}
-              transition={{
-                type: "spring",
-                stiffness: 500,
-                damping: 40,
-                mass: 1,
-              }}
-              className="pointer-events-none absolute top-1.25 bottom-1.25 left-1.25 w-[calc(50%-0.3125rem)] bg-primary inset-shadow-sm inset-shadow-white/60 rounded-md overflow-hidden"
-            >
-              <Shimmer className="via-white/40" />
-            </motion.span>
-
+          <TabsList className="relative grid grid-cols-2 p-0.75! mb-3 bg-foreground/10! border-0! rounded-lg w-full md:max-w-fit! h-11!">
             {TABS.map((tab) => {
               const Icon = tab === "CLI" ? Terminal : PencilRuler;
               const isActive = activeTab === tab;
+
               return (
                 <TabsTrigger
                   key={tab}
                   value={tab}
-                  className="relative flex items-center justify-center gap-2 px-3! border-0! bg-transparent! data-active:bg-transparent! rounded-md capitalize z-10 w-full"
+                  className="relative z-10 flex items-center justify-center gap-2 px-3! border-0! bg-transparent! data-active:bg-transparent! rounded-md capitalize w-full"
                 >
+                  {isActive && (
+                    <motion.span
+                      layoutId={layoutId}
+                      initial={false}
+                      transition={{
+                        type: "spring",
+                        stiffness: 500,
+                        damping: 40,
+                        mass: 1,
+                      }}
+                      className="absolute inset-0 bg-primary inset-shadow-sm inset-shadow-white/60 rounded-[7px] overflow-hidden"
+                    >
+                      <Shimmer className="via-white/40" />
+                    </motion.span>
+                  )}
+
                   <span
                     className={`relative z-10 flex items-center gap-2 font-semibold ${
                       isActive && "text-white"
@@ -292,7 +294,7 @@ export default function Installation({
 
         <TabsContent value="CLI">
           <div className="p-1 md:p-1.5 bg-foreground/10 backdrop-blur-md rounded-lg md:rounded-xl">
-            <div className="flex items-center justify-between p-1 md:p-2 w-full">
+            <div className="flex items-center justify-between p-1 w-full">
               <div className="flex items-center gap-1 md:gap-1.5 md:pb-2 text-xs font-semibold text-muted-foreground overflow-auto">
                 <Terminal className="shrink-0 size-5.5 p-0.75 mr-1 bg-foreground/70 text-background inset-shadow-sm inset-shadow-secondary/40 rounded-[3px]" />
                 {packageManagers.map((pm) => (
