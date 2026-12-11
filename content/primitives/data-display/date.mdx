@@ -1,0 +1,54 @@
+---
+title: Date
+description: Popover date picker primitive built on the Calendar component with single, range, and multiple selection modes, quick presets, and optional time selection.
+tags: [date picker, calendar popover, date range, datetime, form]
+keywords: [react date picker, tailwind datepicker, date range picker, datetime picker, venumity ui]
+---
+
+#Overview
+
+#Installations
+
+#Usage
+
+```tsx
+"use client";
+
+import * as React from "react";
+import { DatePicker } from "@/components/venumity/date";
+
+export default function ExampleDatePicker() {
+  const [date, setDate] = React.useState<Date undefined |>(
+    new Date(2026, 11, 11),
+  );
+
+  return (
+    <DatePicker mode="single" onChange="{setDate}" placeholder="Pick a date" value="{date}"/>
+  );
+}
+```
+
+#Examples
+
+#Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `mode` | `"single" | "range" | "multiple"` |
+| `value` | `Date | DateRange | Date[]` |
+| `defaultValue` | `Date | DateRange | Date[]` |
+| `onChange` | `(value) => void` | `undefined` | Callback fired when the picked date, range, or dates change. |
+| `placeholder` | `string` | `"Pick a date"` | Text displayed inside the trigger button when no value is selected. |
+| `disabled` | `boolean` | `false` | Disables the date picker trigger, time inputs, and clear button. |
+| `dateDisabled` | `(date: Date) => boolean` | `undefined` | Predicate returning `true` for individual calendar dates that should be disabled. |
+| `weekStartsOn` | `0 | 1` | `0` |
+| `fromDate` | `Date` | `undefined` | Earliest selectable date allowed in the picker. |
+| `toDate` | `Date` | `undefined` | Latest selectable date allowed in the picker. |
+| `preset` | `boolean | DatePreset[]` | `false` |
+| `reset` | `boolean` | `false` | Shows a reset button next to the trigger to clear the current selection when a value is set. |
+| `dateTime` | `boolean` | `false` | Renders numeric hours (`00`–`23`) and minutes (`00`–`59`) inputs inside the date trigger frame with `ArrowUp`/`ArrowDown` support. |
+| `lock` | `CalendarLockValue` | `undefined` | Locks navigation and visible dates to a year (`"2026"`) or month + year (`["Jan", "2026"]`). |
+| `weekdays` | `boolean` | `false` | Shows only weekday columns (`Mo`–`Fr`) and weekday dates (`Mon`–`Fri`), removing Saturday and Sunday. |
+| `monthYear` | `boolean` | `true` | Enables quick month and year picker navigation inside the embedded calendar. |
+| `animated` | `boolean` | `true` | Enables or disables popover and calendar animations. |
+| `className` | `string` | `undefined` | Additional classes applied to the root date picker wrapper. |

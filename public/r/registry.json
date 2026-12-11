@@ -1820,6 +1820,447 @@
       ]
     },
     {
+      "name": "single-date-events",
+      "type": "registry:ui",
+      "title": "Single Date & Events",
+      "description": "Single Date & Events — a foundational calendar primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "calendar"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/calendar/single-date-events.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/single-date-events.tsx"
+        }
+      ]
+    },
+    {
+      "name": "multiple-dates",
+      "type": "registry:ui",
+      "title": "Multiple Dates",
+      "description": "Multiple Dates — a foundational calendar primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "calendar"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/calendar/multiple-dates.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/multiple-dates.tsx"
+        }
+      ]
+    },
+    {
+      "name": "range-booked-dates",
+      "type": "registry:ui",
+      "title": "Range & Booked Dates",
+      "description": "Range & Booked Dates — a foundational calendar primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "calendar"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/calendar/range-booked-dates.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/range-booked-dates.tsx"
+        }
+      ]
+    },
+    {
+      "name": "reserved-range-dates",
+      "type": "registry:ui",
+      "title": "Reserved Range Dates",
+      "description": "Reserved Range Dates — a foundational calendar primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "calendar"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/calendar/reserved-range-dates.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/reserved-range-dates.tsx"
+        }
+      ]
+    },
+    {
+      "name": "range-quick-presets",
+      "type": "registry:ui",
+      "title": "Range Quick Presets",
+      "description": "Range Quick Presets — a foundational calendar primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "calendar"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/calendar/range-quick-presets.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/range-quick-presets.tsx"
+        }
+      ]
+    },
+    {
+      "name": "jump-today",
+      "type": "registry:ui",
+      "title": "Jump Today",
+      "description": "Jump Today — a foundational calendar primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "calendar"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/calendar/jump-today.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/jump-today.tsx"
+        }
+      ]
+    },
+    {
+      "name": "business-days-only",
+      "type": "registry:ui",
+      "title": "Business Days Only",
+      "description": "Business Days Only — a foundational calendar primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "calendar"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/calendar/business-days-only.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/business-days-only.tsx"
+        }
+      ]
+    },
+    {
+      "name": "locked-month-year",
+      "type": "registry:ui",
+      "title": "Locked Month & Year",
+      "description": "Locked Month & Year — a foundational calendar primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "calendar"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/calendar/locked-month-year.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/locked-month-year.tsx"
+        }
+      ]
+    },
+    {
+      "name": "custom-stagger-timing",
+      "type": "registry:ui",
+      "title": "Custom Stagger Timing",
+      "description": "Custom Stagger Timing — a foundational calendar primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "calendar"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/calendar/custom-stagger-timing.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/custom-stagger-timing.tsx"
+        }
+      ]
+    },
+    {
+      "name": "no-motion",
+      "type": "registry:ui",
+      "title": "No Motion",
+      "description": "No Motion — a foundational calendar primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "calendar"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/calendar/no-motion.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/no-motion.tsx"
+        }
+      ]
+    },
+    {
+      "name": "min-max-date-window",
+      "type": "registry:ui",
+      "title": "Min/Max Date Window",
+      "description": "Min/Max Date Window — a foundational calendar primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "calendar"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/calendar/min-max-date-window.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/min-max-date-window.tsx"
+        }
+      ]
+    },
+    {
+      "name": "single-date-picker",
+      "type": "registry:ui",
+      "title": "Single Date Picker",
+      "description": "Single Date Picker — a foundational date primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "date"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/date/single-date-picker.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/single-date-picker.tsx"
+        }
+      ]
+    },
+    {
+      "name": "date-range-picker",
+      "type": "registry:ui",
+      "title": "Date Range Picker",
+      "description": "Date Range Picker — a foundational date primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "date"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/date/date-range-picker.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/date-range-picker.tsx"
+        }
+      ]
+    },
+    {
+      "name": "multiple-dates-picker",
+      "type": "registry:ui",
+      "title": "Multiple Dates Picker",
+      "description": "Multiple Dates Picker — a foundational date primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "date"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/date/multiple-dates-picker.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/multiple-dates-picker.tsx"
+        }
+      ]
+    },
+    {
+      "name": "presets-sidebar",
+      "type": "registry:ui",
+      "title": "Presets Sidebar",
+      "description": "Presets Sidebar — a foundational date primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "date"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/date/presets-sidebar.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/presets-sidebar.tsx"
+        }
+      ]
+    },
+    {
+      "name": "custom-range-presets",
+      "type": "registry:ui",
+      "title": "Custom Range Presets",
+      "description": "Custom Range Presets — a foundational date primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "date"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/date/custom-range-presets.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/custom-range-presets.tsx"
+        }
+      ]
+    },
+    {
+      "name": "date-time-picker",
+      "type": "registry:ui",
+      "title": "Date Time Picker",
+      "description": "Date Time Picker — a foundational date primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "date"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/date/date-time-picker.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/date-time-picker.tsx"
+        }
+      ]
+    },
+    {
+      "name": "monday-week-start",
+      "type": "registry:ui",
+      "title": "Monday Week Start",
+      "description": "Monday Week Start — a foundational date primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "date"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/date/monday-week-start.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/monday-week-start.tsx"
+        }
+      ]
+    },
+    {
+      "name": "min-max-date-bounds",
+      "type": "registry:ui",
+      "title": "Min/Max Date Bounds",
+      "description": "Min/Max Date Bounds — a foundational date primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "date"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/date/min-max-date-bounds.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/min-max-date-bounds.tsx"
+        }
+      ]
+    },
+    {
+      "name": "weekdays-only",
+      "type": "registry:ui",
+      "title": "Weekdays Only",
+      "description": "Weekdays Only — a foundational date primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "date"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/date/weekdays-only.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/weekdays-only.tsx"
+        }
+      ]
+    },
+    {
+      "name": "disabled-state",
+      "type": "registry:ui",
+      "title": "Disabled State",
+      "description": "Disabled State — a foundational date primitive from Venumity UI.",
+      "categories": [
+        "data-display",
+        "date"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/data-display/date/disabled-state.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/disabled-state.tsx"
+        }
+      ]
+    },
+    {
       "name": "text-skeleton",
       "type": "registry:ui",
       "title": "Text Skeleton",

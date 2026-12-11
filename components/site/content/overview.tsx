@@ -226,11 +226,11 @@ export default function Overview({
 
       <Tabs
         value={activeTab}
-        onValueChange={(v) => setActiveTab(v as TabValue)}
         className="w-full"
+        onValueChange={(v) => setActiveTab(v as TabValue)}
       >
         <div className="flex flex-col-reverse md:flex-row flex-wrap items-end justify-between gap-3 md:px-3 mb-1 w-full">
-          <TabsList className="relative grid grid-cols-2 p-1 bg-foreground/10 rounded-lg w-full md:max-w-fit! h-11!">
+          <TabsList className="relative grid grid-cols-2 p-0.75 bg-foreground/10 rounded-lg w-full md:max-w-fit! h-11!">
             {(["Preview", "Source"] as TabValue[]).map((tab) => {
               const Icon = tab === "Preview" ? PictureInPicture2 : Terminal;
               const isActive = activeTab === tab;
@@ -307,11 +307,11 @@ export default function Overview({
           </div>
         </div>
 
-        <div className="relative p-1 md:p-2 bg-foreground/5 inset-shadow-sm inset-shadow-foreground/15 rounded-xl md:rounded-4xl overflow-hidden! transition-all duration-700 w-full">
+        <div className="relative p-1 bg-foreground/5 inset-shadow-sm inset-shadow-foreground/15 rounded-xl md:rounded-3xl overflow-hidden! transition-all duration-700 w-full">
           <TabsContent
             key={refreshKey}
             value="Preview"
-            className="aspect-square md:aspect-auto flex flex-col items-center justify-center m-auto bg-background border shadow-lg/8 rounded-lg md:rounded-3xl overflow-auto w-full h-full sm:min-h-80 md:min-h-110 lg:min-h-150"
+            className="aspect-square md:aspect-auto flex flex-col items-center justify-center m-auto bg-background border shadow-lg/8 rounded-lg md:rounded-2xl overflow-auto w-full h-full sm:min-h-80 md:min-h-110 lg:min-h-150"
           >
             <ComponentPreview
               demoName={null}
@@ -325,7 +325,7 @@ export default function Overview({
 
           <TabsContent
             value="Source"
-            className="aspect-square md:aspect-video bg-background border shadow-lg/8 rounded-lg md:rounded-3xl overflow-auto w-full h-full"
+            className="aspect-square md:aspect-video bg-background border shadow-lg/8 rounded-lg md:rounded-2xl overflow-auto w-full h-full"
           >
             <CodeBlock code={displayCode || ""} language="tsx" />
           </TabsContent>

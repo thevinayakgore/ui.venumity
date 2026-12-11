@@ -175,7 +175,7 @@ export function OpenTools({
         </span>
 
         <ChevronDown
-          className={`p-1.5 size-7.25! text-foreground transition-all duration-500 rounded-sm ${open ? "rotate-x-180 rotate-y-180" : ""}`}
+          className={`p-1.5 size-7.25! text-foreground rounded-sm ${open ? "rotate-x-180 rotate-y-180" : ""}`}
         />
       </Button>
 
@@ -186,7 +186,7 @@ export function OpenTools({
               key={option.name}
               type="button"
               onClick={() => handleOpenTool(option.name)}
-              className="flex items-center gap-2 p-1.5 text-left text-xs font-medium hover:bg-foreground/10 text-foreground transition-all duration-500 rounded-md w-full"
+              className="flex items-center gap-2 p-1.5 text-left text-xs font-medium hover:bg-foreground/10 text-foreground rounded-md w-full"
             >
               <Image
                 src={`/icons/${toKebabCase(option.name)}.webp`}

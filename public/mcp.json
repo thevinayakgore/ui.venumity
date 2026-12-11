@@ -4,7 +4,7 @@
   "name": "venumity-ui",
   "title": "Venumity UI Component Registry",
   "description": "Open-source React + Next.js + Tailwind CSS component library with copy-paste components and primitives. Use `search_components` to find components by category, tag, or tech, and `get_component` to fetch full metadata for one component.",
-  "version": "2026-12-08",
+  "version": "2026-12-11",
   "homepage": "",
   "repository": "https://github.com/thevinayakgore/ui.venumity",
   "license": "MIT",
@@ -174,12 +174,14 @@
       {
         "name": "Data Display",
         "slug": "data-display",
-        "count": 43,
+        "count": 64,
         "subcategories": [
           "Accordion",
           "Attachment",
           "Avatar",
           "Badge",
+          "Calendar",
+          "Date",
           "Skeleton",
           "Table"
         ]
@@ -1859,6 +1861,426 @@
         "source": "/primitives/data-display/badge",
         "preview": "/preview/data-display/badge/interactive-badge",
         "thumbnail": "/thumbnails/badge.webp"
+      },
+      {
+        "name": "Single Date & Events",
+        "slug": "single-date-events",
+        "category": "Data Display",
+        "categorySlug": "data-display",
+        "subcategory": "Calendar",
+        "subcategorySlug": "calendar",
+        "description": "Single Date & Events — a foundational calendar primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/single-date-events",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/single-date-events",
+        "source": "/primitives/data-display/calendar",
+        "preview": "/preview/data-display/calendar/single-date-events",
+        "thumbnail": "/thumbnails/calendar.webp"
+      },
+      {
+        "name": "Multiple Dates",
+        "slug": "multiple-dates",
+        "category": "Data Display",
+        "categorySlug": "data-display",
+        "subcategory": "Calendar",
+        "subcategorySlug": "calendar",
+        "description": "Multiple Dates — a foundational calendar primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/multiple-dates",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/multiple-dates",
+        "source": "/primitives/data-display/calendar",
+        "preview": "/preview/data-display/calendar/multiple-dates",
+        "thumbnail": "/thumbnails/calendar.webp"
+      },
+      {
+        "name": "Range & Booked Dates",
+        "slug": "range-booked-dates",
+        "category": "Data Display",
+        "categorySlug": "data-display",
+        "subcategory": "Calendar",
+        "subcategorySlug": "calendar",
+        "description": "Range & Booked Dates — a foundational calendar primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/range-booked-dates",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/range-booked-dates",
+        "source": "/primitives/data-display/calendar",
+        "preview": "/preview/data-display/calendar/range-booked-dates",
+        "thumbnail": "/thumbnails/calendar.webp"
+      },
+      {
+        "name": "Reserved Range Dates",
+        "slug": "reserved-range-dates",
+        "category": "Data Display",
+        "categorySlug": "data-display",
+        "subcategory": "Calendar",
+        "subcategorySlug": "calendar",
+        "description": "Reserved Range Dates — a foundational calendar primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/reserved-range-dates",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/reserved-range-dates",
+        "source": "/primitives/data-display/calendar",
+        "preview": "/preview/data-display/calendar/reserved-range-dates",
+        "thumbnail": "/thumbnails/calendar.webp"
+      },
+      {
+        "name": "Range Quick Presets",
+        "slug": "range-quick-presets",
+        "category": "Data Display",
+        "categorySlug": "data-display",
+        "subcategory": "Calendar",
+        "subcategorySlug": "calendar",
+        "description": "Range Quick Presets — a foundational calendar primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/range-quick-presets",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/range-quick-presets",
+        "source": "/primitives/data-display/calendar",
+        "preview": "/preview/data-display/calendar/range-quick-presets",
+        "thumbnail": "/thumbnails/calendar.webp"
+      },
+      {
+        "name": "Jump Today",
+        "slug": "jump-today",
+        "category": "Data Display",
+        "categorySlug": "data-display",
+        "subcategory": "Calendar",
+        "subcategorySlug": "calendar",
+        "description": "Jump Today — a foundational calendar primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/jump-today",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/jump-today",
+        "source": "/primitives/data-display/calendar",
+        "preview": "/preview/data-display/calendar/jump-today",
+        "thumbnail": "/thumbnails/calendar.webp"
+      },
+      {
+        "name": "Business Days Only",
+        "slug": "business-days-only",
+        "category": "Data Display",
+        "categorySlug": "data-display",
+        "subcategory": "Calendar",
+        "subcategorySlug": "calendar",
+        "description": "Business Days Only — a foundational calendar primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/business-days-only",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/business-days-only",
+        "source": "/primitives/data-display/calendar",
+        "preview": "/preview/data-display/calendar/business-days-only",
+        "thumbnail": "/thumbnails/calendar.webp"
+      },
+      {
+        "name": "Locked Month & Year",
+        "slug": "locked-month-year",
+        "category": "Data Display",
+        "categorySlug": "data-display",
+        "subcategory": "Calendar",
+        "subcategorySlug": "calendar",
+        "description": "Locked Month & Year — a foundational calendar primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/locked-month-year",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/locked-month-year",
+        "source": "/primitives/data-display/calendar",
+        "preview": "/preview/data-display/calendar/locked-month-year",
+        "thumbnail": "/thumbnails/calendar.webp"
+      },
+      {
+        "name": "Custom Stagger Timing",
+        "slug": "custom-stagger-timing",
+        "category": "Data Display",
+        "categorySlug": "data-display",
+        "subcategory": "Calendar",
+        "subcategorySlug": "calendar",
+        "description": "Custom Stagger Timing — a foundational calendar primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/custom-stagger-timing",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/custom-stagger-timing",
+        "source": "/primitives/data-display/calendar",
+        "preview": "/preview/data-display/calendar/custom-stagger-timing",
+        "thumbnail": "/thumbnails/calendar.webp"
+      },
+      {
+        "name": "No Motion",
+        "slug": "no-motion",
+        "category": "Data Display",
+        "categorySlug": "data-display",
+        "subcategory": "Calendar",
+        "subcategorySlug": "calendar",
+        "description": "No Motion — a foundational calendar primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/no-motion",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/no-motion",
+        "source": "/primitives/data-display/calendar",
+        "preview": "/preview/data-display/calendar/no-motion",
+        "thumbnail": "/thumbnails/calendar.webp"
+      },
+      {
+        "name": "Min/Max Date Window",
+        "slug": "min-max-date-window",
+        "category": "Data Display",
+        "categorySlug": "data-display",
+        "subcategory": "Calendar",
+        "subcategorySlug": "calendar",
+        "description": "Min/Max Date Window — a foundational calendar primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/min-max-date-window",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/min-max-date-window",
+        "source": "/primitives/data-display/calendar",
+        "preview": "/preview/data-display/calendar/min-max-date-window",
+        "thumbnail": "/thumbnails/calendar.webp"
+      },
+      {
+        "name": "Single Date Picker",
+        "slug": "single-date-picker",
+        "category": "Data Display",
+        "categorySlug": "data-display",
+        "subcategory": "Date",
+        "subcategorySlug": "date",
+        "description": "Single Date Picker — a foundational date primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/single-date-picker",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/single-date-picker",
+        "source": "/primitives/data-display/date",
+        "preview": "/preview/data-display/date/single-date-picker",
+        "thumbnail": "/thumbnails/date.webp"
+      },
+      {
+        "name": "Date Range Picker",
+        "slug": "date-range-picker",
+        "category": "Data Display",
+        "categorySlug": "data-display",
+        "subcategory": "Date",
+        "subcategorySlug": "date",
+        "description": "Date Range Picker — a foundational date primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/date-range-picker",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/date-range-picker",
+        "source": "/primitives/data-display/date",
+        "preview": "/preview/data-display/date/date-range-picker",
+        "thumbnail": "/thumbnails/date.webp"
+      },
+      {
+        "name": "Multiple Dates Picker",
+        "slug": "multiple-dates-picker",
+        "category": "Data Display",
+        "categorySlug": "data-display",
+        "subcategory": "Date",
+        "subcategorySlug": "date",
+        "description": "Multiple Dates Picker — a foundational date primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/multiple-dates-picker",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/multiple-dates-picker",
+        "source": "/primitives/data-display/date",
+        "preview": "/preview/data-display/date/multiple-dates-picker",
+        "thumbnail": "/thumbnails/date.webp"
+      },
+      {
+        "name": "Presets Sidebar",
+        "slug": "presets-sidebar",
+        "category": "Data Display",
+        "categorySlug": "data-display",
+        "subcategory": "Date",
+        "subcategorySlug": "date",
+        "description": "Presets Sidebar — a foundational date primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/presets-sidebar",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/presets-sidebar",
+        "source": "/primitives/data-display/date",
+        "preview": "/preview/data-display/date/presets-sidebar",
+        "thumbnail": "/thumbnails/date.webp"
+      },
+      {
+        "name": "Custom Range Presets",
+        "slug": "custom-range-presets",
+        "category": "Data Display",
+        "categorySlug": "data-display",
+        "subcategory": "Date",
+        "subcategorySlug": "date",
+        "description": "Custom Range Presets — a foundational date primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/custom-range-presets",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/custom-range-presets",
+        "source": "/primitives/data-display/date",
+        "preview": "/preview/data-display/date/custom-range-presets",
+        "thumbnail": "/thumbnails/date.webp"
+      },
+      {
+        "name": "Date Time Picker",
+        "slug": "date-time-picker",
+        "category": "Data Display",
+        "categorySlug": "data-display",
+        "subcategory": "Date",
+        "subcategorySlug": "date",
+        "description": "Date Time Picker — a foundational date primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/date-time-picker",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/date-time-picker",
+        "source": "/primitives/data-display/date",
+        "preview": "/preview/data-display/date/date-time-picker",
+        "thumbnail": "/thumbnails/date.webp"
+      },
+      {
+        "name": "Monday Week Start",
+        "slug": "monday-week-start",
+        "category": "Data Display",
+        "categorySlug": "data-display",
+        "subcategory": "Date",
+        "subcategorySlug": "date",
+        "description": "Monday Week Start — a foundational date primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/monday-week-start",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/monday-week-start",
+        "source": "/primitives/data-display/date",
+        "preview": "/preview/data-display/date/monday-week-start",
+        "thumbnail": "/thumbnails/date.webp"
+      },
+      {
+        "name": "Min/Max Date Bounds",
+        "slug": "min-max-date-bounds",
+        "category": "Data Display",
+        "categorySlug": "data-display",
+        "subcategory": "Date",
+        "subcategorySlug": "date",
+        "description": "Min/Max Date Bounds — a foundational date primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/min-max-date-bounds",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/min-max-date-bounds",
+        "source": "/primitives/data-display/date",
+        "preview": "/preview/data-display/date/min-max-date-bounds",
+        "thumbnail": "/thumbnails/date.webp"
+      },
+      {
+        "name": "Weekdays Only",
+        "slug": "weekdays-only",
+        "category": "Data Display",
+        "categorySlug": "data-display",
+        "subcategory": "Date",
+        "subcategorySlug": "date",
+        "description": "Weekdays Only — a foundational date primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/weekdays-only",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/weekdays-only",
+        "source": "/primitives/data-display/date",
+        "preview": "/preview/data-display/date/weekdays-only",
+        "thumbnail": "/thumbnails/date.webp"
+      },
+      {
+        "name": "Disabled State",
+        "slug": "disabled-state",
+        "category": "Data Display",
+        "categorySlug": "data-display",
+        "subcategory": "Date",
+        "subcategorySlug": "date",
+        "description": "Disabled State — a foundational date primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/disabled-state",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/disabled-state",
+        "source": "/primitives/data-display/date",
+        "preview": "/preview/data-display/date/disabled-state",
+        "thumbnail": "/thumbnails/date.webp"
       },
       {
         "name": "Text Skeleton",
@@ -4164,13 +4586,13 @@
   },
   "counts": {
     "components": 31,
-    "primitives": 169,
-    "totalItems": 200,
+    "primitives": 190,
+    "totalItems": 221,
     "categories": 7,
     "primitiveCategories": 10,
     "docs": 5,
     "resources": 15,
     "changelog": 24
   },
-  "generatedAt": "2026-12-08T05:04:12.697Z"
+  "generatedAt": "2026-12-11T10:59:13.590Z"
 }

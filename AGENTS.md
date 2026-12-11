@@ -18,12 +18,12 @@ Venumity UI is an **MIT-licensed, open-source React component library** built wi
 **GitHub:** https://github.com/thevinayakgore/ui.venumity
 **Author:** Vinayak Gore ()
 **License:** MIT
-**Last updated:** 2026-12-08
+**Last updated:** 2026-12-11
 **Total components:** 31
-**Total primitives:** 169
+**Total primitives:** 190
 **Total resources:** 15
 **Total docs:** 5
-**Total thumbnails:** 132
+**Total thumbnails:** 155
 
 ---
 
@@ -52,7 +52,7 @@ npx venumityui@latest add <component-slug>
 
 - **Actions** — 8 primitives
 - **Charts** — 18 primitives
-- **Data Display** — 43 primitives
+- **Data Display** — 64 primitives
 - **Feedback** — 11 primitives
 - **Forms** — 4 primitives
 - **Layouts** — 20 primitives
@@ -969,6 +969,216 @@ npx venumityui@latest add <component-slug>
 - **Docs:** /primitives/data-display/badge
 - **Preview:** /preview/data-display/badge/interactive-badge
 - **Thumbnail:** /thumbnails/badge.webp
+
+#### Single Date & Events
+- **Slug:** `single-date-events`
+- **Subcategory:** Calendar
+- **Description:** Single Date & Events — a foundational calendar primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/single-date-events`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/single-date-events`
+- **Docs:** /primitives/data-display/calendar
+- **Preview:** /preview/data-display/calendar/single-date-events
+- **Thumbnail:** /thumbnails/calendar.webp
+
+#### Multiple Dates
+- **Slug:** `multiple-dates`
+- **Subcategory:** Calendar
+- **Description:** Multiple Dates — a foundational calendar primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/multiple-dates`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/multiple-dates`
+- **Docs:** /primitives/data-display/calendar
+- **Preview:** /preview/data-display/calendar/multiple-dates
+- **Thumbnail:** /thumbnails/calendar.webp
+
+#### Range & Booked Dates
+- **Slug:** `range-booked-dates`
+- **Subcategory:** Calendar
+- **Description:** Range & Booked Dates — a foundational calendar primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/range-booked-dates`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/range-booked-dates`
+- **Docs:** /primitives/data-display/calendar
+- **Preview:** /preview/data-display/calendar/range-booked-dates
+- **Thumbnail:** /thumbnails/calendar.webp
+
+#### Reserved Range Dates
+- **Slug:** `reserved-range-dates`
+- **Subcategory:** Calendar
+- **Description:** Reserved Range Dates — a foundational calendar primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/reserved-range-dates`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/reserved-range-dates`
+- **Docs:** /primitives/data-display/calendar
+- **Preview:** /preview/data-display/calendar/reserved-range-dates
+- **Thumbnail:** /thumbnails/calendar.webp
+
+#### Range Quick Presets
+- **Slug:** `range-quick-presets`
+- **Subcategory:** Calendar
+- **Description:** Range Quick Presets — a foundational calendar primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/range-quick-presets`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/range-quick-presets`
+- **Docs:** /primitives/data-display/calendar
+- **Preview:** /preview/data-display/calendar/range-quick-presets
+- **Thumbnail:** /thumbnails/calendar.webp
+
+#### Jump Today
+- **Slug:** `jump-today`
+- **Subcategory:** Calendar
+- **Description:** Jump Today — a foundational calendar primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/jump-today`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/jump-today`
+- **Docs:** /primitives/data-display/calendar
+- **Preview:** /preview/data-display/calendar/jump-today
+- **Thumbnail:** /thumbnails/calendar.webp
+
+#### Business Days Only
+- **Slug:** `business-days-only`
+- **Subcategory:** Calendar
+- **Description:** Business Days Only — a foundational calendar primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/business-days-only`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/business-days-only`
+- **Docs:** /primitives/data-display/calendar
+- **Preview:** /preview/data-display/calendar/business-days-only
+- **Thumbnail:** /thumbnails/calendar.webp
+
+#### Locked Month & Year
+- **Slug:** `locked-month-year`
+- **Subcategory:** Calendar
+- **Description:** Locked Month & Year — a foundational calendar primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/locked-month-year`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/locked-month-year`
+- **Docs:** /primitives/data-display/calendar
+- **Preview:** /preview/data-display/calendar/locked-month-year
+- **Thumbnail:** /thumbnails/calendar.webp
+
+#### Custom Stagger Timing
+- **Slug:** `custom-stagger-timing`
+- **Subcategory:** Calendar
+- **Description:** Custom Stagger Timing — a foundational calendar primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/custom-stagger-timing`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/custom-stagger-timing`
+- **Docs:** /primitives/data-display/calendar
+- **Preview:** /preview/data-display/calendar/custom-stagger-timing
+- **Thumbnail:** /thumbnails/calendar.webp
+
+#### No Motion
+- **Slug:** `no-motion`
+- **Subcategory:** Calendar
+- **Description:** No Motion — a foundational calendar primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/no-motion`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/no-motion`
+- **Docs:** /primitives/data-display/calendar
+- **Preview:** /preview/data-display/calendar/no-motion
+- **Thumbnail:** /thumbnails/calendar.webp
+
+#### Min/Max Date Window
+- **Slug:** `min-max-date-window`
+- **Subcategory:** Calendar
+- **Description:** Min/Max Date Window — a foundational calendar primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/min-max-date-window`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/min-max-date-window`
+- **Docs:** /primitives/data-display/calendar
+- **Preview:** /preview/data-display/calendar/min-max-date-window
+- **Thumbnail:** /thumbnails/calendar.webp
+
+#### Single Date Picker
+- **Slug:** `single-date-picker`
+- **Subcategory:** Date
+- **Description:** Single Date Picker — a foundational date primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/single-date-picker`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/single-date-picker`
+- **Docs:** /primitives/data-display/date
+- **Preview:** /preview/data-display/date/single-date-picker
+- **Thumbnail:** /thumbnails/date.webp
+
+#### Date Range Picker
+- **Slug:** `date-range-picker`
+- **Subcategory:** Date
+- **Description:** Date Range Picker — a foundational date primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/date-range-picker`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/date-range-picker`
+- **Docs:** /primitives/data-display/date
+- **Preview:** /preview/data-display/date/date-range-picker
+- **Thumbnail:** /thumbnails/date.webp
+
+#### Multiple Dates Picker
+- **Slug:** `multiple-dates-picker`
+- **Subcategory:** Date
+- **Description:** Multiple Dates Picker — a foundational date primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/multiple-dates-picker`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/multiple-dates-picker`
+- **Docs:** /primitives/data-display/date
+- **Preview:** /preview/data-display/date/multiple-dates-picker
+- **Thumbnail:** /thumbnails/date.webp
+
+#### Presets Sidebar
+- **Slug:** `presets-sidebar`
+- **Subcategory:** Date
+- **Description:** Presets Sidebar — a foundational date primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/presets-sidebar`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/presets-sidebar`
+- **Docs:** /primitives/data-display/date
+- **Preview:** /preview/data-display/date/presets-sidebar
+- **Thumbnail:** /thumbnails/date.webp
+
+#### Custom Range Presets
+- **Slug:** `custom-range-presets`
+- **Subcategory:** Date
+- **Description:** Custom Range Presets — a foundational date primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/custom-range-presets`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/custom-range-presets`
+- **Docs:** /primitives/data-display/date
+- **Preview:** /preview/data-display/date/custom-range-presets
+- **Thumbnail:** /thumbnails/date.webp
+
+#### Date Time Picker
+- **Slug:** `date-time-picker`
+- **Subcategory:** Date
+- **Description:** Date Time Picker — a foundational date primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/date-time-picker`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/date-time-picker`
+- **Docs:** /primitives/data-display/date
+- **Preview:** /preview/data-display/date/date-time-picker
+- **Thumbnail:** /thumbnails/date.webp
+
+#### Monday Week Start
+- **Slug:** `monday-week-start`
+- **Subcategory:** Date
+- **Description:** Monday Week Start — a foundational date primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/monday-week-start`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/monday-week-start`
+- **Docs:** /primitives/data-display/date
+- **Preview:** /preview/data-display/date/monday-week-start
+- **Thumbnail:** /thumbnails/date.webp
+
+#### Min/Max Date Bounds
+- **Slug:** `min-max-date-bounds`
+- **Subcategory:** Date
+- **Description:** Min/Max Date Bounds — a foundational date primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/min-max-date-bounds`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/min-max-date-bounds`
+- **Docs:** /primitives/data-display/date
+- **Preview:** /preview/data-display/date/min-max-date-bounds
+- **Thumbnail:** /thumbnails/date.webp
+
+#### Weekdays Only
+- **Slug:** `weekdays-only`
+- **Subcategory:** Date
+- **Description:** Weekdays Only — a foundational date primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/weekdays-only`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/weekdays-only`
+- **Docs:** /primitives/data-display/date
+- **Preview:** /preview/data-display/date/weekdays-only
+- **Thumbnail:** /thumbnails/date.webp
+
+#### Disabled State
+- **Slug:** `disabled-state`
+- **Subcategory:** Date
+- **Description:** Disabled State — a foundational date primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/disabled-state`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/disabled-state`
+- **Docs:** /primitives/data-display/date
+- **Preview:** /preview/data-display/date/disabled-state
+- **Thumbnail:** /thumbnails/date.webp
 
 #### Text Skeleton
 - **Slug:** `text-skeleton`
@@ -2224,4 +2434,4 @@ New open-source components, sections, animations, improvements, and developer re
 - **MCP static JSON:** /mcp.json
 - **Sitemap:** /sitemap.xml
 
-_Generated on 2026-12-08. Do not edit manually._
+_Generated on 2026-12-11. Do not edit manually._

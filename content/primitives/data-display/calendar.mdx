@@ -1,0 +1,56 @@
+---
+title: Calendar
+description: Interactive calendar primitive supporting single, range, and multiple date selection, booked and reserved dates, event markers, quick month/year jump, and per-item motion reveals.
+tags: [calendar, date grid, date range, scheduler, motion]
+keywords: [react calendar,tailwind calendar,date range calendar,motion calendar,venumity ui,]
+---
+
+#Overview
+
+#Installations
+
+#Usage
+
+```tsx
+"use client";
+import * as React from "react";
+import { Calendar } from "@/components/venumity/calendar";
+
+export default function ExampleCalendar() {
+  const [selected, setSelected] = React.useState<Date undefined |>(
+    new Date(2026, 11, 11),
+  );
+
+  return (
+    <Calendar mode="single" onSelect="{setSelected}" selected="{selected}"/>
+  );
+}
+```
+
+#Examples
+
+#Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `mode` | `"single" | "range" | "multiple"` |
+| `selected` | `Date | DateRange | Date[]` |
+| `defaultSelected` | `Date | DateRange | Date[]` |
+| `onSelect` | `(value) => void` | `undefined` | Callback fired when the date selection changes. |
+| `month` | `Date` | `undefined` | Controlled month currently displayed in the calendar grid. |
+| `defaultMonth` | `Date` | current month | Initial displayed month in uncontrolled mode. |
+| `onMonthChange` | `(month: Date) => void` | `undefined` | Callback fired when the displayed month changes. |
+| `weekStartsOn` | `0 | 1` | `0` |
+| `disabled` | `(date: Date) => boolean` | `undefined` | Predicate returning `true` for dates that cannot be selected. |
+| `bookedDates` | `Date[]` | `undefined` | Dates marked as unavailable/booked and rendered struck-through and disabled. |
+| `reserved` | `Date | DateRange | Array<Date |
+| `events` | `CalendarEvent[]` | `undefined` | Scheduled dates that render a subtle indicator dot inside the day cell. |
+| `lock` | `CalendarLockValue` | `undefined` | Locks navigation and visible scope to a year (`"2026"`) or month + year (`["Jan", "2026"]`). |
+| `weekdays` | `boolean` | `false` | Shows only weekday columns (`Mo`–`Fr`) and weekday dates (`Mon`–`Fri`), removing Saturday and Sunday and fitting the box to its content. |
+| `quickNav` | `boolean` | `true` | Enables clicking the month and year header buttons to jump directly to month or year pickers. |
+| `noShell` | `boolean` | `false` | Removes the outer shell frame around the calendar. |
+| `animated` | `boolean` | `true` | Enables or disables per-item reveal and spring mover animations. |
+| `itemDuration` | `number` | `0.2` | Duration in seconds for each individual date, month, and year reveal animation. |
+| `staggerDelay` | `number` | `0.015` | Delay multiplier in seconds (`index * staggerDelay`) applied across rendered items. |
+| `revealEffect` | `"blur-scale" | "blur-slide"` | `"blur-scale"` |
+| `className` | `string` | `undefined` | Additional classes applied to the outer calendar container. |
