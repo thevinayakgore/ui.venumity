@@ -403,7 +403,7 @@ export function MarkdownRenderer({
                   {tags.map((tag) => (
                     <span
                       key={tag}
-                      className="text-sm sm:text-base lowercase text-blue-600"
+                      className="text-sm sm:text-base lowercase text-primary"
                     >
                       #{tag}
                     </span>

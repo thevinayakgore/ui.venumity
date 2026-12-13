@@ -201,6 +201,15 @@ export const RESOURCES: ResourceCategory[] = [
     icon: "file-text",
     pages: [
       {
+        title: "Sanity CMS + Next.js",
+        newItem: true,
+        officialUrl: "https://www.sanity.io/",
+        contentPath: "/registry/reso/cheat-sheets/sanity-cms-nextjs.md",
+        description:
+          "Concise Sanity CMS + Next.js Cheat Sheet covering schemas, GROQ queries, TypeScript data fetching, Portable Text, and webhook revalidation.",
+        tags: ["sanity", "nextjs", "typescript", "groq", "cms", "cheatsheet"],
+      },
+      {
         title: "JavaScript ES6+",
         contentPath: "/registry/reso/cheat-sheets/javascript-es6.md",
         description:
@@ -209,6 +218,7 @@ export const RESOURCES: ResourceCategory[] = [
       },
       {
         title: "TypeScript",
+        officialUrl: "https://www.typescriptlang.org/docs/",
         contentPath: "/registry/reso/cheat-sheets/typescript.md",
         description:
           "A practical TypeScript cheat sheet covering types, interfaces, generics, and common patterns for building scalable and type-safe applications.",
@@ -216,6 +226,7 @@ export const RESOURCES: ResourceCategory[] = [
       },
       {
         title: "Git Commands",
+        officialUrl: "https://docs.github.com/en",
         contentPath: "/registry/reso/cheat-sheets/git-commands.md",
         description:
           "100s of handy Git commands in this cheat sheet covering essential commands, workflows, and tips for effective version control and collaboration.",

@@ -1,6 +1,6 @@
 # Venumity UI
 
-> Free, MIT-licensed React & Next.js component library — 31 production-ready UI components, 190 foundational primitives, 15 learning resources, and 5 documentation guides built with TypeScript, Tailwind CSS 4, shadcn/ui, and Framer Motion.
+> Free, MIT-licensed React & Next.js component library — 31 production-ready UI components, 190 foundational primitives, 16 learning resources, and 5 documentation guides built with TypeScript, Tailwind CSS 4, shadcn/ui, and Framer Motion.
 
 Maintained by Vinayak Gore (@thevinayakgore). Component source is copied directly into the consumer's project — there is no compiled package to depend on, so every component is fully owned and editable once installed.
 
@@ -55,7 +55,7 @@ Maintained by Vinayak Gore (@thevinayakgore). Component source is copied directl
 - [Animation Libraries](/resources): 2 guide(s)
 - [Framework Guides](/resources): 2 guide(s)
 - [Tutorials](/resources): 7 guide(s)
-- [Cheat Sheets](/resources): 4 guide(s)
+- [Cheat Sheets](/resources): 5 guide(s)
 
 ## Optional
 

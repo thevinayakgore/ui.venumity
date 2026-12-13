@@ -10,7 +10,7 @@
 - **License:** MIT
 - **Components:** 31
 - **Primitives:** 190
-- **Resources:** 15
+- **Resources:** 16
 - **Docs:** 5
 - **Thumbnails:** 155
 
@@ -37,4 +37,4 @@
 - **Overlay** (28)
 - **Typography** (6)
 
-_Generated on 2026-12-11._
+_Generated on 2026-12-13._

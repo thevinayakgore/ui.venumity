@@ -4,7 +4,7 @@
   "name": "venumity-ui",
   "title": "Venumity UI Component Registry",
   "description": "Open-source React + Next.js + Tailwind CSS component library with copy-paste components and primitives. Use `search_components` to find components by category, tag, or tech, and `get_component` to fetch full metadata for one component.",
-  "version": "2026-12-11",
+  "version": "2026-12-13",
   "homepage": "",
   "repository": "https://github.com/thevinayakgore/ui.venumity",
   "license": "MIT",
@@ -4591,8 +4591,8 @@
     "categories": 7,
     "primitiveCategories": 10,
     "docs": 5,
-    "resources": 15,
+    "resources": 16,
     "changelog": 24
   },
-  "generatedAt": "2026-12-11T10:59:13.590Z"
+  "generatedAt": "2026-12-13T08:21:47.795Z"
 }
