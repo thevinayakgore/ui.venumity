@@ -20,6 +20,7 @@ export function toKebabCase(str: string): string {
       // Convert to lowercase
       .toLowerCase()
       // Replace special characters and spaces with hyphens
+      .replace(/\./g, "") // Replace dot with no-space
       .replace(/[^\w\s-]/g, " ") // Replace special chars with space
       .replace(/[\s_]+/g, " ") // Replace underscores and multiple spaces with single space
       .trim() // Trim whitespace

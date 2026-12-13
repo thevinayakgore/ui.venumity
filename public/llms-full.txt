@@ -1,6 +1,6 @@
 # Venumity UI – Complete Reference
 
-> Free, MIT-licensed React/Next.js component library with 31 production-ready UI components, 190 primitives, 15 resources, and 5 docs.
+> Free, MIT-licensed React/Next.js component library with 31 production-ready UI components, 190 primitives, 16 resources, and 5 docs.
 
 ## Quick Facts
 
@@ -9,7 +9,7 @@
 - **NPM Package:** https://www.npmjs.com/package/venumityui
 - **Creator:** Vinayak Gore (@thevinayakgore)
 - **License:** MIT
-- **Counts:** 31 components, 190 primitives, 15 resources, 5 docs, 24 changelog entries
+- **Counts:** 31 components, 190 primitives, 16 resources, 5 docs, 24 changelog entries
 
 ## Component Library Structure
 
@@ -577,7 +577,7 @@
 
 ### Framework Guides
 
-- **Next.js** — /resources/frameworks/next-js — A comprehensive Next.js guide covering server components, routing, data fetching, performance optimization, and best practices for building scalable, production-ready web applications.
+- **Next.js** — /resources/frameworks/nextjs — A comprehensive Next.js guide covering server components, routing, data fetching, performance optimization, and best practices for building scalable, production-ready web applications.
 - **React** — /resources/frameworks/react — An in-depth React guide explaining core concepts such as components, hooks, state management, performance patterns, and modern best practices for building maintainable frontend applications.
 
 ### Tutorials
@@ -592,6 +592,7 @@
 
 ### Cheat Sheets
 
+- **Sanity CMS + Next.js** — /resources/cheat-sheets/sanity-cms-nextjs — Concise Sanity CMS + Next.js Cheat Sheet covering schemas, GROQ queries, TypeScript data fetching, Portable Text, and webhook revalidation.
 - **JavaScript ES6+** — /resources/cheat-sheets/javascript-es6 — A concise JavaScript ES6+ cheat sheet covering modern syntax, language features, and commonly used patterns for efficient development.
 - **TypeScript** — /resources/cheat-sheets/typescript — A practical TypeScript cheat sheet covering types, interfaces, generics, and common patterns for building scalable and type-safe applications.
 - **Git Commands** — /resources/cheat-sheets/git-commands — 100s of handy Git commands in this cheat sheet covering essential commands, workflows, and tips for effective version control and collaboration.

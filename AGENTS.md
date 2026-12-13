@@ -18,10 +18,10 @@ Venumity UI is an **MIT-licensed, open-source React component library** built wi
 **GitHub:** https://github.com/thevinayakgore/ui.venumity
 **Author:** Vinayak Gore ()
 **License:** MIT
-**Last updated:** 2026-12-11
+**Last updated:** 2026-12-13
 **Total components:** 31
 **Total primitives:** 190
-**Total resources:** 15
+**Total resources:** 16
 **Total docs:** 5
 **Total thumbnails:** 155
 
@@ -2362,7 +2362,7 @@ npx venumityui@latest add <component-slug>
 - [GSAP](/resources/animations/gsap)
 
 #### Framework Guides
-- [Next.js](/resources/frameworks/next-js)
+- [Next.js](/resources/frameworks/nextjs)
 - [React](/resources/frameworks/react)
 
 #### Tutorials
@@ -2375,6 +2375,7 @@ npx venumityui@latest add <component-slug>
 - [Deployment](/resources/tutorials/deployment)
 
 #### Cheat Sheets
+- [Sanity CMS + Next.js](/resources/cheat-sheets/sanity-cms-nextjs)
 - [JavaScript ES6+](/resources/cheat-sheets/javascript-es6)
 - [TypeScript](/resources/cheat-sheets/typescript)
 - [Git Commands](/resources/cheat-sheets/git-commands)
@@ -2434,4 +2435,4 @@ New open-source components, sections, animations, improvements, and developer re
 - **MCP static JSON:** /mcp.json
 - **Sitemap:** /sitemap.xml
 
-_Generated on 2026-12-11. Do not edit manually._
+_Generated on 2026-12-13. Do not edit manually._
