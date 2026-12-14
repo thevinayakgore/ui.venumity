@@ -290,6 +290,32 @@ body {
   }
 }
 
+@keyframes slider-stripe-flow {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-slider-stripe {
+  animation: slider-stripe-flow var(--stripe-duration, 5s) linear infinite;
+}
+
+@keyframes slider-stripe-tile {
+  0% {
+    background-position: 0px 0px;
+  }
+  100% {
+    background-position: 16.9705627px 0px;
+  }
+}
+
+.animate-slider-stripe {
+  animation: slider-stripe-tile var(--stripe-duration, 5s) linear infinite;
+}
+
 .animate-scroll {
   animation: scroll var(--animation-duration, 40s) linear infinite;
 }

@@ -1,0 +1,68 @@
+---
+title: Switch
+description: Animated toggle switch primitives with minimal, elevated, segmented, and power variants, multiple shapes, shell wrapping, and settings groups.
+tags: [switch, toggle, form, controls, animated switch]
+keywords:
+  [react switch, base ui switch, motion switch, venumity ui, toggle switch]
+---
+
+#Overview
+
+#Installations
+
+#Usage
+
+```tsx
+"use client";
+
+import * as React from "react";
+import { Switch } from "@/components/venumity/forms/switch";
+
+export default function ExampleSwitch() {
+  const [enabled, setEnabled] = React.useState(true);
+
+  return (
+    <Switch
+      checked="{enabled}"
+      description="Ease anchor and list scroll transitions."
+      label="Smooth scrolling"
+      onCheckedChange="{setEnabled}"
+      shape="pill"
+      variant="minimal"
+    />
+  );
+}
+```
+
+#Examples
+
+#Props
+
+| Prop                   | Type                                                      | Default    | Description                                                           |
+| ---------------------- | --------------------------------------------------------- | ---------- | --------------------------------------------------------------------- | ------------------------------------------------------------- | ------------------------------------------- | ------------------------------------------------------------- |
+| `checked`              | `boolean`                                                 | —          | Controlled checked state of the switch.                               |
+| `defaultChecked`       | `boolean`                                                 | `false`    | Initial checked state when uncontrolled.                              |
+| `onCheckedChange`      | `(checked: boolean, eventDetails?: unknown) => void`      | —          | Callback fired when the checked state changes.                        |
+| `label`                | `React.ReactNode`                                         | —          | Primary label rendered alongside the switch.                          |
+| `description`          | `React.ReactNode`                                         | —          | Secondary helper text rendered below the label.                       |
+| `error`                | `React.ReactNode`                                         | —          | Validation or error message with animated reveal and alert semantics. |
+| `switchSize`           | `"sm"                                                     | "md"       | "lg"`                                                                 | `"md"`                                                        | Sets switch track, thumb, and label sizing. |
+| `variant`              | `"minimal"                                                | "elevated" | "segmented"                                                           | "power"`                                                      | `"minimal"`                                 | Sets the visual style and interaction behavior of the switch. |
+| `shape`                | `"pill"                                                   | "square"   | "wide"                                                                | "roll"`                                                       | `"pill"`                                    | Sets track, thumb, and shell geometry.                        |
+| `noShell`              | `boolean`                                                 | `false`    | Removes the outer shell wrapper around the switch control.            |
+| `labelPosition`        | `"left"                                                   | "right"`   | `"right"`                                                             | Positions the label copy to the left or right of the control. |
+| `animated`             | `boolean`                                                 | `true`     | Enables motion transitions and micro-interactions.                    |
+| `motionConfig`         | `{ duration?: number; stagger?: number; blur?: boolean }` | —          | Configures transition duration, group stagger, and blur effects.      |
+| `className`            | `string`                                                  | —          | Adds CSS classes to the root label element.                           |
+| `containerClassName`   | `string`                                                  | —          | Adds CSS classes to the outer label container.                        |
+| `controlClassName`     | `string`                                                  | —          | Adds CSS classes to the switch root control.                          |
+| `shellClassName`       | `string`                                                  | —          | Adds CSS classes to the outer shell wrapper.                          |
+| `labelClassName`       | `string`                                                  | —          | Adds CSS classes to the label text.                                   |
+| `descriptionClassName` | `string`                                                  | —          | Adds CSS classes to the description text.                             |
+| `leading`              | `React.ReactNode`                                         | —          | Leading icon or element in `SwitchCard`.                              |
+| `trailing`             | `React.ReactNode`                                         | —          | Static trailing badge content in `SwitchCard`.                        |
+| `trailingOn`           | `React.ReactNode`                                         | —          | Trailing badge content shown when `SwitchCard` is checked.            |
+| `trailingOff`          | `React.ReactNode`                                         | —          | Trailing badge content shown when `SwitchCard` is unchecked.          |
+| `divided`              | `boolean`                                                 | `true`     | Renders bordered card container and dividers in `SwitchGroup`.        |
+| `title`                | `string`                                                  | —          | Section heading in `SwitchSettingsGroup` (required).                  |
+| `children`             | `React.ReactNode`                                         | —          | Child switch items in `SwitchGroup` and `SwitchSettingsGroup`.        |

@@ -18,12 +18,12 @@ Venumity UI is an **MIT-licensed, open-source React component library** built wi
 **GitHub:** https://github.com/thevinayakgore/ui.venumity
 **Author:** Vinayak Gore ()
 **License:** MIT
-**Last updated:** 2026-12-13
+**Last updated:** 2026-12-14
 **Total components:** 31
-**Total primitives:** 190
+**Total primitives:** 225
 **Total resources:** 16
 **Total docs:** 5
-**Total thumbnails:** 155
+**Total thumbnails:** 193
 
 ---
 
@@ -54,7 +54,7 @@ npx venumityui@latest add <component-slug>
 - **Charts** — 18 primitives
 - **Data Display** — 64 primitives
 - **Feedback** — 11 primitives
-- **Forms** — 4 primitives
+- **Forms** — 39 primitives
 - **Layouts** — 20 primitives
 - **Media** — 10 primitives
 - **Navigations** — 21 primitives
@@ -1444,6 +1444,16 @@ npx venumityui@latest add <component-slug>
 
 ### Forms
 
+#### Animated Dialog Command
+- **Slug:** `animated-dialog-command`
+- **Subcategory:** Command
+- **Description:** Animated Dialog Command — a foundational command primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/animated-dialog-command`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/animated-dialog-command`
+- **Docs:** /primitives/forms/command
+- **Preview:** /preview/forms/command/animated-dialog-command
+- **Thumbnail:** /thumbnails/command.webp
+
 #### Default Command
 - **Slug:** `default-command`
 - **Subcategory:** Command
@@ -1474,15 +1484,355 @@ npx venumityui@latest add <component-slug>
 - **Preview:** /preview/forms/command/slide-command
 - **Thumbnail:** /thumbnails/command.webp
 
-#### Animated Dialog Command
-- **Slug:** `animated-dialog-command`
-- **Subcategory:** Command
-- **Description:** Animated Dialog Command — a foundational command primitive from Venumity UI.
-- **Install:** `npx shadcn@latest add @venumityui/animated-dialog-command`
-- **shadcn CLI:** `npx shadcn@latest add @venumityui/animated-dialog-command`
-- **Docs:** /primitives/forms/command
-- **Preview:** /preview/forms/command/animated-dialog-command
-- **Thumbnail:** /thumbnails/command.webp
+#### Standard OTP
+- **Slug:** `standard-otp`
+- **Subcategory:** OTP Input
+- **Description:** Standard OTP — a foundational otp input primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/standard-otp`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/standard-otp`
+- **Docs:** /primitives/forms/otp-input
+- **Preview:** /preview/forms/otp-input/standard-otp
+- **Thumbnail:** /thumbnails/standard-otp.webp
+
+#### Sizes OTP
+- **Slug:** `sizes-otp`
+- **Subcategory:** OTP Input
+- **Description:** Sizes OTP — a foundational otp input primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/sizes-otp`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/sizes-otp`
+- **Docs:** /primitives/forms/otp-input
+- **Preview:** /preview/forms/otp-input/sizes-otp
+- **Thumbnail:** /thumbnails/sizes-otp.webp
+
+#### No Shell OTP
+- **Slug:** `no-shell-otp`
+- **Subcategory:** OTP Input
+- **Description:** No Shell OTP — a foundational otp input primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/no-shell-otp`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/no-shell-otp`
+- **Docs:** /primitives/forms/otp-input
+- **Preview:** /preview/forms/otp-input/no-shell-otp
+- **Thumbnail:** /thumbnails/no-shell-otp.webp
+
+#### Custom Separator OTP
+- **Slug:** `custom-separator-otp`
+- **Subcategory:** OTP Input
+- **Description:** Custom Separator OTP — a foundational otp input primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/custom-separator-otp`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/custom-separator-otp`
+- **Docs:** /primitives/forms/otp-input
+- **Preview:** /preview/forms/otp-input/custom-separator-otp
+- **Thumbnail:** /thumbnails/custom-separator-otp.webp
+
+#### Alphanumeric Masked OTP
+- **Slug:** `alphanumeric-masked-otp`
+- **Subcategory:** OTP Input
+- **Description:** Alphanumeric Masked OTP — a foundational otp input primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/alphanumeric-masked-otp`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/alphanumeric-masked-otp`
+- **Docs:** /primitives/forms/otp-input
+- **Preview:** /preview/forms/otp-input/alphanumeric-masked-otp
+- **Thumbnail:** /thumbnails/alphanumeric-masked-otp.webp
+
+#### Paste Clipboard OTP
+- **Slug:** `paste-clipboard-otp`
+- **Subcategory:** OTP Input
+- **Description:** Paste Clipboard OTP — a foundational otp input primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/paste-clipboard-otp`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/paste-clipboard-otp`
+- **Docs:** /primitives/forms/otp-input
+- **Preview:** /preview/forms/otp-input/paste-clipboard-otp
+- **Thumbnail:** /thumbnails/paste-clipboard-otp.webp
+
+#### Interactive Status OTP
+- **Slug:** `interactive-status-otp`
+- **Subcategory:** OTP Input
+- **Description:** Interactive Status OTP — a foundational otp input primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/interactive-status-otp`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/interactive-status-otp`
+- **Docs:** /primitives/forms/otp-input
+- **Preview:** /preview/forms/otp-input/interactive-status-otp
+- **Thumbnail:** /thumbnails/interactive-status-otp.webp
+
+#### Per Slot Validation OTP
+- **Slug:** `per-slot-validation-otp`
+- **Subcategory:** OTP Input
+- **Description:** Per Slot Validation OTP — a foundational otp input primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/per-slot-validation-otp`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/per-slot-validation-otp`
+- **Docs:** /primitives/forms/otp-input
+- **Preview:** /preview/forms/otp-input/per-slot-validation-otp
+- **Thumbnail:** /thumbnails/per-slot-validation-otp.webp
+
+#### Readonly Verified OTP
+- **Slug:** `readonly-verified-otp`
+- **Subcategory:** OTP Input
+- **Description:** Readonly Verified OTP — a foundational otp input primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/readonly-verified-otp`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/readonly-verified-otp`
+- **Docs:** /primitives/forms/otp-input
+- **Preview:** /preview/forms/otp-input/readonly-verified-otp
+- **Thumbnail:** /thumbnails/readonly-verified-otp.webp
+
+#### Card Resend OTP
+- **Slug:** `card-resend-otp`
+- **Subcategory:** OTP Input
+- **Description:** Card Resend OTP — a foundational otp input primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/card-resend-otp`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/card-resend-otp`
+- **Docs:** /primitives/forms/otp-input
+- **Preview:** /preview/forms/otp-input/card-resend-otp
+- **Thumbnail:** /thumbnails/card-resend-otp.webp
+
+#### Group OTP
+- **Slug:** `group-otp`
+- **Subcategory:** OTP Input
+- **Description:** Group OTP — a foundational otp input primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/group-otp`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/group-otp`
+- **Docs:** /primitives/forms/otp-input
+- **Preview:** /preview/forms/otp-input/group-otp
+- **Thumbnail:** /thumbnails/group-otp.webp
+
+#### Standard Slider
+- **Slug:** `standard-slider`
+- **Subcategory:** Slider
+- **Description:** Standard Slider — a foundational slider primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/standard-slider`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/standard-slider`
+- **Docs:** /primitives/forms/slider
+- **Preview:** /preview/forms/slider/standard-slider
+- **Thumbnail:** /thumbnails/slider.webp
+
+#### Sizes Slider
+- **Slug:** `sizes-slider`
+- **Subcategory:** Slider
+- **Description:** Sizes Slider — a foundational slider primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/sizes-slider`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/sizes-slider`
+- **Docs:** /primitives/forms/slider
+- **Preview:** /preview/forms/slider/sizes-slider
+- **Thumbnail:** /thumbnails/slider.webp
+
+#### Neutral Slider
+- **Slug:** `neutral-slider`
+- **Subcategory:** Slider
+- **Description:** Neutral Slider — a foundational slider primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/neutral-slider`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/neutral-slider`
+- **Docs:** /primitives/forms/slider
+- **Preview:** /preview/forms/slider/neutral-slider
+- **Thumbnail:** /thumbnails/slider.webp
+
+#### Range Slider
+- **Slug:** `range-slider`
+- **Subcategory:** Slider
+- **Description:** Range Slider — a foundational slider primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/range-slider`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/range-slider`
+- **Docs:** /primitives/forms/slider
+- **Preview:** /preview/forms/slider/range-slider
+- **Thumbnail:** /thumbnails/slider.webp
+
+#### Bipolar Slider
+- **Slug:** `bipolar-slider`
+- **Subcategory:** Slider
+- **Description:** Bipolar Slider — a foundational slider primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/bipolar-slider`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/bipolar-slider`
+- **Docs:** /primitives/forms/slider
+- **Preview:** /preview/forms/slider/bipolar-slider
+- **Thumbnail:** /thumbnails/slider.webp
+
+#### Shapes Slider
+- **Slug:** `shapes-slider`
+- **Subcategory:** Slider
+- **Description:** Shapes Slider — a foundational slider primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/shapes-slider`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/shapes-slider`
+- **Docs:** /primitives/forms/slider
+- **Preview:** /preview/forms/slider/shapes-slider
+- **Thumbnail:** /thumbnails/slider.webp
+
+#### Stripes Slider
+- **Slug:** `stripes-slider`
+- **Subcategory:** Slider
+- **Description:** Stripes Slider — a foundational slider primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/stripes-slider`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/stripes-slider`
+- **Docs:** /primitives/forms/slider
+- **Preview:** /preview/forms/slider/stripes-slider
+- **Thumbnail:** /thumbnails/slider.webp
+
+#### Ticks Slider
+- **Slug:** `ticks-slider`
+- **Subcategory:** Slider
+- **Description:** Ticks Slider — a foundational slider primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/ticks-slider`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/ticks-slider`
+- **Docs:** /primitives/forms/slider
+- **Preview:** /preview/forms/slider/ticks-slider
+- **Thumbnail:** /thumbnails/slider.webp
+
+#### Range Ticks Slider
+- **Slug:** `range-ticks-slider`
+- **Subcategory:** Slider
+- **Description:** Range Ticks Slider — a foundational slider primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/range-ticks-slider`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/range-ticks-slider`
+- **Docs:** /primitives/forms/slider
+- **Preview:** /preview/forms/slider/range-ticks-slider
+- **Thumbnail:** /thumbnails/slider.webp
+
+#### Marks Slider
+- **Slug:** `marks-slider`
+- **Subcategory:** Slider
+- **Description:** Marks Slider — a foundational slider primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/marks-slider`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/marks-slider`
+- **Docs:** /primitives/forms/slider
+- **Preview:** /preview/forms/slider/marks-slider
+- **Thumbnail:** /thumbnails/slider.webp
+
+#### Icons Slider
+- **Slug:** `icons-slider`
+- **Subcategory:** Slider
+- **Description:** Icons Slider — a foundational slider primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/icons-slider`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/icons-slider`
+- **Docs:** /primitives/forms/slider
+- **Preview:** /preview/forms/slider/icons-slider
+- **Thumbnail:** /thumbnails/slider.webp
+
+#### Hover Tip Slider
+- **Slug:** `hover-tip-slider`
+- **Subcategory:** Slider
+- **Description:** Hover Tip Slider — a foundational slider primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/hover-tip-slider`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/hover-tip-slider`
+- **Docs:** /primitives/forms/slider
+- **Preview:** /preview/forms/slider/hover-tip-slider
+- **Thumbnail:** /thumbnails/slider.webp
+
+#### Stream Buffer Slider
+- **Slug:** `stream-buffer-slider`
+- **Subcategory:** Slider
+- **Description:** Stream Buffer Slider — a foundational slider primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/stream-buffer-slider`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/stream-buffer-slider`
+- **Docs:** /primitives/forms/slider
+- **Preview:** /preview/forms/slider/stream-buffer-slider
+- **Thumbnail:** /thumbnails/slider.webp
+
+#### Stepper Input Slider
+- **Slug:** `stepper-input-slider`
+- **Subcategory:** Slider
+- **Description:** Stepper Input Slider — a foundational slider primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/stepper-input-slider`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/stepper-input-slider`
+- **Docs:** /primitives/forms/slider
+- **Preview:** /preview/forms/slider/stepper-input-slider
+- **Thumbnail:** /thumbnails/slider.webp
+
+#### Group Card Slider
+- **Slug:** `group-card-slider`
+- **Subcategory:** Slider
+- **Description:** Group Card Slider — a foundational slider primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/group-card-slider`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/group-card-slider`
+- **Docs:** /primitives/forms/slider
+- **Preview:** /preview/forms/slider/group-card-slider
+- **Thumbnail:** /thumbnails/slider.webp
+
+#### Minimal Switch
+- **Slug:** `minimal-switch`
+- **Subcategory:** Switch
+- **Description:** Minimal Switch — a foundational switch primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/minimal-switch`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/minimal-switch`
+- **Docs:** /primitives/forms/switch
+- **Preview:** /preview/forms/switch/minimal-switch
+- **Thumbnail:** /thumbnails/switch.webp
+
+#### Roll Shape Switch
+- **Slug:** `roll-shape-switch`
+- **Subcategory:** Switch
+- **Description:** Roll Shape Switch — a foundational switch primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/roll-shape-switch`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/roll-shape-switch`
+- **Docs:** /primitives/forms/switch
+- **Preview:** /preview/forms/switch/roll-shape-switch
+- **Thumbnail:** /thumbnails/switch.webp
+
+#### Segmented Switch
+- **Slug:** `segmented-switch`
+- **Subcategory:** Switch
+- **Description:** Segmented Switch — a foundational switch primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/segmented-switch`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/segmented-switch`
+- **Docs:** /primitives/forms/switch
+- **Preview:** /preview/forms/switch/segmented-switch
+- **Thumbnail:** /thumbnails/switch.webp
+
+#### Power Switch
+- **Slug:** `power-switch`
+- **Subcategory:** Switch
+- **Description:** Power Switch — a foundational switch primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/power-switch`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/power-switch`
+- **Docs:** /primitives/forms/switch
+- **Preview:** /preview/forms/switch/power-switch
+- **Thumbnail:** /thumbnails/switch.webp
+
+#### Custom Motion Switch
+- **Slug:** `custom-motion-switch`
+- **Subcategory:** Switch
+- **Description:** Custom Motion Switch — a foundational switch primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/custom-motion-switch`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/custom-motion-switch`
+- **Docs:** /primitives/forms/switch
+- **Preview:** /preview/forms/switch/custom-motion-switch
+- **Thumbnail:** /thumbnails/switch.webp
+
+#### Validation Switch
+- **Slug:** `validation-switch`
+- **Subcategory:** Switch
+- **Description:** Validation Switch — a foundational switch primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/validation-switch`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/validation-switch`
+- **Docs:** /primitives/forms/switch
+- **Preview:** /preview/forms/switch/validation-switch
+- **Thumbnail:** /thumbnails/switch.webp
+
+#### Switch Card
+- **Slug:** `switch-card`
+- **Subcategory:** Switch
+- **Description:** Switch Card — a foundational switch primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/switch-card`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/switch-card`
+- **Docs:** /primitives/forms/switch
+- **Preview:** /preview/forms/switch/switch-card
+- **Thumbnail:** /thumbnails/switch.webp
+
+#### Switch Group
+- **Slug:** `switch-group`
+- **Subcategory:** Switch
+- **Description:** Switch Group — a foundational switch primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/switch-group`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/switch-group`
+- **Docs:** /primitives/forms/switch
+- **Preview:** /preview/forms/switch/switch-group
+- **Thumbnail:** /thumbnails/switch.webp
+
+#### Switch Cards Group
+- **Slug:** `switch-cards-group`
+- **Subcategory:** Switch
+- **Description:** Switch Cards Group — a foundational switch primitive from Venumity UI.
+- **Install:** `npx shadcn@latest add @venumityui/switch-cards-group`
+- **shadcn CLI:** `npx shadcn@latest add @venumityui/switch-cards-group`
+- **Docs:** /primitives/forms/switch
+- **Preview:** /preview/forms/switch/switch-cards-group
+- **Thumbnail:** /thumbnails/switch.webp
 
 ### Layouts
 
@@ -2435,4 +2785,4 @@ New open-source components, sections, animations, improvements, and developer re
 - **MCP static JSON:** /mcp.json
 - **Sitemap:** /sitemap.xml
 
-_Generated on 2026-12-13. Do not edit manually._
+_Generated on 2026-12-14. Do not edit manually._

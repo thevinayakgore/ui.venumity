@@ -2807,6 +2807,27 @@
       ]
     },
     {
+      "name": "animated-dialog-command",
+      "type": "registry:ui",
+      "title": "Animated Dialog Command",
+      "description": "Animated Dialog Command — a foundational command primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "command"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/command/animated-dialog-command.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/animated-dialog-command.tsx"
+        }
+      ]
+    },
+    {
       "name": "default-command",
       "type": "registry:ui",
       "title": "Default Command",
@@ -2870,13 +2891,13 @@
       ]
     },
     {
-      "name": "animated-dialog-command",
+      "name": "standard-otp",
       "type": "registry:ui",
-      "title": "Animated Dialog Command",
-      "description": "Animated Dialog Command — a foundational command primitive from Venumity UI.",
+      "title": "Standard OTP",
+      "description": "Standard OTP — a foundational otp input primitive from Venumity UI.",
       "categories": [
         "forms",
-        "command"
+        "otp-input"
       ],
       "dependencies": [
         "lucide-react"
@@ -2884,9 +2905,723 @@
       "registryDependencies": [],
       "files": [
         {
-          "path": "components/venumity/forms/command/animated-dialog-command.tsx",
+          "path": "components/venumity/forms/otp-input/standard-otp.tsx",
           "type": "registry:ui",
-          "target": "components/venumity/animated-dialog-command.tsx"
+          "target": "components/venumity/standard-otp.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sizes-otp",
+      "type": "registry:ui",
+      "title": "Sizes OTP",
+      "description": "Sizes OTP — a foundational otp input primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "otp-input"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/otp-input/sizes-otp.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/sizes-otp.tsx"
+        }
+      ]
+    },
+    {
+      "name": "no-shell-otp",
+      "type": "registry:ui",
+      "title": "No Shell OTP",
+      "description": "No Shell OTP — a foundational otp input primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "otp-input"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/otp-input/no-shell-otp.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/no-shell-otp.tsx"
+        }
+      ]
+    },
+    {
+      "name": "custom-separator-otp",
+      "type": "registry:ui",
+      "title": "Custom Separator OTP",
+      "description": "Custom Separator OTP — a foundational otp input primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "otp-input"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/otp-input/custom-separator-otp.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/custom-separator-otp.tsx"
+        }
+      ]
+    },
+    {
+      "name": "alphanumeric-masked-otp",
+      "type": "registry:ui",
+      "title": "Alphanumeric Masked OTP",
+      "description": "Alphanumeric Masked OTP — a foundational otp input primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "otp-input"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/otp-input/alphanumeric-masked-otp.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/alphanumeric-masked-otp.tsx"
+        }
+      ]
+    },
+    {
+      "name": "paste-clipboard-otp",
+      "type": "registry:ui",
+      "title": "Paste Clipboard OTP",
+      "description": "Paste Clipboard OTP — a foundational otp input primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "otp-input"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/otp-input/paste-clipboard-otp.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/paste-clipboard-otp.tsx"
+        }
+      ]
+    },
+    {
+      "name": "interactive-status-otp",
+      "type": "registry:ui",
+      "title": "Interactive Status OTP",
+      "description": "Interactive Status OTP — a foundational otp input primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "otp-input"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/otp-input/interactive-status-otp.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/interactive-status-otp.tsx"
+        }
+      ]
+    },
+    {
+      "name": "per-slot-validation-otp",
+      "type": "registry:ui",
+      "title": "Per Slot Validation OTP",
+      "description": "Per Slot Validation OTP — a foundational otp input primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "otp-input"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/otp-input/per-slot-validation-otp.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/per-slot-validation-otp.tsx"
+        }
+      ]
+    },
+    {
+      "name": "readonly-verified-otp",
+      "type": "registry:ui",
+      "title": "Readonly Verified OTP",
+      "description": "Readonly Verified OTP — a foundational otp input primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "otp-input"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/otp-input/readonly-verified-otp.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/readonly-verified-otp.tsx"
+        }
+      ]
+    },
+    {
+      "name": "card-resend-otp",
+      "type": "registry:ui",
+      "title": "Card Resend OTP",
+      "description": "Card Resend OTP — a foundational otp input primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "otp-input"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/otp-input/card-resend-otp.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/card-resend-otp.tsx"
+        }
+      ]
+    },
+    {
+      "name": "group-otp",
+      "type": "registry:ui",
+      "title": "Group OTP",
+      "description": "Group OTP — a foundational otp input primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "otp-input"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/otp-input/group-otp.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/group-otp.tsx"
+        }
+      ]
+    },
+    {
+      "name": "standard-slider",
+      "type": "registry:ui",
+      "title": "Standard Slider",
+      "description": "Standard Slider — a foundational slider primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "slider"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/slider/standard-slider.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/standard-slider.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sizes-slider",
+      "type": "registry:ui",
+      "title": "Sizes Slider",
+      "description": "Sizes Slider — a foundational slider primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "slider"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/slider/sizes-slider.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/sizes-slider.tsx"
+        }
+      ]
+    },
+    {
+      "name": "neutral-slider",
+      "type": "registry:ui",
+      "title": "Neutral Slider",
+      "description": "Neutral Slider — a foundational slider primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "slider"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/slider/neutral-slider.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/neutral-slider.tsx"
+        }
+      ]
+    },
+    {
+      "name": "range-slider",
+      "type": "registry:ui",
+      "title": "Range Slider",
+      "description": "Range Slider — a foundational slider primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "slider"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/slider/range-slider.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/range-slider.tsx"
+        }
+      ]
+    },
+    {
+      "name": "bipolar-slider",
+      "type": "registry:ui",
+      "title": "Bipolar Slider",
+      "description": "Bipolar Slider — a foundational slider primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "slider"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/slider/bipolar-slider.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/bipolar-slider.tsx"
+        }
+      ]
+    },
+    {
+      "name": "shapes-slider",
+      "type": "registry:ui",
+      "title": "Shapes Slider",
+      "description": "Shapes Slider — a foundational slider primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "slider"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/slider/shapes-slider.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/shapes-slider.tsx"
+        }
+      ]
+    },
+    {
+      "name": "stripes-slider",
+      "type": "registry:ui",
+      "title": "Stripes Slider",
+      "description": "Stripes Slider — a foundational slider primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "slider"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/slider/stripes-slider.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/stripes-slider.tsx"
+        }
+      ]
+    },
+    {
+      "name": "ticks-slider",
+      "type": "registry:ui",
+      "title": "Ticks Slider",
+      "description": "Ticks Slider — a foundational slider primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "slider"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/slider/ticks-slider.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/ticks-slider.tsx"
+        }
+      ]
+    },
+    {
+      "name": "range-ticks-slider",
+      "type": "registry:ui",
+      "title": "Range Ticks Slider",
+      "description": "Range Ticks Slider — a foundational slider primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "slider"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/slider/range-ticks-slider.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/range-ticks-slider.tsx"
+        }
+      ]
+    },
+    {
+      "name": "marks-slider",
+      "type": "registry:ui",
+      "title": "Marks Slider",
+      "description": "Marks Slider — a foundational slider primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "slider"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/slider/marks-slider.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/marks-slider.tsx"
+        }
+      ]
+    },
+    {
+      "name": "icons-slider",
+      "type": "registry:ui",
+      "title": "Icons Slider",
+      "description": "Icons Slider — a foundational slider primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "slider"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/slider/icons-slider.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/icons-slider.tsx"
+        }
+      ]
+    },
+    {
+      "name": "hover-tip-slider",
+      "type": "registry:ui",
+      "title": "Hover Tip Slider",
+      "description": "Hover Tip Slider — a foundational slider primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "slider"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/slider/hover-tip-slider.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/hover-tip-slider.tsx"
+        }
+      ]
+    },
+    {
+      "name": "stream-buffer-slider",
+      "type": "registry:ui",
+      "title": "Stream Buffer Slider",
+      "description": "Stream Buffer Slider — a foundational slider primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "slider"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/slider/stream-buffer-slider.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/stream-buffer-slider.tsx"
+        }
+      ]
+    },
+    {
+      "name": "stepper-input-slider",
+      "type": "registry:ui",
+      "title": "Stepper Input Slider",
+      "description": "Stepper Input Slider — a foundational slider primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "slider"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/slider/stepper-input-slider.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/stepper-input-slider.tsx"
+        }
+      ]
+    },
+    {
+      "name": "group-card-slider",
+      "type": "registry:ui",
+      "title": "Group Card Slider",
+      "description": "Group Card Slider — a foundational slider primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "slider"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/slider/group-card-slider.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/group-card-slider.tsx"
+        }
+      ]
+    },
+    {
+      "name": "minimal-switch",
+      "type": "registry:ui",
+      "title": "Minimal Switch",
+      "description": "Minimal Switch — a foundational switch primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "switch"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/switch/minimal-switch.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/minimal-switch.tsx"
+        }
+      ]
+    },
+    {
+      "name": "roll-shape-switch",
+      "type": "registry:ui",
+      "title": "Roll Shape Switch",
+      "description": "Roll Shape Switch — a foundational switch primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "switch"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/switch/roll-shape-switch.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/roll-shape-switch.tsx"
+        }
+      ]
+    },
+    {
+      "name": "segmented-switch",
+      "type": "registry:ui",
+      "title": "Segmented Switch",
+      "description": "Segmented Switch — a foundational switch primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "switch"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/switch/segmented-switch.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/segmented-switch.tsx"
+        }
+      ]
+    },
+    {
+      "name": "power-switch",
+      "type": "registry:ui",
+      "title": "Power Switch",
+      "description": "Power Switch — a foundational switch primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "switch"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/switch/power-switch.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/power-switch.tsx"
+        }
+      ]
+    },
+    {
+      "name": "custom-motion-switch",
+      "type": "registry:ui",
+      "title": "Custom Motion Switch",
+      "description": "Custom Motion Switch — a foundational switch primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "switch"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/switch/custom-motion-switch.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/custom-motion-switch.tsx"
+        }
+      ]
+    },
+    {
+      "name": "validation-switch",
+      "type": "registry:ui",
+      "title": "Validation Switch",
+      "description": "Validation Switch — a foundational switch primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "switch"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/switch/validation-switch.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/validation-switch.tsx"
+        }
+      ]
+    },
+    {
+      "name": "switch-card",
+      "type": "registry:ui",
+      "title": "Switch Card",
+      "description": "Switch Card — a foundational switch primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "switch"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/switch/switch-card.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/switch-card.tsx"
+        }
+      ]
+    },
+    {
+      "name": "switch-group",
+      "type": "registry:ui",
+      "title": "Switch Group",
+      "description": "Switch Group — a foundational switch primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "switch"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/switch/switch-group.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/switch-group.tsx"
+        }
+      ]
+    },
+    {
+      "name": "switch-cards-group",
+      "type": "registry:ui",
+      "title": "Switch Cards Group",
+      "description": "Switch Cards Group — a foundational switch primitive from Venumity UI.",
+      "categories": [
+        "forms",
+        "switch"
+      ],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/venumity/forms/switch/switch-cards-group.tsx",
+          "type": "registry:ui",
+          "target": "components/venumity/switch-cards-group.tsx"
         }
       ]
     },

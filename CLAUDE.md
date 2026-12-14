@@ -9,10 +9,10 @@
 - **Author:** Vinayak Gore ()
 - **License:** MIT
 - **Components:** 31
-- **Primitives:** 190
+- **Primitives:** 225
 - **Resources:** 16
 - **Docs:** 5
-- **Thumbnails:** 155
+- **Thumbnails:** 193
 
 ## Component Categories
 
@@ -30,11 +30,11 @@
 - **Charts** (18)
 - **Data Display** (64)
 - **Feedback** (11)
-- **Forms** (4)
+- **Forms** (39)
 - **Layouts** (20)
 - **Media** (10)
 - **Navigations** (21)
 - **Overlay** (28)
 - **Typography** (6)
 
-_Generated on 2026-12-13._
+_Generated on 2026-12-14._
