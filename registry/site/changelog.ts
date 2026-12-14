@@ -22,6 +22,33 @@ export const CHANGELOGS: ChangelogCategory[] = [
     year: "2026",
     items: [
       {
+        title: "🧩 Added Primitives : Switch, OTP Input & Slider",
+        date: "Dec-14-2026",
+        covers: ["switch", "otp-input", "slider"],
+        gallery: [
+          "alphanumeric-masked-otp",
+          "stripes-slider",
+          "range-ticks-slider",
+          "card-resend-otp",
+          "marks-slider",
+          "switch-group",
+        ],
+        links: [
+          {
+            name: "Switch",
+            href: "/primitives/forms/switch",
+          },
+          {
+            name: "OTP Input",
+            href: "/primitives/forms/otp-input",
+          },
+          {
+            name: "Slider",
+            href: "/primitives/forms/slider",
+          },
+        ],
+      },
+      {
         title: "⚡ CLI v1.1.2 : Production Registry Base URL Fix",
         date: "Dec-04-2026",
         covers: ["cli-v1.1.2"],
@@ -33,7 +60,8 @@ export const CHANGELOGS: ChangelogCategory[] = [
         ],
       },
       {
-        title: "⚡ CLI v1.1.1 : Scoped `/r/[name]` Resolution & Safe `components.json` Config",
+        title:
+          "⚡ CLI v1.1.1 : Scoped `/r/[name]` Resolution & Safe `components.json` Config",
         date: "Dec-04-2026",
         covers: ["cli-v1.1.1"],
         links: [
@@ -44,7 +72,8 @@ export const CHANGELOGS: ChangelogCategory[] = [
         ],
       },
       {
-        title: "⚡ CLI v1.1.0 : shadcn @venumityui Registry & Other small updates",
+        title:
+          "⚡ CLI v1.1.0 : shadcn @venumityui Registry & Other small updates",
         date: "Dec-04-2026",
         covers: ["cli-v1.1.0"],
         links: [
@@ -76,7 +105,8 @@ export const CHANGELOGS: ChangelogCategory[] = [
         ],
       },
       {
-        title: "🎉 Release Update : Static Generation with MDX Content & Updated Component Rendering",
+        title:
+          "🎉 Release Update : Static Generation with MDX Content & Updated Component Rendering",
         date: "Dec-03-2026",
         covers: ["content-folder", "contributors"],
       },

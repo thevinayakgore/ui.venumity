@@ -1,0 +1,82 @@
+---
+## title: Slider
+description: Animated slider primitives with single and dual range thumbs, custom thumb shapes, ticks, marks, buffered streams, animated stripes, and grouped cards.
+tags: [slider, range slider, form, controls, animated slider]
+keywords:
+[react slider, base ui slider, motion slider, venumity ui, range control]
+---
+
+#Overview
+
+#Installations
+
+#Usage
+
+```tsx
+"use client";
+import * as React from "react";
+import { Slider } from "@/components/venumity/forms/slider";
+
+export default function ExampleSlider() {
+  const [volume, setVolume] = React.useState(68);
+
+  return (
+    <Slider
+      value={volume}
+      label="Master volume"
+      description="0–100%"
+      onValueChange={setVolume}
+      formatValue={(v) => `${v}%`}
+    />
+  );
+}
+```
+
+#Examples
+
+#Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `value` | `number` / `[number, number]` | — | Controlled slider value or dual-thumb range tuple. |
+| `defaultValue` | `number` / `[number, number]` | `0` / `[25, 75]` | Initial value when uncontrolled. |
+| `bufferedValue` | `number` | — | Preloaded or buffered position along the track in `Slider`. |
+| `min` | `number` | `0` | Minimum allowed slider value. |
+| `max` | `number` | `100` | Maximum allowed slider value. |
+| `step` | `number` | `1` | Increment step interval when sliding or stepping. |
+| `minDistance` | `number` | `0` | Minimum distance enforced between thumbs in `SliderRange`. |
+| `size` | `"sm" | "md" | "lg"` | `"md"` | Sets control, track, and thumb sizing. |
+| `tone` | `"neutral" | "brand"` | `"brand"` | Sets the active progress fill tone. |
+| `thumbShape` | `"circle" | "square" | "pill" | "bar"` | `"circle"` | Sets thumb geometry across sizes. |
+| `showTicks` | `boolean` | `false` | Renders step tick markers along the track. |
+| `tickCount` | `number` | — | Overrides automatic tick count with an explicit number of evenly spaced ticks. |
+| `marks` | `SliderMark[]` | — | Renders interactive mark labels below the track. |
+| `centerOrigin` | `number` | — | Anchors bipolar progress fill from a center origin value. |
+| `striped` | `boolean` | `false` | Enables diagonal cross-stripe pattern on the active progress fill. |
+| `animatedStripes` | `boolean` | `true` | Animates the striped progress pattern when `striped` is enabled. |
+| `stripeDuration` | `number` | `0.3` / `5` | Duration in seconds for one stripe animation cycle. |
+| `inlineValue` | `boolean` | `false` | Displays a formatted value pill inline with the label row. |
+| `showBounds` | `boolean` | `false` | Displays min and max value labels beneath the track. |
+| `withControls` | `boolean` | `false` | Renders decrement/increment buttons and a synced numeric input in `Slider`. |
+| `leading` | `React.ReactNode` | — | Leading icon or element placed before the track in `Slider`. |
+| `trailing` | `React.ReactNode` | — | Trailing icon or element placed after the track in `Slider`. |
+| `disabled` | `boolean` | `false` | Disables interaction and applies disabled styling. |
+| `showValue` | `boolean | "hover"` | `true` | Controls whether the floating thumb value bubble is always visible or shown on hover/focus. |
+| `formatValue` | `(value: number) => string` | — | Custom formatter for displayed numeric values. |
+| `onValueChange` | `(value) => void` | — | Callback fired continuously while the value changes. |
+| `onValueCommit` | `(value) => void` | — | Callback fired when a value change is committed. |
+| `onValueCommitted` | `(value) => void` | — | Base UI alias callback fired when a value change is committed. |
+| `label` | `React.ReactNode` | — | Primary label rendered above the slider track. |
+| `ariaLabel` | `string` | `"Slider"` / `"Range slider"` | Accessible label applied to the slider thumb(s). |
+| `description` | `React.ReactNode` | — | Secondary helper text rendered alongside the label. |
+| `animated` | `boolean` | `true` | Enables motion transitions and spring/tap micro-interactions. |
+| `motionConfig` | `{ blur?: boolean; stagger?: number; duration?: number }` | — | Configures transition duration, group stagger delay, and blur effects. |
+| `className` | `string` | — | Adds CSS classes to the slider root element. |
+| `containerClassName` | `string` | — | Adds CSS classes to the outer container wrapper. |
+| `trackClassName` | `string` | — | Adds CSS classes to the slider track element. |
+| `thumbClassName` | `string` | — | Adds CSS classes to the slider thumb element. |
+| `leadingIcon` | `React.ReactNode` | — | Leading icon badge in `SliderCard`. |
+| `divided` | `boolean` | `true` | Renders a bordered card container and item dividers in `SliderGroup`. |
+| `children` | `React.ReactNode` | — | Child slider cards/items inside `SliderGroup`. |
+| `name` | `string` | — | Form field name passed to the underlying slider root. |
+| `id` | `string` | — | Explicit HTML `id` for the slider control. |

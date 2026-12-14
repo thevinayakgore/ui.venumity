@@ -32,7 +32,6 @@ export const PRIMITIVES: PrimitiveCategory[] = createPrimitives([
     subcategories: [
       {
         name: "Area Chart",
-        newItem: true,
         thumbnail: "area-chart",
         items: [
           { itemName: "Line Area Chart" },
@@ -94,7 +93,6 @@ export const PRIMITIVES: PrimitiveCategory[] = createPrimitives([
       },
       {
         name: "Attachment",
-        newItem: true,
         items: [
           { itemName: "Status Attachment" },
           { itemName: "File Type Attachment" },
@@ -231,10 +229,65 @@ export const PRIMITIVES: PrimitiveCategory[] = createPrimitives([
       {
         name: "Command",
         items: [
+          { itemName: "Animated Dialog Command" },
           { itemName: "Default Command" },
           { itemName: "Grouped Command" },
           { itemName: "Slide Command" },
-          { itemName: "Animated Dialog Command" },
+        ],
+      },
+      {
+        name: "OTP Input",
+        newItem: true,
+        items: [
+          { itemName: "Standard OTP" },
+          { itemName: "Sizes OTP" },
+          { itemName: "No Shell OTP" },
+          { itemName: "Custom Separator OTP" },
+          { itemName: "Alphanumeric Masked OTP" },
+          { itemName: "Paste Clipboard OTP" },
+          { itemName: "Interactive Status OTP" },
+          { itemName: "Per Slot Validation OTP" },
+          { itemName: "Readonly Verified OTP" },
+          { itemName: "Card Resend OTP" },
+          { itemName: "Group OTP" },
+        ],
+      },
+      {
+        name: "Slider",
+        thumbnail: "slider",
+        newItem: true,
+        items: [
+          { itemName: "Standard Slider" },
+          { itemName: "Sizes Slider" },
+          { itemName: "Neutral Slider" },
+          { itemName: "Range Slider" },
+          { itemName: "Bipolar Slider" },
+          { itemName: "Shapes Slider" },
+          { itemName: "Stripes Slider" },
+          { itemName: "Ticks Slider" },
+          { itemName: "Range Ticks Slider" },
+          { itemName: "Marks Slider" },
+          { itemName: "Icons Slider" },
+          { itemName: "Hover Tip Slider" },
+          { itemName: "Stream Buffer Slider" },
+          { itemName: "Stepper Input Slider" },
+          { itemName: "Group Card Slider" },
+        ],
+      },
+      {
+        name: "Switch",
+        thumbnail: "switch",
+        newItem: true,
+        items: [
+          { itemName: "Minimal Switch" },
+          { itemName: "Roll Shape Switch" },
+          { itemName: "Segmented Switch" },
+          { itemName: "Power Switch" },
+          { itemName: "Custom Motion Switch" },
+          { itemName: "Validation Switch" },
+          { itemName: "Switch Card" },
+          { itemName: "Switch Group" },
+          { itemName: "Switch Cards Group" },
         ],
       },
     ],
@@ -258,7 +311,6 @@ export const PRIMITIVES: PrimitiveCategory[] = createPrimitives([
       },
       {
         name: "Card",
-        newItem: true,
         thumbnail: "card",
         items: [
           { itemName: "Media Card" },
@@ -273,7 +325,6 @@ export const PRIMITIVES: PrimitiveCategory[] = createPrimitives([
       },
       {
         name: "Carousel",
-        newItem: true,
         thumbnail: "carousel",
         items: [
           { itemName: "Default Carousel" },
@@ -453,7 +504,6 @@ export const PRIMITIVES: PrimitiveCategory[] = createPrimitives([
       },
       {
         name: "Drawer",
-        newItem: true,
         items: [
           { itemName: "Bottom Drawer" },
           { itemName: "Top Drawer" },
@@ -471,7 +521,6 @@ export const PRIMITIVES: PrimitiveCategory[] = createPrimitives([
       // },
       {
         name: "Sheet",
-        newItem: true,
         thumbnail: "top-sheet",
         items: [
           { itemName: "Left Sheet" },

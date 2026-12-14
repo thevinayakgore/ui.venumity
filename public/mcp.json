@@ -4,7 +4,7 @@
   "name": "venumity-ui",
   "title": "Venumity UI Component Registry",
   "description": "Open-source React + Next.js + Tailwind CSS component library with copy-paste components and primitives. Use `search_components` to find components by category, tag, or tech, and `get_component` to fetch full metadata for one component.",
-  "version": "2026-12-13",
+  "version": "2026-12-14",
   "homepage": "",
   "repository": "https://github.com/thevinayakgore/ui.venumity",
   "license": "MIT",
@@ -198,9 +198,12 @@
       {
         "name": "Forms",
         "slug": "forms",
-        "count": 4,
+        "count": 39,
         "subcategories": [
-          "Command"
+          "Command",
+          "OTP Input",
+          "Slider",
+          "Switch"
         ]
       },
       {
@@ -2803,6 +2806,26 @@
         "thumbnail": "/thumbnails/spinner.webp"
       },
       {
+        "name": "Animated Dialog Command",
+        "slug": "animated-dialog-command",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Command",
+        "subcategorySlug": "command",
+        "description": "Animated Dialog Command — a foundational command primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/animated-dialog-command",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/animated-dialog-command",
+        "source": "/primitives/forms/command",
+        "preview": "/preview/forms/command/animated-dialog-command",
+        "thumbnail": "/thumbnails/command.webp"
+      },
+      {
         "name": "Default Command",
         "slug": "default-command",
         "category": "Forms",
@@ -2863,24 +2886,704 @@
         "thumbnail": "/thumbnails/command.webp"
       },
       {
-        "name": "Animated Dialog Command",
-        "slug": "animated-dialog-command",
+        "name": "Standard OTP",
+        "slug": "standard-otp",
         "category": "Forms",
         "categorySlug": "forms",
-        "subcategory": "Command",
-        "subcategorySlug": "command",
-        "description": "Animated Dialog Command — a foundational command primitive from Venumity UI.",
+        "subcategory": "OTP Input",
+        "subcategorySlug": "otp-input",
+        "description": "Standard OTP — a foundational otp input primitive from Venumity UI.",
         "tags": [],
         "techs": [
           "Next.js",
           "TypeScript",
           "Tailwind CSS"
         ],
-        "install": "npx shadcn@latest add @venumityui/animated-dialog-command",
-        "shadcnInstall": "npx shadcn@latest add @venumityui/animated-dialog-command",
-        "source": "/primitives/forms/command",
-        "preview": "/preview/forms/command/animated-dialog-command",
-        "thumbnail": "/thumbnails/command.webp"
+        "install": "npx shadcn@latest add @venumityui/standard-otp",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/standard-otp",
+        "source": "/primitives/forms/otp-input",
+        "preview": "/preview/forms/otp-input/standard-otp",
+        "thumbnail": "/thumbnails/standard-otp.webp"
+      },
+      {
+        "name": "Sizes OTP",
+        "slug": "sizes-otp",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "OTP Input",
+        "subcategorySlug": "otp-input",
+        "description": "Sizes OTP — a foundational otp input primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/sizes-otp",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/sizes-otp",
+        "source": "/primitives/forms/otp-input",
+        "preview": "/preview/forms/otp-input/sizes-otp",
+        "thumbnail": "/thumbnails/sizes-otp.webp"
+      },
+      {
+        "name": "No Shell OTP",
+        "slug": "no-shell-otp",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "OTP Input",
+        "subcategorySlug": "otp-input",
+        "description": "No Shell OTP — a foundational otp input primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/no-shell-otp",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/no-shell-otp",
+        "source": "/primitives/forms/otp-input",
+        "preview": "/preview/forms/otp-input/no-shell-otp",
+        "thumbnail": "/thumbnails/no-shell-otp.webp"
+      },
+      {
+        "name": "Custom Separator OTP",
+        "slug": "custom-separator-otp",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "OTP Input",
+        "subcategorySlug": "otp-input",
+        "description": "Custom Separator OTP — a foundational otp input primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/custom-separator-otp",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/custom-separator-otp",
+        "source": "/primitives/forms/otp-input",
+        "preview": "/preview/forms/otp-input/custom-separator-otp",
+        "thumbnail": "/thumbnails/custom-separator-otp.webp"
+      },
+      {
+        "name": "Alphanumeric Masked OTP",
+        "slug": "alphanumeric-masked-otp",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "OTP Input",
+        "subcategorySlug": "otp-input",
+        "description": "Alphanumeric Masked OTP — a foundational otp input primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/alphanumeric-masked-otp",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/alphanumeric-masked-otp",
+        "source": "/primitives/forms/otp-input",
+        "preview": "/preview/forms/otp-input/alphanumeric-masked-otp",
+        "thumbnail": "/thumbnails/alphanumeric-masked-otp.webp"
+      },
+      {
+        "name": "Paste Clipboard OTP",
+        "slug": "paste-clipboard-otp",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "OTP Input",
+        "subcategorySlug": "otp-input",
+        "description": "Paste Clipboard OTP — a foundational otp input primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/paste-clipboard-otp",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/paste-clipboard-otp",
+        "source": "/primitives/forms/otp-input",
+        "preview": "/preview/forms/otp-input/paste-clipboard-otp",
+        "thumbnail": "/thumbnails/paste-clipboard-otp.webp"
+      },
+      {
+        "name": "Interactive Status OTP",
+        "slug": "interactive-status-otp",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "OTP Input",
+        "subcategorySlug": "otp-input",
+        "description": "Interactive Status OTP — a foundational otp input primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/interactive-status-otp",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/interactive-status-otp",
+        "source": "/primitives/forms/otp-input",
+        "preview": "/preview/forms/otp-input/interactive-status-otp",
+        "thumbnail": "/thumbnails/interactive-status-otp.webp"
+      },
+      {
+        "name": "Per Slot Validation OTP",
+        "slug": "per-slot-validation-otp",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "OTP Input",
+        "subcategorySlug": "otp-input",
+        "description": "Per Slot Validation OTP — a foundational otp input primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/per-slot-validation-otp",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/per-slot-validation-otp",
+        "source": "/primitives/forms/otp-input",
+        "preview": "/preview/forms/otp-input/per-slot-validation-otp",
+        "thumbnail": "/thumbnails/per-slot-validation-otp.webp"
+      },
+      {
+        "name": "Readonly Verified OTP",
+        "slug": "readonly-verified-otp",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "OTP Input",
+        "subcategorySlug": "otp-input",
+        "description": "Readonly Verified OTP — a foundational otp input primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/readonly-verified-otp",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/readonly-verified-otp",
+        "source": "/primitives/forms/otp-input",
+        "preview": "/preview/forms/otp-input/readonly-verified-otp",
+        "thumbnail": "/thumbnails/readonly-verified-otp.webp"
+      },
+      {
+        "name": "Card Resend OTP",
+        "slug": "card-resend-otp",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "OTP Input",
+        "subcategorySlug": "otp-input",
+        "description": "Card Resend OTP — a foundational otp input primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/card-resend-otp",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/card-resend-otp",
+        "source": "/primitives/forms/otp-input",
+        "preview": "/preview/forms/otp-input/card-resend-otp",
+        "thumbnail": "/thumbnails/card-resend-otp.webp"
+      },
+      {
+        "name": "Group OTP",
+        "slug": "group-otp",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "OTP Input",
+        "subcategorySlug": "otp-input",
+        "description": "Group OTP — a foundational otp input primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/group-otp",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/group-otp",
+        "source": "/primitives/forms/otp-input",
+        "preview": "/preview/forms/otp-input/group-otp",
+        "thumbnail": "/thumbnails/group-otp.webp"
+      },
+      {
+        "name": "Standard Slider",
+        "slug": "standard-slider",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Slider",
+        "subcategorySlug": "slider",
+        "description": "Standard Slider — a foundational slider primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/standard-slider",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/standard-slider",
+        "source": "/primitives/forms/slider",
+        "preview": "/preview/forms/slider/standard-slider",
+        "thumbnail": "/thumbnails/slider.webp"
+      },
+      {
+        "name": "Sizes Slider",
+        "slug": "sizes-slider",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Slider",
+        "subcategorySlug": "slider",
+        "description": "Sizes Slider — a foundational slider primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/sizes-slider",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/sizes-slider",
+        "source": "/primitives/forms/slider",
+        "preview": "/preview/forms/slider/sizes-slider",
+        "thumbnail": "/thumbnails/slider.webp"
+      },
+      {
+        "name": "Neutral Slider",
+        "slug": "neutral-slider",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Slider",
+        "subcategorySlug": "slider",
+        "description": "Neutral Slider — a foundational slider primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/neutral-slider",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/neutral-slider",
+        "source": "/primitives/forms/slider",
+        "preview": "/preview/forms/slider/neutral-slider",
+        "thumbnail": "/thumbnails/slider.webp"
+      },
+      {
+        "name": "Range Slider",
+        "slug": "range-slider",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Slider",
+        "subcategorySlug": "slider",
+        "description": "Range Slider — a foundational slider primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/range-slider",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/range-slider",
+        "source": "/primitives/forms/slider",
+        "preview": "/preview/forms/slider/range-slider",
+        "thumbnail": "/thumbnails/slider.webp"
+      },
+      {
+        "name": "Bipolar Slider",
+        "slug": "bipolar-slider",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Slider",
+        "subcategorySlug": "slider",
+        "description": "Bipolar Slider — a foundational slider primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/bipolar-slider",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/bipolar-slider",
+        "source": "/primitives/forms/slider",
+        "preview": "/preview/forms/slider/bipolar-slider",
+        "thumbnail": "/thumbnails/slider.webp"
+      },
+      {
+        "name": "Shapes Slider",
+        "slug": "shapes-slider",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Slider",
+        "subcategorySlug": "slider",
+        "description": "Shapes Slider — a foundational slider primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/shapes-slider",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/shapes-slider",
+        "source": "/primitives/forms/slider",
+        "preview": "/preview/forms/slider/shapes-slider",
+        "thumbnail": "/thumbnails/slider.webp"
+      },
+      {
+        "name": "Stripes Slider",
+        "slug": "stripes-slider",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Slider",
+        "subcategorySlug": "slider",
+        "description": "Stripes Slider — a foundational slider primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/stripes-slider",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/stripes-slider",
+        "source": "/primitives/forms/slider",
+        "preview": "/preview/forms/slider/stripes-slider",
+        "thumbnail": "/thumbnails/slider.webp"
+      },
+      {
+        "name": "Ticks Slider",
+        "slug": "ticks-slider",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Slider",
+        "subcategorySlug": "slider",
+        "description": "Ticks Slider — a foundational slider primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/ticks-slider",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/ticks-slider",
+        "source": "/primitives/forms/slider",
+        "preview": "/preview/forms/slider/ticks-slider",
+        "thumbnail": "/thumbnails/slider.webp"
+      },
+      {
+        "name": "Range Ticks Slider",
+        "slug": "range-ticks-slider",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Slider",
+        "subcategorySlug": "slider",
+        "description": "Range Ticks Slider — a foundational slider primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/range-ticks-slider",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/range-ticks-slider",
+        "source": "/primitives/forms/slider",
+        "preview": "/preview/forms/slider/range-ticks-slider",
+        "thumbnail": "/thumbnails/slider.webp"
+      },
+      {
+        "name": "Marks Slider",
+        "slug": "marks-slider",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Slider",
+        "subcategorySlug": "slider",
+        "description": "Marks Slider — a foundational slider primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/marks-slider",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/marks-slider",
+        "source": "/primitives/forms/slider",
+        "preview": "/preview/forms/slider/marks-slider",
+        "thumbnail": "/thumbnails/slider.webp"
+      },
+      {
+        "name": "Icons Slider",
+        "slug": "icons-slider",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Slider",
+        "subcategorySlug": "slider",
+        "description": "Icons Slider — a foundational slider primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/icons-slider",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/icons-slider",
+        "source": "/primitives/forms/slider",
+        "preview": "/preview/forms/slider/icons-slider",
+        "thumbnail": "/thumbnails/slider.webp"
+      },
+      {
+        "name": "Hover Tip Slider",
+        "slug": "hover-tip-slider",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Slider",
+        "subcategorySlug": "slider",
+        "description": "Hover Tip Slider — a foundational slider primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/hover-tip-slider",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/hover-tip-slider",
+        "source": "/primitives/forms/slider",
+        "preview": "/preview/forms/slider/hover-tip-slider",
+        "thumbnail": "/thumbnails/slider.webp"
+      },
+      {
+        "name": "Stream Buffer Slider",
+        "slug": "stream-buffer-slider",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Slider",
+        "subcategorySlug": "slider",
+        "description": "Stream Buffer Slider — a foundational slider primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/stream-buffer-slider",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/stream-buffer-slider",
+        "source": "/primitives/forms/slider",
+        "preview": "/preview/forms/slider/stream-buffer-slider",
+        "thumbnail": "/thumbnails/slider.webp"
+      },
+      {
+        "name": "Stepper Input Slider",
+        "slug": "stepper-input-slider",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Slider",
+        "subcategorySlug": "slider",
+        "description": "Stepper Input Slider — a foundational slider primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/stepper-input-slider",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/stepper-input-slider",
+        "source": "/primitives/forms/slider",
+        "preview": "/preview/forms/slider/stepper-input-slider",
+        "thumbnail": "/thumbnails/slider.webp"
+      },
+      {
+        "name": "Group Card Slider",
+        "slug": "group-card-slider",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Slider",
+        "subcategorySlug": "slider",
+        "description": "Group Card Slider — a foundational slider primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/group-card-slider",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/group-card-slider",
+        "source": "/primitives/forms/slider",
+        "preview": "/preview/forms/slider/group-card-slider",
+        "thumbnail": "/thumbnails/slider.webp"
+      },
+      {
+        "name": "Minimal Switch",
+        "slug": "minimal-switch",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Switch",
+        "subcategorySlug": "switch",
+        "description": "Minimal Switch — a foundational switch primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/minimal-switch",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/minimal-switch",
+        "source": "/primitives/forms/switch",
+        "preview": "/preview/forms/switch/minimal-switch",
+        "thumbnail": "/thumbnails/switch.webp"
+      },
+      {
+        "name": "Roll Shape Switch",
+        "slug": "roll-shape-switch",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Switch",
+        "subcategorySlug": "switch",
+        "description": "Roll Shape Switch — a foundational switch primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/roll-shape-switch",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/roll-shape-switch",
+        "source": "/primitives/forms/switch",
+        "preview": "/preview/forms/switch/roll-shape-switch",
+        "thumbnail": "/thumbnails/switch.webp"
+      },
+      {
+        "name": "Segmented Switch",
+        "slug": "segmented-switch",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Switch",
+        "subcategorySlug": "switch",
+        "description": "Segmented Switch — a foundational switch primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/segmented-switch",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/segmented-switch",
+        "source": "/primitives/forms/switch",
+        "preview": "/preview/forms/switch/segmented-switch",
+        "thumbnail": "/thumbnails/switch.webp"
+      },
+      {
+        "name": "Power Switch",
+        "slug": "power-switch",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Switch",
+        "subcategorySlug": "switch",
+        "description": "Power Switch — a foundational switch primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/power-switch",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/power-switch",
+        "source": "/primitives/forms/switch",
+        "preview": "/preview/forms/switch/power-switch",
+        "thumbnail": "/thumbnails/switch.webp"
+      },
+      {
+        "name": "Custom Motion Switch",
+        "slug": "custom-motion-switch",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Switch",
+        "subcategorySlug": "switch",
+        "description": "Custom Motion Switch — a foundational switch primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/custom-motion-switch",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/custom-motion-switch",
+        "source": "/primitives/forms/switch",
+        "preview": "/preview/forms/switch/custom-motion-switch",
+        "thumbnail": "/thumbnails/switch.webp"
+      },
+      {
+        "name": "Validation Switch",
+        "slug": "validation-switch",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Switch",
+        "subcategorySlug": "switch",
+        "description": "Validation Switch — a foundational switch primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/validation-switch",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/validation-switch",
+        "source": "/primitives/forms/switch",
+        "preview": "/preview/forms/switch/validation-switch",
+        "thumbnail": "/thumbnails/switch.webp"
+      },
+      {
+        "name": "Switch Card",
+        "slug": "switch-card",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Switch",
+        "subcategorySlug": "switch",
+        "description": "Switch Card — a foundational switch primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/switch-card",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/switch-card",
+        "source": "/primitives/forms/switch",
+        "preview": "/preview/forms/switch/switch-card",
+        "thumbnail": "/thumbnails/switch.webp"
+      },
+      {
+        "name": "Switch Group",
+        "slug": "switch-group",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Switch",
+        "subcategorySlug": "switch",
+        "description": "Switch Group — a foundational switch primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/switch-group",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/switch-group",
+        "source": "/primitives/forms/switch",
+        "preview": "/preview/forms/switch/switch-group",
+        "thumbnail": "/thumbnails/switch.webp"
+      },
+      {
+        "name": "Switch Cards Group",
+        "slug": "switch-cards-group",
+        "category": "Forms",
+        "categorySlug": "forms",
+        "subcategory": "Switch",
+        "subcategorySlug": "switch",
+        "description": "Switch Cards Group — a foundational switch primitive from Venumity UI.",
+        "tags": [],
+        "techs": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "install": "npx shadcn@latest add @venumityui/switch-cards-group",
+        "shadcnInstall": "npx shadcn@latest add @venumityui/switch-cards-group",
+        "source": "/primitives/forms/switch",
+        "preview": "/preview/forms/switch/switch-cards-group",
+        "thumbnail": "/thumbnails/switch.webp"
       },
       {
         "name": "Inbuilt Aspect Ratio",
@@ -4586,13 +5289,13 @@
   },
   "counts": {
     "components": 31,
-    "primitives": 190,
-    "totalItems": 221,
+    "primitives": 225,
+    "totalItems": 256,
     "categories": 7,
     "primitiveCategories": 10,
     "docs": 5,
     "resources": 16,
-    "changelog": 24
+    "changelog": 25
   },
-  "generatedAt": "2026-12-13T08:21:47.795Z"
+  "generatedAt": "2026-12-14T11:18:35.829Z"
 }

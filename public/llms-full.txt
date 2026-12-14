@@ -1,6 +1,6 @@
 # Venumity UI – Complete Reference
 
-> Free, MIT-licensed React/Next.js component library with 31 production-ready UI components, 190 primitives, 16 resources, and 5 docs.
+> Free, MIT-licensed React/Next.js component library with 31 production-ready UI components, 225 primitives, 16 resources, and 5 docs.
 
 ## Quick Facts
 
@@ -9,7 +9,7 @@
 - **NPM Package:** https://www.npmjs.com/package/venumityui
 - **Creator:** Vinayak Gore (@thevinayakgore)
 - **License:** MIT
-- **Counts:** 31 components, 190 primitives, 16 resources, 5 docs, 24 changelog entries
+- **Counts:** 31 components, 225 primitives, 16 resources, 5 docs, 25 changelog entries
 
 ## Component Library Structure
 
@@ -382,10 +382,66 @@
 **Description:** 4 primitives available
 **Primitives:** 4
 
+- **Animated Dialog Command** (`animated-dialog-command`) — `npx shadcn@latest add @venumityui/animated-dialog-command` — /primitives/forms/command
 - **Default Command** (`default-command`) — `npx shadcn@latest add @venumityui/default-command` — /primitives/forms/command
 - **Grouped Command** (`grouped-command`) — `npx shadcn@latest add @venumityui/grouped-command` — /primitives/forms/command
 - **Slide Command** (`slide-command`) — `npx shadcn@latest add @venumityui/slide-command` — /primitives/forms/command
-- **Animated Dialog Command** (`animated-dialog-command`) — `npx shadcn@latest add @venumityui/animated-dialog-command` — /primitives/forms/command
+
+#### OTP Input
+
+**URL:** /primitives/forms/otp-input
+**Description:** 11 primitives available
+**Primitives:** 11
+
+- **Standard OTP** (`standard-otp`) — `npx shadcn@latest add @venumityui/standard-otp` — /primitives/forms/otp-input
+- **Sizes OTP** (`sizes-otp`) — `npx shadcn@latest add @venumityui/sizes-otp` — /primitives/forms/otp-input
+- **No Shell OTP** (`no-shell-otp`) — `npx shadcn@latest add @venumityui/no-shell-otp` — /primitives/forms/otp-input
+- **Custom Separator OTP** (`custom-separator-otp`) — `npx shadcn@latest add @venumityui/custom-separator-otp` — /primitives/forms/otp-input
+- **Alphanumeric Masked OTP** (`alphanumeric-masked-otp`) — `npx shadcn@latest add @venumityui/alphanumeric-masked-otp` — /primitives/forms/otp-input
+- **Paste Clipboard OTP** (`paste-clipboard-otp`) — `npx shadcn@latest add @venumityui/paste-clipboard-otp` — /primitives/forms/otp-input
+- **Interactive Status OTP** (`interactive-status-otp`) — `npx shadcn@latest add @venumityui/interactive-status-otp` — /primitives/forms/otp-input
+- **Per Slot Validation OTP** (`per-slot-validation-otp`) — `npx shadcn@latest add @venumityui/per-slot-validation-otp` — /primitives/forms/otp-input
+- **Readonly Verified OTP** (`readonly-verified-otp`) — `npx shadcn@latest add @venumityui/readonly-verified-otp` — /primitives/forms/otp-input
+- **Card Resend OTP** (`card-resend-otp`) — `npx shadcn@latest add @venumityui/card-resend-otp` — /primitives/forms/otp-input
+- **Group OTP** (`group-otp`) — `npx shadcn@latest add @venumityui/group-otp` — /primitives/forms/otp-input
+
+#### Slider
+
+**URL:** /primitives/forms/slider
+**Description:** 15 primitives available
+**Primitives:** 15
+
+- **Standard Slider** (`standard-slider`) — `npx shadcn@latest add @venumityui/standard-slider` — /primitives/forms/slider
+- **Sizes Slider** (`sizes-slider`) — `npx shadcn@latest add @venumityui/sizes-slider` — /primitives/forms/slider
+- **Neutral Slider** (`neutral-slider`) — `npx shadcn@latest add @venumityui/neutral-slider` — /primitives/forms/slider
+- **Range Slider** (`range-slider`) — `npx shadcn@latest add @venumityui/range-slider` — /primitives/forms/slider
+- **Bipolar Slider** (`bipolar-slider`) — `npx shadcn@latest add @venumityui/bipolar-slider` — /primitives/forms/slider
+- **Shapes Slider** (`shapes-slider`) — `npx shadcn@latest add @venumityui/shapes-slider` — /primitives/forms/slider
+- **Stripes Slider** (`stripes-slider`) — `npx shadcn@latest add @venumityui/stripes-slider` — /primitives/forms/slider
+- **Ticks Slider** (`ticks-slider`) — `npx shadcn@latest add @venumityui/ticks-slider` — /primitives/forms/slider
+- **Range Ticks Slider** (`range-ticks-slider`) — `npx shadcn@latest add @venumityui/range-ticks-slider` — /primitives/forms/slider
+- **Marks Slider** (`marks-slider`) — `npx shadcn@latest add @venumityui/marks-slider` — /primitives/forms/slider
+- **Icons Slider** (`icons-slider`) — `npx shadcn@latest add @venumityui/icons-slider` — /primitives/forms/slider
+- **Hover Tip Slider** (`hover-tip-slider`) — `npx shadcn@latest add @venumityui/hover-tip-slider` — /primitives/forms/slider
+- **Stream Buffer Slider** (`stream-buffer-slider`) — `npx shadcn@latest add @venumityui/stream-buffer-slider` — /primitives/forms/slider
+- **Stepper Input Slider** (`stepper-input-slider`) — `npx shadcn@latest add @venumityui/stepper-input-slider` — /primitives/forms/slider
+- **Group Card Slider** (`group-card-slider`) — `npx shadcn@latest add @venumityui/group-card-slider` — /primitives/forms/slider
+
+#### Switch
+
+**URL:** /primitives/forms/switch
+**Description:** 9 primitives available
+**Primitives:** 9
+
+- **Minimal Switch** (`minimal-switch`) — `npx shadcn@latest add @venumityui/minimal-switch` — /primitives/forms/switch
+- **Roll Shape Switch** (`roll-shape-switch`) — `npx shadcn@latest add @venumityui/roll-shape-switch` — /primitives/forms/switch
+- **Segmented Switch** (`segmented-switch`) — `npx shadcn@latest add @venumityui/segmented-switch` — /primitives/forms/switch
+- **Power Switch** (`power-switch`) — `npx shadcn@latest add @venumityui/power-switch` — /primitives/forms/switch
+- **Custom Motion Switch** (`custom-motion-switch`) — `npx shadcn@latest add @venumityui/custom-motion-switch` — /primitives/forms/switch
+- **Validation Switch** (`validation-switch`) — `npx shadcn@latest add @venumityui/validation-switch` — /primitives/forms/switch
+- **Switch Card** (`switch-card`) — `npx shadcn@latest add @venumityui/switch-card` — /primitives/forms/switch
+- **Switch Group** (`switch-group`) — `npx shadcn@latest add @venumityui/switch-group` — /primitives/forms/switch
+- **Switch Cards Group** (`switch-cards-group`) — `npx shadcn@latest add @venumityui/switch-cards-group` — /primitives/forms/switch
 
 ### Layouts
 
@@ -614,6 +670,7 @@
 ## Changelog
 
 ### 2026
+- **🧩 Added Primitives : Switch, OTP Input & Slider** — Dec-14-2026 — /changelog
 - **⚡ CLI v1.1.2 : Production Registry Base URL Fix** — Dec-04-2026 — /changelog
 - **⚡ CLI v1.1.1 : Scoped `/r/[name]` Resolution & Safe `components.json` Config** — Dec-04-2026 — /changelog
 - **⚡ CLI v1.1.0 : shadcn @venumityui Registry & Other small updates** — Dec-04-2026 — /changelog

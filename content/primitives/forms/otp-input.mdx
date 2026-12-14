@@ -1,0 +1,82 @@
+---
+## title: OTP Input
+description: Animated one-time password input primitives with grouped slots, slot-level validation, status feedback, verification cards, grouped fields, and resend cooldowns.
+tags: [otp input, verification code, form, controls, animated otp]
+keywords:
+[react otp input, base ui otp field, motion otp, venumity ui, pin input]
+---
+
+#Overview
+
+#Installations
+
+#Usage
+
+```tsx
+"use client";
+import * as React from "react";
+import { InputOtp } from "@/components/venumity/forms/otp-input";
+
+export default function ExampleInputOtp() {
+  const [code, setCode] = React.useState("");
+
+  return (
+    <InputOtp
+      length={6}
+      value={code}
+      groups={[3, 3]}
+      onValueChange={setCode}
+      label="Verification code"
+      hint="Enter the 6-digit code sent to your device."
+    />
+  );
+}
+```
+
+#Examples
+
+#Props
+
+| Prop                 | Type                                | Default         | Description                                                              |
+| -------------------- | ----------------------------------- | --------------- | ------------------------------------------------------------------------ | --------------------------------------------------------------- | ---------------------------------------------- |
+| `length`             | `number`                            | `6`             | Number of OTP input slots.                                               |
+| `mode`               | `"numeric"                          | "alphanumeric"` | `"numeric"`                                                              | Restricts input to digits or uppercase alphanumeric characters. |
+| `masked`             | `boolean`                           | `false`         | Masks characters inside slots.                                           |
+| `groups`             | `number[]`                          | —               | Group sizes summing to `length` (e.g. `[3, 3]`).                         |
+| `separator`          | `React.ReactNode`                   | `"•"`           | Divider rendered between slot groups.                                    |
+| `value`              | `string`                            | —               | Controlled OTP value.                                                    |
+| `defaultValue`       | `string`                            | `""`            | Initial OTP value when uncontrolled.                                     |
+| `onValueChange`      | `(value: string) => void`           | —               | Fires whenever the OTP value changes.                                    |
+| `autoSubmit`         | `boolean`                           | `false`         | Calls `onComplete` once all slots are filled after user input.           |
+| `onComplete`         | `(value: string) => void`           | —               | Fires on fill after user input when `autoSubmit` is enabled.             |
+| `onFilled`           | `(value: string) => void`           | —               | Fires on fill after user input without requiring `autoSubmit`.           |
+| `status`             | `"default"                          | "error"         | "success"`                                                               | `"default"`                                                     | Overall validation state and feedback styling. |
+| `slotStatuses`       | `Record<number, InputOtpSlotState>` | —               | Per-slot status override (`"default"                                     | "valid"                                                         | "invalid"`).                                   |
+| `expectedValue`      | `string`                            | —               | Highlights each typed slot as valid or invalid against expected code.    |
+| `error`              | `React.ReactNode`                   | —               | Error message displayed when `status` is `"error"`.                      |
+| `success`            | `React.ReactNode`                   | —               | Success message displayed when `status` is `"success"`.                  |
+| `hint`               | `React.ReactNode`                   | —               | Helper message displayed below the slots.                                |
+| `label`              | `React.ReactNode`                   | —               | Field label rendered above the slots.                                    |
+| `action`             | `React.ReactNode`                   | —               | Inline action rendered opposite the label (e.g. paste or reveal button). |
+| `disabled`           | `boolean`                           | `false`         | Disables input and applies muted styling.                                |
+| `readOnly`           | `boolean`                           | `false`         | Locks editing while keeping full contrast.                               |
+| `loading`            | `boolean`                           | `false`         | Locks input, sets `aria-busy`, and shows `loadingMessage`.               |
+| `loadingMessage`     | `React.ReactNode`                   | `"Verifying…"`  | Helper copy shown while `loading` is `true`.                             |
+| `inputSize`          | `"sm"                               | "md"            | "lg"`                                                                    | `"md"`                                                          | Controls slot, shell, and separator size.      |
+| `noShell`            | `boolean`                           | `false`         | Removes outer slot shells.                                               |
+| `fullWidth`          | `boolean`                           | `false`         | Stretches the component to full width.                                   |
+| `animated`           | `boolean`                           | `true`          | Toggles motion transitions and spring interactions.                      |
+| `motionConfig`       | `InputOtpMotionConfig`              | —               | Configures `duration`, `stagger`, and `blur` transitions.                |
+| `className`          | `string`                            | —               | Extra classes on the OTP root element.                                   |
+| `containerClassName` | `string`                            | —               | Extra classes on the outer wrapper.                                      |
+| `title`              | `React.ReactNode`                   | —               | Card heading for `InputOtpCard` (required).                              |
+| `description`        | `React.ReactNode`                   | —               | Supporting copy for `InputOtpCard` and `InputOtpGroup`.                  |
+| `badge`              | `React.ReactNode`                   | —               | Header badge for `InputOtpCard`.                                         |
+| `footer`             | `React.ReactNode`                   | —               | Footer content for `InputOtpCard`.                                       |
+| `divided`            | `boolean`                           | `true`          | Toggles outer card border and item dividers in `InputOtpGroup`.          |
+| `children`           | `React.ReactNode`                   | —               | Custom body in `InputOtpCard` or child items in `InputOtpGroup`.         |
+| `onResend`           | `() => void                         | Promise<void>`  | —                                                                        | Resend callback for `InputOtpResend`.                           |
+| `cooldownSeconds`    | `number`                            | `30`            | Cooldown timer in seconds for `InputOtpResend`.                          |
+| `seconds`            | `number`                            | —               | Countdown duration in seconds for `InputOtpTimer` (required).            |
+| `resetKey`           | `string                             | number`         | —                                                                        | Resets the countdown when changed in `InputOtpTimer`.           |
+| `onExpire`           | `() => void`                        | —               | Fires when the countdown reaches `0` in `InputOtpTimer`.                 |
