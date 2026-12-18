@@ -22,6 +22,22 @@ export const CHANGELOGS: ChangelogCategory[] = [
     year: "2026",
     items: [
       {
+        title: "📄 Added Error Pages : 400, 401 & 402",
+        date: "Dec-18-2026",
+        covers: ["bad-request-400"],
+        gallery: [
+          "bad-request-400",
+          "unauthorized-401",
+          "payment-required-402",
+        ],
+        links: [
+          {
+            name: "Error Pages",
+            href: "/components/sections/error-pages",
+          },
+        ],
+      },
+      {
         title: "🧩 Added Primitives : Switch, OTP Input & Slider",
         date: "Dec-14-2026",
         covers: ["switch", "otp-input", "slider"],

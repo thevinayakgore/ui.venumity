@@ -8,8 +8,8 @@ import { COMPONENTS } from "@/registry/components";
 import { formatCount } from "@/utils/format-count";
 import { Flame, Loader2, Terminal } from "lucide-react";
 import type { ComponentSubcategory } from "@/types/components";
-import { useEffect, useState, useRef, useCallback, useMemo } from "react";
 import BadgeTextAnimate from "@/components/ui/badge-text-animate";
+import { useEffect, useState, useRef, useCallback, useMemo } from "react";
 import type { MdxCardOverride } from "@/registry/mdx-descriptions.server";
 
 const LEFT_WORDS = [
