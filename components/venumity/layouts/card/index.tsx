@@ -15,7 +15,7 @@ export function Card({
       data-slot="card"
       data-size={size}
       className={cn(
-        "group flex flex-col p-2 gap-1.5 bg-sidebar border rounded-2xl overflow-hidden max-w-sm w-full h-fit text-card-foreground",
+        "flex flex-col p-2 gap-1.5 bg-sidebar border rounded-2xl overflow-hidden max-w-sm w-full h-fit text-card-foreground",
         className,
       )}
       {...props}

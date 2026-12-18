@@ -54,8 +54,8 @@ export async function generateMetadata({
   const ogImage = resolvePreviewImage(baseUrl, toKebabCase(itemName));
 
   const title = isDemoPreview
-    ? `${subcategoryName} Preview — ${brandName}`
-    : `${itemName} Preview — ${brandName}`;
+    ? `${subcategoryName} : Preview`
+    : `${itemName} : Preview`;
 
   const finalDescription = isDemoPreview
     ? `Live preview of the ${subcategoryName} demo from the ${categoryName} collection. ${description}`
@@ -87,7 +87,9 @@ export async function generateMetadata({
       ];
 
   return {
-    title,
+    title: {
+      absolute: title,
+    },
     description: finalDescription,
     keywords,
     metadataBase: new URL(baseUrl),
